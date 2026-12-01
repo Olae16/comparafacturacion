@@ -1,0 +1,365 @@
+{
+  "slug": "dia03_langostinos",
+  "day": 3,
+  "name": "Langostinos cocidos en su punto",
+  "theme": "M",
+  "voice": {
+    "id": "aYbngTsp5kp0sibI3Z0T",
+    "name": "Javi Rojas - Rich, Polished and Elegant",
+    "settings": {
+      "stability": 0.5,
+      "style": 0.3,
+      "speed": 1.06
+    }
+  },
+  "music": {
+    "transpose": 2,
+    "bpm": 112,
+    "timbre": "marimba",
+    "bells": 0.35,
+    "pad": 0.8,
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Día 3 · 24 recetas de Navidad",
+      "title": "Langostinos<br>*en su punto*",
+      "sub": "ni harinosos ni duros",
+      "subTop": 580,
+      "illus": {
+        "type": "co",
+        "instant": true,
+        "top": 720
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0.05,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Langostinos cocidos en su punto: ni harinosos ni duros. Y fíjate en la forma: en C, perfectos. En O, pasados.",
+      "titleSize": 112
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 1 kg",
+      "title": "Ingredientes",
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 7.5,
+      "groups": [
+        {
+          "name": "Necesitas",
+          "items": [
+            [
+              "🦐",
+              "<b>1 kg</b> de langostinos <b>crudos</b>"
+            ],
+            [
+              "💧",
+              "<b>4 L</b> de agua"
+            ],
+            [
+              "🧂",
+              "<b>160 g</b> de sal <i style='opacity:.8'>(40 g por litro)</i>"
+            ],
+            [
+              "🧊",
+              "Un bol grande con agua, <b>mucho hielo</b> y sal"
+            ]
+          ]
+        },
+        {
+          "name": "Ojo",
+          "items": [
+            [
+              "❄️",
+              "Congelados: descongela <b>12 h en la nevera</b>"
+            ],
+            [
+              "⚠️",
+              "¿Ya vienen cocidos? <b>No los vuelvas a cocer</b>"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para un kilo de langostinos crudos. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "title": "Sala como *el mar*",
+      "chips": [
+        [
+          "🧂",
+          "40 g de sal por litro"
+        ]
+      ],
+      "illus": {
+        "type": "pot2",
+        "salt": true,
+        "bubbles": 0.6,
+        "heat": 0.8
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.12,
+          "dur": 2.2,
+          "gain": 0.7
+        },
+        {
+          "type": "boil",
+          "at": 0.05,
+          "durFrac": 0.95,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Cuatro litros de agua con ciento sesenta gramos de sal: cuarenta por litro, como el agua del mar. Si el agua está sosa, el langostino pierde sabor."
+    },
+    {
+      "type": "step",
+      "title": "El hielo, *antes*",
+      "chips": [
+        [
+          "🧊",
+          "agua + mucho hielo + sal"
+        ]
+      ],
+      "illus": {
+        "type": "icebath",
+        "shrimps": 0
+      },
+      "sfx": [
+        {
+          "type": "ice",
+          "at": 0.15
+        },
+        {
+          "type": "ice",
+          "at": 0.55,
+          "gain": 0.7
+        }
+      ],
+      "vo": "Antes de empezar, prepara un bol grande con agua, mucho hielo y un puñado de sal. Lo vas a necesitar en segundos."
+    },
+    {
+      "type": "step",
+      "title": "Hervor fuerte y *dentro*",
+      "chips": [
+        [
+          "🔥",
+          "a borbotones"
+        ],
+        [
+          "🦐",
+          "todos de golpe"
+        ]
+      ],
+      "illus": {
+        "type": "pot2",
+        "shrimps": 4,
+        "dropAt": 0.2,
+        "bubbles": 1
+      },
+      "sfx": [
+        {
+          "type": "boil",
+          "at": 0,
+          "durFrac": 1,
+          "gain": 0.9
+        },
+        {
+          "type": "splash",
+          "at": 0.24
+        },
+        {
+          "type": "splash",
+          "at": 0.33,
+          "gain": 0.7
+        }
+      ],
+      "vo": "Cuando hierva a borbotones, echa los langostinos de golpe. El agua dejará de hervir un momento."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El truco",
+      "title": "Cuenta desde que *vuelva a hervir*",
+      "titleSize": 84,
+      "chips": [
+        [
+          "⏱️",
+          "medianos: 1 min"
+        ],
+        [
+          "⏱️",
+          "grandes: 2 min"
+        ]
+      ],
+      "illus": {
+        "type": "pot2",
+        "shrimps": 4,
+        "dropAt": 0,
+        "cook": true,
+        "cookFrom": 0.2,
+        "bubbles": 1,
+        "timer": {
+          "to": 2,
+          "unit": "'"
+        }
+      },
+      "sfx": [
+        {
+          "type": "boil",
+          "at": 0,
+          "durFrac": 1,
+          "gain": 0.9
+        },
+        {
+          "type": "ding",
+          "at": 0.82
+        }
+      ],
+      "vo": "El truco: cuenta desde que el agua vuelva a hervir. Un minuto si son medianos, dos si son grandes. Ni uno más."
+    },
+    {
+      "type": "step",
+      "title": "Choque *térmico*",
+      "chips": [
+        [
+          "🧊",
+          "2–3 min en hielo"
+        ],
+        [
+          "✨",
+          "firmes y se pelan mejor"
+        ]
+      ],
+      "illus": {
+        "type": "icebath",
+        "shrimps": 4
+      },
+      "sfx": [
+        {
+          "type": "splash",
+          "at": 0.2,
+          "gain": 0.6
+        },
+        {
+          "type": "ice",
+          "at": 0.3
+        },
+        {
+          "type": "ice",
+          "at": 0.6,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Sácalos directos al agua con hielo, dos o tres minutos. Se corta la cocción, quedan firmes y se pelan mucho mejor."
+    },
+    {
+      "type": "step",
+      "title": "*C* o *O*",
+      "titleSize": 120,
+      "illus": {
+        "type": "co",
+        "top": 700
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.15
+        },
+        {
+          "type": "pop",
+          "at": 0.3
+        }
+      ],
+      "vo": "¿Cómo saber si están bien? En forma de C, en su punto. Si se cierran en O, se han pasado y quedan harinosos."
+    },
+    {
+      "type": "step",
+      "title": "Escurre y *a la nevera*",
+      "chips": [
+        [
+          "❄️",
+          "tapados hasta servir"
+        ],
+        [
+          "📅",
+          "mejor el mismo día"
+        ]
+      ],
+      "illus": {
+        "type": "platter"
+      },
+      "sfx": [
+        {
+          "type": "clink",
+          "at": 0.25,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Escúrrelos y a la nevera, tapados, hasta servir. Mejor cocidos el mismo día."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "subs": false,
+      "minDur": 7.5,
+      "items": [
+        [
+          "4 L",
+          "Agua + <b>160 g de sal</b>"
+        ],
+        [
+          "Antes",
+          "Bol con agua, hielo y sal"
+        ],
+        [
+          "Hervor",
+          "Langostinos de golpe"
+        ],
+        [
+          "1 min",
+          "Medianos, desde que <b>vuelve a hervir</b>"
+        ],
+        [
+          "2 min",
+          "Grandes"
+        ],
+        [
+          "2–3 min",
+          "Agua con hielo y escurrir"
+        ],
+        [
+          "Forma",
+          "<b>C</b> en su punto · <b>O</b> pasados"
+        ]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo para Nochebuena."
+    },
+    {
+      "type": "outro",
+      "title": "¡A *pelar*!",
+      "titleSize": 140,
+      "emoji": "🦐",
+      "emojiTop": 930,
+      "sub": "Mándaselo a quien cuece los langostinos en tu casa",
+      "subTop": 1130,
+      "sfx": [
+        {
+          "type": "ding",
+          "at": 0.1,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Mándaselo a quien se encarga de los langostinos en tu casa. Y mañana, otra receta de Navidad."
+    }
+  ]
+}

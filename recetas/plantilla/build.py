@@ -27,13 +27,14 @@ def dur(path):
                                           "-of", "csv=p=0", path]).decode().strip())
 
 
-def tts(voice_id, text, prev_text, next_text, out_mp3, out_json):
-    key = hashlib.sha1(json.dumps([voice_id, text, prev_text, next_text, MODEL, SETTINGS]).encode()).hexdigest()
+def tts(voice_id, text, prev_text, next_text, out_mp3, out_json, settings=None):
+    settings = settings or SETTINGS
+    key = hashlib.sha1(json.dumps([voice_id, text, prev_text, next_text, MODEL, settings]).encode()).hexdigest()
     if os.path.exists(out_json):
         meta = json.load(open(out_json))
         if meta.get("key") == key and os.path.exists(out_mp3):
             return meta, False
-    body = {"text": text, "model_id": MODEL, "voice_settings": SETTINGS}
+    body = {"text": text, "model_id": MODEL, "voice_settings": settings}
     if prev_text: body["previous_text"] = prev_text
     if next_text: body["next_text"] = next_text
     r = subprocess.run(["curl", "-sS", "-f", "-X", "POST",
@@ -71,7 +72,7 @@ def main():
     for i, s in enumerate(sc):
         mp3 = os.path.join(rdir, "voz", f"{i+1:02d}.mp3")
         meta, new = tts(vid, s["vo"], sc[i-1]["vo"] if i else "", sc[i+1]["vo"] if i + 1 < len(sc) else "",
-                        mp3, mp3.replace(".mp3", ".json"))
+                        mp3, mp3.replace(".mp3", ".json"), {**SETTINGS, **R["voice"].get("settings", {})})
         if new: spent += meta["chars"]
         d = dur(mp3)
         lead = HOOK_LEAD if i == 0 else LEAD
@@ -84,6 +85,9 @@ def main():
         s["_mp3"] = mp3
     R["total"] = round(t, 3)
     print(f"voz: {spent} caracteres nuevos gastados; duración total {t:.1f} s")
+    for fn, key in (("custom.js", "customJS"), ("custom.css", "customCSS")):
+        fp = os.path.join(rdir, fn)
+        if os.path.exists(fp): R[key] = open(fp).read()
     data_path = os.path.join(rdir, "build", "data.json")
     json.dump({k: v for k, v in R.items()}, open(data_path, "w"), ensure_ascii=False)
 
@@ -98,7 +102,20 @@ def main():
         sh(["node", os.path.join(HERE, "render.cjs"), data_path, video, "30"])
 
     music = os.path.join(rdir, "build", "music.wav")
-    sh(["python3", os.path.join(HERE, "music.py"), str(R["total"]), json.dumps([s["start"] for s in sc[1:]]), music])
+    msrc = os.path.join(rdir, "music.py") if os.path.exists(os.path.join(rdir, "music.py")) else os.path.join(HERE, "music.py")
+    sh(["python3", msrc, str(R["total"]), json.dumps([s["start"] for s in sc[1:]]), music, json.dumps(R.get("music", {}))])
+
+    # sound effects: scene "sfx": [{"type", "at" (fraction of scene) | "t" (s from scene start), "dur"?, "gain"?, "pan"?}]
+    events = []
+    for s in sc:
+        D = s["end"] - s["start"]
+        for e in s.get("sfx", []):
+            ev = {k: v for k, v in e.items() if k not in ("at", "t", "durFrac")}
+            ev["t"] = round(s["start"] + (e["t"] if "t" in e else e.get("at", 0) * D), 3)
+            if "durFrac" in e: ev["dur"] = round(e["durFrac"] * D, 3)
+            events.append(ev)
+    sfx = os.path.join(rdir, "build", "sfx.wav")
+    sh(["python3", os.path.join(HERE, "sfx.py"), str(R["total"]), json.dumps(events), sfx])
 
     # voice track: each scene's mp3 placed at its voStart
     inputs, filt = [], []
@@ -111,11 +128,13 @@ def main():
     sh(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[vo]", vo_wav])
 
     out = os.path.join(rdir, f"{R['slug']}.mp4")
-    fc = ("[1:a]volume=1.0,asplit=2[vo][sc];"
-          "[2:a]volume=0.32[mu];"
+    mvol = R.get("music", {}).get("volume", 0.32)
+    fc = ("[1:a]volume=1.0,asplit=3[vo][sc][sc2];"
+          f"[2:a]volume={mvol}[mu];"
           "[mu][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[duck];"
-          "[vo][duck]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", vo_wav, "-i", music, "-filter_complex", fc,
+          "[3:a]volume=0.9[fx0];[fx0][sc2]sidechaincompress=threshold=0.05:ratio=3:attack=15:release=250[fx];"
+          "[vo][duck][fx]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", vo_wav, "-i", music, "-i", sfx, "-filter_complex", fc,
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
         "-shortest", "-movflags", "+faststart", out])
     print("OK ->", out, f"{dur(out):.1f} s")

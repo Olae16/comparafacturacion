@@ -1,0 +1,15 @@
+/* Día 3 · estilo "marinero": azul noche, hielo y coral */
+.M{background:linear-gradient(180deg,#0a1f3a 0%,#123a63 55%,#0c2a4a 100%);color:#F4FBFF;--acc:#FF8A5B}
+.M .badge{font:700 30px Inter;letter-spacing:6px;color:#8FD3F4;text-transform:uppercase}
+.M .title{font:400 112px/1.0 'DM Serif Display';color:#F4FBFF;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.M .title em{font-style:italic;color:#FF8A5B}
+.M .sub{font:500 46px/1.25 Inter;color:#BFE6F7}
+.M .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(143,211,244,.14);border:2px solid rgba(143,211,244,.45);font:600 38px Inter;color:#F4FBFF;white-space:nowrap}
+.M .card{background:rgba(255,255,255,.07);border:2px solid rgba(143,211,244,.3);border-radius:40px}
+.M .row b{color:#FF8A5B}.M .grp{color:#8FD3F4}
+.M #progress div{background:rgba(255,255,255,.18)}.M #progress i{background:#FF8A5B}
+.M #subs span.box{background:rgba(6,20,38,.8);color:#F4FBFF}.M #subs b.on{color:#FF8A5B}
+.M .chip.cta{color:#0a1f3a!important}
+.M .tl .tt{font:400 46px 'DM Serif Display'}
+.bub{position:absolute;border-radius:50%;border:2px solid rgba(190,235,255,.35);background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.35),transparent 60%)}
+.lbl{position:absolute;font:800 46px Inter;text-align:center;white-space:nowrap}

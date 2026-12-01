@@ -7,7 +7,12 @@ SR = 48000
 TOTAL = float(sys.argv[1])
 CUES = json.loads(sys.argv[2])
 OUT = sys.argv[3]
-BPM = 100
+CFG = json.loads(sys.argv[4]) if len(sys.argv) > 4 else {}
+TRANS = 2 ** (CFG.get('transpose', 0) / 12)
+TIMBRE = CFG.get('timbre', 'musicbox')
+BELLS = CFG.get('bells', 1.0)
+PAD = CFG.get('pad', 1.0)
+BPM = CFG.get('bpm', 100) if 'CFG' in globals() else 100
 BEAT = 60 / BPM
 BAR = 4 * BEAT
 N = int(SR * (TOTAL + 0.5))
@@ -17,7 +22,7 @@ rng = np.random.default_rng(3)
 NOTE = {'C': 0, 'C#': 1, 'Db': 1, 'D': 2, 'Eb': 3, 'E': 4, 'F': 5, 'F#': 6, 'G': 7, 'Ab': 8, 'A': 9, 'Bb': 10, 'B': 11}
 def hz(n):
     name, octv = n[:-1], int(n[-1])
-    return 440 * 2 ** ((NOTE[name] + 12 * (octv + 1) - 69) / 12)
+    return TRANS * 440 * 2 ** ((NOTE[name] + 12 * (octv + 1) - 69) / 12)
 
 def add(sig, t0, pan=0.0, gain=1.0):
     i = int(t0 * SR)
@@ -32,6 +37,24 @@ def musicbox(f, dur=1.6):
          + 0.18*np.sin(2*np.pi*2.76*f*t)*np.exp(-t*9) + 0.08*np.sin(2*np.pi*5.4*f*t)*np.exp(-t*14))
     env = np.exp(-t * 3.2) * np.minimum(1, t / 0.003)
     return s * env
+
+_mb = musicbox
+def marimba(f, dur=1.2):
+    t = np.arange(int(SR * dur)) / SR
+    s = np.sin(2*np.pi*f*t) * np.exp(-t*7) + 0.5*np.sin(2*np.pi*4*f*t)*np.exp(-t*30) + 0.15*np.sin(2*np.pi*10*f*t)*np.exp(-t*60)
+    return s * np.minimum(1, t/0.002)
+def pluck(f, dur=1.4):
+    t = np.arange(int(SR * dur)) / SR
+    s = sum((1/k) * np.sin(2*np.pi*k*f*t) * np.exp(-t*(2.5+k*1.8)) for k in range(1, 7))
+    return s * np.minimum(1, t/0.002)
+def epiano(f, dur=1.8):
+    t = np.arange(int(SR * dur)) / SR
+    s = np.sin(2*np.pi*f*t + 1.2*np.sin(2*np.pi*f*t)*np.exp(-t*3)) * np.exp(-t*2.2)
+    return s * np.minimum(1, t/0.004)
+_TIMBRES = {'musicbox': None, 'marimba': marimba, 'pluck': pluck, 'epiano': epiano}
+def voice(f, dur):
+    fn = _TIMBRES.get(TIMBRE)
+    return _mb(f, dur) if fn is None else fn(f, dur)
 
 def pad(freqs, dur):
     t = np.arange(int(SR * dur)) / SR
@@ -69,16 +92,16 @@ nbars = int(TOTAL // BAR)  # 26 full bars
 for b in range(nbars):
     t0 = b * BAR
     ch = PROG[b % 4]
-    add(pad([hz(n) for n in CHORDS[ch]], BAR + 0.4), t0, gain=0.07)
+    add(pad([hz(n) for n in CHORDS[ch]], BAR + 0.4), t0, gain=0.07 * PAD)
     root = hz(CHORDS[ch][0]) / 2
     add(bass(root, BEAT * 2), t0, gain=0.22); add(bass(root, BEAT * 2), t0 + 2 * BEAT, gain=0.16)
     for k in range(8):  # eighth-note arpeggio
         n = ARP[ch][k % 4]
-        add(musicbox(hz(n), 1.0), t0 + k * BEAT / 2, pan=-0.35 + 0.1 * (k % 4), gain=0.11 if k % 2 else 0.14)
+        add(voice(hz(n), 1.0), t0 + k * BEAT / 2, pan=-0.35 + 0.1 * (k % 4), gain=0.11 if k % 2 else 0.14)
     if b >= 1:  # sleigh bells
         for k in range(8):
             g = 0.10 if k in (2, 6) else 0.045
-            add(jingle(), t0 + k * BEAT / 2 + 0.005, pan=0.45, gain=g)
+            add(jingle(), t0 + k * BEAT / 2 + 0.005, pan=0.45, gain=g * BELLS)
 
 # melody from bar 2
 t = 2 * BAR
@@ -86,15 +109,15 @@ phrases = [PH_A, PH_B] * 8
 for ph in phrases:
     for n, d in ph:
         if t >= nbars * BAR: break
-        add(musicbox(hz(n), 2.2), t, pan=0.15, gain=0.26)
+        add(voice(hz(n), 2.2), t, pan=0.15, gain=0.26)
         t += d * BEAT
 
 # final chord ring-out
 tf = nbars * BAR
 for n in ['F4', 'A4', 'C5', 'F5', 'A5', 'F6']:
-    add(musicbox(hz(n), 3.0), tf, gain=0.16)
+    add(voice(hz(n), 3.0), tf, gain=0.16)
 add(bass(hz('F2'), 3), tf, gain=0.25)
-add(pad([hz('F3'), hz('A3'), hz('C4')], 2.2), tf, gain=0.07)
+add(pad([hz('F3'), hz('A3'), hz('C4')], 2.2), tf, gain=0.07 * PAD)
 
 # gentle chime on each scene change
 for s in CUES:

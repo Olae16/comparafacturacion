@@ -103,6 +103,7 @@ let uid=0;
 
 // ======================= recipe / theme =======================
 const R=window.RECIPE;const TH=R.theme||'A';document.body.className=TH;
+if(R.customCSS){const st=document.createElement('style');st.textContent=R.customCSS;document.head.appendChild(st)}
 const TOTAL=R.total;window.TOTAL=TOTAL;
 const deco=document.getElementById('deco');
 const bokeh=[],flakes=[];
@@ -295,13 +296,19 @@ ILL.bar=(box,o)=>{const id=++uid;const T=o.top||900,N=o.slices||5,BW=700,BH=170,
 ILL.emoji=(box,o)=>{const d=div('a c emo',o.emoji,`top:${o.top||860}px;font-size:${o.size||300}px`,box);
   return (lt,D,t)=>{pop(d,lt,.2,{scale:.5,dy:60});d.style.transform+=` rotate(${Math.sin(t*1.5)*4}deg)`}};
 
+// ======================= per-recipe custom code =======================
+// receta/custom.js runs here with access to every helper above: it can add ILL types,
+// SCENES builders ({s,el,add,anims,box}) and window.ON_RENDER(t) for backgrounds.
+const SCENES={};window.ON_RENDER=null;
+if(R.customJS){(0,eval)(R.customJS)}
 // ======================= scenes =======================
 const stage=document.getElementById('stage');
-const steps=R.scenes.filter(s=>s.type==='step'&&!s.trick).length;let stepN=0;
+const steps=R.scenes.filter(s=>(s.type==='step'||s.step)&&!s.trick).length;let stepN=0;
 const SC=R.scenes.map((s,idx)=>{
   const el=div('scene',null,null,stage),anims=[];const isHook=idx===0;
   const add=(html,cls,style,opt={})=>{const d=div('a '+(cls||''),html,style,el);anims.push([d,opt]);return d};
-  if(s.type==='hook'){
+  if(SCENES[s.type]){SCENES[s.type]({s,el,add,anims,stepLabel:()=>{const l=s.trick?(s.badge||'Truco'):`Paso ${++stepN} de ${steps}`;s._step=s.trick?null:stepN;return l}})}
+  else if(s.type==='hook'){
     add(`<span class="badge">${s.badge}</span>`,'c','top:250px',{at:0});
     add(md(s.title),'c title',`top:320px;padding:0 50px;${s.titleSize?'font-size:'+s.titleSize+'px':''}`,{at:0,instant:true});
     add(md(s.sub),'c sub',`top:${s.subTop||650}px;padding:0 70px`,{at:.15,instant:true});
@@ -346,6 +353,7 @@ for(let i=0;i<chunks.length;i++){chunks[i].hold=Math.min((chunks[i+1]?.start??1e
 // ======================= render =======================
 function render(t){
   for(const b of bokeh){b.d.style.opacity=.25+.2*Math.sin(t*b.sp*2+b.ph);b.d.style.transform=`translate(${b.x-b.r+Math.sin(t*.2+b.ph)*b.dx*3}px,${b.y-b.r-t*6*b.sp}px)`}
+  if(window.ON_RENDER)window.ON_RENDER(t);
   for(const f of flakes){const y=((f.y+t*f.v)%(H+40))-20;f.d.style.transform=`translate(${f.x+Math.sin(t*.8+f.ph)*f.amp}px,${y}px)`;if(!f.fixedOp)f.d.style.opacity=.35+f.s/14}
   let pa=0;
   SC.forEach(({s,el,anims,ill,isHook},i)=>{
@@ -358,7 +366,7 @@ function render(t){
       pop(d,lt,o.at||0,{scale:o.scale||0,dy:o.dy||46});
       if(d._rows)d._rows.forEach(r=>{const k=p(lt,.35+(+r.dataset.i)*(Math.min(D*.6,2.4)/d._rows.length),.4);r.style.opacity=k;r.style.transform=`translateX(${(1-eOut(k))*-40}px)`})});
     if(ill)ill(lt,D,t);
-    if(s.type==='step')pa=Math.max(pa,al);
+    if(s.type==='step'||s.step)pa=Math.max(pa,al);
   });
   prog.style.opacity=pa;
   [...prog.querySelectorAll('i')].forEach((el,k)=>{let w=0;R.scenes.forEach(s=>{if(s._step==null)return;if(s._step-1===k)w=Math.max(w,clamp((t-s.start)/(s.end-s.start)));if(s._step-1<k)return;if(s._step-1>k&&t>=s.start)w=1});el.style.width=(w*100)+'%'});

@@ -1,0 +1,141 @@
+{
+ "key": "3d6971987bfdbdb48a76e29a5dfd9b3b681d9c88",
+ "words": [
+  {
+   "w": "Cuatro",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "litros",
+   "start": 0.43,
+   "end": 0.731
+  },
+  {
+   "w": "de",
+   "start": 0.789,
+   "end": 0.836
+  },
+  {
+   "w": "agua",
+   "start": 0.906,
+   "end": 1.138
+  },
+  {
+   "w": "con",
+   "start": 1.184,
+   "end": 1.347
+  },
+  {
+   "w": "ciento",
+   "start": 1.405,
+   "end": 1.741
+  },
+  {
+   "w": "sesenta",
+   "start": 1.8,
+   "end": 2.206
+  },
+  {
+   "w": "gramos",
+   "start": 2.252,
+   "end": 2.577
+  },
+  {
+   "w": "de",
+   "start": 2.624,
+   "end": 2.682
+  },
+  {
+   "w": "sal:",
+   "start": 2.752,
+   "end": 3.088
+  },
+  {
+   "w": "cuarenta",
+   "start": 3.251,
+   "end": 3.75
+  },
+  {
+   "w": "por",
+   "start": 3.796,
+   "end": 3.947
+  },
+  {
+   "w": "litro,",
+   "start": 4.005,
+   "end": 4.423
+  },
+  {
+   "w": "como",
+   "start": 4.586,
+   "end": 4.807
+  },
+  {
+   "w": "el",
+   "start": 4.841,
+   "end": 4.911
+  },
+  {
+   "w": "agua",
+   "start": 4.992,
+   "end": 5.166
+  },
+  {
+   "w": "del",
+   "start": 5.201,
+   "end": 5.317
+  },
+  {
+   "w": "mar.",
+   "start": 5.375,
+   "end": 5.7
+  },
+  {
+   "w": "Si",
+   "start": 6.269,
+   "end": 6.432
+  },
+  {
+   "w": "el",
+   "start": 6.455,
+   "end": 6.513
+  },
+  {
+   "w": "agua",
+   "start": 6.594,
+   "end": 6.827
+  },
+  {
+   "w": "está",
+   "start": 6.85,
+   "end": 7.07
+  },
+  {
+   "w": "sosa,",
+   "start": 7.14,
+   "end": 7.616
+  },
+  {
+   "w": "el",
+   "start": 7.732,
+   "end": 7.86
+  },
+  {
+   "w": "langostino",
+   "start": 7.93,
+   "end": 8.545
+  },
+  {
+   "w": "pierde",
+   "start": 8.615,
+   "end": 9.021
+  },
+  {
+   "w": "sabor.",
+   "start": 9.067,
+   "end": 9.938
+  }
+ ],
+ "chars": 147
+}

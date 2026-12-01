@@ -1,5 +1,9 @@
 # Serie "24 recetas de Navidad" — plantilla de reels
 
+> **Importante:** cada receta es una pieza única (estilo, ilustraciones, voz, música y efectos propios).
+> La guía completa de cómo se hace cada reel está en [`PROCESO.md`](PROCESO.md) y el plan en
+> [`CALENDARIO.md`](CALENDARIO.md). Esta carpeta `plantilla/` es solo la "fábrica" técnica compartida.
+
 Cada receta vive en su carpeta (`diaNN_nombre/`) con un único archivo de datos, `receta.json`.
 El vídeo se genera con:
 
