@@ -25,3 +25,4 @@ pnpm-debug.log*
 
 # reels: intermedios de render
 recetas/*/build/
+backup_recetas_navidad.zip
