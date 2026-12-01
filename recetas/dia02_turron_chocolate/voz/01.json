@@ -1,0 +1,96 @@
+{
+ "key": "8d0b0e8d18111154700e194698bb3734750f0e3a",
+ "words": [
+  {
+   "w": "Turrón",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "de",
+   "start": 0.43,
+   "end": 0.499
+  },
+  {
+   "w": "chocolate",
+   "start": 0.546,
+   "end": 0.975
+  },
+  {
+   "w": "crujiente",
+   "start": 1.01,
+   "end": 1.498
+  },
+  {
+   "w": "con",
+   "start": 1.544,
+   "end": 1.683
+  },
+  {
+   "w": "tres",
+   "start": 1.73,
+   "end": 1.904
+  },
+  {
+   "w": "ingredientes.",
+   "start": 1.974,
+   "end": 2.763
+  },
+  {
+   "w": "Y",
+   "start": 2.926,
+   "end": 2.995
+  },
+  {
+   "w": "que",
+   "start": 3.065,
+   "end": 3.135
+  },
+  {
+   "w": "no",
+   "start": 3.181,
+   "end": 3.251
+  },
+  {
+   "w": "se",
+   "start": 3.297,
+   "end": 3.367
+  },
+  {
+   "w": "pone",
+   "start": 3.413,
+   "end": 3.599
+  },
+  {
+   "w": "blanco:",
+   "start": 3.634,
+   "end": 4.226
+  },
+  {
+   "w": "el",
+   "start": 4.586,
+   "end": 4.69
+  },
+  {
+   "w": "truco",
+   "start": 4.76,
+   "end": 5.085
+  },
+  {
+   "w": "es",
+   "start": 5.201,
+   "end": 5.329
+  },
+  {
+   "w": "la",
+   "start": 5.375,
+   "end": 5.433
+  },
+  {
+   "w": "temperatura.",
+   "start": 5.48,
+   "end": 6.641
+  }
+ ],
+ "chars": 105
+}

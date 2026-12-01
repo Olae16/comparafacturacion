@@ -31,6 +31,7 @@ body{position:relative;font-family:Inter,sans-serif}
 .tl{position:relative;display:flex;align-items:center;gap:26px;padding:11px 0;font:500 39px/1.22 Inter}
 .tl .tt{flex:none;width:170px;text-align:right;font:800 44px Fraunces;color:var(--acc)}
 .C .tl .tt{font:400 50px Anton}
+.C .scene .title,.C .scene .chips,.C .scene .card,.C .scene .sub{margin-top:46px}
 .tl .dot{flex:none;width:24px;height:24px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 7px rgba(0,0,0,.15);position:relative;z-index:1}
 .tl b{color:var(--acc)}
 .tlwrap{position:relative}.tlwrap:before{content:'';position:absolute;left:207px;top:30px;bottom:30px;width:4px;background:var(--acc);opacity:.45}
@@ -231,6 +232,64 @@ ILL.ball=(box,o)=>{const id=++uid;
   const flour=[...Array(140)].map(()=>{const a=rnd()*6.28,rr=Math.sqrt(rnd());return {c:mk('circle',{r:2+rnd()*4,fill:'#fffaf0',opacity:0},fl),x:300+Math.cos(a)*rr*235,y:230+Math.sin(a)*rr*140,d:rnd()}});
   return (lt,D,t)=>{const at=D*(o.at??.35);const k=eBack(p(lt,at,.7));svg.style.opacity=clamp(p(lt,at,.3));svg.style.transform=`translateY(${(1-k)*90}px) rotate(${Math.sin(lt*3)*3}deg)`;
     flour.forEach(f=>{const a2=at+D*.15+f.d*D*.3,kk=p(lt,a2,.5);f.c.setAttribute('cx',f.x);f.c.setAttribute('cy',lerp(f.y-160,f.y,eOut(kk)));f.c.setAttribute('opacity',kk>0?.9:0)})}};
+
+// ---- CHOCOLATE BOWL with thermometer / seeds / puffs ----
+ILL.choco=(box,o)=>{const id=++uid;const T=o.top||840,S=.975,X=150;
+  box.innerHTML=`<svg viewBox="0 0 800 560" style="position:absolute;left:${X}px;top:${T}px;width:780px;height:546px;overflow:visible">
+  <defs><radialGradient id="cb${id}" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="${o.choc?.[0]||'#7a4428'}"/><stop offset="1" stop-color="${o.choc?.[1]||'#3a1d0e'}"/></radialGradient>
+  <linearGradient id="gw${id}" x1="0" x2="1"><stop offset="0" stop-color="#cfd6dc"/><stop offset=".35" stop-color="#f7fafc"/><stop offset="1" stop-color="#c3cbd2"/></linearGradient>
+  <clipPath id="cc${id}"><ellipse cx="400" cy="150" rx="330" ry="78"/></clipPath></defs>
+  <g class="st" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="14"></g>
+  <ellipse cx="400" cy="470" rx="380" ry="50" fill="rgba(0,0,0,.25)"/>
+  <ellipse cx="400" cy="140" rx="360" ry="92" fill="#e9eef2"/><ellipse cx="400" cy="150" rx="330" ry="78" fill="url(#cb${id})"/>
+  <g clip-path="url(#cc${id})"><path class="sw" fill="none" stroke="rgba(255,220,190,.22)" stroke-width="10" stroke-linecap="round"/><ellipse cx="330" cy="125" rx="120" ry="18" fill="rgba(255,255,255,.18)"/><g class="pf"></g></g>
+  <path d="M40,140 A360,92 0 0 0 760,140 Q740,380 520,440 L280,440 Q60,380 40,140 Z" fill="url(#gw${id})" opacity=".96"/>
+  <path d="M40,140 A360,92 0 0 0 760,140" fill="none" stroke="#fff" stroke-width="8"/></svg>`;
+  const svg=box.firstChild,q=c=>svg.querySelector(c),st=[...Array(3)].map(()=>mk('path',{},q('.st')));
+  const sx=X+400*S,sy=T+150*S;
+  const drops=(o.drops||[]).map((e,i)=>({d:div('a emo',e,`font-size:${o.dropSize||96}px;opacity:0`,box),x:sx+(i%2?1:-1)*(30+((i*61)%140))}));
+  const puffs=o.puffs?[...Array(70)].map(()=>{const a=rnd()*6.28,rr=Math.sqrt(rnd());return {c:mk('ellipse',{rx:9,ry:6,fill:'#e8cf9e',stroke:'#c9a66a','stroke-width':2,opacity:0},q('.pf')),x:400+Math.cos(a)*rr*300,y:150+Math.sin(a)*rr*66,d:rnd(),r:rnd()*180}}):[];
+  let th=null;if(o.temp){th=document.createElementNS(NS,'svg');th.setAttribute('viewBox','0 0 200 200');th.setAttribute('class','a');th.style.cssText=`left:${X+600}px;top:${T-130}px;width:200px;height:200px;opacity:0`;
+    th.innerHTML='<circle cx="100" cy="100" r="86" fill="rgba(20,10,6,.72)" stroke="rgba(255,255,255,.35)" stroke-width="10"/><text x="100" y="92" text-anchor="middle" font-family="Inter" font-weight="800" font-size="58" fill="#fff">0</text><text x="100" y="140" text-anchor="middle" font-family="Inter" font-weight="700" font-size="30" fill="#FFD23F">°C</text>';box.appendChild(th)}
+  return (lt,D,t)=>{const k=eBack(p(lt,0,.6));svg.style.opacity=o.instant?1:clamp(p(lt,0,.3));svg.style.transform=`translateY(${(1-k)*(o.instant?30:120)}px)`;
+    const heat=o.heat??0;st.forEach((pp,i)=>{pp.setAttribute('d',steamD(300+i*100,90,i,t,200));pp.setAttribute('opacity',(.08+.06*Math.sin(t*1.3+i))*heat)});
+    // stirring swirl
+    let d='';const rot=t*2.2;for(let a=0;a<6*6.28;a+=.25){const r=8+a*7;d+=(a?' L':'M')+(400+Math.cos(a+rot)*r*1.0).toFixed(1)+','+(150+Math.sin(a+rot)*r*.24).toFixed(1)}
+    q('.sw').setAttribute('d',d);q('.sw').setAttribute('opacity',o.stir===false?0:1);
+    drops.forEach((dr,i)=>{const n=drops.length,at=D*.15+i*(D*.45/Math.max(n,1)),kk=p(lt,at,.6);if(lt<at){dr.d.style.opacity=0;return}
+      const y=lerp(T-240,sy,kk*kk),sink=p(lt,at+.6,.35);dr.d.style.left=(dr.x-50)+'px';dr.d.style.top=(y-60)+'px';dr.d.style.opacity=1-sink;dr.d.style.transform=`rotate(${(i%2?1:-1)*40*kk}deg) scale(${1-sink*.5})`});
+    puffs.forEach(f=>{const at=D*.12+f.d*D*.4,kk=p(lt,at,.45);f.c.setAttribute('cx',f.x);f.c.setAttribute('cy',lerp(f.y-220,f.y,eOut(kk)));f.c.setAttribute('opacity',kk>0?1:0);f.c.setAttribute('transform',`rotate(${f.r} ${f.x} ${f.y})`)});
+    if(th){pop(th,lt,.25,{scale:.6});const kk=eInOut(p(lt,D*.15,D*.55));th.querySelector('text').textContent=Math.round(lerp(o.temp[0],o.temp[1],kk))}
+  }};
+
+// ---- TURRÓN BAR (fill in mold / cutting / sliced) ----
+ILL.bar=(box,o)=>{const id=++uid;const T=o.top||900,N=o.slices||5,BW=700,BH=170,X0=100,Y0=120,sw=BW/N;
+  box.innerHTML=`<svg viewBox="0 0 900 420" style="position:absolute;left:90px;top:${T}px;width:900px;height:420px;overflow:visible">
+  <defs><linearGradient id="tb${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e3b22"/><stop offset="1" stop-color="#3d1e0f"/></linearGradient>
+  <clipPath id="fc${id}"><rect class="fr" x="${X0-40}" y="0" width="0" height="420"/></clipPath></defs>
+  <ellipse cx="450" cy="${Y0+BH+70}" rx="420" ry="34" fill="rgba(0,0,0,.25)"/>
+  <g class="mold"></g><g class="bar" clip-path="url(#fc${id})"></g></svg>`;
+  const svg=box.firstChild,q=c=>svg.querySelector(c);
+  if(o.mold){const m=q('.mold');mk('rect',{x:X0-26,y:Y0-26,width:BW+52,height:BH+66,rx:14,fill:'#f6f1e7',stroke:'#d9cfbd','stroke-width':4},m);
+    mk('path',{d:`M${X0-26},${Y0-26} L${X0},${Y0} M${X0+BW+26},${Y0-26} L${X0+BW},${Y0}`,stroke:'#d9cfbd','stroke-width':3},m)}
+  const slices=[...Array(N)].map((_,i)=>{const g=mk('g',{},q('.bar'));const cid=`sc${id}_${i}`;
+    const cp=mk('clipPath',{id:cid},svg.querySelector('defs'));mk('rect',{x:X0+i*sw,y:Y0,width:sw+.5,height:BH},cp);
+    mk('rect',{x:X0+i*sw,y:Y0+BH-6,width:sw+.5,height:40,fill:'#2a1308'},g);
+    mk('rect',{x:X0+i*sw,y:Y0,width:sw+.5,height:BH,fill:`url(#tb${id})`},g);
+    const cg=mk('g',{'clip-path':`url(#${cid})`},g);
+    for(let k=0;k<26;k++)mk('ellipse',{cx:X0+i*sw+rnd()*sw,cy:Y0+rnd()*BH,rx:7+rnd()*5,ry:4+rnd()*3,fill:'#d9b98a',opacity:.55+rnd()*.35,transform:''},cg);
+    mk('rect',{x:X0+i*sw,y:Y0,width:sw+.5,height:10,fill:'rgba(255,255,255,.12)'},g);return g});
+  let knife=null;if(o.cuts==='anim'){knife=div('a emo','🔪','font-size:120px;opacity:0',box)}
+  return (lt,D,t)=>{const k=eBack(p(lt,0,.6));svg.style.opacity=o.instant?1:clamp(p(lt,0,.3));svg.style.transform=`translateY(${(1-k)*(o.instant?30:110)}px)`;
+    q('.fr').setAttribute('width',o.fill?(BW+80)*eInOut(p(lt,D*.1,D*.45)):2000);
+    let off=0;slices.forEach((g,i)=>{let gap=0;
+      if(o.cuts==='done')gap=16;
+      if(o.cuts==='anim'&&i>0){const at=D*.12+(i-1)*(D*.6/(N-1));gap=16*eOut(p(lt,at+.35,.3))}
+      off+=gap;g.setAttribute('transform',`translate(${off-(o.cuts==='done'?16*(N-1)/2:0)},0)`)});
+    if(knife){const seg=D*.6/(N-1),idx=Math.min(N-2,Math.floor(Math.max(0,lt-D*.12)/seg)),loc=(lt-D*.12-idx*seg)/seg;
+      const x=90+(X0+(idx+1)*sw)*1+idx*16;knife.style.left=(x-30)+'px';knife.style.top=(T+lerp(-60,Y0+40,eInOut(clamp(loc*1.6)))-60)+'px';
+      knife.style.opacity=(lt>D*.1&&lt<D*.78)?1:0;knife.style.transform='rotate(-35deg)'}
+  }};
 
 // ---- BIG EMOJI ----
 ILL.emoji=(box,o)=>{const d=div('a c emo',o.emoji,`top:${o.top||860}px;font-size:${o.size||300}px`,box);

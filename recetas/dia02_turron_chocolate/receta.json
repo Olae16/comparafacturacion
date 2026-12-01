@@ -1,0 +1,256 @@
+{
+  "slug": "dia02_turron_chocolate",
+  "day": 2,
+  "name": "Turrón de chocolate crujiente",
+  "theme": "C",
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López - Bright, Clear and Dynamic"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Día 2 · 24 recetas de Navidad",
+      "title": "Turrón de chocolate *crujiente*",
+      "titleSize": 128,
+      "sub": "3 ingredientes · y no se pone blanco",
+      "subTop": 760,
+      "illus": {
+        "type": "bar",
+        "instant": true,
+        "cuts": "done",
+        "top": 930
+      },
+      "subs": false,
+      "vo": "Turrón de chocolate crujiente con tres ingredientes. Y que no se pone blanco: el truco es la temperatura."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Molde de 20 × 10 cm",
+      "title": "Ingredientes",
+      "cardTop": 470,
+      "subs": false,
+      "minDur": 7,
+      "groups": [
+        {
+          "name": "Solo necesitas",
+          "items": [
+            [
+              "🍫",
+              "<b>300 g</b> de chocolate con leche"
+            ],
+            [
+              "🍫",
+              "<b>200 g</b> de chocolate negro <i style='opacity:.8'>(50–60 %)</i>"
+            ],
+            [
+              "🍚",
+              "<b>70 g</b> de arroz inflado"
+            ]
+          ]
+        },
+        {
+          "name": "Y además",
+          "items": [
+            [
+              "🌡️",
+              "Termómetro de cocina <i style='opacity:.8'>(opcional)</i>"
+            ],
+            [
+              "📄",
+              "Molde forrado con papel de horno"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para un molde de veinte por diez. Guarda el vídeo y tienes las cantidades en la descripción."
+    },
+    {
+      "type": "step",
+      "title": "Pica y *aparta un tercio*",
+      "chips": [
+        [
+          "🔥",
+          "⅔ para fundir"
+        ],
+        [
+          "🍫",
+          "⅓ para el truco"
+        ]
+      ],
+      "illus": {
+        "type": "emoji",
+        "emoji": "🍫",
+        "size": 300,
+        "top": 860
+      },
+      "vo": "Pica todo el chocolate y aparta un tercio. Lo vas a necesitar para el truco."
+    },
+    {
+      "type": "step",
+      "title": "Funde a *45 °C*",
+      "chips": [
+        [
+          "♨️",
+          "baño maría"
+        ],
+        [
+          "⏱️",
+          "o micro, golpes de 30 s"
+        ]
+      ],
+      "illus": {
+        "type": "choco",
+        "temp": [
+          22,
+          45
+        ],
+        "heat": 1
+      },
+      "vo": "Funde el resto al baño maría, o en el micro a golpes de treinta segundos, removiendo, hasta unos cuarenta y cinco grados."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El truco",
+      "title": "Baja a *30 °C*",
+      "chips": [
+        [
+          "🍫",
+          "añade el ⅓ y remueve"
+        ],
+        [
+          "🔪",
+          "sin termómetro: prueba del cuchillo"
+        ]
+      ],
+      "illus": {
+        "type": "choco",
+        "temp": [
+          45,
+          30
+        ],
+        "drops": [
+          "🍫",
+          "🍫",
+          "🍫"
+        ]
+      },
+      "vo": "El truco: fuera del fuego, añade el chocolate que apartaste y remueve hasta que baje a unos treinta grados. Así queda brillante, cruje al partirlo y no le salen manchas blancas. Sin termómetro: unta la punta de un cuchillo y, si en cinco minutos endurece brillante, está listo."
+    },
+    {
+      "type": "step",
+      "title": "Arroz inflado, *rápido*",
+      "chips": [
+        [
+          "🍚",
+          "70 g"
+        ],
+        [
+          "⚡",
+          "antes de que cuaje"
+        ]
+      ],
+      "illus": {
+        "type": "choco",
+        "puffs": true
+      },
+      "vo": "Ahora, los setenta gramos de arroz inflado. Mezcla rápido, que el chocolate empieza a cuajar."
+    },
+    {
+      "type": "step",
+      "title": "Al molde y a *cuajar*",
+      "chips": [
+        [
+          "❄️",
+          "20 min de nevera"
+        ],
+        [
+          "🌬️",
+          "o 2 h en sitio fresco"
+        ]
+      ],
+      "illus": {
+        "type": "bar",
+        "mold": true,
+        "fill": true
+      },
+      "vo": "Al molde forrado, unos golpes para quitar el aire, y a cuajar: veinte minutos de nevera o un par de horas en un sitio fresco."
+    },
+    {
+      "type": "step",
+      "title": "Corta con cuchillo *caliente*",
+      "chips": [
+        [
+          "🔥",
+          "caliente y bien seco"
+        ]
+      ],
+      "illus": {
+        "type": "bar",
+        "cuts": "anim"
+      },
+      "vo": "Desmolda y corta con un cuchillo caliente y bien seco. Cortes limpios, sin que se rompa."
+    },
+    {
+      "type": "step",
+      "title": "Fuera de la *nevera*",
+      "chips": [
+        [
+          "✅",
+          "lata, sitio fresco y seco"
+        ],
+        [
+          "❌",
+          "nevera = manchas blancas"
+        ]
+      ],
+      "illus": {
+        "type": "bar",
+        "cuts": "done",
+        "instant": false
+      },
+      "vo": "Y guárdalo en una lata, en un sitio fresco y seco. En la nevera coge humedad, y es cuando sale blanco. Así aguanta semanas."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Las *temperaturas*",
+      "subs": false,
+      "minDur": 7,
+      "items": [
+        [
+          "45 °C",
+          "Fundir <b>⅔</b> del chocolate"
+        ],
+        [
+          "30 °C",
+          "Añadir el <b>⅓</b> y remover: atemperado"
+        ],
+        [
+          "+ arroz",
+          "70 g, mezclar rápido"
+        ],
+        [
+          "20 min",
+          "Nevera para cuajar"
+        ],
+        [
+          "Lata",
+          "Fresco y seco, <b>no en la nevera</b>"
+        ]
+      ],
+      "vo": "Aquí tienes las temperaturas. Guarda el vídeo para no fallar."
+    },
+    {
+      "type": "outro",
+      "title": "¿Con leche o *negro*?",
+      "titleSize": 110,
+      "emoji": "🍫",
+      "emojiTop": 980,
+      "sub": "Te leo en comentarios 👇",
+      "subTop": 1180,
+      "vo": "¿Tú lo haces con leche, negro, o mitad y mitad? Te leo en comentarios. Y mañana, otra receta de Navidad."
+    }
+  ]
+}
