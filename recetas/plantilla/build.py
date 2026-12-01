@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Build a recipe reel end to end.
+
+usage: python3 build.py ../dia01_sopa_galets [--preview] [--no-render]
+
+1. Voice-over per scene with ElevenLabs (with timestamps). Cached in <recipe>/voz/,
+   so re-renders after visual tweaks do not spend characters again.
+2. Timeline + word timings -> <recipe>/build/data.json
+3. Frames (engine.html via Playwright) -> build/video.mp4
+4. Original music synthesized to length, ducked under the voice, loudness -14 LUFS
+5. Output: <recipe>/<slug>.mp4
+"""
+import json, sys, os, subprocess, hashlib, base64
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+MODEL = "eleven_multilingual_v2"
+SETTINGS = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True}
+LEAD, TAIL, HOOK_LEAD = 0.25, 0.45, 0.05
+
+
+def sh(cmd, **kw):
+    return subprocess.run(cmd, check=True, **kw)
+
+
+def dur(path):
+    return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                          "-of", "csv=p=0", path]).decode().strip())
+
+
+def tts(voice_id, text, prev_text, next_text, out_mp3, out_json):
+    key = hashlib.sha1(json.dumps([voice_id, text, prev_text, next_text, MODEL, SETTINGS]).encode()).hexdigest()
+    if os.path.exists(out_json):
+        meta = json.load(open(out_json))
+        if meta.get("key") == key and os.path.exists(out_mp3):
+            return meta, False
+    body = {"text": text, "model_id": MODEL, "voice_settings": SETTINGS}
+    if prev_text: body["previous_text"] = prev_text
+    if next_text: body["next_text"] = next_text
+    r = subprocess.run(["curl", "-sS", "-f", "-X", "POST",
+                        f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128",
+                        "-H", "xi-api-key: proxy-injected", "-H", "Content-Type: application/json",
+                        "--data-binary", "@-"], input=json.dumps(body).encode(), capture_output=True)
+    if r.returncode != 0:
+        raise SystemExit(f"ElevenLabs error: {r.stderr.decode()[:400]} {r.stdout.decode()[:400]}")
+    d = json.loads(r.stdout)
+    open(out_mp3, "wb").write(base64.b64decode(d["audio_base64"]))
+    al = d["alignment"]
+    words, cur, st, en = [], "", None, None
+    for ch, s, e in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+        if ch.isspace():
+            if cur: words.append({"w": cur, "start": st, "end": en}); cur = ""
+            continue
+        if not cur: st = s
+        cur += ch; en = e
+    if cur: words.append({"w": cur, "start": st, "end": en})
+    meta = {"key": key, "words": words, "chars": len(text)}
+    json.dump(meta, open(out_json, "w"), ensure_ascii=False, indent=1)
+    return meta, True
+
+
+def main():
+    rdir = os.path.abspath(sys.argv[1])
+    preview = "--preview" in sys.argv
+    R = json.load(open(os.path.join(rdir, "receta.json")))
+    os.makedirs(os.path.join(rdir, "voz"), exist_ok=True)
+    os.makedirs(os.path.join(rdir, "build"), exist_ok=True)
+    vid = R["voice"]["id"]
+    sc = R["scenes"]
+    spent = 0
+    t = 0.0
+    for i, s in enumerate(sc):
+        mp3 = os.path.join(rdir, "voz", f"{i+1:02d}.mp3")
+        meta, new = tts(vid, s["vo"], sc[i-1]["vo"] if i else "", sc[i+1]["vo"] if i + 1 < len(sc) else "",
+                        mp3, mp3.replace(".mp3", ".json"))
+        if new: spent += meta["chars"]
+        d = dur(mp3)
+        lead = HOOK_LEAD if i == 0 else LEAD
+        s["start"] = round(t, 3)
+        s["voStart"] = round(t + lead, 3)
+        s["words"] = [{"w": w["w"], "start": round(t + lead + w["start"], 3), "end": round(t + lead + w["end"], 3)}
+                      for w in meta["words"]]
+        t += lead + d + (TAIL if i + 1 < len(sc) else 1.6)
+        s["end"] = round(t, 3)
+        s["_mp3"] = mp3
+    R["total"] = round(t, 3)
+    print(f"voz: {spent} caracteres nuevos gastados; duración total {t:.1f} s")
+    data_path = os.path.join(rdir, "build", "data.json")
+    json.dump({k: v for k, v in R.items()}, open(data_path, "w"), ensure_ascii=False)
+
+    video = os.path.join(rdir, "build", "video.mp4")
+    if preview:
+        times = [round(s["start"] + min(2.5, (s["end"] - s["start"]) * .6), 2) for s in sc]
+        sh(["node", os.path.join(HERE, "render.cjs"), data_path, os.path.join(rdir, "build", "prev.mp4"), "30",
+            "--preview", ",".join(map(str, times))])
+        print("preview frames:", times)
+        return
+    if "--no-render" not in sys.argv or not os.path.exists(video):
+        sh(["node", os.path.join(HERE, "render.cjs"), data_path, video, "30"])
+
+    music = os.path.join(rdir, "build", "music.wav")
+    sh(["python3", os.path.join(HERE, "music.py"), str(R["total"]), json.dumps([s["start"] for s in sc[1:]]), music])
+
+    # voice track: each scene's mp3 placed at its voStart
+    inputs, filt = [], []
+    for i, s in enumerate(sc):
+        inputs += ["-i", s["_mp3"]]
+        ms = int(s["voStart"] * 1000)
+        filt.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={ms}|{ms}[v{i}]")
+    filt.append("".join(f"[v{i}]" for i in range(len(sc))) + f"amix=inputs={len(sc)}:normalize=0,apad,atrim=duration={R['total']}[vo]")
+    vo_wav = os.path.join(rdir, "build", "vo.wav")
+    sh(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(filt), "-map", "[vo]", vo_wav])
+
+    out = os.path.join(rdir, f"{R['slug']}.mp4")
+    fc = ("[1:a]volume=1.0,asplit=2[vo][sc];"
+          "[2:a]volume=0.32[mu];"
+          "[mu][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350[duck];"
+          "[vo][duck]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", vo_wav, "-i", music, "-filter_complex", fc,
+        "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+        "-shortest", "-movflags", "+faststart", out])
+    print("OK ->", out, f"{dur(out):.1f} s")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,66 @@
+{
+ "key": "b0cfdb2cfe8a4430b2e7ec8a74a8c11b1f900d07",
+ "words": [
+  {
+   "w": "Guárdala",
+   "start": 0.0,
+   "end": 0.43
+  },
+  {
+   "w": "para",
+   "start": 0.476,
+   "end": 0.65
+  },
+  {
+   "w": "el",
+   "start": 0.673,
+   "end": 0.731
+  },
+  {
+   "w": "día",
+   "start": 0.755,
+   "end": 0.929
+  },
+  {
+   "w": "veinticinco.",
+   "start": 0.964,
+   "end": 1.695
+  },
+  {
+   "w": "Mañana,",
+   "start": 1.904,
+   "end": 2.403
+  },
+  {
+   "w": "otra",
+   "start": 2.461,
+   "end": 2.705
+  },
+  {
+   "w": "receta",
+   "start": 2.763,
+   "end": 3.077
+  },
+  {
+   "w": "de",
+   "start": 3.123,
+   "end": 3.17
+  },
+  {
+   "w": "Navidad.",
+   "start": 3.216,
+   "end": 3.692
+  },
+  {
+   "w": "¡Bon",
+   "start": 3.82,
+   "end": 4.098
+  },
+  {
+   "w": "Nadal!",
+   "start": 4.145,
+   "end": 4.737
+  }
+ ],
+ "chars": 77
+}

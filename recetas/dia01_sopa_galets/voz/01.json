@@ -1,0 +1,101 @@
+{
+ "key": "45be98898c4db930d064bfc7e86680b4f6b712bd",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "caldo",
+   "start": 0.244,
+   "end": 0.488
+  },
+  {
+   "w": "de",
+   "start": 0.534,
+   "end": 0.592
+  },
+  {
+   "w": "Navidad",
+   "start": 0.627,
+   "end": 0.975
+  },
+  {
+   "w": "que",
+   "start": 1.033,
+   "end": 1.115
+  },
+  {
+   "w": "sale",
+   "start": 1.173,
+   "end": 1.393
+  },
+  {
+   "w": "dorado",
+   "start": 1.44,
+   "end": 1.8
+  },
+  {
+   "w": "y",
+   "start": 1.834,
+   "end": 1.858
+  },
+  {
+   "w": "transparente.",
+   "start": 1.916,
+   "end": 2.821
+  },
+  {
+   "w": "El",
+   "start": 3.065,
+   "end": 3.216
+  },
+  {
+   "w": "truco",
+   "start": 3.274,
+   "end": 3.506
+  },
+  {
+   "w": "está",
+   "start": 3.541,
+   "end": 3.715
+  },
+  {
+   "w": "en",
+   "start": 3.785,
+   "end": 3.843
+  },
+  {
+   "w": "media",
+   "start": 3.913,
+   "end": 4.18
+  },
+  {
+   "w": "cebolla",
+   "start": 4.214,
+   "end": 4.574
+  },
+  {
+   "w": "tostada.",
+   "start": 4.632,
+   "end": 5.224
+  },
+  {
+   "w": "Te",
+   "start": 5.433,
+   "end": 5.55
+  },
+  {
+   "w": "lo",
+   "start": 5.608,
+   "end": 5.677
+  },
+  {
+   "w": "explico.",
+   "start": 5.7,
+   "end": 6.502
+  }
+ ],
+ "chars": 106
+}
