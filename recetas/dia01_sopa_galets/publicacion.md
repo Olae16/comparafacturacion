@@ -1,64 +1,61 @@
-# Sopa de Navidad bien hecha: sopa de galets (escudella de Nadal)
+# Día 1 · Sopa de galets (escudella de Nadal)
 
-**Para 8 personas · Preparación: 30 min (+12 h de remojo) · Cocción: 3 h 30 min**
+## Texto para la publicación
 
-## Ingredientes
+Caldo de Navidad dorado y transparente 🎄🥣
+3 claves: agua fría, fuego mínimo y media cebolla tostada.
 
-**Para el caldo**
-- 500 g de jarrete (morcillo) de ternera
-- ½ gallina (o 2 carcasas de pollo y 2 muslos)
-- 1 hueso de rodilla de ternera (caña o espinazo)
-- 1 punta o hueso de jamón serrano
-- 1 pie (pata) de cerdo partido: aporta la gelatina y el cuerpo
-- 150 g de tocino o papada (opcional)
-- 4,5 L de agua fría
-- 200 g de garbanzos secos (en remojo 12 h con agua y un poco de sal)
-- 2 zanahorias, 1 puerro, 1 rama de apio, 1 nabo, 1 chirivía
-- ½ cebolla
-- ¼ de col (opcional; mejor cocida aparte para que no enturbie ni amargue el caldo)
+📝 INGREDIENTES (8 personas)
+Caldo:
+• 500 g de jarrete de ternera
+• ½ gallina
+• 1 hueso de rodilla + 1 punta de jamón
+• 1 pie de cerdo (da cuerpo y gelatina)
+• 200 g de garbanzos (12 h en remojo)
+• 2 zanahorias, 1 puerro, 1 rama de apio, 1 nabo, 1 chirivía
+• ½ cebolla · sal · 4,5 L de agua fría
+Pilota:
+• 300 g de carne picada (cerdo y ternera), 1 huevo, 1 diente de ajo, perejil
+• 1 rebanada de pan mojada en leche, sal, pimienta, una pizca de canela, harina
+Sopa:
+• 250 g de galets grandes (para unos 2,5 L de caldo)
 
-**Para la pilota**
-- 300 g de carne picada mixta (cerdo y ternera)
-- 1 huevo
-- 2 dientes de ajo y perejil picados
-- 1 rebanada de pan sin corteza mojada en leche y escurrida
-- 1 pizca de canela, sal y pimienta
-- Harina para rebozar
+⏱️ TIEMPOS
+0:00 Carnes y huesos en agua fría
+0:20 Espumar → fuego mínimo + ½ cebolla tostada
+1:00 Garbanzos, en malla
+2:00 Verduras
+2:20 Pilota enharinada
+3:00 Sacar la carne y colar con un paño
+Noche: nevera y desgrasar en frío
+Día 25: galets 12–15 min (según paquete) · sal al final
 
-**Para terminar**
-- 250-300 g de galets grandes (unos 30-35 g por persona)
+💡 POR QUÉ
+• Agua fría: al calentarse despacio, las impurezas suben y se retiran con la espumadera → caldo limpio.
+• Fuego mínimo: si hierve fuerte, la grasa se emulsiona y el caldo se enturbia.
+• Cebolla tostada (casi negra por el corte, sin aceite): da el color dorado.
+• Garbanzos con el caldo ya caliente, como manda la tradición, y en malla para sacarlos enteros.
+• Sal al final: el caldo reduce y el jamón ya aporta sal.
+• Víspera: enfría rápido, nevera, y la grasa se quita entera en frío.
 
-## Elaboración
+Guárdala para el 25 y compártela con quien hace la sopa en casa 👇
+Mañana, día 2 de 24 recetas de Navidad.
 
-1. **Agua fría.** Pon todas las carnes y los huesos en la olla con el agua **fría**. Así sueltan más sabor y más colágeno. (Opcional: escáldalos 5 minutos, tira esa primera agua y vuelve a empezar; el caldo sale más limpio.)
-2. **Espuma.** Cuando empiece a hervir, retira la espuma sin parar durante los primeros 15-20 minutos.
-3. **Cebolla tostada.** Tuesta la media cebolla en una sartén sin aceite hasta que quede bien negra por la cara del corte y échala a la olla. Le da al caldo su color dorado.
-4. **Fuego mínimo.** Baja el fuego para que el caldo solo tiemble, sin hervir fuerte, y déjalo **3 horas** con la tapa entreabierta. Si hierve fuerte, la grasa se emulsiona y el caldo se enturbia.
-5. **Garbanzos.** Pasada la primera hora, mete los garbanzos escurridos en una malla. Echa siempre los garbanzos con el caldo **ya caliente**, nunca en agua fría, porque si no quedan duros.
-6. **Verduras.** En la última hora, añade la zanahoria, el puerro, el apio, el nabo y la chirivía.
-7. **Pilota.** Mezcla todos los ingredientes de la pilota, forma 2 o 3 bolas grandes y alargadas, pásalas por harina y ponlas en el caldo los últimos 35-40 minutos.
-8. **Sal al final.** El caldo reduce y el jamón ya aporta sal, así que sálalo solo al final.
-9. **Colar.** Saca las carnes, las verduras y los garbanzos (son la *carn d'olla*, que se sirve aparte). Cuela el caldo con un colador fino forrado con un paño o una gasa.
-10. **El secreto: hazlo la víspera.** Deja el caldo en la nevera toda la noche. La grasa sube, se solidifica y se quita entera con una cuchara. Al día siguiente el caldo está más limpio y más sabroso.
-11. **Galets.** Calienta unos 2,5 L de caldo y cuece los galets de 12 a 15 minutos (según el paquete). Si quieres, rellena algunos con un poco de pilota antes de cocerlos.
-12. Sirve la sopa bien caliente y, como segundo plato, la carn d'olla con la pilota, los garbanzos y las verduras.
-
-**Bonus:** el caldo que sobra se congela perfectamente y te sirve para los canelones de Sant Esteve.
+#sopadegalets #escudella #recetasdenavidad #navidad #caldocasero #recetastradicionales #cocinacasera #bonnadal #comidadenavidad #24recetasdenavidad
 
 ---
 
-## Texto para la publicación (copy)
+## Receta completa (detalle)
 
-La sopa de Navidad como Dios manda 🎄🥣
-Sopa de galets con caldo de 3 horas: claro, dorado y con cuerpo.
+1. **Agua fría.** Pon las carnes y los huesos en la olla con 4,5 L de agua fría. Opcional: escáldalos 5 minutos, tira esa primera agua y empieza de nuevo para un caldo aún más limpio.
+2. **Espuma.** Cuando arranque el hervor, retira la espuma durante unos 20 minutos.
+3. **Fuego mínimo, 3 horas.** El caldo solo debe temblar, con la tapa entreabierta.
+4. **Cebolla tostada.** Tuesta media cebolla en sartén sin aceite, por la cara del corte, hasta que quede casi negra, y añádela a la olla.
+5. **Garbanzos (1:00).** Escurridos, dentro de una malla, con el caldo ya caliente.
+6. **Verduras (2:00).** Zanahoria, puerro, apio, nabo y chirivía. (La col, si la usas, mejor cocida aparte: enturbia y amarga el caldo.)
+7. **Pilota (2:20).** Mezcla los ingredientes, forma 2 bolas grandes y alargadas, enharínalas y cuécelas en el caldo los últimos 35–40 minutos.
+8. **Sacar y colar (3:00).** Saca carnes, pilota, verduras y garbanzos (la *carn d'olla*, el segundo plato). Cuela el caldo con colador fino y un paño limpio.
+9. **Víspera.** Enfría el caldo rápido (por ejemplo, la olla en agua fría) y a la nevera. La grasa sube, se solidifica y se retira entera.
+10. **Galets.** Calienta unos 2,5 L de caldo y cuece los galets el tiempo del paquete (12–15 min). Si quieres, rellena algunos con un poco de pilota. Prueba de sal y sirve.
 
-✅ Todo en agua FRÍA
-✅ Espuma los primeros 20 min
-✅ ½ cebolla tostada = color dorado
-✅ Garbanzos siempre con el caldo caliente
-✅ Fuego mínimo, nunca hirviendo fuerte
-✅ Hazla la víspera y desgrásala en frío
-
-Guárdala para el 25 y compártela con quien hace la sopa en tu casa 👇
-
-#sopadegalets #escudella #recetasdenavidad #navidad #caldocasero #recetastradicionales #cocinacasera #bonnadal #comidadenavidad #recetasfaciles
+Bonus: el caldo que sobra se congela bien y sirve para los canelones de Sant Esteve.

@@ -1,101 +1,96 @@
 {
- "key": "91884d663410cb2c0269f8ceb8bab5cc73c3f446",
+ "key": "3bad817d855d5d4db280f1ee33713b7a6345bff9",
  "words": [
   {
-   "w": "En",
+   "w": "La",
    "start": 0.0,
-   "end": 0.151
-  },
-  {
-   "w": "la",
-   "start": 0.209,
-   "end": 0.255
+   "end": 0.139
   },
   {
    "w": "última",
-   "start": 0.313,
-   "end": 0.639
+   "start": 0.186,
+   "end": 0.476
   },
   {
    "w": "hora,",
-   "start": 0.662,
-   "end": 1.033
+   "start": 0.499,
+   "end": 0.789
   },
   {
    "w": "las",
-   "start": 1.126,
-   "end": 1.277
+   "start": 0.859,
+   "end": 0.998
   },
   {
    "w": "verduras.",
-   "start": 1.324,
-   "end": 2.009
+   "start": 1.057,
+   "end": 1.672
   },
   {
    "w": "Y",
-   "start": 2.183,
-   "end": 2.264
+   "start": 1.834,
+   "end": 1.904
   },
   {
    "w": "la",
-   "start": 2.345,
-   "end": 2.415
+   "start": 1.985,
+   "end": 2.055
   },
   {
    "w": "sal,",
-   "start": 2.473,
-   "end": 2.775
+   "start": 2.101,
+   "end": 2.426
   },
   {
    "w": "al",
-   "start": 2.833,
-   "end": 2.949
+   "start": 2.508,
+   "end": 2.612
   },
   {
    "w": "final:",
-   "start": 2.995,
-   "end": 3.518
+   "start": 2.647,
+   "end": 3.135
   },
   {
    "w": "el",
-   "start": 3.727,
-   "end": 3.878
+   "start": 3.355,
+   "end": 3.46
   },
   {
    "w": "caldo",
-   "start": 3.936,
-   "end": 4.214
+   "start": 3.518,
+   "end": 3.773
   },
   {
    "w": "reduce",
-   "start": 4.261,
-   "end": 4.748
+   "start": 3.843,
+   "end": 4.272
   },
   {
    "w": "y",
-   "start": 4.818,
-   "end": 4.853
+   "start": 4.342,
+   "end": 4.365
   },
   {
    "w": "el",
-   "start": 4.888,
-   "end": 4.957
+   "start": 4.423,
+   "end": 4.481
   },
   {
    "w": "jamón",
-   "start": 5.016,
-   "end": 5.41
+   "start": 4.551,
+   "end": 4.923
   },
   {
    "w": "ya",
-   "start": 5.48,
-   "end": 5.619
+   "start": 5.004,
+   "end": 5.12
   },
   {
    "w": "sala.",
-   "start": 5.689,
-   "end": 6.455
+   "start": 5.178,
+   "end": 5.898
   }
  ],
- "chars": 88
+ "chars": 85
 }

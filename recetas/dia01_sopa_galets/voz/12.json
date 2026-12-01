@@ -1,66 +1,41 @@
 {
- "key": "b0cfdb2cfe8a4430b2e7ec8a74a8c11b1f900d07",
+ "key": "3bc132fe1a5b3c5c055f79b4f4ac685d05d72756",
  "words": [
   {
-   "w": "Guárdala",
+   "w": "Aquí",
    "start": 0.0,
-   "end": 0.43
+   "end": 0.279
   },
   {
-   "w": "para",
-   "start": 0.476,
-   "end": 0.65
+   "w": "tienes",
+   "start": 0.325,
+   "end": 0.615
   },
   {
-   "w": "el",
-   "start": 0.673,
-   "end": 0.731
+   "w": "todos",
+   "start": 0.662,
+   "end": 0.917
   },
   {
-   "w": "día",
-   "start": 0.755,
-   "end": 0.929
-  },
-  {
-   "w": "veinticinco.",
+   "w": "los",
    "start": 0.964,
+   "end": 1.091
+  },
+  {
+   "w": "tiempos.",
+   "start": 1.126,
    "end": 1.695
   },
   {
-   "w": "Mañana,",
-   "start": 1.904,
-   "end": 2.403
+   "w": "Haz",
+   "start": 1.858,
+   "end": 2.009
   },
   {
-   "w": "otra",
-   "start": 2.461,
-   "end": 2.705
-  },
-  {
-   "w": "receta",
-   "start": 2.763,
-   "end": 3.077
-  },
-  {
-   "w": "de",
-   "start": 3.123,
-   "end": 3.17
-  },
-  {
-   "w": "Navidad.",
-   "start": 3.216,
-   "end": 3.692
-  },
-  {
-   "w": "¡Bon",
-   "start": 3.82,
-   "end": 4.098
-  },
-  {
-   "w": "Nadal!",
-   "start": 4.145,
-   "end": 4.737
+   "w": "captura.",
+   "start": 2.067,
+   "end": 2.879
   }
  ],
- "chars": 77
+ "chars": 43
 }

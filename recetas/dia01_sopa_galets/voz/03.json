@@ -1,126 +1,111 @@
 {
- "key": "0716ffa6c4fdd491979a69cbc6416c1eafdbc6bb",
+ "key": "e465a4524bd399a1ffbd5db8ae4d92de49f646ab",
  "words": [
   {
-   "w": "Todo",
+   "w": "Carnes",
    "start": 0.0,
-   "end": 0.313
+   "end": 0.453
   },
   {
-   "w": "a",
-   "start": 0.372,
-   "end": 0.395
+   "w": "y",
+   "start": 0.522,
+   "end": 0.557
   },
   {
-   "w": "la",
-   "start": 0.441,
-   "end": 0.511
+   "w": "huesos",
+   "start": 0.58,
+   "end": 0.987
   },
   {
-   "w": "olla",
-   "start": 0.592,
-   "end": 0.766
+   "w": "en",
+   "start": 1.057,
+   "end": 1.173
   },
   {
-   "w": "con",
-   "start": 0.813,
-   "end": 0.952
+   "w": "cuatro",
+   "start": 1.242,
+   "end": 1.533
+  },
+  {
+   "w": "litros",
+   "start": 1.579,
+   "end": 1.858
+  },
+  {
+   "w": "y",
+   "start": 1.916,
+   "end": 1.939
+  },
+  {
+   "w": "medio",
+   "start": 1.997,
+   "end": 2.252
+  },
+  {
+   "w": "de",
+   "start": 2.299,
+   "end": 2.368
   },
   {
    "w": "agua",
-   "start": 1.022,
-   "end": 1.207
+   "start": 2.438,
+   "end": 2.647
   },
   {
-   "w": "fría:",
-   "start": 1.254,
-   "end": 1.765
+   "w": "fría.",
+   "start": 2.694,
+   "end": 3.135
   },
   {
-   "w": "así",
-   "start": 1.974,
-   "end": 2.194
+   "w": "Al",
+   "start": 3.332,
+   "end": 3.46
   },
   {
-   "w": "la",
-   "start": 2.252,
-   "end": 2.322
+   "w": "calentarse",
+   "start": 3.506,
+   "end": 4.029
   },
   {
-   "w": "carne",
-   "start": 2.38,
-   "end": 2.635
+   "w": "despacio,",
+   "start": 4.087,
+   "end": 4.644
   },
   {
-   "w": "suelta",
-   "start": 2.682,
-   "end": 3.019
+   "w": "las",
+   "start": 4.702,
+   "end": 4.841
   },
   {
-   "w": "poco",
-   "start": 3.065,
-   "end": 3.332
+   "w": "impurezas",
+   "start": 4.911,
+   "end": 5.387
   },
   {
-   "w": "a",
-   "start": 3.367,
-   "end": 3.402
-  },
-  {
-   "w": "poco",
-   "start": 3.437,
-   "end": 3.808
-  },
-  {
-   "w": "el",
-   "start": 3.889,
-   "end": 3.994
-  },
-  {
-   "w": "sabor",
-   "start": 4.052,
-   "end": 4.331
-  },
-  {
-   "w": "y",
-   "start": 4.377,
-   "end": 4.4
-  },
-  {
-   "w": "el",
-   "start": 4.423,
-   "end": 4.47
-  },
-  {
-   "w": "colágeno,",
-   "start": 4.528,
-   "end": 5.19
-  },
-  {
-   "w": "y",
-   "start": 5.306,
-   "end": 5.375
-  },
-  {
-   "w": "el",
+   "w": "suben",
    "start": 5.422,
-   "end": 5.515
+   "end": 5.747
   },
   {
-   "w": "caldo",
-   "start": 5.573,
+   "w": "y",
+   "start": 5.817,
    "end": 5.875
   },
   {
-   "w": "gana",
+   "w": "las",
    "start": 5.944,
-   "end": 6.188
+   "end": 6.072
   },
   {
-   "w": "cuerpo.",
-   "start": 6.246,
-   "end": 6.966
+   "w": "puedes",
+   "start": 6.142,
+   "end": 6.455
+  },
+  {
+   "w": "retirar.",
+   "start": 6.502,
+   "end": 7.198
   }
  ],
- "chars": 109
+ "chars": 120
 }

@@ -15,19 +15,25 @@
     {
       "type": "hook",
       "badge": "Día 1 · 24 recetas de Navidad",
-      "title": "El caldo de Navidad que sale *dorado*",
-      "sub": "y transparente: el truco está en la cebolla",
+      "title": "Caldo de Navidad *dorado* y transparente",
+      "sub": "3 claves: agua fría · fuego mínimo · cebolla tostada",
+      "subTop": 690,
       "illus": {
         "type": "bowl",
         "instant": true,
-        "top": 840
+        "top": 880
       },
-      "vo": "El caldo de Navidad que sale dorado y transparente. El truco está en media cebolla tostada. Te lo explico."
+      "subs": false,
+      "vo": "Caldo de Navidad dorado y transparente. Tres claves: agua fría, fuego mínimo y media cebolla tostada."
     },
     {
       "type": "ingredients",
       "badge": "Para 8 personas",
       "title": "Ingredientes",
+      "titleSize": 92,
+      "cardTop": 430,
+      "subs": false,
+      "minDur": 8,
       "groups": [
         {
           "name": "El caldo",
@@ -42,33 +48,42 @@
             ],
             [
               "🦴",
-              "Hueso de rodilla + punta de jamón"
+              "<b>1</b> hueso de rodilla + <b>1</b> punta de jamón"
             ],
             [
               "🐷",
-              "<b>1</b> pie de cerdo <i style='opacity:.7'>(gelatina)</i>"
+              "<b>1</b> pie de cerdo <i style='opacity:.75'>(da cuerpo)</i>"
             ],
             [
               "🫘",
-              "<b>200 g</b> de garbanzos <i style='opacity:.7'>(12 h en remojo)</i>"
+              "<b>200 g</b> de garbanzos <i style='opacity:.75'>(remojo 12 h)</i>"
             ],
             [
               "🥕",
-              "Zanahoria, puerro, apio, nabo y chirivía"
+              "<b>2</b> zanahorias, <b>1</b> puerro, <b>1</b> apio, <b>1</b> nabo, <b>1</b> chirivía"
             ],
             [
               "🧅",
-              "<b>½</b> cebolla · <b>4,5 L</b> de agua fría"
+              "<b>½</b> cebolla · sal · <b>4,5 L</b> de agua fría"
             ]
           ]
         },
         {
-          "name": "La pilota y la sopa",
+          "name": "La pilota",
           "items": [
             [
               "🥩",
-              "<b>300 g</b> de carne picada, huevo, ajo, perejil"
+              "<b>300 g</b> de picada, <b>1</b> huevo, ajo y perejil"
             ],
+            [
+              "🍞",
+              "Pan mojado en leche, canela, harina"
+            ]
+          ]
+        },
+        {
+          "name": "La sopa",
+          "items": [
             [
               "🐚",
               "<b>250 g</b> de galets grandes"
@@ -76,11 +91,11 @@
           ]
         }
       ],
-      "vo": "Para ocho personas: jarrete, media gallina, hueso de rodilla, punta de jamón y un pie de cerdo. Y garbanzos, verduras, pilota y galets."
+      "vo": "Para ocho personas. Haz captura, o míralo en la descripción."
     },
     {
       "type": "step",
-      "title": "Todo en agua *fría*",
+      "title": "Empieza en agua *fría*",
       "chips": [
         [
           "🍖",
@@ -92,13 +107,14 @@
         ],
         [
           "🦴",
-          "rodilla"
+          "huesos"
         ],
         [
           "🐷",
           "pie de cerdo"
         ]
       ],
+      "chipsTop": 470,
       "illus": {
         "type": "pot",
         "broth": [
@@ -114,12 +130,21 @@
           "🐷"
         ]
       },
-      "vo": "Todo a la olla con agua fría: así la carne suelta poco a poco el sabor y el colágeno, y el caldo gana cuerpo."
+      "vo": "Carnes y huesos en cuatro litros y medio de agua fría. Al calentarse despacio, las impurezas suben y las puedes retirar."
     },
     {
       "type": "step",
-      "title": "Espuma *20 minutos*",
-      "sub": "= caldo limpio y transparente",
+      "title": "Espuma y *fuego mínimo*",
+      "chips": [
+        [
+          "✅",
+          "3 h, que solo tiemble"
+        ],
+        [
+          "❌",
+          "hervor fuerte = turbio"
+        ]
+      ],
       "illus": {
         "type": "pot",
         "broth": [
@@ -127,29 +152,33 @@
           "#a99a73"
         ],
         "foam": true,
-        "bubbles": 0.6,
+        "bubbles": 0.5,
         "heat": 0.7
       },
-      "vo": "Cuando hierva, retira la espuma veinte minutos. Son proteínas que enturbian el caldo."
+      "vo": "Cuando hierva, espuma unos veinte minutos. Después, tres horas a fuego mínimo: si hierve fuerte, el caldo se enturbia."
     },
     {
       "type": "step",
       "trick": true,
-      "badge": "El truco",
+      "badge": "El truco del color",
       "title": "½ cebolla *tostada*",
-      "sub": "en la sartén, sin aceite, hasta que esté negra",
+      "sub": "sartén sin aceite, por el corte, hasta que esté casi negra",
       "illus": {
         "type": "pan"
       },
-      "vo": "Y el truco: media cebolla en la sartén, sin aceite, hasta que esté negra. A la olla, y el caldo sale dorado."
+      "vo": "El truco del color: media cebolla en sartén sin aceite, tostada por el corte hasta casi negra. A la olla, y el caldo sale dorado."
     },
     {
       "type": "step",
-      "title": "*Garbanzos* en malla",
+      "title": "Garbanzos *a la hora*",
       "chips": [
         [
           "🔥",
           "con el caldo ya caliente"
+        ],
+        [
+          "🧺",
+          "en una malla"
         ]
       ],
       "illus": {
@@ -164,7 +193,7 @@
         ],
         "net": true
       },
-      "vo": "A la hora, los garbanzos remojados, en una malla y con el caldo ya caliente. En agua fría se quedan duros."
+      "vo": "A la hora, los garbanzos remojados, con el caldo ya caliente y en una malla, para sacarlos enteros."
     },
     {
       "type": "step",
@@ -189,7 +218,7 @@
           "🥬"
         ]
       },
-      "vo": "En la última hora, las verduras. Y la sal, al final: el caldo reduce y el jamón ya sala."
+      "vo": "La última hora, las verduras. Y la sal, al final: el caldo reduce y el jamón ya sala."
     },
     {
       "type": "step",
@@ -197,7 +226,7 @@
       "chips": [
         [
           "🥩",
-          "carne picada"
+          "picada"
         ],
         [
           "🥚",
@@ -226,19 +255,19 @@
         "top": 900,
         "at": 0.4
       },
-      "vo": "La pilota: carne picada, huevo, ajo, perejil, pan con leche y una pizca de canela. Enharinada, cuarenta minutos en el caldo."
+      "vo": "La pilota: picada, huevo, ajo, perejil, pan con leche, sal, pimienta y canela. Dos bolas grandes, enharinadas, los últimos cuarenta minutos."
     },
     {
       "type": "step",
-      "title": "*3 horas* a fuego mínimo",
+      "title": "Saca y *cuela*",
       "chips": [
         [
-          "✅",
-          "que solo tiemble"
+          "🍖",
+          "carne y garbanzos: 2º plato"
         ],
         [
-          "❌",
-          "hervor fuerte = turbio"
+          "🧺",
+          "colador + paño limpio"
         ]
       ],
       "illus": {
@@ -247,19 +276,18 @@
           "#e8ab45",
           "#9a5b17"
         ],
-        "bubbles": 0.35,
+        "bubbles": 0.2,
         "timer": {
           "to": 3,
-          "unit": " h",
-          "dec": true
+          "unit": " h"
         }
       },
-      "vo": "Tres horas a fuego mínimo, que solo tiemble. Si hierve fuerte, se enturbia. Y cuélalo con un paño."
+      "vo": "A las tres horas, saca carne, pilota, verduras y garbanzos: son el segundo plato. Y cuela el caldo con un paño."
     },
     {
       "type": "step",
-      "title": "Hazlo *la víspera*",
-      "sub": "una noche en la nevera y desgrasa en frío",
+      "title": "Mejor *la víspera*",
+      "sub": "enfría rápido, nevera, y quita la grasa en frío",
       "illus": {
         "type": "pot",
         "broth": [
@@ -270,15 +298,19 @@
         "heat": 0,
         "bubbles": 0
       },
-      "vo": "Mejor si lo haces la víspera: en la nevera, la grasa se solidifica y la quitas entera."
+      "vo": "Mejor la víspera: enfríalo rápido, a la nevera, y quita la grasa en frío con una cuchara."
     },
     {
       "type": "step",
-      "title": "*Galets* 12–15 min",
+      "title": "*Galets* al momento",
       "chips": [
         [
-          "🍲",
-          "la carne, de segundo plato"
+          "🐚",
+          "250 g en 2,5 L de caldo"
+        ],
+        [
+          "⏱️",
+          "12–15 min, mira el paquete"
         ]
       ],
       "illus": {
@@ -289,7 +321,49 @@
         ],
         "shells": true
       },
-      "vo": "El día de Navidad, los galets, de doce a quince minutos. Y la carne, de segundo plato."
+      "vo": "El día de Navidad, los galets en el caldo, unos doce o quince minutos, según el paquete. Prueba de sal, y a la mesa."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · haz captura",
+      "title": "Los *tiempos*",
+      "subs": false,
+      "minDur": 7,
+      "items": [
+        [
+          "0:00",
+          "Carnes y huesos en <b>agua fría</b>"
+        ],
+        [
+          "0:20",
+          "Espumar → <b>fuego mínimo</b> + ½ cebolla tostada"
+        ],
+        [
+          "1:00",
+          "Garbanzos en malla"
+        ],
+        [
+          "2:00",
+          "Verduras"
+        ],
+        [
+          "2:20",
+          "Pilota enharinada"
+        ],
+        [
+          "3:00",
+          "Sacar la carne y <b>colar con paño</b>"
+        ],
+        [
+          "Noche",
+          "Nevera y <b>desgrasar en frío</b>"
+        ],
+        [
+          "Día 25",
+          "Galets 12–15 min · sal al final"
+        ]
+      ],
+      "vo": "Aquí tienes todos los tiempos. Haz captura."
     },
     {
       "type": "outro",
@@ -298,7 +372,7 @@
       "emojiTop": 900,
       "sub": "Guárdala y compártela con quien hace la sopa en casa",
       "subTop": 1110,
-      "vo": "Guárdala para el día veinticinco. Mañana, otra receta de Navidad. ¡Bon Nadal!"
+      "vo": "Guárdala, compártela con quien hace la sopa en casa, y mañana, otra receta de Navidad. ¡Bon Nadal!"
     }
   ]
 }

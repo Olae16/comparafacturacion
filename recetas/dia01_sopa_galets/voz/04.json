@@ -1,5 +1,5 @@
 {
- "key": "0f4035ac6c26af7553d37504dfb9b4307e815e8c",
+ "key": "615973016307313a4ada797f26892a7131e89aa6",
  "words": [
   {
    "w": "Cuando",
@@ -9,63 +9,93 @@
   {
    "w": "hierva,",
    "start": 0.383,
-   "end": 0.708
-  },
-  {
-   "w": "retira",
-   "start": 0.778,
-   "end": 1.08
-  },
-  {
-   "w": "la",
-   "start": 1.126,
-   "end": 1.173
+   "end": 0.789
   },
   {
    "w": "espuma",
-   "start": 1.207,
-   "end": 1.556
+   "start": 0.836,
+   "end": 1.231
+  },
+  {
+   "w": "unos",
+   "start": 1.289,
+   "end": 1.509
   },
   {
    "w": "veinte",
-   "start": 1.602,
-   "end": 1.881
+   "start": 1.579,
+   "end": 1.858
   },
   {
    "w": "minutos.",
-   "start": 1.927,
-   "end": 2.601
+   "start": 1.916,
+   "end": 2.566
   },
   {
-   "w": "Son",
-   "start": 2.775,
-   "end": 2.949
+   "w": "Después,",
+   "start": 2.728,
+   "end": 3.344
   },
   {
-   "w": "proteínas",
-   "start": 2.984,
-   "end": 3.495
+   "w": "tres",
+   "start": 3.425,
+   "end": 3.646
   },
   {
-   "w": "que",
-   "start": 3.553,
-   "end": 3.622
+   "w": "horas",
+   "start": 3.704,
+   "end": 3.901
   },
   {
-   "w": "enturbian",
-   "start": 3.657,
-   "end": 4.11
+   "w": "a",
+   "start": 3.971,
+   "end": 3.994
+  },
+  {
+   "w": "fuego",
+   "start": 4.052,
+   "end": 4.307
+  },
+  {
+   "w": "mínimo:",
+   "start": 4.354,
+   "end": 4.853
+  },
+  {
+   "w": "si",
+   "start": 4.992,
+   "end": 5.132
+  },
+  {
+   "w": "hierve",
+   "start": 5.201,
+   "end": 5.468
+  },
+  {
+   "w": "fuerte,",
+   "start": 5.526,
+   "end": 5.979
   },
   {
    "w": "el",
-   "start": 4.168,
-   "end": 4.214
+   "start": 6.037,
+   "end": 6.188
   },
   {
-   "w": "caldo.",
-   "start": 4.249,
-   "end": 4.969
+   "w": "caldo",
+   "start": 6.258,
+   "end": 6.56
+  },
+  {
+   "w": "se",
+   "start": 6.618,
+   "end": 6.711
+  },
+  {
+   "w": "enturbia.",
+   "start": 6.734,
+   "end": 7.616
   }
  ],
- "chars": 85
+ "chars": 118
 }

@@ -1,111 +1,96 @@
 {
- "key": "72bf8537310c54cca6f9e79c29756bf5a67b2be6",
+ "key": "24f56f62389c11bff73ca9244e73275fbd963048",
  "words": [
   {
    "w": "A",
    "start": 0.0,
-   "end": 0.093
+   "end": 0.081
   },
   {
    "w": "la",
-   "start": 0.174,
-   "end": 0.244
+   "start": 0.151,
+   "end": 0.209
   },
   {
    "w": "hora,",
-   "start": 0.29,
-   "end": 0.511
+   "start": 0.267,
+   "end": 0.639
   },
   {
    "w": "los",
-   "start": 0.546,
-   "end": 0.673
+   "start": 0.743,
+   "end": 0.894
   },
   {
    "w": "garbanzos",
-   "start": 0.72,
-   "end": 1.149
+   "start": 0.952,
+   "end": 1.416
   },
   {
    "w": "remojados,",
-   "start": 1.173,
-   "end": 1.811
-  },
-  {
-   "w": "en",
-   "start": 1.881,
-   "end": 1.997
-  },
-  {
-   "w": "una",
-   "start": 2.078,
-   "end": 2.206
-  },
-  {
-   "w": "malla",
-   "start": 2.264,
-   "end": 2.554
-  },
-  {
-   "w": "y",
-   "start": 2.67,
-   "end": 2.752
+   "start": 1.451,
+   "end": 2.067
   },
   {
    "w": "con",
-   "start": 2.833,
-   "end": 2.961
+   "start": 2.136,
+   "end": 2.299
   },
   {
    "w": "el",
-   "start": 3.019,
-   "end": 3.077
+   "start": 2.357,
+   "end": 2.426
   },
   {
    "w": "caldo",
-   "start": 3.123,
-   "end": 3.425
+   "start": 2.485,
+   "end": 2.763
   },
   {
    "w": "ya",
-   "start": 3.495,
-   "end": 3.599
+   "start": 2.833,
+   "end": 2.949
   },
   {
-   "w": "caliente.",
-   "start": 3.646,
-   "end": 4.389
+   "w": "caliente",
+   "start": 2.995,
+   "end": 3.437
   },
   {
-   "w": "En",
-   "start": 4.563,
-   "end": 4.714
+   "w": "y",
+   "start": 3.506,
+   "end": 3.529
   },
   {
-   "w": "agua",
-   "start": 4.783,
-   "end": 4.969
+   "w": "en",
+   "start": 3.564,
+   "end": 3.611
   },
   {
-   "w": "fría",
-   "start": 5.016,
-   "end": 5.271
+   "w": "una",
+   "start": 3.68,
+   "end": 3.808
   },
   {
-   "w": "se",
-   "start": 5.329,
-   "end": 5.433
+   "w": "malla,",
+   "start": 3.866,
+   "end": 4.226
   },
   {
-   "w": "quedan",
-   "start": 5.492,
-   "end": 5.747
+   "w": "para",
+   "start": 4.284,
+   "end": 4.493
   },
   {
-   "w": "duros.",
-   "start": 5.793,
-   "end": 6.502
+   "w": "sacarlos",
+   "start": 4.54,
+   "end": 5.027
+  },
+  {
+   "w": "enteros.",
+   "start": 5.097,
+   "end": 5.991
   }
  ],
- "chars": 106
+ "chars": 99
 }

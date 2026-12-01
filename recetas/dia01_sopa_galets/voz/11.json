@@ -1,5 +1,5 @@
 {
- "key": "25c4bdaf6beb73982108857ff8a94389829acc4e",
+ "key": "be76aa37ef2af5fb9b9088890766cafb06952291",
  "words": [
   {
    "w": "El",
@@ -8,84 +8,119 @@
   },
   {
    "w": "día",
-   "start": 0.209,
-   "end": 0.325
+   "start": 0.221,
+   "end": 0.36
   },
   {
    "w": "de",
-   "start": 0.372,
-   "end": 0.43
+   "start": 0.406,
+   "end": 0.476
   },
   {
    "w": "Navidad,",
-   "start": 0.476,
+   "start": 0.522,
    "end": 1.01
   },
   {
    "w": "los",
-   "start": 1.126,
-   "end": 1.277
+   "start": 1.149,
+   "end": 1.289
   },
   {
-   "w": "galets,",
-   "start": 1.335,
-   "end": 1.8
+   "w": "galets",
+   "start": 1.347,
+   "end": 1.649
   },
   {
-   "w": "de",
-   "start": 1.916,
-   "end": 2.009
+   "w": "en",
+   "start": 1.683,
+   "end": 1.73
+  },
+  {
+   "w": "el",
+   "start": 1.788,
+   "end": 1.834
+  },
+  {
+   "w": "caldo,",
+   "start": 1.881,
+   "end": 2.264
+  },
+  {
+   "w": "unos",
+   "start": 2.345,
+   "end": 2.577
   },
   {
    "w": "doce",
-   "start": 2.055,
-   "end": 2.31
+   "start": 2.624,
+   "end": 2.868
   },
   {
-   "w": "a",
-   "start": 2.357,
-   "end": 2.38
+   "w": "o",
+   "start": 2.926,
+   "end": 2.961
   },
   {
    "w": "quince",
-   "start": 2.45,
-   "end": 2.752
+   "start": 3.03,
+   "end": 3.309
   },
   {
-   "w": "minutos.",
-   "start": 2.798,
-   "end": 3.448
+   "w": "minutos,",
+   "start": 3.355,
+   "end": 3.878
   },
   {
-   "w": "Y",
-   "start": 3.622,
-   "end": 3.704
+   "w": "según",
+   "start": 3.994,
+   "end": 4.272
   },
   {
-   "w": "la",
-   "start": 3.796,
-   "end": 3.866
+   "w": "el",
+   "start": 4.319,
+   "end": 4.365
   },
   {
-   "w": "carne,",
-   "start": 3.913,
-   "end": 4.319
+   "w": "paquete.",
+   "start": 4.412,
+   "end": 4.934
+  },
+  {
+   "w": "Prueba",
+   "start": 5.132,
+   "end": 5.445
   },
   {
    "w": "de",
-   "start": 4.377,
-   "end": 4.47
+   "start": 5.48,
+   "end": 5.55
   },
   {
-   "w": "segundo",
-   "start": 4.516,
-   "end": 4.888
+   "w": "sal,",
+   "start": 5.596,
+   "end": 5.921
   },
   {
-   "w": "plato.",
-   "start": 4.923,
-   "end": 5.619
+   "w": "y",
+   "start": 6.084,
+   "end": 6.153
+  },
+  {
+   "w": "a",
+   "start": 6.223,
+   "end": 6.246
+  },
+  {
+   "w": "la",
+   "start": 6.293,
+   "end": 6.362
+  },
+  {
+   "w": "mesa.",
+   "start": 6.42,
+   "end": 7.059
   }
  ],
- "chars": 86
+ "chars": 116
 }

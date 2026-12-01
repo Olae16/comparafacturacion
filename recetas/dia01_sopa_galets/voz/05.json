@@ -1,116 +1,131 @@
 {
- "key": "fb78cd8dbe840da2ffa5971ad1f4132c31d3ed84",
+ "key": "3d80355feb8b3c614577aeb593a0b6197af43dac",
  "words": [
   {
-   "w": "Y",
+   "w": "El",
    "start": 0.0,
-   "end": 0.104
+   "end": 0.151
   },
   {
-   "w": "el",
-   "start": 0.163,
-   "end": 0.209
+   "w": "truco",
+   "start": 0.197,
+   "end": 0.43
   },
   {
-   "w": "truco:",
-   "start": 0.267,
-   "end": 0.72
+   "w": "del",
+   "start": 0.476,
+   "end": 0.58
+  },
+  {
+   "w": "color:",
+   "start": 0.627,
+   "end": 1.022
   },
   {
    "w": "media",
-   "start": 0.929,
-   "end": 1.196
+   "start": 1.184,
+   "end": 1.451
   },
   {
    "w": "cebolla",
-   "start": 1.219,
-   "end": 1.567
+   "start": 1.486,
+   "end": 1.846
   },
   {
    "w": "en",
-   "start": 1.602,
-   "end": 1.649
+   "start": 1.892,
+   "end": 1.95
   },
   {
-   "w": "la",
-   "start": 1.695,
-   "end": 1.753
-  },
-  {
-   "w": "sartén,",
-   "start": 1.8,
-   "end": 2.252
+   "w": "sartén",
+   "start": 2.009,
+   "end": 2.415
   },
   {
    "w": "sin",
-   "start": 2.299,
-   "end": 2.485
+   "start": 2.485,
+   "end": 2.624
   },
   {
    "w": "aceite,",
-   "start": 2.543,
-   "end": 3.042
+   "start": 2.682,
+   "end": 3.135
   },
   {
-   "w": "hasta",
-   "start": 3.077,
-   "end": 3.355
+   "w": "tostada",
+   "start": 3.193,
+   "end": 3.587
   },
   {
-   "w": "que",
-   "start": 3.413,
-   "end": 3.495
-  },
-  {
-   "w": "esté",
-   "start": 3.518,
-   "end": 3.715
-  },
-  {
-   "w": "negra.",
-   "start": 3.75,
-   "end": 4.18
-  },
-  {
-   "w": "A",
-   "start": 4.354,
-   "end": 4.412
-  },
-  {
-   "w": "la",
-   "start": 4.505,
-   "end": 4.551
-  },
-  {
-   "w": "olla,",
-   "start": 4.632,
-   "end": 4.865
-  },
-  {
-   "w": "y",
-   "start": 4.911,
-   "end": 4.934
+   "w": "por",
+   "start": 3.634,
+   "end": 3.762
   },
   {
    "w": "el",
-   "start": 4.981,
-   "end": 5.05
+   "start": 3.808,
+   "end": 3.866
+  },
+  {
+   "w": "corte",
+   "start": 3.913,
+   "end": 4.203
+  },
+  {
+   "w": "hasta",
+   "start": 4.238,
+   "end": 4.47
+  },
+  {
+   "w": "casi",
+   "start": 4.516,
+   "end": 4.748
+  },
+  {
+   "w": "negra.",
+   "start": 4.807,
+   "end": 5.236
+  },
+  {
+   "w": "A",
+   "start": 5.433,
+   "end": 5.503
+  },
+  {
+   "w": "la",
+   "start": 5.573,
+   "end": 5.642
+  },
+  {
+   "w": "olla,",
+   "start": 5.712,
+   "end": 6.118
+  },
+  {
+   "w": "y",
+   "start": 6.281,
+   "end": 6.351
+  },
+  {
+   "w": "el",
+   "start": 6.42,
+   "end": 6.49
   },
   {
    "w": "caldo",
-   "start": 5.097,
-   "end": 5.41
+   "start": 6.56,
+   "end": 6.861
   },
   {
    "w": "sale",
-   "start": 5.48,
-   "end": 5.747
+   "start": 6.931,
+   "end": 7.187
   },
   {
    "w": "dorado.",
-   "start": 5.793,
-   "end": 6.594
+   "start": 7.233,
+   "end": 7.988
   }
  ],
- "chars": 108
+ "chars": 129
 }

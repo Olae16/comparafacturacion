@@ -14,7 +14,7 @@ import json, sys, os, subprocess, hashlib, base64
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODEL = "eleven_multilingual_v2"
-SETTINGS = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True}
+SETTINGS = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True, "speed": 1.08}
 LEAD, TAIL, HOOK_LEAD = 0.25, 0.45, 0.05
 
 
@@ -79,7 +79,7 @@ def main():
         s["voStart"] = round(t + lead, 3)
         s["words"] = [{"w": w["w"], "start": round(t + lead + w["start"], 3), "end": round(t + lead + w["end"], 3)}
                       for w in meta["words"]]
-        t += lead + d + (TAIL if i + 1 < len(sc) else 1.6)
+        t += max(lead + d + (TAIL if i + 1 < len(sc) else 1.6), s.get("minDur", 0))
         s["end"] = round(t, 3)
         s["_mp3"] = mp3
     R["total"] = round(t, 3)
