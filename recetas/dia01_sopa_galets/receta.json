@@ -91,7 +91,7 @@
           ]
         }
       ],
-      "vo": "Para ocho personas. Haz captura, o míralo en la descripción."
+      "vo": "Para ocho personas. Guarda el vídeo y tienes la lista completa en la descripción."
     },
     {
       "type": "step",
@@ -325,7 +325,7 @@
     },
     {
       "type": "timeline",
-      "badge": "Resumen · haz captura",
+      "badge": "Resumen · guarda el vídeo",
       "title": "Los *tiempos*",
       "subs": false,
       "minDur": 7,
@@ -363,7 +363,7 @@
           "Galets 12–15 min · sal al final"
         ]
       ],
-      "vo": "Aquí tienes todos los tiempos. Haz captura."
+      "vo": "Y aquí, todos los tiempos. Guarda el vídeo para tenerlos a mano."
     },
     {
       "type": "outro",
@@ -372,7 +372,14 @@
       "emojiTop": 900,
       "sub": "Guárdala y compártela con quien hace la sopa en casa",
       "subTop": 1110,
-      "vo": "Guárdala, compártela con quien hace la sopa en casa, y mañana, otra receta de Navidad. ¡Bon Nadal!"
+      "vo": "Guárdala, compártela con quien hace la sopa en casa, y síguenos: mañana, otra receta de Navidad. ¡Bon Nadal!",
+      "chips": [
+        [
+          "➕",
+          "Síguenos · 24 recetas de Navidad"
+        ]
+      ],
+      "chipsTop": 1270
     }
   ]
 }

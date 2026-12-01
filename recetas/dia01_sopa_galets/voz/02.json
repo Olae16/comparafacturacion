@@ -1,56 +1,76 @@
 {
- "key": "dd24e0b77a7ed76cdbc45ffd2b93c4cd77cbf9a5",
+ "key": "1fc42e5e3a4b458087eebd16b6048d373c5c3555",
  "words": [
   {
    "w": "Para",
    "start": 0.0,
-   "end": 0.244
+   "end": 0.232
   },
   {
    "w": "ocho",
-   "start": 0.302,
-   "end": 0.499
+   "start": 0.279,
+   "end": 0.464
   },
   {
    "w": "personas.",
-   "start": 0.546,
-   "end": 1.149
+   "start": 0.511,
+   "end": 1.161
   },
   {
-   "w": "Haz",
-   "start": 1.347,
-   "end": 1.509
+   "w": "Guarda",
+   "start": 1.358,
+   "end": 1.695
   },
   {
-   "w": "captura,",
-   "start": 1.567,
-   "end": 2.02
+   "w": "el",
+   "start": 1.718,
+   "end": 1.776
   },
   {
-   "w": "o",
-   "start": 2.101,
-   "end": 2.159
+   "w": "vídeo",
+   "start": 1.846,
+   "end": 2.171
   },
   {
-   "w": "míralo",
-   "start": 2.218,
-   "end": 2.519
+   "w": "y",
+   "start": 2.241,
+   "end": 2.299
   },
   {
-   "w": "en",
-   "start": 2.577,
-   "end": 2.624
+   "w": "tienes",
+   "start": 2.368,
+   "end": 2.635
   },
   {
    "w": "la",
-   "start": 2.659,
-   "end": 2.728
+   "start": 2.682,
+   "end": 2.74
+  },
+  {
+   "w": "lista",
+   "start": 2.786,
+   "end": 3.019
+  },
+  {
+   "w": "completa",
+   "start": 3.065,
+   "end": 3.483
+  },
+  {
+   "w": "en",
+   "start": 3.518,
+   "end": 3.564
+  },
+  {
+   "w": "la",
+   "start": 3.611,
+   "end": 3.68
   },
   {
    "w": "descripción.",
-   "start": 2.775,
-   "end": 3.762
+   "start": 3.738,
+   "end": 4.783
   }
  ],
- "chars": 60
+ "chars": 81
 }

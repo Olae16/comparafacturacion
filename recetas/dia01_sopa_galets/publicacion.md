@@ -38,8 +38,8 @@ Día 25: galets 12–15 min (según paquete) · sal al final
 • Sal al final: el caldo reduce y el jamón ya aporta sal.
 • Víspera: enfría rápido, nevera, y la grasa se quita entera en frío.
 
-Guárdala para el 25 y compártela con quien hace la sopa en casa 👇
-Mañana, día 2 de 24 recetas de Navidad.
+🔖 Guarda el vídeo para tenerla a mano el 25 y compártela con quien hace la sopa en casa 👇
+➕ Síguenos: mañana, día 2 de 24 recetas de Navidad.
 
 #sopadegalets #escudella #recetasdenavidad #navidad #caldocasero #recetastradicionales #cocinacasera #bonnadal #comidadenavidad #24recetasdenavidad
 

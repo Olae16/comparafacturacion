@@ -37,3 +37,11 @@ python3 build.py ../dia01_sopa_galets             # vídeo final -> dia01_sopa_g
 | Sara Martín | `KHCvMklQZZo0O30ERnVn` | muy suave y pausada (lenta para reels) |
 
 La API key de ElevenLabs no está en el repositorio: la inyecta el proxy del entorno de Claude Code.
+
+## CTAs (llamadas a la acción)
+Van dentro del texto de voz (`vo`) y, si hace falta, como `chips` en pantalla. Pauta para la serie:
+- **Guardar** (en todos): en ingredientes ("Guarda el vídeo y tienes la lista completa en la descripción") y en el resumen de tiempos.
+- **Descripción**: la receta completa siempre está en `publicacion.md` → descripción del reel.
+- **Compartir** (en el final): "compártela con quien…" adaptado a cada receta.
+- **Seguir** (solo en algunos: día 1, recetas estrella y cada ~4-5 días): en el `outro`, voz "…y síguenos: mañana, otra receta de Navidad" + chip `["➕","Síguenos · 24 recetas de Navidad"]` con `chipsTop: 1270`.
+- **Comentar** (alternar con seguir): pregunta concreta, p. ej. "¿En tu casa la pilota lleva canela? Te leo".

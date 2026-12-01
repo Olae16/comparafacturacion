@@ -1,110 +1,110 @@
 {
- "key": "e465a4524bd399a1ffbd5db8ae4d92de49f646ab",
+ "key": "e7b599791c2c6ef161f7919bccf56df14f59a03d",
  "words": [
   {
    "w": "Carnes",
    "start": 0.0,
-   "end": 0.453
+   "end": 0.383
   },
   {
    "w": "y",
-   "start": 0.522,
-   "end": 0.557
+   "start": 0.441,
+   "end": 0.476
   },
   {
    "w": "huesos",
-   "start": 0.58,
-   "end": 0.987
+   "start": 0.499,
+   "end": 0.848
   },
   {
    "w": "en",
-   "start": 1.057,
-   "end": 1.173
+   "start": 0.917,
+   "end": 0.987
   },
   {
    "w": "cuatro",
-   "start": 1.242,
-   "end": 1.533
+   "start": 1.045,
+   "end": 1.324
   },
   {
    "w": "litros",
-   "start": 1.579,
-   "end": 1.858
+   "start": 1.358,
+   "end": 1.672
   },
   {
    "w": "y",
-   "start": 1.916,
-   "end": 1.939
+   "start": 1.73,
+   "end": 1.753
   },
   {
    "w": "medio",
-   "start": 1.997,
-   "end": 2.252
+   "start": 1.8,
+   "end": 2.067
   },
   {
    "w": "de",
-   "start": 2.299,
-   "end": 2.368
+   "start": 2.113,
+   "end": 2.183
   },
   {
    "w": "agua",
-   "start": 2.438,
-   "end": 2.647
+   "start": 2.241,
+   "end": 2.45
   },
   {
    "w": "fría.",
-   "start": 2.694,
-   "end": 3.135
+   "start": 2.496,
+   "end": 2.926
   },
   {
    "w": "Al",
-   "start": 3.332,
-   "end": 3.46
+   "start": 3.123,
+   "end": 3.251
   },
   {
    "w": "calentarse",
-   "start": 3.506,
-   "end": 4.029
+   "start": 3.297,
+   "end": 3.831
   },
   {
    "w": "despacio,",
-   "start": 4.087,
-   "end": 4.644
+   "start": 3.878,
+   "end": 4.505
   },
   {
    "w": "las",
-   "start": 4.702,
-   "end": 4.841
+   "start": 4.609,
+   "end": 4.737
   },
   {
    "w": "impurezas",
-   "start": 4.911,
-   "end": 5.387
+   "start": 4.807,
+   "end": 5.306
   },
   {
    "w": "suben",
-   "start": 5.422,
-   "end": 5.747
+   "start": 5.341,
+   "end": 5.642
   },
   {
    "w": "y",
-   "start": 5.817,
-   "end": 5.875
+   "start": 5.712,
+   "end": 5.782
   },
   {
    "w": "las",
-   "start": 5.944,
-   "end": 6.072
+   "start": 5.851,
+   "end": 5.979
   },
   {
    "w": "puedes",
-   "start": 6.142,
-   "end": 6.455
+   "start": 6.049,
+   "end": 6.339
   },
   {
    "w": "retirar.",
-   "start": 6.502,
-   "end": 7.198
+   "start": 6.374,
+   "end": 7.105
   }
  ],
  "chars": 120

@@ -1,14 +1,14 @@
 {
- "key": "be76aa37ef2af5fb9b9088890766cafb06952291",
+ "key": "978fa4f0b88cdd81246f24b1cee275c1e2387add",
  "words": [
   {
    "w": "El",
    "start": 0.0,
-   "end": 0.163
+   "end": 0.174
   },
   {
    "w": "día",
-   "start": 0.221,
+   "start": 0.209,
    "end": 0.36
   },
   {
@@ -18,108 +18,108 @@
   },
   {
    "w": "Navidad,",
-   "start": 0.522,
+   "start": 0.511,
    "end": 1.01
   },
   {
    "w": "los",
-   "start": 1.149,
-   "end": 1.289
+   "start": 1.126,
+   "end": 1.265
   },
   {
    "w": "galets",
-   "start": 1.347,
-   "end": 1.649
+   "start": 1.324,
+   "end": 1.614
   },
   {
    "w": "en",
-   "start": 1.683,
-   "end": 1.73
+   "start": 1.649,
+   "end": 1.707
   },
   {
    "w": "el",
-   "start": 1.788,
+   "start": 1.765,
    "end": 1.834
   },
   {
    "w": "caldo,",
-   "start": 1.881,
-   "end": 2.264
+   "start": 1.892,
+   "end": 2.322
   },
   {
    "w": "unos",
-   "start": 2.345,
-   "end": 2.577
+   "start": 2.403,
+   "end": 2.635
   },
   {
    "w": "doce",
-   "start": 2.624,
-   "end": 2.868
+   "start": 2.694,
+   "end": 2.937
   },
   {
    "w": "o",
-   "start": 2.926,
-   "end": 2.961
+   "start": 2.984,
+   "end": 3.03
   },
   {
    "w": "quince",
-   "start": 3.03,
-   "end": 3.309
+   "start": 3.077,
+   "end": 3.355
   },
   {
    "w": "minutos,",
-   "start": 3.355,
-   "end": 3.878
+   "start": 3.413,
+   "end": 3.924
   },
   {
    "w": "según",
    "start": 3.994,
-   "end": 4.272
+   "end": 4.307
   },
   {
    "w": "el",
-   "start": 4.319,
-   "end": 4.365
+   "start": 4.365,
+   "end": 4.423
   },
   {
    "w": "paquete.",
-   "start": 4.412,
-   "end": 4.934
+   "start": 4.47,
+   "end": 4.981
   },
   {
    "w": "Prueba",
-   "start": 5.132,
-   "end": 5.445
+   "start": 5.178,
+   "end": 5.492
   },
   {
    "w": "de",
-   "start": 5.48,
-   "end": 5.55
+   "start": 5.538,
+   "end": 5.608
   },
   {
    "w": "sal,",
-   "start": 5.596,
-   "end": 5.921
+   "start": 5.654,
+   "end": 5.979
   },
   {
    "w": "y",
-   "start": 6.084,
-   "end": 6.153
+   "start": 6.118,
+   "end": 6.188
   },
   {
    "w": "a",
-   "start": 6.223,
-   "end": 6.246
+   "start": 6.246,
+   "end": 6.269
   },
   {
    "w": "la",
-   "start": 6.293,
-   "end": 6.362
+   "start": 6.316,
+   "end": 6.385
   },
   {
    "w": "mesa.",
-   "start": 6.42,
-   "end": 7.059
+   "start": 6.444,
+   "end": 7.105
   }
  ],
  "chars": 116

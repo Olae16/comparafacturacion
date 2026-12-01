@@ -27,6 +27,7 @@ body{position:relative;font-family:Inter,sans-serif}
 .grp{font-family:Caveat;font-weight:700;font-size:56px;margin:8px 0 2px}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
 .A{--acc:#F2C46D}.B{--acc:#C8352B}.C{--acc:#FFD23F}
+.chip.cta{background:var(--acc)!important;border-color:var(--acc)!important;color:#1d100a!important;font-weight:800!important;box-shadow:0 8px 30px rgba(0,0,0,.35)}.B .chip.cta{color:#fff!important}
 .tl{position:relative;display:flex;align-items:center;gap:26px;padding:11px 0;font:500 39px/1.22 Inter}
 .tl .tt{flex:none;width:170px;text-align:right;font:800 44px Fraunces;color:var(--acc)}
 .C .tl .tt{font:400 50px Anton}
@@ -264,7 +265,7 @@ const SC=R.scenes.map((s,idx)=>{
     add(md(s.title),'c title',`top:${s.type==='outro'?700:310}px;padding:0 50px;font-size:${s.titleSize||(s.type==='outro'?140:96)}px`,{at:.12,dy:60});
     if(s.sub)add(md(s.sub),'c sub',`top:${s.subTop||540}px;padding:0 70px`,{at:.3});
     if(s.chips){const cw=add('', 'chips',`left:50px;right:50px;top:${s.chipsTop||(s.sub?620:540)}px`,{at:0,raw:true});
-      s.chips.forEach((c,i)=>{const ch=div('chip',chipHTML(c),null,cw);anims.push([ch,{at:.35+i*.12,scale:.6,dy:20}])})}
+      s.chips.forEach((c,i)=>{const ch=div(s.type==='outro'?'chip cta':'chip',chipHTML(c),null,cw);anims.push([ch,{at:.35+i*.12,scale:.6,dy:20}])})}
     if(s.emoji)add(s.emoji,'c emo',`top:${s.emojiTop||880}px;font-size:150px`,{at:.4,scale:.5});
   }
   const box=div('layer',null,null,el);

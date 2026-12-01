@@ -1,41 +1,66 @@
 {
- "key": "3bc132fe1a5b3c5c055f79b4f4ac685d05d72756",
+ "key": "5b8550d64bd2afb6522f873018fa98682cbdf7ad",
  "words": [
   {
-   "w": "Aquí",
+   "w": "Y",
    "start": 0.0,
-   "end": 0.279
+   "end": 0.104
   },
   {
-   "w": "tienes",
-   "start": 0.325,
-   "end": 0.615
+   "w": "aquí,",
+   "start": 0.174,
+   "end": 0.534
   },
   {
    "w": "todos",
-   "start": 0.662,
-   "end": 0.917
+   "start": 0.615,
+   "end": 0.929
   },
   {
    "w": "los",
-   "start": 0.964,
-   "end": 1.091
+   "start": 0.998,
+   "end": 1.115
   },
   {
    "w": "tiempos.",
-   "start": 1.126,
-   "end": 1.695
+   "start": 1.161,
+   "end": 1.788
   },
   {
-   "w": "Haz",
-   "start": 1.858,
-   "end": 2.009
+   "w": "Guarda",
+   "start": 2.009,
+   "end": 2.322
   },
   {
-   "w": "captura.",
-   "start": 2.067,
-   "end": 2.879
+   "w": "el",
+   "start": 2.345,
+   "end": 2.403
+  },
+  {
+   "w": "vídeo",
+   "start": 2.473,
+   "end": 2.752
+  },
+  {
+   "w": "para",
+   "start": 2.798,
+   "end": 2.972
+  },
+  {
+   "w": "tenerlos",
+   "start": 3.019,
+   "end": 3.437
+  },
+  {
+   "w": "a",
+   "start": 3.506,
+   "end": 3.529
+  },
+  {
+   "w": "mano.",
+   "start": 3.576,
+   "end": 4.272
   }
  ],
- "chars": 43
+ "chars": 64
 }
