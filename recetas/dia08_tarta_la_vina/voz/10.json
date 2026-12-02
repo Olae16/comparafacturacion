@@ -1,0 +1,152 @@
+{
+ "key": "7641bfec6a9517174ce728207fe88d7ec53688da",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.142
+  },
+  {
+   "w": "enfriarse",
+   "start": 0.195,
+   "end": 0.806
+  },
+  {
+   "w": "se",
+   "start": 0.88,
+   "end": 0.986
+  },
+  {
+   "w": "hunde",
+   "start": 1.007,
+   "end": 1.229
+  },
+  {
+   "w": "un",
+   "start": 1.271,
+   "end": 1.335
+  },
+  {
+   "w": "poco",
+   "start": 1.408,
+   "end": 1.873
+  },
+  {
+   "w": "y",
+   "start": 1.936,
+   "end": 2.01
+  },
+  {
+   "w": "el",
+   "start": 2.074,
+   "end": 2.168
+  },
+  {
+   "w": "centro",
+   "start": 2.242,
+   "end": 2.559
+  },
+  {
+   "w": "termina",
+   "start": 2.612,
+   "end": 3.013
+  },
+  {
+   "w": "de",
+   "start": 3.055,
+   "end": 3.129
+  },
+  {
+   "w": "cuajar:",
+   "start": 3.182,
+   "end": 3.709
+  },
+  {
+   "w": "es",
+   "start": 3.815,
+   "end": 3.973
+  },
+  {
+   "w": "normal.",
+   "start": 4.068,
+   "end": 4.733
+  },
+  {
+   "w": "Dos",
+   "start": 4.831,
+   "end": 5.064
+  },
+  {
+   "w": "horas",
+   "start": 5.126,
+   "end": 5.391
+  },
+  {
+   "w": "fuera,",
+   "start": 5.485,
+   "end": 5.968
+  },
+  {
+   "w": "y",
+   "start": 5.999,
+   "end": 6.073
+  },
+  {
+   "w": "luego",
+   "start": 6.147,
+   "end": 6.432
+  },
+  {
+   "w": "mínimo",
+   "start": 6.485,
+   "end": 6.833
+  },
+  {
+   "w": "cuatro",
+   "start": 6.896,
+   "end": 7.203
+  },
+  {
+   "w": "en",
+   "start": 7.234,
+   "end": 7.276
+  },
+  {
+   "w": "la",
+   "start": 7.318,
+   "end": 7.382
+  },
+  {
+   "w": "nevera,",
+   "start": 7.435,
+   "end": 7.923
+  },
+  {
+   "w": "mejor",
+   "start": 8.016,
+   "end": 8.365
+  },
+  {
+   "w": "toda",
+   "start": 8.428,
+   "end": 8.65
+  },
+  {
+   "w": "la",
+   "start": 8.693,
+   "end": 8.776
+  },
+  {
+   "w": "noche.",
+   "start": 8.829,
+   "end": 9.402
+  }
+ ],
+ "chars": 145,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 11.842,
+  "new_dur": 9.402
+ }
+}

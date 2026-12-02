@@ -1,0 +1,97 @@
+{
+ "key": "500dd08de234d7ecdbcaf67b9e719091a8d76600",
+ "words": [
+  {
+   "w": "Desmóldala",
+   "start": 0.0,
+   "end": 0.65
+  },
+  {
+   "w": "fría",
+   "start": 0.724,
+   "end": 1.125
+  },
+  {
+   "w": "y",
+   "start": 1.214,
+   "end": 1.309
+  },
+  {
+   "w": "sácala",
+   "start": 1.415,
+   "end": 1.825
+  },
+  {
+   "w": "de",
+   "start": 1.878,
+   "end": 1.942
+  },
+  {
+   "w": "la",
+   "start": 1.985,
+   "end": 2.058
+  },
+  {
+   "w": "nevera",
+   "start": 2.122,
+   "end": 2.448
+  },
+  {
+   "w": "media",
+   "start": 2.512,
+   "end": 2.786
+  },
+  {
+   "w": "hora",
+   "start": 2.807,
+   "end": 3.029
+  },
+  {
+   "w": "antes",
+   "start": 3.05,
+   "end": 3.335
+  },
+  {
+   "w": "de",
+   "start": 3.377,
+   "end": 3.441
+  },
+  {
+   "w": "servir:",
+   "start": 3.494,
+   "end": 3.923
+  },
+  {
+   "w": "así",
+   "start": 3.992,
+   "end": 4.287
+  },
+  {
+   "w": "vuelve",
+   "start": 4.33,
+   "end": 4.605
+  },
+  {
+   "w": "a",
+   "start": 4.635,
+   "end": 4.657
+  },
+  {
+   "w": "estar",
+   "start": 4.678,
+   "end": 4.91
+  },
+  {
+   "w": "cremosa.",
+   "start": 4.974,
+   "end": 5.591
+  }
+ ],
+ "chars": 93,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 7.384,
+  "new_dur": 5.591
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "key": "1742331f4d18b29dc419aa42ff4430fa9afae7c0",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "w": "horno",
+   "start": 0.267,
+   "end": 0.546
+  },
+  {
+   "w": "precalentado",
+   "start": 0.604,
+   "end": 1.416
+  },
+  {
+   "w": "a",
+   "start": 1.486,
+   "end": 1.509
+  },
+  {
+   "w": "doscientos",
+   "start": 1.567,
+   "end": 2.194
+  },
+  {
+   "w": "grados,",
+   "start": 2.276,
+   "end": 2.914
+  },
+  {
+   "w": "arriba",
+   "start": 3.146,
+   "end": 3.611
+  },
+  {
+   "w": "y",
+   "start": 3.692,
+   "end": 3.715
+  },
+  {
+   "w": "abajo,",
+   "start": 3.773,
+   "end": 4.342
+  },
+  {
+   "w": "sin",
+   "start": 4.423,
+   "end": 4.632
+  },
+  {
+   "w": "ventilador.",
+   "start": 4.679,
+   "end": 5.654
+  },
+  {
+   "w": "Unos",
+   "start": 6.014,
+   "end": 6.362
+  },
+  {
+   "w": "cincuenta",
+   "start": 6.385,
+   "end": 6.896
+  },
+  {
+   "w": "minutos,",
+   "start": 6.954,
+   "end": 7.755
+  },
+  {
+   "w": "pero",
+   "start": 8.011,
+   "end": 8.255
+  },
+  {
+   "w": "empieza",
+   "start": 8.278,
+   "end": 8.673
+  },
+  {
+   "w": "a",
+   "start": 8.696,
+   "end": 8.719
+  },
+  {
+   "w": "mirarla",
+   "start": 8.777,
+   "end": 9.207
+  },
+  {
+   "w": "a",
+   "start": 9.23,
+   "end": 9.253
+  },
+  {
+   "w": "los",
+   "start": 9.3,
+   "end": 9.451
+  },
+  {
+   "w": "cuarenta.",
+   "start": 9.52,
+   "end": 10.542
+  }
+ ],
+ "chars": 137
+}

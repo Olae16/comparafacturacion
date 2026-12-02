@@ -1,0 +1,23 @@
+/* Día 8 · estilo "papel de horno quemado": pergamino crema arrugado, bordes tostados, tinta café y caramelo */
+.D8{background:#f3e6cc;color:#2a170c;--acc:#c4561b}
+.D8 #snow{display:none}
+.D8 .badge{display:inline-block;font:800 28px Inter;letter-spacing:5px;text-transform:uppercase;color:#f8ecd4;background:#2a170c;padding:12px 26px;border-radius:10px;transform:rotate(-1.5deg)}
+.D8 .title{font:900 104px/1.0 Fraunces;letter-spacing:-2px;color:#2a170c}
+.D8 .title em{font-style:italic;font-weight:700;color:#c4561b}
+.D8 .sub{font:700 54px/1.15 Caveat;color:#6b3a1a}
+.D8 .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:16px;background:#2a170c;color:#f8ecd4;font:700 37px Inter;white-space:nowrap;box-shadow:0 6px 0 #c4561b}
+.D8 .chip.cta{background:#c4561b!important;border-color:#c4561b!important;color:#fff8ea!important;box-shadow:0 6px 0 #2a170c!important}
+.D8 .card{background:rgba(255,251,240,.78);border:3px solid #2a170c;border-radius:22px;box-shadow:10px 10px 0 rgba(42,23,12,.9)}
+.D8 .row{color:#2a170c}.D8 .row b{color:#b04812}
+.D8 .grp{font:700 50px Caveat;color:#c4561b}
+.D8 #progress div{background:rgba(42,23,12,.15)}.D8 #progress i{background:#c4561b}
+.D8 #subs span.box{background:#2a170c;color:#f8ecd4;border-radius:14px}.D8 #subs b.on{color:#f0a23b}
+.D8 .tl{color:#2a170c}.D8 .tl .tt{font:800 40px Fraunces;color:#b04812;width:180px}
+.D8 .tl .dot{background:#2a170c;box-shadow:0 0 0 6px #f0a23b}
+.D8 .tlwrap:before{background:#2a170c;opacity:.35;left:217px}
+.D8 .note{font:700 46px/1.15 Caveat;color:#2a170c;text-align:center}
+.D8 .note b{color:#c4561b}
+.lbl8{position:absolute;font:700 54px/1.0 Caveat;color:#2a170c;white-space:nowrap}
+.lbl8.hot{color:#c4561b}
+.tag8{position:absolute;font:800 34px Inter;color:#f8ecd4;background:#2a170c;padding:8px 18px;border-radius:12px;white-space:nowrap}
+#paper8{position:absolute;inset:0}

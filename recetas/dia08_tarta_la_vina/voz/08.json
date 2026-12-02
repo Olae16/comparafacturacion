@@ -1,0 +1,182 @@
+{
+ "key": "ed03f2a03fb9d68db2cb4873590448521c2d6432",
+ "words": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.143
+  },
+  {
+   "w": "qué",
+   "start": 0.205,
+   "end": 0.301
+  },
+  {
+   "w": "se",
+   "start": 0.354,
+   "end": 0.459
+  },
+  {
+   "w": "quema",
+   "start": 0.523,
+   "end": 0.765
+  },
+  {
+   "w": "por",
+   "start": 0.818,
+   "end": 0.955
+  },
+  {
+   "w": "fuera",
+   "start": 1.029,
+   "end": 1.398
+  },
+  {
+   "w": "y",
+   "start": 1.494,
+   "end": 1.546
+  },
+  {
+   "w": "queda",
+   "start": 1.62,
+   "end": 1.842
+  },
+  {
+   "w": "cremosa",
+   "start": 1.884,
+   "end": 2.295
+  },
+  {
+   "w": "por",
+   "start": 2.348,
+   "end": 2.506
+  },
+  {
+   "w": "dentro?",
+   "start": 2.57,
+   "end": 3.059
+  },
+  {
+   "w": "Con",
+   "start": 3.078,
+   "end": 3.279
+  },
+  {
+   "w": "el",
+   "start": 3.342,
+   "end": 3.416
+  },
+  {
+   "w": "horno",
+   "start": 3.469,
+   "end": 3.68
+  },
+  {
+   "w": "tan",
+   "start": 3.722,
+   "end": 3.849
+  },
+  {
+   "w": "fuerte,",
+   "start": 3.923,
+   "end": 4.505
+  },
+  {
+   "w": "el",
+   "start": 4.568,
+   "end": 4.674
+  },
+  {
+   "w": "azúcar",
+   "start": 4.747,
+   "end": 5.095
+  },
+  {
+   "w": "de",
+   "start": 5.148,
+   "end": 5.201
+  },
+  {
+   "w": "la",
+   "start": 5.244,
+   "end": 5.317
+  },
+  {
+   "w": "superficie",
+   "start": 5.36,
+   "end": 6.004
+  },
+  {
+   "w": "se",
+   "start": 6.045,
+   "end": 6.151
+  },
+  {
+   "w": "carameliza",
+   "start": 6.204,
+   "end": 6.954
+  },
+  {
+   "w": "hasta",
+   "start": 7.006,
+   "end": 7.302
+  },
+  {
+   "w": "casi",
+   "start": 7.355,
+   "end": 7.629
+  },
+  {
+   "w": "negro",
+   "start": 7.703,
+   "end": 8.041
+  },
+  {
+   "w": "antes",
+   "start": 8.115,
+   "end": 8.495
+  },
+  {
+   "w": "de",
+   "start": 8.536,
+   "end": 8.6
+  },
+  {
+   "w": "que",
+   "start": 8.653,
+   "end": 8.737
+  },
+  {
+   "w": "el",
+   "start": 8.758,
+   "end": 8.822
+  },
+  {
+   "w": "centro",
+   "start": 8.885,
+   "end": 9.275
+  },
+  {
+   "w": "llegue",
+   "start": 9.317,
+   "end": 9.56
+  },
+  {
+   "w": "a",
+   "start": 9.624,
+   "end": 9.645
+  },
+  {
+   "w": "cuajar.",
+   "start": 9.697,
+   "end": 10.182
+  }
+ ],
+ "chars": 178,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 12.771,
+  "new_dur": 10.182
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "key": "daa0fa615ace6c9dbb11631a10c897dc47d67e2f",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.27
+  },
+  {
+   "w": "lo",
+   "start": 0.312,
+   "end": 0.396
+  },
+  {
+   "w": "tienes",
+   "start": 0.438,
+   "end": 0.724
+  },
+  {
+   "w": "todo.",
+   "start": 0.797,
+   "end": 1.195
+  },
+  {
+   "w": "Guarda",
+   "start": 1.295,
+   "end": 1.654
+  },
+  {
+   "w": "el",
+   "start": 1.675,
+   "end": 1.727
+  },
+  {
+   "w": "vídeo",
+   "start": 1.78,
+   "end": 2.076
+  },
+  {
+   "w": "para",
+   "start": 2.118,
+   "end": 2.297
+  },
+  {
+   "w": "el",
+   "start": 2.319,
+   "end": 2.361
+  },
+  {
+   "w": "postre",
+   "start": 2.425,
+   "end": 2.741
+  },
+  {
+   "w": "de",
+   "start": 2.783,
+   "end": 2.846
+  },
+  {
+   "w": "Navidad.",
+   "start": 2.888,
+   "end": 3.464
+  }
+ ],
+ "chars": 63,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 4.69,
+  "new_dur": 3.464
+ }
+}

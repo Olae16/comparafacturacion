@@ -1,0 +1,122 @@
+{
+ "key": "d3de8001622f7df98678168d419d399a501c8416",
+ "words": [
+  {
+   "w": "Con",
+   "start": 0.0,
+   "end": 0.175
+  },
+  {
+   "w": "todo",
+   "start": 0.248,
+   "end": 0.47
+  },
+  {
+   "w": "a",
+   "start": 0.491,
+   "end": 0.513
+  },
+  {
+   "w": "temperatura",
+   "start": 0.555,
+   "end": 1.167
+  },
+  {
+   "w": "ambiente,",
+   "start": 1.188,
+   "end": 1.841
+  },
+  {
+   "w": "mezcla",
+   "start": 1.921,
+   "end": 2.333
+  },
+  {
+   "w": "el",
+   "start": 2.354,
+   "end": 2.406
+  },
+  {
+   "w": "queso",
+   "start": 2.48,
+   "end": 2.734
+  },
+  {
+   "w": "con",
+   "start": 2.786,
+   "end": 2.913
+  },
+  {
+   "w": "el",
+   "start": 2.965,
+   "end": 3.04
+  },
+  {
+   "w": "azúcar",
+   "start": 3.103,
+   "end": 3.62
+  },
+  {
+   "w": "hasta",
+   "start": 3.684,
+   "end": 4.032
+  },
+  {
+   "w": "que",
+   "start": 4.074,
+   "end": 4.158
+  },
+  {
+   "w": "no",
+   "start": 4.222,
+   "end": 4.306
+  },
+  {
+   "w": "quede",
+   "start": 4.369,
+   "end": 4.57
+  },
+  {
+   "w": "ningún",
+   "start": 4.623,
+   "end": 4.918
+  },
+  {
+   "w": "grumo.",
+   "start": 4.971,
+   "end": 5.386
+  },
+  {
+   "w": "El",
+   "start": 5.431,
+   "end": 5.568
+  },
+  {
+   "w": "queso",
+   "start": 5.632,
+   "end": 5.875
+  },
+  {
+   "w": "frío",
+   "start": 5.948,
+   "end": 6.191
+  },
+  {
+   "w": "hace",
+   "start": 6.223,
+   "end": 6.413
+  },
+  {
+   "w": "grumos.",
+   "start": 6.465,
+   "end": 7.046
+  }
+ ],
+ "chars": 122,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 9.149,
+  "new_dur": 7.045
+ }
+}

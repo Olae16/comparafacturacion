@@ -1,0 +1,446 @@
+{
+ "slug": "dia08_tarta_la_vina",
+ "day": 8,
+ "name": "Tarta de queso de La Viña",
+ "theme": "D8",
+ "voice": {
+  "id": "HIboPuuVSCxtUQGPBv0v",
+  "name": "Gloria - Warm, Charismatic & Engaging",
+  "settings": {
+   "stability": 0.5,
+   "style": 0.3,
+   "speed": 1.07
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "volume": 0.28
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 8 · 24 recetas de Navidad",
+   "title": "La tarta de queso<br>*más famosa del mundo*",
+   "titleSize": 100,
+   "sub": "Quemada por fuera, cremosa por dentro",
+   "subTop": 575,
+   "illus": {
+    "type": "cake",
+    "instant": true,
+    "top": 690,
+    "slice": true
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.5
+    }
+   ],
+   "vo": "La tarta de queso más famosa del mundo, la de La Viña, en tu horno. Quemada por fuera, cremosa por dentro. Y el truco: sacarla cuando todavía tiembla."
+  },
+  {
+   "type": "origin",
+   "badge": "La historia",
+   "title": "La creó *La Viña*",
+   "sub": "Santiago Rivera · San Sebastián",
+   "note": "El bar no publica su receta → usamos la que publica <b>el turismo de San Sebastián</b>",
+   "illus": {
+    "type": "bar"
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.3,
+     "gain": 0.5
+    }
+   ],
+   "vo": "La creó Santiago Rivera en el bar La Viña, en San Sebastián. El bar no publica su receta, así que usamos la que publica el turismo de San Sebastián."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 10–12 raciones",
+   "title": "Ingredientes",
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 7.5,
+   "groups": [
+    {
+     "name": "Receta del turismo de San Sebastián",
+     "items": [
+      [
+       "🧀",
+       "<b>1 kg</b> de queso crema"
+      ],
+      [
+       "🍬",
+       "<b>400 g</b> de azúcar"
+      ],
+      [
+       "🥚",
+       "<b>7</b> huevos"
+      ],
+      [
+       "🥛",
+       "<b>500 ml</b> de nata para montar"
+      ],
+      [
+       "🌾",
+       "<b>1,5 cucharadas</b> de harina"
+      ]
+     ]
+    },
+    {
+     "name": "Además",
+     "items": [
+      [
+       "⭕",
+       "Molde desmontable de <b>24–26 cm</b>"
+      ],
+      [
+       "📜",
+       "Papel de horno"
+      ],
+      [
+       "🌡️",
+       "Todo a <b>temperatura ambiente</b>"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Es para diez o doce raciones. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "title": "Papel *mojado y arrugado*",
+   "titleSize": 90,
+   "chips": [
+    [
+     "💧",
+     "mójalo y escúrrelo"
+    ],
+    [
+     "⬆️",
+     "que sobresalga"
+    ]
+   ],
+   "illus": {
+    "type": "mold"
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.08,
+     "dur": 0.9,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.3,
+     "gain": 0.5
+    },
+    {
+     "type": "crunch",
+     "at": 0.45,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Moja el papel de horno, escúrrelo y arrúgalo: así se adapta al molde. Que sobresalga bastante, porque la tarta sube mucho."
+  },
+  {
+   "type": "step",
+   "title": "Queso y *azúcar*",
+   "chips": [
+    [
+     "🌡️",
+     "a temperatura ambiente"
+    ],
+    [
+     "✅",
+     "sin grumos"
+    ]
+   ],
+   "illus": {
+    "type": "mix",
+    "stage": "cheese"
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.15,
+     "gain": 0.5
+    },
+    {
+     "type": "pour",
+     "at": 0.3,
+     "dur": 1.4,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Con todo a temperatura ambiente, mezcla el queso con el azúcar hasta que no quede ningún grumo. El queso frío hace grumos."
+  },
+  {
+   "type": "step",
+   "title": "Huevos *de uno en uno*",
+   "titleSize": 92,
+   "chips": [
+    [
+     "🥚",
+     "→ nata → harina tamizada"
+    ],
+    [
+     "🐢",
+     "lento, sin meter aire"
+    ]
+   ],
+   "illus": {
+    "type": "mix",
+    "stage": "eggs"
+   },
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.12,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.22,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.32,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.5,
+     "dur": 1.6,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Añade los huevos de uno en uno, después la nata y, al final, la harina tamizada. A velocidad baja y lo justo: si metes aire, sube de más y luego se agrieta y se hunde."
+  },
+  {
+   "type": "step",
+   "title": "200 °C, *sin ventilador*",
+   "titleSize": 92,
+   "chips": [
+    [
+     "🔥",
+     "arriba y abajo"
+    ],
+    [
+     "⏱️",
+     "~50 min · mira desde el 40"
+    ]
+   ],
+   "illus": {
+    "type": "oven"
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.06,
+     "dur": 1.2,
+     "gain": 0.4
+    },
+    {
+     "type": "clink",
+     "at": 0.3,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Al horno precalentado a doscientos grados, arriba y abajo, sin ventilador. Unos cincuenta minutos, pero empieza a mirarla a los cuarenta."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El porqué",
+   "title": "¿Por qué se *quema*<br>y queda *cremosa*?",
+   "titleSize": 84,
+   "illus": {
+    "type": "why"
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.15,
+     "durFrac": 0.6,
+     "gain": 0.35
+    }
+   ],
+   "vo": "¿Por qué se quema por fuera y queda cremosa por dentro? Con el horno tan fuerte, el azúcar de la superficie se carameliza hasta casi negro antes de que el centro llegue a cuajar."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Sácala cuando *tiemble*",
+   "titleSize": 92,
+   "chips": [
+    [
+     "✅",
+     "bordes firmes"
+    ],
+    [
+     "🍮",
+     "centro que tiembla"
+    ]
+   ],
+   "illus": {
+    "type": "wobble"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "at": 0.32,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.55,
+     "gain": 0.5
+    }
+   ],
+   "vo": "El truco: mueve el molde. Si los bordes están firmes y el centro tiembla como un flan, sácala. Si ya no tiembla, quedará firme, como una tarta de queso normal."
+  },
+  {
+   "type": "step",
+   "title": "Reposo: *se hunde*",
+   "titleSize": 96,
+   "chips": [
+    [
+     "⏲️",
+     "2 h fuera"
+    ],
+    [
+     "❄️",
+     "4 h nevera · mejor 1 noche"
+    ]
+   ],
+   "illus": {
+    "type": "rest"
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.6,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Al enfriarse se hunde un poco y el centro termina de cuajar: es normal. Dos horas fuera, y luego mínimo cuatro en la nevera, mejor toda la noche."
+  },
+  {
+   "type": "step",
+   "title": "Desmolda *en frío*",
+   "chips": [
+    [
+     "⏱️",
+     "fuera de la nevera 30 min antes"
+    ]
+   ],
+   "illus": {
+    "type": "serve"
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.25,
+     "gain": 0.5
+    },
+    {
+     "type": "clink",
+     "at": 0.5,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Desmóldala fría y sácala de la nevera media hora antes de servir: así vuelve a estar cremosa."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "Molde",
+     "Papel <b>mojado y arrugado</b>"
+    ],
+    [
+     "Mezcla",
+     "Queso + azúcar → huevos → nata → harina"
+    ],
+    [
+     "Batir",
+     "Lento, <b>sin meter aire</b>"
+    ],
+    [
+     "200 °C",
+     "Arriba y abajo, sin ventilador"
+    ],
+    [
+     "~50'",
+     "Mírala desde el minuto 40"
+    ],
+    [
+     "Sácala",
+     "Bordes firmes, <b>centro que tiembla</b>"
+    ],
+    [
+     "Reposo",
+     "2 h fuera + 4 h nevera"
+    ],
+    [
+     "Servir",
+     "Sácala 30 min antes"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo para el postre de Navidad."
+  },
+  {
+   "type": "outro",
+   "title": "¿*Líquida* o *cuajada*?",
+   "titleSize": 112,
+   "sub": "Cuéntamelo en comentarios 💬",
+   "subTop": 860,
+   "chips": [
+    [
+     "📲",
+     "Mándaselo a quien lleva el postre"
+    ]
+   ],
+   "chipsTop": 1000,
+   "illus": {
+    "type": "cake",
+    "top": 370,
+    "small": true,
+    "slice": true
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.1,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Mándaselo a quien siempre lleva el postre. Y cuéntame en comentarios: ¿la prefieres líquida o cuajada?"
+  }
+ ]
+}

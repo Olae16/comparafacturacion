@@ -1,0 +1,117 @@
+{
+ "key": "851c70b3115a55a09fb97defa273fde5721f261f",
+ "words": [
+  {
+   "w": "Moja",
+   "start": 0.0,
+   "end": 0.359
+  },
+  {
+   "w": "el",
+   "start": 0.38,
+   "end": 0.422
+  },
+  {
+   "w": "papel",
+   "start": 0.485,
+   "end": 0.771
+  },
+  {
+   "w": "de",
+   "start": 0.834,
+   "end": 0.897
+  },
+  {
+   "w": "horno,",
+   "start": 0.95,
+   "end": 1.372
+  },
+  {
+   "w": "escúrrelo",
+   "start": 1.435,
+   "end": 2.143
+  },
+  {
+   "w": "y",
+   "start": 2.237,
+   "end": 2.29
+  },
+  {
+   "w": "arrúgalo:",
+   "start": 2.354,
+   "end": 2.995
+  },
+  {
+   "w": "así",
+   "start": 3.054,
+   "end": 3.349
+  },
+  {
+   "w": "se",
+   "start": 3.412,
+   "end": 3.496
+  },
+  {
+   "w": "adapta",
+   "start": 3.539,
+   "end": 3.876
+  },
+  {
+   "w": "al",
+   "start": 3.898,
+   "end": 3.961
+  },
+  {
+   "w": "molde.",
+   "start": 4.025,
+   "end": 4.459
+  },
+  {
+   "w": "Que",
+   "start": 4.481,
+   "end": 4.607
+  },
+  {
+   "w": "sobresalga",
+   "start": 4.66,
+   "end": 5.23
+  },
+  {
+   "w": "bastante,",
+   "start": 5.272,
+   "end": 5.886
+  },
+  {
+   "w": "porque",
+   "start": 5.912,
+   "end": 6.207
+  },
+  {
+   "w": "la",
+   "start": 6.26,
+   "end": 6.335
+  },
+  {
+   "w": "tarta",
+   "start": 6.397,
+   "end": 6.704
+  },
+  {
+   "w": "sube",
+   "start": 6.756,
+   "end": 6.988
+  },
+  {
+   "w": "mucho.",
+   "start": 7.031,
+   "end": 7.536
+  }
+ ],
+ "chars": 122,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 9.938,
+  "new_dur": 7.536
+ }
+}

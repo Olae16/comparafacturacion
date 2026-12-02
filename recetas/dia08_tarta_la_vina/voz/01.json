@@ -1,0 +1,152 @@
+{
+ "key": "a611ed7d3d21c309f679f37dbc443582095bf9b5",
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.17
+  },
+  {
+   "w": "tarta",
+   "start": 0.245,
+   "end": 0.593
+  },
+  {
+   "w": "de",
+   "start": 0.635,
+   "end": 0.698
+  },
+  {
+   "w": "queso",
+   "start": 0.762,
+   "end": 1.057
+  },
+  {
+   "w": "más",
+   "start": 1.11,
+   "end": 1.278
+  },
+  {
+   "w": "famosa",
+   "start": 1.353,
+   "end": 1.764
+  },
+  {
+   "w": "del",
+   "start": 1.817,
+   "end": 1.965
+  },
+  {
+   "w": "mundo,",
+   "start": 2.017,
+   "end": 2.414
+  },
+  {
+   "w": "la",
+   "start": 2.497,
+   "end": 2.624
+  },
+  {
+   "w": "de",
+   "start": 2.687,
+   "end": 2.751
+  },
+  {
+   "w": "La",
+   "start": 2.804,
+   "end": 2.888
+  },
+  {
+   "w": "Viña,",
+   "start": 2.962,
+   "end": 3.395
+  },
+  {
+   "w": "en",
+   "start": 3.468,
+   "end": 3.605
+  },
+  {
+   "w": "tu",
+   "start": 3.679,
+   "end": 3.816
+  },
+  {
+   "w": "horno.",
+   "start": 3.859,
+   "end": 4.286
+  },
+  {
+   "w": "Quemada",
+   "start": 4.315,
+   "end": 4.748
+  },
+  {
+   "w": "por",
+   "start": 4.801,
+   "end": 4.949
+  },
+  {
+   "w": "fuera,",
+   "start": 5.023,
+   "end": 5.486
+  },
+  {
+   "w": "cremosa",
+   "start": 5.513,
+   "end": 6.02
+  },
+  {
+   "w": "por",
+   "start": 6.073,
+   "end": 6.231
+  },
+  {
+   "w": "dentro.",
+   "start": 6.305,
+   "end": 6.795
+  },
+  {
+   "w": "Y",
+   "start": 6.864,
+   "end": 6.916
+  },
+  {
+   "w": "el",
+   "start": 6.991,
+   "end": 7.065
+  },
+  {
+   "w": "truco:",
+   "start": 7.138,
+   "end": 7.614
+  },
+  {
+   "w": "sacarla",
+   "start": 7.712,
+   "end": 8.25
+  },
+  {
+   "w": "cuando",
+   "start": 8.303,
+   "end": 8.566
+  },
+  {
+   "w": "todavía",
+   "start": 8.619,
+   "end": 9.042
+  },
+  {
+   "w": "tiembla.",
+   "start": 9.115,
+   "end": 9.691
+  }
+ ],
+ "chars": 150,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 12.492,
+  "new_dur": 9.691
+ }
+}

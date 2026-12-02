@@ -1,0 +1,157 @@
+{
+ "key": "d6fcef9aa91d7d6d6038a80297ca73a83b4308dc",
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.154
+  },
+  {
+   "w": "creó",
+   "start": 0.206,
+   "end": 0.481
+  },
+  {
+   "w": "Santiago",
+   "start": 0.534,
+   "end": 1.04
+  },
+  {
+   "w": "Rivera",
+   "start": 1.093,
+   "end": 1.505
+  },
+  {
+   "w": "en",
+   "start": 1.568,
+   "end": 1.695
+  },
+  {
+   "w": "el",
+   "start": 1.768,
+   "end": 1.832
+  },
+  {
+   "w": "bar",
+   "start": 1.885,
+   "end": 2.043
+  },
+  {
+   "w": "La",
+   "start": 2.106,
+   "end": 2.18
+  },
+  {
+   "w": "Viña,",
+   "start": 2.244,
+   "end": 2.665
+  },
+  {
+   "w": "en",
+   "start": 2.697,
+   "end": 2.824
+  },
+  {
+   "w": "San",
+   "start": 2.876,
+   "end": 3.014
+  },
+  {
+   "w": "Sebastián.",
+   "start": 3.066,
+   "end": 3.858
+  },
+  {
+   "w": "El",
+   "start": 4.012,
+   "end": 4.17
+  },
+  {
+   "w": "bar",
+   "start": 4.213,
+   "end": 4.381
+  },
+  {
+   "w": "no",
+   "start": 4.445,
+   "end": 4.518
+  },
+  {
+   "w": "publica",
+   "start": 4.561,
+   "end": 4.93
+  },
+  {
+   "w": "su",
+   "start": 4.983,
+   "end": 5.099
+  },
+  {
+   "w": "receta,",
+   "start": 5.173,
+   "end": 5.75
+  },
+  {
+   "w": "así",
+   "start": 5.817,
+   "end": 6.081
+  },
+  {
+   "w": "que",
+   "start": 6.134,
+   "end": 6.207
+  },
+  {
+   "w": "usamos",
+   "start": 6.239,
+   "end": 6.587
+  },
+  {
+   "w": "la",
+   "start": 6.64,
+   "end": 6.704
+  },
+  {
+   "w": "que",
+   "start": 6.766,
+   "end": 6.841
+  },
+  {
+   "w": "publica",
+   "start": 6.894,
+   "end": 7.252
+  },
+  {
+   "w": "el",
+   "start": 7.274,
+   "end": 7.315
+  },
+  {
+   "w": "turismo",
+   "start": 7.379,
+   "end": 7.791
+  },
+  {
+   "w": "de",
+   "start": 7.833,
+   "end": 7.896
+  },
+  {
+   "w": "San",
+   "start": 7.949,
+   "end": 8.086
+  },
+  {
+   "w": "Sebastián.",
+   "start": 8.139,
+   "end": 8.837
+  }
+ ],
+ "chars": 148,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 11.146,
+  "new_dur": 8.836
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "key": "f4f0f15da80487c909e356bafbae9a9a6dc18317",
+ "words": [
+  {
+   "w": "Es",
+   "start": 0.0,
+   "end": 0.176
+  },
+  {
+   "w": "para",
+   "start": 0.25,
+   "end": 0.504
+  },
+  {
+   "w": "diez",
+   "start": 0.566,
+   "end": 0.82
+  },
+  {
+   "w": "o",
+   "start": 0.946,
+   "end": 1.042
+  },
+  {
+   "w": "doce",
+   "start": 1.095,
+   "end": 1.379
+  },
+  {
+   "w": "raciones.",
+   "start": 1.443,
+   "end": 2.259
+  },
+  {
+   "w": "Guarda",
+   "start": 2.331,
+   "end": 2.711
+  },
+  {
+   "w": "el",
+   "start": 2.732,
+   "end": 2.785
+  },
+  {
+   "w": "vídeo:",
+   "start": 2.837,
+   "end": 3.286
+  },
+  {
+   "w": "las",
+   "start": 3.361,
+   "end": 3.529
+  },
+  {
+   "w": "cantidades,",
+   "start": 3.604,
+   "end": 4.426
+  },
+  {
+   "w": "en",
+   "start": 4.469,
+   "end": 4.585
+  },
+  {
+   "w": "la",
+   "start": 4.637,
+   "end": 4.712
+  },
+  {
+   "w": "descripción.",
+   "start": 4.765,
+   "end": 5.782
+  }
+ ],
+ "chars": 81,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 7.43,
+  "new_dur": 5.782
+ }
+}

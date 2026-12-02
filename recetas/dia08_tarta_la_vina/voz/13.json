@@ -1,0 +1,92 @@
+{
+ "key": "d5a38acf796cdcbba5eac0dd7a1ded24fad93613",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.655
+  },
+  {
+   "w": "a",
+   "start": 0.696,
+   "end": 0.717
+  },
+  {
+   "w": "quien",
+   "start": 0.771,
+   "end": 0.939
+  },
+  {
+   "w": "siempre",
+   "start": 1.003,
+   "end": 1.33
+  },
+  {
+   "w": "lleva",
+   "start": 1.351,
+   "end": 1.552
+  },
+  {
+   "w": "el",
+   "start": 1.583,
+   "end": 1.636
+  },
+  {
+   "w": "postre.",
+   "start": 1.71,
+   "end": 2.232
+  },
+  {
+   "w": "Y",
+   "start": 2.271,
+   "end": 2.345
+  },
+  {
+   "w": "cuéntame",
+   "start": 2.44,
+   "end": 2.862
+  },
+  {
+   "w": "en",
+   "start": 2.884,
+   "end": 2.925
+  },
+  {
+   "w": "comentarios:",
+   "start": 2.978,
+   "end": 3.928
+  },
+  {
+   "w": "¿la",
+   "start": 3.932,
+   "end": 4.095
+  },
+  {
+   "w": "prefieres",
+   "start": 4.147,
+   "end": 4.644
+  },
+  {
+   "w": "líquida",
+   "start": 4.706,
+   "end": 5.182
+  },
+  {
+   "w": "o",
+   "start": 5.276,
+   "end": 5.35
+  },
+  {
+   "w": "cuajada?",
+   "start": 5.403,
+   "end": 6.064
+  }
+ ],
+ "chars": 102,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 7.755,
+  "new_dur": 6.064
+ }
+}
