@@ -1,0 +1,25 @@
+/* Día 10 · estilo "laca": negro lacado, caoba y oro viejo */
+.D10{background:radial-gradient(110% 70% at 50% 44%,#4d150b 0%,#260805 50%,#0c0302 100%);color:#FFF3E3;--acc:#E8B04B}
+.D10 .d10-sheen{position:absolute;top:-500px;left:0;width:300px;height:3000px;background:linear-gradient(90deg,transparent,rgba(255,205,140,.075),transparent)}
+.D10 .d10-frame{position:absolute;inset:32px;border:2px solid rgba(232,176,75,.28);border-radius:30px}
+.D10 .d10-frame:before,.D10 .d10-frame:after{content:'';position:absolute;left:50%;width:14px;height:14px;margin-left:-7px;background:#E8B04B;transform:rotate(45deg)}
+.D10 .d10-frame:before{top:-8px}.D10 .d10-frame:after{bottom:-8px}
+.D10 .badge{display:inline-block;font:700 29px Inter;letter-spacing:7px;text-transform:uppercase;color:#E8B04B;padding:10px 24px;border-top:2px solid rgba(232,176,75,.55);border-bottom:2px solid rgba(232,176,75,.55)}
+.D10 .title{font:600 104px/1.02 Fraunces;letter-spacing:-1.5px;color:#FFF3E3;text-shadow:0 6px 28px rgba(0,0,0,.5)}
+.D10 .title em{font-style:normal;font-weight:800;background:linear-gradient(180deg,#FFDDA0 0%,#EBA548 55%,#C0601F 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;padding:0 .08em}
+.D10 .sub{font:600 48px/1.2 Fraunces;color:#F3D3A8}
+.D10 .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:16px;background:linear-gradient(180deg,#3d1008,#1c0604);border:2px solid rgba(232,176,75,.6);font:600 38px Inter;color:#FFF3E3;white-space:nowrap;box-shadow:0 8px 22px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,220,160,.25)}
+.D10 .chip.cta{color:#2a0a05!important;background:linear-gradient(180deg,#FFDDA0,#E8A043)!important;border-color:#FFDDA0!important}
+.D10 .card{background:linear-gradient(180deg,rgba(64,17,9,.88),rgba(24,7,4,.88));border:2px solid rgba(232,176,75,.45);border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.D10 .row b{color:#F2B85C}
+.D10 .grp{color:#E8B04B;font:600 42px Fraunces;margin:10px 0 2px;border-bottom:1px solid rgba(232,176,75,.25);padding-bottom:4px}
+.D10 #progress div{background:rgba(255,243,227,.16)}.D10 #progress i{background:linear-gradient(90deg,#C0601F,#FFDDA0)}
+.D10 #subs span.box{background:rgba(18,5,3,.85);color:#FFF3E3;border:2px solid rgba(232,176,75,.35)}.D10 #subs b.on{color:#FFC76B}
+.D10 .tl .tt{font:600 40px Fraunces;color:#E8B04B}
+.D10 #snow{opacity:.2}.D10 .flake{background:#FFD58A}
+.d10-seal{position:absolute;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0412b,#9c1a10);border:6px solid #FFDDA0;box-shadow:0 12px 30px rgba(0,0,0,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#FFF3E3;text-align:center}
+.d10-seal b{font:800 70px/1 Fraunces}.d10-seal span{font:700 24px Inter;letter-spacing:3px;text-transform:uppercase;margin-top:6px}
+.d10-spark{position:absolute;color:#FFDDA0;text-shadow:0 0 18px rgba(255,200,120,.8)}
+.d10-lbl{position:absolute;font:700 42px Inter;text-align:center;color:#FFF3E3;white-space:nowrap}
+.d10-lbl.small{font-size:34px;color:#F3D3A8}
+.d10-tag{position:absolute;padding:10px 22px;border-radius:12px;background:#FFDDA0;color:#2a0a05;font:800 34px Inter;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.4)}

@@ -1,0 +1,535 @@
+{
+ "slug": "dia10_pato_pekin",
+ "day": 10,
+ "name": "Pato Pekín casero",
+ "theme": "D10",
+ "voice": {
+  "id": "y6WtESLj18d0diFRruBs",
+  "name": "David Martin - Clear, Calm and Elegant",
+  "settings": {
+   "stability": 0.48,
+   "style": 0.32,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 0,
+  "bpm": 88,
+  "timbre": "pluck",
+  "bells": 0.25,
+  "pad": 0.9,
+  "volume": 0.3
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 10 · 24 recetas de Navidad",
+   "title": "Pato Pekín<br>*piel de cristal*",
+   "titleSize": 118,
+   "sub": "El truco: 24 h en la nevera, sin tapar",
+   "subTop": 590,
+   "illus": {
+    "type": "hero",
+    "instant": true,
+    "top": 700
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.5
+    },
+    {
+     "type": "crunch",
+     "t": 0.5,
+     "gain": 0.8
+    },
+    {
+     "type": "crunch",
+     "t": 0.85,
+     "gain": 0.6
+    }
+   ],
+   "vo": "Pato Pekín con piel de cristal, como en el restaurante. El truco no está en el horno: está en la nevera. Veinticuatro horas, sin tapar."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 4 · empieza el día antes",
+   "title": "Ingredientes",
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 8.5,
+   "groups": [
+    {
+     "name": "El pato",
+     "items": [
+      [
+       "🦆",
+       "<b>1 pato</b> entero de <b>2–2,5 kg</b> <i style='opacity:.75'>(mejor raza Pekín)</i>"
+      ],
+      [
+       "💧",
+       "<b>2 L</b> de agua hirviendo"
+      ],
+      [
+       "🧂",
+       "Sal, <b>solo por dentro</b>"
+      ]
+     ]
+    },
+    {
+     "name": "La laca",
+     "items": [
+      [
+       "🍯",
+       "<b>2 cdas</b> de miel <i style='opacity:.75'>(o maltosa)</i>"
+      ],
+      [
+       "🍶",
+       "<b>1 cda</b> de vinagre de arroz"
+      ],
+      [
+       "♨️",
+       "<b>3 cdas</b> de agua caliente"
+      ]
+     ]
+    },
+    {
+     "name": "Para servir",
+     "items": [
+      [
+       "🫓",
+       "<b>16 tortitas</b>: 250 g de harina + <b>180 ml</b> de agua hirviendo"
+      ],
+      [
+       "🥢",
+       "Salsa <b>hoisin</b> y aceite de sésamo"
+      ],
+      [
+       "🥒",
+       "<b>1 pepino</b> y <b>4 cebolletas</b>"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.1,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Para cuatro, un pato de dos kilos y medio, y empieza el día antes. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "title": "Escáldalo",
+   "chips": [
+    [
+     "💧",
+     "agua hirviendo por toda la piel"
+    ],
+    [
+     "✨",
+     "se tensa y queda lisa"
+    ]
+   ],
+   "illus": {
+    "type": "scald",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.15,
+     "durFrac": 0.6,
+     "gain": 0.8
+    },
+    {
+     "type": "sizzle",
+     "at": 0.2,
+     "durFrac": 0.5,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Échale agua hirviendo por toda la piel. Se encoge y se tensa: queda lisa y la laca se reparte igual."
+  },
+  {
+   "type": "step",
+   "title": "La *laca*",
+   "chips": [
+    [
+     "🍯",
+     "2 cdas miel + 1 vinagre + 3 agua"
+    ],
+    [
+     "🖌️",
+     "2 capas"
+    ]
+   ],
+   "illus": {
+    "type": "lacquer",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.05,
+     "dur": 1.0,
+     "gain": 0.4
+    },
+    {
+     "type": "whoosh",
+     "at": 0.2,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Miel, vinagre de arroz y agua caliente. Sala el pato solo por dentro y pinta la piel con dos capas: el azúcar de la miel le da el color caoba y el brillo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "24 h en la nevera, *sin tapar*",
+   "titleSize": 88,
+   "chips": [
+    [
+     "❄️",
+     "sobre una rejilla"
+    ],
+    [
+     "📜",
+     "lista: seca como papel"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "fridge",
+    "top": 770
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.08,
+     "gain": 0.4
+    },
+    {
+     "type": "ding",
+     "at": 0.86,
+     "gain": 0.6
+    }
+   ],
+   "vo": "El truco: veinticuatro horas en la nevera, sobre una rejilla y sin tapar. El aire de la nevera es seco y la piel pierde agua. Seca, cruje. Húmeda, se cuece al vapor."
+  },
+  {
+   "type": "step",
+   "title": "Horno en *dos fases*",
+   "chips": [
+    [
+     "🔥",
+     "220 °C · 15 min"
+    ],
+    [
+     "🌡️",
+     "180 °C · 1 h aprox."
+    ],
+    [
+     "💧",
+     "bandeja con agua debajo"
+    ]
+   ],
+   "illus": {
+    "type": "oven",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "durFrac": 0.85,
+     "gain": 0.45
+    },
+    {
+     "type": "clink",
+     "at": 0.42,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Horno arriba y abajo: quince minutos a doscientos veinte grados, y una hora, más o menos, a ciento ochenta. Debajo, una bandeja con agua: recoge la grasa y evita el humo."
+  },
+  {
+   "type": "step",
+   "title": "Vigila *la miel*",
+   "chips": [
+    [
+     "🧻",
+     "aluminio en alas y patas"
+    ],
+    [
+     "🌡️",
+     "75 °C en el muslo"
+    ]
+   ],
+   "illus": {
+    "type": "check",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.5
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.86,
+     "gain": 0.55
+    }
+   ],
+   "vo": "La miel se tuesta rápido: si se oscurece, tapa alas y patas con papel de aluminio. Está hecho cuando el muslo marca setenta y cinco grados."
+  },
+  {
+   "type": "step",
+   "title": "Reposo *sin tapar*",
+   "chips": [
+    [
+     "⏱️",
+     "10 min"
+    ],
+    [
+     "🚫",
+     "nada de papel encima"
+    ]
+   ],
+   "illus": {
+    "type": "rest",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.05,
+     "durFrac": 0.6,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Reposo de diez minutos, sin tapar: si lo tapas, el vapor ablanda la piel."
+  },
+  {
+   "type": "step",
+   "title": "Tortitas *finísimas*",
+   "chips": [
+    [
+     "♨️",
+     "agua hirviendo: masa blanda"
+    ],
+    [
+     "🥞",
+     "de dos en dos"
+    ]
+   ],
+   "illus": {
+    "type": "pancakes",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.12,
+     "gain": 0.4
+    },
+    {
+     "type": "whoosh",
+     "at": 0.33,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.52,
+     "durFrac": 0.25,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "at": 0.8,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Las tortitas: harina y agua hirviendo, para una masa blanda que se estira fina. Bolitas de dos en dos con aceite de sésamo en medio, medio minuto por lado en sartén sin aceite, y se separan en caliente."
+  },
+  {
+   "type": "step",
+   "title": "Primero, *la piel*",
+   "chips": [
+    [
+     "🔪",
+     "láminas finas, casi sin carne"
+    ],
+    [
+     "🥩",
+     "luego la carne"
+    ]
+   ],
+   "illus": {
+    "type": "carve",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.15,
+     "gain": 0.6
+    },
+    {
+     "type": "crunch",
+     "at": 0.2,
+     "gain": 0.8
+    },
+    {
+     "type": "knife",
+     "at": 0.3,
+     "gain": 0.6
+    },
+    {
+     "type": "crunch",
+     "at": 0.35,
+     "gain": 0.8
+    },
+    {
+     "type": "knife",
+     "at": 0.65,
+     "gain": 0.5
+    },
+    {
+     "type": "knife",
+     "at": 0.75,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Trincha primero la piel de la pechuga, en láminas finas: es lo más crujiente. Luego, la carne."
+  },
+  {
+   "type": "step",
+   "title": "Monta el *rollito*",
+   "chips": [
+    [
+     "🥢",
+     "hoisin"
+    ],
+    [
+     "🌿",
+     "cebolleta"
+    ],
+    [
+     "🥒",
+     "pepino"
+    ]
+   ],
+   "illus": {
+    "type": "wrap",
+    "top": 740
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.6,
+     "gain": 0.4
+    },
+    {
+     "type": "whoosh",
+     "at": 0.78,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Tortita, hoisin, cebolleta, pepino y pato. El pepino y la cebolleta equilibran la grasa."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 88,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "Día 1",
+     "Escalda, <b>laca</b> y a la nevera"
+    ],
+    [
+     "24 h",
+     "Sin tapar, sobre rejilla"
+    ],
+    [
+     "15 min",
+     "Horno a <b>220 °C</b>"
+    ],
+    [
+     "~1 h",
+     "A <b>180 °C</b>, hasta 75 °C en el muslo"
+    ],
+    [
+     "10 min",
+     "Reposo <b>sin tapar</b>"
+    ],
+    [
+     "Corte",
+     "<b>Piel</b> primero, luego carne"
+    ],
+    [
+     "Mesa",
+     "Tortita, hoisin, cebolleta y pepino"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo y empieza el pato el día antes."
+  },
+  {
+   "type": "outro",
+   "title": "¡A *enrollar*!",
+   "titleSize": 140,
+   "sub": "Mándaselo a quien siempre pide el pato en el restaurante",
+   "subTop": 880,
+   "chips": [
+    [
+     "➕",
+     "Síguenos · 24 recetas de Navidad"
+    ]
+   ],
+   "chipsTop": 1050,
+   "illus": {
+    "type": "wrap",
+    "done": true,
+    "top": 330,
+    "scale": 0.62
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Mándaselo a quien siempre pide el pato en el restaurante. Y síguenos: quedan catorce recetas de Navidad."
+  }
+ ]
+}
