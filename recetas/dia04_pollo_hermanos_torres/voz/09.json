@@ -1,0 +1,56 @@
+{
+ "key": "915d71cd438ecef2afa1767d68a8ce3e4a93e884",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "w": "tienes",
+   "start": 0.325,
+   "end": 0.615
+  },
+  {
+   "w": "todos",
+   "start": 0.673,
+   "end": 0.929
+  },
+  {
+   "w": "los",
+   "start": 0.975,
+   "end": 1.115
+  },
+  {
+   "w": "tiempos.",
+   "start": 1.161,
+   "end": 1.683
+  },
+  {
+   "w": "Guarda",
+   "start": 1.881,
+   "end": 2.229
+  },
+  {
+   "w": "el",
+   "start": 2.264,
+   "end": 2.322
+  },
+  {
+   "w": "vídeo",
+   "start": 2.392,
+   "end": 2.717
+  },
+  {
+   "w": "para",
+   "start": 2.775,
+   "end": 2.961
+  },
+  {
+   "w": "Navidad.",
+   "start": 3.019,
+   "end": 3.808
+  }
+ ],
+ "chars": 60
+}

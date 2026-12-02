@@ -1,0 +1,118 @@
+{
+  "slug": "dia04_pollo_hermanos_torres",
+  "day": 4,
+  "name": "Pollo jugoso de los Hermanos Torres (cocido en leche)",
+  "theme": "L",
+  "voice": {"id": "XJPGNjKfwXiN0kGtutbV", "name": "Gonzalo Varela - Vivid & Natural",
+            "settings": {"stability": 0.48, "style": 0.3, "speed": 1.06}},
+  "music": {"transpose": -2, "bpm": 92, "timbre": "epiano", "bells": 0.4, "pad": 1.0, "volume": 0.3},
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Día 4 · 24 recetas de Navidad",
+      "title": "El pollo más *jugoso*",
+      "titleSize": 112,
+      "sub": "el truco de los Hermanos Torres: cocerlo en leche",
+      "subTop": 560,
+      "illus": {"type": "plate4", "instant": true, "top": 760},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0, "dur": 2.5, "gain": 0.5}],
+      "vo": "El pollo más jugoso que vas a probar, con el truco de los Hermanos Torres: cocerlo en leche. Y la piel, crujiente."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 4 personas",
+      "title": "Ingredientes",
+      "cardTop": 470,
+      "subs": false,
+      "minDur": 8,
+      "groups": [
+        {"name": "El pollo", "items": [
+          ["🍗", "<b>4</b> muslos de pollo enteros, con piel"],
+          ["🥛", "<b>1 L</b> de leche entera"],
+          ["🥔", "<b>4</b> patatas medianas, peladas"]]},
+        {"name": "Aromáticos (a ojo)", "items": [
+          ["🌿", "<b>1</b> rama de canela, <b>1</b> anís estrellado"],
+          ["🧄", "<b>2</b> ajos, <b>1</b> guindilla, comino"],
+          ["🌿", "Laurel, romero y tomillo · sal y pimienta"]]},
+        {"name": "Para el puré", "items": [
+          ["🫒", "Un puñado de aceitunas verdes"]]}
+      ],
+      "vo": "Para cuatro personas. Guarda el vídeo: lo tienes todo en la descripción."
+    },
+    {
+      "type": "step",
+      "title": "Todo a *la olla*",
+      "chips": [["🍗", "muslos salpimentados"], ["🥔", "patatas enteras"], ["✨", "canela, anís, ajo, guindilla, comino y hierbas"]],
+      "illus": {"type": "milkpot", "items": ["thigh", "potato", "cinnamon", "anise", "garlic", "chili", "herb", "thigh"], "heat": 0, "bubbles": 0},
+      "sfx": [{"type": "pop", "at": 0.15}, {"type": "pop", "at": 0.3, "gain": 0.7}, {"type": "pop", "at": 0.45, "gain": 0.7}],
+      "vo": "Salpimienta los muslos y ponlos en una olla con las patatas peladas enteras, la canela, el anís, el ajo, la guindilla, el comino y las hierbas."
+    },
+    {
+      "type": "step",
+      "title": "Cubre con *leche*",
+      "chips": [["🥛", "1 litro, entera"], ["🔥", "2 h a fuego medio-bajo, tapado"]],
+      "illus": {"type": "milkpot", "milk": true, "pour": true, "lid": true, "heat": 0.4, "bubbles": 0.25, "timer": {"to": 2, "unit": " h"}},
+      "sfx": [{"type": "pour", "at": 0.12, "durFrac": 0.55, "gain": 0.8}, {"type": "boil", "at": 0.6, "durFrac": 0.4, "gain": 0.35}, {"type": "clink", "at": 0.74, "gain": 0.5}],
+      "vo": "Cúbrelo todo con un litro de leche entera, tapa, y a fuego medio-bajo unas dos horas. Sin que hierva fuerte, y removiendo el fondo de vez en cuando, que la leche se pega."
+    },
+    {
+      "type": "step", "trick": true, "badge": "¿Por qué leche?",
+      "title": "Jugoso, *casi confitado*",
+      "chips": [["💧", "conserva la humedad"], ["🕑", "cocción lenta = carne tierna"]],
+      "illus": {"type": "juicy"},
+      "vo": "¿Por qué leche? Según los Torres, ayuda a que la carne conserve su humedad. Y la cocción lenta la deja tierna, casi confitada."
+    },
+    {
+      "type": "step",
+      "title": "Grill a *230 °C*",
+      "chips": [["⬆️", "piel hacia arriba, en rejilla"], ["⏱️", "10–12 min"]],
+      "illus": {"type": "grill"},
+      "sfx": [{"type": "sizzle", "at": 0.1, "durFrac": 0.85, "gain": 0.8}, {"type": "crunch", "at": 0.9, "gain": 0.7}],
+      "vo": "Saca los muslos, ponlos en una rejilla con la piel hacia arriba, y al grill a doscientos treinta grados, de diez a doce minutos, hasta que la piel esté dorada y crujiente."
+    },
+    {
+      "type": "step",
+      "title": "El puré, *con esa leche*",
+      "chips": [["🥔", "las patatas de la olla"], ["🫒", "aceitunas verdes picadas"]],
+      "illus": {"type": "puree"},
+      "sfx": [{"type": "pop", "at": 0.4, "gain": 0.5}, {"type": "pop", "at": 0.5, "gain": 0.5}],
+      "vo": "Mientras, aplasta las patatas con un poco de la leche de la cocción y unas aceitunas verdes picadas. Un puré cremoso y con todo el sabor."
+    },
+    {
+      "type": "step",
+      "title": "Adelántalo *el día antes*",
+      "chips": [["📅", "cocción en leche, con antelación"], ["🔥", "al servir: solo el grill"]],
+      "illus": {"type": "emoji", "emoji": "🗓️", "size": 260, "top": 900},
+      "vo": "Y para Navidad, lo mejor: la cocción en leche la puedes hacer antes. A la hora de comer, solo los diez minutos de grill."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Los *tiempos*",
+      "subs": false,
+      "minDur": 7.5,
+      "items": [
+        ["Olla", "Muslos, patatas y aromáticos"],
+        ["1 L", "Leche entera, cubrir y tapar"],
+        ["2 h", "Fuego medio-bajo, <b>sin hervir fuerte</b>"],
+        ["230 °C", "Grill, piel hacia arriba"],
+        ["10–12'", "Hasta <b>dorada y crujiente</b>"],
+        ["Puré", "Patatas + leche de cocción + aceitunas"]
+      ],
+      "vo": "Aquí tienes todos los tiempos. Guarda el vídeo para Navidad."
+    },
+    {
+      "type": "outro",
+      "title": "*Jugoso* y crujiente",
+      "titleSize": 112,
+      "emoji": "🍗", "emojiTop": 900,
+      "sub": "Mándaselo a quien hace el pollo en Navidad",
+      "subTop": 1110,
+      "chips": [["➕", "Síguenos · 24 recetas de Navidad"]],
+      "chipsTop": 1240,
+      "sfx": [{"type": "ding", "at": 0.1, "gain": 0.5}],
+      "vo": "Mándaselo a quien hace el pollo en Navidad. Y síguenos: mañana, otra receta de Navidad."
+    }
+  ]
+}

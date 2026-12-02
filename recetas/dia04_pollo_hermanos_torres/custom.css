@@ -1,0 +1,17 @@
+/* Día 4 · estilo "lechería": crema, tinta marrón y terracota de piel asada */
+.L{background:radial-gradient(120% 75% at 50% 35%,#fffaf1 0%,#f6eddd 60%,#ecdfc8 100%);color:#2d2018;--acc:#c2642b}
+.L .badge{display:inline-block;font:700 28px Inter;letter-spacing:5px;color:#fffaf1;background:#2d2018;padding:12px 26px;border-radius:999px;text-transform:uppercase}
+.L .title{font:800 104px/1.02 Fraunces;letter-spacing:-1px;color:#2d2018}
+.L .title em{font-style:italic;font-weight:600;color:#c2642b}
+.L .sub{font:italic 500 48px/1.22 Fraunces;color:#6b5240}
+.L .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:18px;background:#fffdf8;border:2px solid #e3d3b8;box-shadow:0 6px 18px rgba(80,50,20,.10);font:600 38px Inter;color:#2d2018;white-space:nowrap}
+.L .card{background:#fffdf8;border:2px solid #e3d3b8;border-radius:36px;box-shadow:0 14px 40px rgba(80,50,20,.12)}
+.L .row b{color:#c2642b}.L .grp{color:#6b7f3a}
+.L #progress div{background:rgba(45,32,24,.12)}.L #progress i{background:#c2642b}
+.L #subs span.box{background:#2d2018;color:#fffaf1}.L #subs b.on{color:#f0a36b}
+.L .chip.cta{color:#fffaf1!important}
+.L .tl .tt{font:800 44px Fraunces}
+.L .flake{background:rgba(201,140,70,.55)!important}
+.L .scene .title,.L .scene .chips,.L .scene .card,.L .scene .sub{margin-top:30px}
+.glow{position:absolute;border-radius:50%;filter:blur(30px)}
+.tag{position:absolute;font:800 40px Inter;color:#2d2018;background:#fffdf8;border:3px solid #2d2018;border-radius:16px;padding:8px 20px;white-space:nowrap}
