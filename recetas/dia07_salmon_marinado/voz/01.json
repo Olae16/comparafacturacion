@@ -1,0 +1,126 @@
+{
+ "key": "d3cca6ffee7943acc9b68b072d93a26cee73eeda",
+ "words": [
+  {
+   "w": "Salmón",
+   "start": 0.0,
+   "end": 0.414
+  },
+  {
+   "w": "marinado",
+   "start": 0.477,
+   "end": 0.944
+  },
+  {
+   "w": "como",
+   "start": 1.005,
+   "end": 1.192
+  },
+  {
+   "w": "el",
+   "start": 1.223,
+   "end": 1.264
+  },
+  {
+   "w": "de",
+   "start": 1.316,
+   "end": 1.369
+  },
+  {
+   "w": "la",
+   "start": 1.421,
+   "end": 1.493
+  },
+  {
+   "w": "tienda,",
+   "start": 1.554,
+   "end": 2.032
+  },
+  {
+   "w": "por",
+   "start": 2.094,
+   "end": 2.249
+  },
+  {
+   "w": "mucho",
+   "start": 2.301,
+   "end": 2.561
+  },
+  {
+   "w": "menos.",
+   "start": 2.612,
+   "end": 2.948
+  },
+  {
+   "w": "Solo",
+   "start": 2.948,
+   "end": 3.267
+  },
+  {
+   "w": "sal,",
+   "start": 3.329,
+   "end": 3.672
+  },
+  {
+   "w": "azúcar",
+   "start": 3.724,
+   "end": 4.252
+  },
+  {
+   "w": "y",
+   "start": 4.324,
+   "end": 4.387
+  },
+  {
+   "w": "nevera...",
+   "start": 4.459,
+   "end": 4.9
+  },
+  {
+   "w": "y",
+   "start": 4.965,
+   "end": 5.007
+  },
+  {
+   "w": "un",
+   "start": 5.069,
+   "end": 5.122
+  },
+  {
+   "w": "paso",
+   "start": 5.173,
+   "end": 5.442
+  },
+  {
+   "w": "que",
+   "start": 5.494,
+   "end": 5.556
+  },
+  {
+   "w": "no",
+   "start": 5.608,
+   "end": 5.68
+  },
+  {
+   "w": "te",
+   "start": 5.722,
+   "end": 5.795
+  },
+  {
+   "w": "puedes",
+   "start": 5.837,
+   "end": 6.105
+  },
+  {
+   "w": "saltar.",
+   "start": 6.127,
+   "end": 6.755
+  }
+ ],
+ "chars": 118,
+ "ajuste": {
+  "pausa": 0.26,
+  "tempo": 1.12,
+  "recortes": 3
+ }
+}

@@ -1,0 +1,24 @@
+/* Día 7 · estilo "D7" nórdico de lino: papel crudo, tinta verde abeto, salmón y eneldo */
+.D7{background:
+  radial-gradient(110% 60% at 50% 32%,rgba(255,255,255,.75),rgba(255,255,255,0) 70%),
+  repeating-linear-gradient(0deg,rgba(120,100,70,.035) 0 2px,transparent 2px 6px),
+  repeating-linear-gradient(90deg,rgba(120,100,70,.03) 0 2px,transparent 2px 7px),
+  linear-gradient(180deg,#F6F0E6 0%,#EFE6D8 60%,#E7DCCB 100%);color:#173A3A;--acc:#E2603A}
+.D7 #snow{display:none}
+.D7 .badge{display:inline-block;font:700 27px Inter;letter-spacing:7px;color:#3E6B4F;text-transform:uppercase;padding:9px 4px;border-top:3px solid #E2603A;border-bottom:3px solid #E2603A}
+.D7 .title{font:600 100px/1.02 Fraunces;letter-spacing:-1.5px;color:#173A3A}
+.D7 .title em{font:italic 500 1em/1.02 Fraunces;letter-spacing:-1px;color:#E2603A}
+.D7 .sub{font:700 60px/1.1 Caveat;color:#3E6B4F}
+.D7 .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:26px 26px 26px 8px;background:#FFFDF9;border:2px solid #E4D6C1;box-shadow:0 8px 22px rgba(23,58,58,.12);font:600 38px Inter;color:#173A3A;white-space:nowrap}
+.D7 .chip.cta{color:#fff!important}
+.D7 .card{background:rgba(255,253,249,.86);border:2px solid #E4D6C1;border-radius:36px;box-shadow:0 22px 60px rgba(23,58,58,.13)}
+.D7 .row{color:#173A3A}.D7 .row b{color:#C9502C}.D7 .grp{color:#3E6B4F}
+.D7 #progress div{background:rgba(23,58,58,.12)}.D7 #progress i{background:#E2603A}
+.D7 #subs span.box{background:#173A3A;color:#FBF7F1;box-shadow:0 10px 30px rgba(23,58,58,.25)}.D7 #subs b.on{color:#FFB18F}
+.D7 .tl{color:#173A3A}.D7 .tl .tt{font:600 42px Fraunces;color:#C9502C}
+.D7 .tl .dot{box-shadow:0 0 0 7px rgba(226,96,58,.18)}
+.D7 .tl b{color:#C9502C}
+.salt{position:absolute;border-radius:3px;background:#fff;border:1.5px solid rgba(23,58,58,.14)}
+.dillbg{position:absolute;overflow:visible}
+.note{position:absolute;font:700 50px/1 Caveat;color:#3E6B4F;white-space:nowrap}
+.note.o{color:#C9502C}

@@ -1,0 +1,181 @@
+{
+ "key": "12b624c553a5bc670f8a90672623b54665e1a9c7",
+ "words": [
+  {
+   "w": "Mezcla",
+   "start": 0.0,
+   "end": 0.384
+  },
+  {
+   "w": "doscientos",
+   "start": 0.425,
+   "end": 0.871
+  },
+  {
+   "w": "gramos",
+   "start": 0.922,
+   "end": 1.234
+  },
+  {
+   "w": "de",
+   "start": 1.275,
+   "end": 1.337
+  },
+  {
+   "w": "sal",
+   "start": 1.399,
+   "end": 1.565
+  },
+  {
+   "w": "gruesa,",
+   "start": 1.617,
+   "end": 2.249
+  },
+  {
+   "w": "doscientos",
+   "start": 2.353,
+   "end": 2.913
+  },
+  {
+   "w": "de",
+   "start": 2.955,
+   "end": 3.007
+  },
+  {
+   "w": "azúcar,",
+   "start": 3.059,
+   "end": 3.694
+  },
+  {
+   "w": "ralladura",
+   "start": 3.832,
+   "end": 4.319
+  },
+  {
+   "w": "de",
+   "start": 4.371,
+   "end": 4.444
+  },
+  {
+   "w": "limón",
+   "start": 4.495,
+   "end": 4.744
+  },
+  {
+   "w": "y",
+   "start": 4.796,
+   "end": 4.817
+  },
+  {
+   "w": "pimienta.",
+   "start": 4.869,
+   "end": 5.528
+  },
+  {
+   "w": "La",
+   "start": 5.615,
+   "end": 5.761
+  },
+  {
+   "w": "sal",
+   "start": 5.812,
+   "end": 6.03
+  },
+  {
+   "w": "saca",
+   "start": 6.092,
+   "end": 6.445
+  },
+  {
+   "w": "agua",
+   "start": 6.465,
+   "end": 6.694
+  },
+  {
+   "w": "y",
+   "start": 6.755,
+   "end": 6.777
+  },
+  {
+   "w": "afirma",
+   "start": 6.828,
+   "end": 7.202
+  },
+  {
+   "w": "la",
+   "start": 7.243,
+   "end": 7.315
+  },
+  {
+   "w": "carne;",
+   "start": 7.367,
+   "end": 7.804
+  },
+  {
+   "w": "el",
+   "start": 7.887,
+   "end": 8.021
+  },
+  {
+   "w": "azúcar",
+   "start": 8.084,
+   "end": 8.436
+  },
+  {
+   "w": "suaviza",
+   "start": 8.498,
+   "end": 8.861
+  },
+  {
+   "w": "el",
+   "start": 8.882,
+   "end": 8.934
+  },
+  {
+   "w": "salado.",
+   "start": 8.995,
+   "end": 9.529
+  },
+  {
+   "w": "Gruesa,",
+   "start": 9.67,
+   "end": 10.271
+  },
+  {
+   "w": "porque",
+   "start": 10.323,
+   "end": 10.593
+  },
+  {
+   "w": "la",
+   "start": 10.634,
+   "end": 10.707
+  },
+  {
+   "w": "fina",
+   "start": 10.759,
+   "end": 10.966
+  },
+  {
+   "w": "sala",
+   "start": 11.028,
+   "end": 11.267
+  },
+  {
+   "w": "demasiado",
+   "start": 11.308,
+   "end": 11.805
+  },
+  {
+   "w": "rápido.",
+   "start": 11.878,
+   "end": 12.707
+  }
+ ],
+ "chars": 203,
+ "ajuste": {
+  "pausa": 0.26,
+  "tempo": 1.12,
+  "recortes": 5
+ }
+}

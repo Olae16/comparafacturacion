@@ -1,0 +1,66 @@
+{
+ "key": "cdd6f17f0da5143379e27515e7caedb6d790817c",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.708
+  },
+  {
+   "w": "a",
+   "start": 0.755,
+   "end": 0.778
+  },
+  {
+   "w": "quien",
+   "start": 0.848,
+   "end": 1.033
+  },
+  {
+   "w": "compra",
+   "start": 1.103,
+   "end": 1.405
+  },
+  {
+   "w": "el",
+   "start": 1.428,
+   "end": 1.486
+  },
+  {
+   "w": "salmón",
+   "start": 1.556,
+   "end": 1.916
+  },
+  {
+   "w": "cada",
+   "start": 1.985,
+   "end": 2.241
+  },
+  {
+   "w": "Navidad.",
+   "start": 2.31,
+   "end": 2.914
+  },
+  {
+   "w": "Y",
+   "start": 3.216,
+   "end": 3.286
+  },
+  {
+   "w": "mañana,",
+   "start": 3.39,
+   "end": 3.936
+  },
+  {
+   "w": "otra",
+   "start": 4.017,
+   "end": 4.354
+  },
+  {
+   "w": "receta.",
+   "start": 4.435,
+   "end": 5.294
+  }
+ ],
+ "chars": 71
+}

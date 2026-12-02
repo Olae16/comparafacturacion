@@ -1,0 +1,96 @@
+{
+ "key": "d72f871bd7782b508995257b9c1441b7bc1b891f",
+ "words": [
+  {
+   "w": "Descongélalo",
+   "start": 0.0,
+   "end": 0.998
+  },
+  {
+   "w": "en",
+   "start": 1.045,
+   "end": 1.103
+  },
+  {
+   "w": "la",
+   "start": 1.161,
+   "end": 1.242
+  },
+  {
+   "w": "nevera,",
+   "start": 1.312,
+   "end": 1.997
+  },
+  {
+   "w": "unas",
+   "start": 2.194,
+   "end": 2.461
+  },
+  {
+   "w": "veinticuatro",
+   "start": 2.519,
+   "end": 3.228
+  },
+  {
+   "w": "horas,",
+   "start": 3.251,
+   "end": 3.831
+  },
+  {
+   "w": "no",
+   "start": 4.052,
+   "end": 4.18
+  },
+  {
+   "w": "a",
+   "start": 4.238,
+   "end": 4.261
+  },
+  {
+   "w": "temperatura",
+   "start": 4.319,
+   "end": 5.016
+  },
+  {
+   "w": "ambiente.",
+   "start": 5.039,
+   "end": 5.817
+  },
+  {
+   "w": "Y",
+   "start": 6.118,
+   "end": 6.223
+  },
+  {
+   "w": "quita",
+   "start": 6.327,
+   "end": 6.594
+  },
+  {
+   "w": "las",
+   "start": 6.641,
+   "end": 6.78
+  },
+  {
+   "w": "espinas",
+   "start": 6.85,
+   "end": 7.303
+  },
+  {
+   "w": "con",
+   "start": 7.372,
+   "end": 7.512
+  },
+  {
+   "w": "unas",
+   "start": 7.593,
+   "end": 7.837
+  },
+  {
+   "w": "pinzas.",
+   "start": 7.918,
+   "end": 9.056
+  }
+ ],
+ "chars": 115
+}

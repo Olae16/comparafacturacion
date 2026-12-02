@@ -1,0 +1,106 @@
+{
+ "key": "0121e723898d12b57b2cf1bf1538dd7ed95ce40a",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.187
+  },
+  {
+   "w": "sobre,",
+   "start": 0.259,
+   "end": 0.726
+  },
+  {
+   "w": "el",
+   "start": 0.778,
+   "end": 0.902
+  },
+  {
+   "w": "marinado",
+   "start": 0.954,
+   "end": 1.43
+  },
+  {
+   "w": "suele",
+   "start": 1.493,
+   "end": 1.752
+  },
+  {
+   "w": "costar",
+   "start": 1.804,
+   "end": 2.125
+  },
+  {
+   "w": "más",
+   "start": 2.188,
+   "end": 2.353
+  },
+  {
+   "w": "del",
+   "start": 2.395,
+   "end": 2.519
+  },
+  {
+   "w": "doble",
+   "start": 2.581,
+   "end": 2.861
+  },
+  {
+   "w": "por",
+   "start": 2.903,
+   "end": 3.047
+  },
+  {
+   "w": "kilo",
+   "start": 3.11,
+   "end": 3.494
+  },
+  {
+   "w": "que",
+   "start": 3.623,
+   "end": 3.727
+  },
+  {
+   "w": "el",
+   "start": 3.748,
+   "end": 3.799
+  },
+  {
+   "w": "salmón",
+   "start": 3.862,
+   "end": 4.173
+  },
+  {
+   "w": "fresco.",
+   "start": 4.235,
+   "end": 4.758
+  },
+  {
+   "w": "Compruébalo",
+   "start": 4.819,
+   "end": 5.473
+  },
+  {
+   "w": "en",
+   "start": 5.504,
+   "end": 5.556
+  },
+  {
+   "w": "la",
+   "start": 5.608,
+   "end": 5.67
+  },
+  {
+   "w": "etiqueta.",
+   "start": 5.691,
+   "end": 6.44
+  }
+ ],
+ "chars": 107,
+ "ajuste": {
+  "pausa": 0.26,
+  "tempo": 1.12,
+  "recortes": 3
+ }
+}

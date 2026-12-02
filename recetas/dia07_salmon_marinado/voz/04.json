@@ -1,0 +1,191 @@
+{
+ "key": "c000bd9e390f74e79cf373a805206999a3e55331",
+ "words": [
+  {
+   "w": "Lo",
+   "start": 0.0,
+   "end": 0.155
+  },
+  {
+   "w": "primero:",
+   "start": 0.197,
+   "end": 0.72
+  },
+  {
+   "w": "la",
+   "start": 0.813,
+   "end": 0.937
+  },
+  {
+   "w": "sal",
+   "start": 1.0,
+   "end": 1.185
+  },
+  {
+   "w": "no",
+   "start": 1.238,
+   "end": 1.32
+  },
+  {
+   "w": "mata",
+   "start": 1.372,
+   "end": 1.601
+  },
+  {
+   "w": "el",
+   "start": 1.632,
+   "end": 1.673
+  },
+  {
+   "w": "anisakis.",
+   "start": 1.735,
+   "end": 2.615
+  },
+  {
+   "w": "Congela",
+   "start": 2.648,
+   "end": 3.125
+  },
+  {
+   "w": "el",
+   "start": 3.145,
+   "end": 3.187
+  },
+  {
+   "w": "salmón",
+   "start": 3.249,
+   "end": 3.633
+  },
+  {
+   "w": "al",
+   "start": 3.695,
+   "end": 3.768
+  },
+  {
+   "w": "menos",
+   "start": 3.809,
+   "end": 4.058
+  },
+  {
+   "w": "cinco",
+   "start": 4.089,
+   "end": 4.42
+  },
+  {
+   "w": "días",
+   "start": 4.472,
+   "end": 4.721
+  },
+  {
+   "w": "a",
+   "start": 4.814,
+   "end": 4.835
+  },
+  {
+   "w": "veinte",
+   "start": 4.887,
+   "end": 5.157
+  },
+  {
+   "w": "bajo",
+   "start": 5.198,
+   "end": 5.468
+  },
+  {
+   "w": "cero,",
+   "start": 5.519,
+   "end": 5.915
+  },
+  {
+   "w": "en",
+   "start": 6.002,
+   "end": 6.126
+  },
+  {
+   "w": "un",
+   "start": 6.2,
+   "end": 6.261
+  },
+  {
+   "w": "congelador",
+   "start": 6.313,
+   "end": 6.925
+  },
+  {
+   "w": "de",
+   "start": 6.987,
+   "end": 7.059
+  },
+  {
+   "w": "tres",
+   "start": 7.111,
+   "end": 7.329
+  },
+  {
+   "w": "estrellas,",
+   "start": 7.391,
+   "end": 8.141
+  },
+  {
+   "w": "como",
+   "start": 8.179,
+   "end": 8.428
+  },
+  {
+   "w": "recomienda",
+   "start": 8.5,
+   "end": 9.019
+  },
+  {
+   "w": "la",
+   "start": 9.06,
+   "end": 9.143
+  },
+  {
+   "w": "Agencia",
+   "start": 9.163,
+   "end": 9.527
+  },
+  {
+   "w": "de",
+   "start": 9.568,
+   "end": 9.64
+  },
+  {
+   "w": "Seguridad",
+   "start": 9.703,
+   "end": 10.19
+  },
+  {
+   "w": "Alimentaria.",
+   "start": 10.252,
+   "end": 11.018
+  },
+  {
+   "w": "O",
+   "start": 11.071,
+   "end": 11.165
+  },
+  {
+   "w": "cómpralo",
+   "start": 11.258,
+   "end": 11.734
+  },
+  {
+   "w": "ya",
+   "start": 11.797,
+   "end": 11.911
+  },
+  {
+   "w": "congelado.",
+   "start": 11.973,
+   "end": 12.721
+  }
+ ],
+ "chars": 211,
+ "ajuste": {
+  "pausa": 0.26,
+  "tempo": 1.12,
+  "recortes": 6
+ }
+}

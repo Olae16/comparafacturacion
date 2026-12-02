@@ -1,0 +1,481 @@
+{
+  "slug": "dia07_salmon_marinado",
+  "day": 7,
+  "name": "Salmón marinado casero",
+  "theme": "D7",
+  "voice": {
+    "id": "HIboPuuVSCxtUQGPBv0v",
+    "name": "Gloria - Warm, Charismatic & Engaging",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.08
+    }
+  },
+  "music": {
+    "bpm": 92,
+    "volume": 0.3
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Día 7 · 24 recetas de Navidad",
+      "title": "Salmón marinado<br>*como el de la tienda*",
+      "titleSize": 92,
+      "sub": "por mucho menos · solo sal, azúcar y nevera",
+      "subTop": 545,
+      "illus": {
+        "type": "hero",
+        "instant": true,
+        "top": 650
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0.05,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Salmón marinado como el de la tienda, por mucho menos. Solo sal, azúcar y nevera... y un paso que no te puedes saltar."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "¿Por qué casero?",
+      "title": "En sobre,<br>*más del doble*",
+      "titleSize": 92,
+      "chipsTop": 545,
+      "chips": [
+        [
+          "🏷️",
+          "mira el precio por kilo"
+        ]
+      ],
+      "illus": {
+        "type": "price"
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.25,
+          "gain": 0.6
+        },
+        {
+          "type": "pop",
+          "at": 0.45,
+          "gain": 0.6
+        }
+      ],
+      "vo": "En sobre, el marinado suele costar más del doble por kilo que el salmón fresco. Compruébalo en la etiqueta."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 1 kg de salmón",
+      "title": "Ingredientes",
+      "cardTop": 445,
+      "subs": false,
+      "minDur": 7.5,
+      "groups": [
+        {
+          "name": "Necesitas",
+          "items": [
+            [
+              "🐟",
+              "<b>1 kg</b> de lomo de salmón <b>con piel</b>"
+            ],
+            [
+              "🧂",
+              "<b>200 g</b> de sal <b>gruesa</b>"
+            ],
+            [
+              "🍬",
+              "<b>200 g</b> de azúcar"
+            ],
+            [
+              "🍋",
+              "Ralladura de <b>1 limón</b> + pimienta"
+            ],
+            [
+              "🌿",
+              "Un manojo de <b>eneldo</b> fresco"
+            ]
+          ]
+        },
+        {
+          "name": "Antes de empezar",
+          "items": [
+            [
+              "❄️",
+              "Congelado <b>5 días a −20 °C</b> <i style='opacity:.75'>(o cómpralo congelado)</i>"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para un kilo de lomo de salmón con piel. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Antes de nada · anisakis",
+      "title": "Congélalo <span style='white-space:nowrap'>*5 días*</span>",
+      "titleSize": 96,
+      "chips": [
+        [
+          "❄️",
+          "−20 °C · mínimo 5 días"
+        ],
+        [
+          "⭐",
+          "congelador de 3 estrellas"
+        ]
+      ],
+      "illus": {
+        "type": "freezer"
+      },
+      "sfx": [
+        {
+          "type": "ice",
+          "at": 0.1,
+          "gain": 0.7
+        },
+        {
+          "type": "ice",
+          "at": 0.5,
+          "gain": 0.5
+        },
+        {
+          "type": "clink",
+          "at": 0.85,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Lo primero: la sal no mata el anisakis. Congela el salmón al menos cinco días a veinte bajo cero, en un congelador de tres estrellas, como recomienda la Agencia de Seguridad Alimentaria. O cómpralo ya congelado."
+    },
+    {
+      "type": "step",
+      "title": "Descongela *en la nevera*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "⏱️",
+          "unas 24 h"
+        ],
+        [
+          "🦴",
+          "fuera espinas"
+        ]
+      ],
+      "illus": {
+        "type": "thaw"
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.6,
+          "gain": 0.4
+        },
+        {
+          "type": "pop",
+          "at": 0.72,
+          "gain": 0.4
+        },
+        {
+          "type": "pop",
+          "at": 0.84,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Descongélalo en la nevera, unas veinticuatro horas, no a temperatura ambiente. Y quita las espinas con unas pinzas."
+    },
+    {
+      "type": "step",
+      "title": "Sal y azúcar, *a partes iguales*",
+      "titleSize": 86,
+      "chips": [
+        [
+          "🧂",
+          "200 g sal gruesa"
+        ],
+        [
+          "🍬",
+          "200 g azúcar"
+        ]
+      ],
+      "illus": {
+        "type": "mix"
+      },
+      "sfx": [
+        {
+          "type": "crunch",
+          "at": 0.12,
+          "gain": 0.5
+        },
+        {
+          "type": "pour",
+          "at": 0.12,
+          "dur": 2.4,
+          "gain": 0.6
+        },
+        {
+          "type": "crunch",
+          "at": 0.3,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Mezcla doscientos gramos de sal gruesa, doscientos de azúcar, ralladura de limón y pimienta. La sal saca agua y afirma la carne; el azúcar suaviza el salado. Gruesa, porque la fina sala demasiado rápido."
+    },
+    {
+      "type": "step",
+      "title": "Entiérralo *con eneldo*",
+      "titleSize": 92,
+      "chips": [
+        [
+          "⬇️",
+          "piel abajo"
+        ],
+        [
+          "🌿",
+          "eneldo"
+        ],
+        [
+          "🥫",
+          "peso encima"
+        ]
+      ],
+      "illus": {
+        "type": "cover"
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.05,
+          "dur": 1.2,
+          "gain": 0.5
+        },
+        {
+          "type": "whoosh",
+          "at": 0.22,
+          "gain": 0.4
+        },
+        {
+          "type": "pour",
+          "at": 0.36,
+          "dur": 1.6,
+          "gain": 0.5
+        },
+        {
+          "type": "whoosh",
+          "at": 0.66,
+          "gain": 0.4
+        },
+        {
+          "type": "clink",
+          "at": 0.84,
+          "gain": 0.5
+        }
+      ],
+      "vo": "En una fuente: una capa de mezcla, el salmón con la piel abajo, y cúbrelo con el resto y el eneldo. Film, y un peso encima para que quede compacto."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El truco",
+      "title": "El tiempo, *según el grosor*",
+      "titleSize": 88,
+      "chips": [
+        [
+          "📏",
+          "3 cm: 24 h"
+        ],
+        [
+          "📏",
+          "fino: 12 h"
+        ]
+      ],
+      "illus": {
+        "type": "dial"
+      },
+      "sfx": [
+        {
+          "type": "ding",
+          "at": 0.7,
+          "gain": 0.5
+        }
+      ],
+      "vo": "El truco es el tiempo, según el grosor. Lomo de unos tres centímetros: veinticuatro horas en la nevera. Si es fino, como la cola, doce. Más tiempo, más firme y más salado."
+    },
+    {
+      "type": "step",
+      "title": "¿Está *listo*?",
+      "titleSize": 104,
+      "chips": [
+        [
+          "👆",
+          "firme al tocar"
+        ],
+        [
+          "💧",
+          "ha soltado líquido"
+        ]
+      ],
+      "illus": {
+        "type": "check"
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.5,
+          "gain": 0.5
+        },
+        {
+          "type": "ding",
+          "at": 0.78,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Está listo cuando la parte gruesa está firme al tocarla, ha soltado líquido y el color es más intenso."
+    },
+    {
+      "type": "step",
+      "title": "Lava y *seca bien*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🚿",
+          "agua fría"
+        ],
+        [
+          "🧻",
+          "papel de cocina"
+        ]
+      ],
+      "illus": {
+        "type": "rinse"
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.06,
+          "dur": 3.2,
+          "gain": 0.8
+        },
+        {
+          "type": "pop",
+          "at": 0.66,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.76,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Quita la mezcla, pásalo por agua fría y sécalo muy bien. Si no, queda salado por fuera."
+    },
+    {
+      "type": "step",
+      "title": "Lonchas *finas*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "❄️",
+          "20 min de congelador"
+        ],
+        [
+          "🔪",
+          "en diagonal"
+        ]
+      ],
+      "illus": {
+        "type": "slice"
+      },
+      "sfx": [
+        {
+          "type": "knife",
+          "at": 0.2,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.32,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.44,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.56,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Veinte minutos de congelador y se corta más fino: cuchillo largo, en diagonal, dejando la piel. Envuelto en film, aguanta tres días en la nevera."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "cardTop": 440,
+      "subs": false,
+      "minDur": 8,
+      "items": [
+        [
+          "5 días",
+          "Congelar a <b>−20 °C</b>"
+        ],
+        [
+          "24 h",
+          "Descongelar en la nevera"
+        ],
+        [
+          "1 : 1",
+          "<b>200 g</b> sal gruesa + <b>200 g</b> azúcar"
+        ],
+        [
+          "24 h",
+          "Curar en nevera <i style='opacity:.75'>(fino: 12 h)</i>"
+        ],
+        [
+          "Listo",
+          "Firme y ha soltado líquido"
+        ],
+        [
+          "Lavar",
+          "Agua fría y <b>secar bien</b>"
+        ],
+        [
+          "20 min",
+          "Congelador y lonchas finas"
+        ],
+        [
+          "3 días",
+          "En la nevera, envuelto"
+        ]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo y empieza una semana antes de Nochebuena."
+    },
+    {
+      "type": "outro",
+      "title": "¡A las *tostas*!",
+      "titleSize": 130,
+      "illus": {
+        "type": "toasts",
+        "top": 880
+      },
+      "sub": "Mándaselo a quien compra el salmón cada Navidad",
+      "subTop": 1180,
+      "sfx": [
+        {
+          "type": "ding",
+          "at": 0.1,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Mándaselo a quien compra el salmón cada Navidad. Y mañana, otra receta."
+    }
+  ]
+}

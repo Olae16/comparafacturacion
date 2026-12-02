@@ -1,0 +1,96 @@
+{
+ "key": "d4581ce7671d5f5486ef657c2bd7260915164ae8",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "un",
+   "start": 0.353,
+   "end": 0.414
+  },
+  {
+   "w": "kilo",
+   "start": 0.477,
+   "end": 0.746
+  },
+  {
+   "w": "de",
+   "start": 0.798,
+   "end": 0.871
+  },
+  {
+   "w": "lomo",
+   "start": 0.922,
+   "end": 1.129
+  },
+  {
+   "w": "de",
+   "start": 1.182,
+   "end": 1.254
+  },
+  {
+   "w": "salmón",
+   "start": 1.306,
+   "end": 1.669
+  },
+  {
+   "w": "con",
+   "start": 1.731,
+   "end": 1.918
+  },
+  {
+   "w": "piel.",
+   "start": 1.99,
+   "end": 2.345
+  },
+  {
+   "w": "Guarda",
+   "start": 2.443,
+   "end": 2.805
+  },
+  {
+   "w": "el",
+   "start": 2.826,
+   "end": 2.888
+  },
+  {
+   "w": "vídeo:",
+   "start": 2.951,
+   "end": 3.436
+  },
+  {
+   "w": "las",
+   "start": 3.554,
+   "end": 3.74
+  },
+  {
+   "w": "cantidades,",
+   "start": 3.813,
+   "end": 4.705
+  },
+  {
+   "w": "en",
+   "start": 4.798,
+   "end": 4.922
+  },
+  {
+   "w": "la",
+   "start": 4.984,
+   "end": 5.067
+  },
+  {
+   "w": "descripción.",
+   "start": 5.119,
+   "end": 6.097
+  }
+ ],
+ "chars": 92,
+ "ajuste": {
+  "pausa": 0.26,
+  "tempo": 1.12,
+  "recortes": 3
+ }
+}

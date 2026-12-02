@@ -1,0 +1,81 @@
+{
+ "key": "319b824dce070c82143255c70deb3d653bd83708",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.311
+  },
+  {
+   "w": "lo",
+   "start": 0.353,
+   "end": 0.436
+  },
+  {
+   "w": "tienes",
+   "start": 0.477,
+   "end": 0.798
+  },
+  {
+   "w": "todo.",
+   "start": 0.861,
+   "end": 1.253
+  },
+  {
+   "w": "Guarda",
+   "start": 1.346,
+   "end": 1.657
+  },
+  {
+   "w": "el",
+   "start": 1.678,
+   "end": 1.719
+  },
+  {
+   "w": "vídeo",
+   "start": 1.761,
+   "end": 2.123
+  },
+  {
+   "w": "y",
+   "start": 2.217,
+   "end": 2.258
+  },
+  {
+   "w": "empieza",
+   "start": 2.3,
+   "end": 2.642
+  },
+  {
+   "w": "una",
+   "start": 2.683,
+   "end": 2.818
+  },
+  {
+   "w": "semana",
+   "start": 2.88,
+   "end": 3.211
+  },
+  {
+   "w": "antes",
+   "start": 3.233,
+   "end": 3.481
+  },
+  {
+   "w": "de",
+   "start": 3.502,
+   "end": 3.553
+  },
+  {
+   "w": "Nochebuena.",
+   "start": 3.606,
+   "end": 4.359
+  }
+ ],
+ "chars": 78,
+ "ajuste": {
+  "pausa": 0.26,
+  "tempo": 1.12,
+  "recortes": 2
+ }
+}
