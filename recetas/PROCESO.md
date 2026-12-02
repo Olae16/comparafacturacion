@@ -79,6 +79,8 @@ python3 build.py ../diaNN_nombre             # vídeo final -> diaNN_nombre/diaN
 
 ## 8 · Control de calidad (obligatorio antes de entregar)
 - [ ] Contenido revisado escena a escena: ¿es cierto? ¿se entiende sin contexto? ¿el gancho se cumple?
+- [ ] **Fotograma 0 completo:** el gancho (título, badge e ilustración) se ve entero en el primer fotograma
+      (`node render.cjs build/data.json build/h0.mp4 30 --preview 0`). Nada de entradas desde cero en el hook.
 - [ ] Hoja de contacto de los fotogramas de prueba: nada se corta ni se solapa (badge/título/chips),
       títulos sin palabras huérfanas, texto legible, nada en la franja inferior (>1600 px).
 - [ ] Ilustraciones correctas en cada escena (cantidades, objetos, que no aparezca nada que no toca).
@@ -95,3 +97,4 @@ python3 build.py ../diaNN_nombre             # vídeo final -> diaNN_nombre/diaN
 - Día 1: la voz Sara Martín alarga los vídeos >2 min. Con Lydia + `speed` 1.08 ≈ 100 s.
 - Día 2: en estilos con badge alto, dejar margen entre badge y título.
 - Día 3: comprobar valores 0 en opciones (`o.shrimps ?? 4`, no `||`).
+- Día 3: las ilustraciones del gancho deben usar `o.instant` y verse completas en t=0.

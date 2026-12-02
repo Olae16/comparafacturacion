@@ -63,10 +63,16 @@ ILL.co = (box, o) => {
   const l1 = div('lbl', '✅ <span style="color:#8FD3F4">C</span> · en su punto', `left:60px;top:${(o.top || 820) + 470}px;width:460px`, box);
   const l2 = div('lbl', '❌ <span style="color:#FF8A5B">O</span> · pasado', `left:560px;top:${(o.top || 820) + 470}px;width:460px`, box);
   return (lt, D, t) => {
-    const a0 = o.instant ? 0 : .3;
-    pop(L.sv, lt, a0, { scale: .6 }); pop(Rr.sv, lt, a0 + (o.instant ? .15 : .5), { scale: .6 });
+    const a0 = .3;
+    if (o.instant) {   // gancho: todo visible desde el fotograma 0
+      const k = eOut(p(lt, 0, .5));
+      [L.sv, Rr.sv, l1, l2].forEach(e => { e.style.opacity = 1; e.style.transform = `scale(${lerp(1.06, 1, k)})` });
+      L.sv.style.transform += ` translateY(${Math.sin(t * 2) * 6}px)`; Rr.sv.style.transform += ` translateY(${Math.sin(t * 2 + 1) * 6}px)`;
+      return;
+    }
+    pop(L.sv, lt, a0, { scale: .6 }); pop(Rr.sv, lt, a0 + .5, { scale: .6 });
     L.sv.style.transform += ` translateY(${Math.sin(t * 2) * 6}px)`; Rr.sv.style.transform += ` translateY(${Math.sin(t * 2 + 1) * 6}px)`;
-    pop(l1, lt, a0 + .3); pop(l2, lt, a0 + (o.instant ? .45 : .8));
+    pop(l1, lt, a0 + .3); pop(l2, lt, a0 + .8);
   };
 };
 

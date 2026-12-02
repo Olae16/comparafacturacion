@@ -309,7 +309,7 @@ const SC=R.scenes.map((s,idx)=>{
   const add=(html,cls,style,opt={})=>{const d=div('a '+(cls||''),html,style,el);anims.push([d,opt]);return d};
   if(SCENES[s.type]){SCENES[s.type]({s,el,add,anims,stepLabel:()=>{const l=s.trick?(s.badge||'Truco'):`Paso ${++stepN} de ${steps}`;s._step=s.trick?null:stepN;return l}})}
   else if(s.type==='hook'){
-    add(`<span class="badge">${s.badge}</span>`,'c','top:250px',{at:0});
+    add(`<span class="badge">${s.badge}</span>`,'c','top:250px',{at:0,instant:true});
     add(md(s.title),'c title',`top:320px;padding:0 50px;${s.titleSize?'font-size:'+s.titleSize+'px':''}`,{at:0,instant:true});
     add(md(s.sub),'c sub',`top:${s.subTop||650}px;padding:0 70px`,{at:.15,instant:true});
   } else if(s.type==='ingredients'){
