@@ -1,0 +1,27 @@
+/* Día 6 · Turrón de chocolate Dubái — estilo "D6": verde pistacho nocturno, oro y celosía árabe */
+.D6{background:radial-gradient(110% 70% at 50% 36%,#1f4a3a 0%,#123128 52%,#0a1d17 100%);color:#FFF6E3;--acc:#E8C46A}
+.D6 .badge{display:inline-block;font:700 28px Inter;letter-spacing:7px;text-transform:uppercase;color:#E8C46A;padding:12px 30px 12px 37px;border:2px solid rgba(232,196,106,.7);border-radius:999px;background:rgba(10,29,23,.55)}
+.D6 .badge:before,.D6 .badge:after{content:'✦';font-size:20px;letter-spacing:0;color:#B5D97A;margin:0 14px;position:relative;top:-3px}
+.D6 .title{font:600 100px/1.02 Fraunces;letter-spacing:-1px;color:#FFF6E3;text-shadow:0 6px 28px rgba(0,0,0,.45)}
+.D6 .title em{font:italic 500 1.04em/1 Fraunces;letter-spacing:0;background:linear-gradient(180deg,#FBE7A8 0%,#E8C46A 45%,#B8872F 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 5px 14px rgba(0,0,0,.45));padding:0 .06em}
+.D6 .sub{font:italic 500 46px/1.25 Fraunces;color:#CFE6B0}
+.D6 .sub b{font-style:normal;font-weight:600;color:#E8C46A}
+.D6 .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 30px;border-radius:20px;background:linear-gradient(180deg,rgba(181,217,122,.16),rgba(181,217,122,.06));border:2px solid rgba(232,196,106,.55);font:600 37px Inter;color:#FFF6E3;white-space:nowrap;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.D6 .card{background:rgba(10,29,23,.62);border:2px solid rgba(232,196,106,.5);border-radius:34px;box-shadow:0 0 0 10px rgba(232,196,106,.07),0 20px 50px rgba(0,0,0,.35)}
+.D6 .row{font-size:38px}
+.D6 .row b{color:#E8C46A}.D6 .grp{font:italic 500 44px Fraunces;color:#B5D97A;margin:10px 0 4px}
+.D6 #progress div{background:rgba(255,246,227,.16)}.D6 #progress i{background:linear-gradient(90deg,#B5D97A,#E8C46A)}
+.D6 #subs span.box{background:rgba(43,22,12,.86);color:#FFF6E3;border-bottom:5px solid #E8C46A}.D6 #subs b.on{color:#B5D97A}
+.D6 .chip.cta{background:linear-gradient(180deg,#FBE7A8,#E8C46A 50%,#C8963A)!important;color:#2B160C!important;border-color:#FBE7A8!important;font-size:40px!important;padding:20px 38px!important}
+.D6 .tl{font-size:37px;padding:9px 0}
+.D6 .tl .tt{font:600 40px Fraunces;width:180px;color:#E8C46A}
+.D6 .tlwrap:before{left:217px;background:linear-gradient(#B5D97A,#E8C46A)}
+.D6 .tl .dot{background:#B5D97A;box-shadow:0 0 0 7px rgba(232,196,106,.25)}
+.D6 #snow{opacity:.5}
+.D6 #snow .flake{background:#F0D48A!important;box-shadow:0 0 8px rgba(232,196,106,.8)}
+/* elementos propios */
+.d6lbl{position:absolute;font:700 54px/1 Caveat;color:#E8C46A;white-space:nowrap;text-shadow:0 3px 10px rgba(0,0,0,.5)}
+.d6lbl.g{color:#B5D97A}
+.d6tag{position:absolute;font:700 32px Inter;color:#FFF6E3;background:rgba(10,29,23,.8);border:2px solid rgba(232,196,106,.6);border-radius:16px;padding:10px 20px;white-space:nowrap}
+.d6sw{position:absolute;text-align:center;font:700 30px Inter;color:#FFF6E3;white-space:nowrap}
+.d6sw i{display:block;height:54px;border-radius:14px;margin-bottom:10px;border:3px solid rgba(255,246,227,.35)}

@@ -1,0 +1,77 @@
+{
+ "key": "fb8fbe32d18e2045ec894a7a9d697eb66ce571cc",
+ "words": [
+  {
+   "w": "Rellena",
+   "start": 0.0,
+   "end": 0.275
+  },
+  {
+   "w": "apretando",
+   "start": 0.306,
+   "end": 0.655
+  },
+  {
+   "w": "con",
+   "start": 0.707,
+   "end": 0.802
+  },
+  {
+   "w": "una",
+   "start": 0.824,
+   "end": 0.929
+  },
+  {
+   "w": "cuchara,",
+   "start": 0.961,
+   "end": 1.383
+  },
+  {
+   "w": "sin",
+   "start": 1.404,
+   "end": 1.562
+  },
+  {
+   "w": "huecos,",
+   "start": 1.583,
+   "end": 2.153
+  },
+  {
+   "w": "y",
+   "start": 2.301,
+   "end": 2.365
+  },
+  {
+   "w": "deja",
+   "start": 2.438,
+   "end": 2.617
+  },
+  {
+   "w": "medio",
+   "start": 2.649,
+   "end": 2.818
+  },
+  {
+   "w": "centímetro",
+   "start": 2.839,
+   "end": 3.261
+  },
+  {
+   "w": "hasta",
+   "start": 3.283,
+   "end": 3.494
+  },
+  {
+   "w": "el",
+   "start": 3.525,
+   "end": 3.567
+  },
+  {
+   "w": "borde.",
+   "start": 3.631,
+   "end": 4.391
+  }
+ ],
+ "chars": 86,
+ "tempo": 1.1
+}

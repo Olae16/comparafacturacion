@@ -1,0 +1,62 @@
+{
+ "key": "de7e88d08cbb169da522eb22b7d0fa12ad96a0a6",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.179
+  },
+  {
+   "w": "lo",
+   "start": 0.222,
+   "end": 0.285
+  },
+  {
+   "w": "tienes",
+   "start": 0.316,
+   "end": 0.57
+  },
+  {
+   "w": "todo.",
+   "start": 0.634,
+   "end": 1.055
+  },
+  {
+   "w": "Guarda",
+   "start": 1.573,
+   "end": 1.868
+  },
+  {
+   "w": "el",
+   "start": 1.889,
+   "end": 1.942
+  },
+  {
+   "w": "vídeo",
+   "start": 1.995,
+   "end": 2.406
+  },
+  {
+   "w": "para",
+   "start": 2.47,
+   "end": 2.638
+  },
+  {
+   "w": "hacerlo",
+   "start": 2.66,
+   "end": 2.924
+  },
+  {
+   "w": "estas",
+   "start": 2.945,
+   "end": 3.135
+  },
+  {
+   "w": "fiestas.",
+   "start": 3.198,
+   "end": 3.968
+  }
+ ],
+ "chars": 64,
+ "tempo": 1.1
+}

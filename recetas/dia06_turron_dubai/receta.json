@@ -1,0 +1,545 @@
+{
+ "slug": "dia06_turron_dubai",
+ "day": 6,
+ "name": "Turrón de chocolate Dubái",
+ "theme": "D6",
+ "voice": {
+  "id": "1eHrpOW5l98cxiSRjbzJ",
+  "name": "Raquel - Young, Bright and Cheerful",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.35,
+   "speed": 1.07
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "transpose": 0,
+  "bells": 0.4,
+  "pad": 0.8,
+  "volume": 0.3
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 6 · 24 recetas de Navidad",
+   "title": "Turrón<br>*Dubái*",
+   "titleSize": 150,
+   "sub": "el viral de pistacho y kataifi, en casa<br><b>y que cruje de verdad</b>",
+   "subTop": 650,
+   "illus": {
+    "type": "dbar",
+    "instant": true,
+    "top": 790,
+    "labels": [
+     {
+      "t": "kataifi tostado",
+      "x": 300,
+      "y": 1335,
+      "ax": 520,
+      "ay": 1150,
+      "d": "M40,175 Q70,80 170,30"
+     },
+     {
+      "t": "crema de pistacho",
+      "x": 680,
+      "y": 1335,
+      "ax": 850,
+      "ay": 1160,
+      "d": "M40,170 Q20,100 60,30",
+      "g": true
+     }
+    ]
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.6
+    },
+    {
+     "type": "crunch",
+     "t": 0.5,
+     "gain": 0.8
+    }
+   ],
+   "vo": "El turrón viral de chocolate Dubái, en casa. Y que cruja de verdad: el truco está en tostar bien el kataifi."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Molde de 20 × 10 cm",
+   "title": "Ingredientes",
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 8,
+   "groups": [
+    {
+     "name": "Para la cáscara",
+     "items": [
+      [
+       "🍫",
+       "<b>300 g</b> de chocolate con leche <i style='opacity:.8'>(o negro)</i>"
+      ]
+     ]
+    },
+    {
+     "name": "Para el relleno",
+     "items": [
+      [
+       "🪺",
+       "<b>100 g</b> de masa kataifi"
+      ],
+      [
+       "🧈",
+       "<b>30 g</b> de mantequilla"
+      ],
+      [
+       "💚",
+       "<b>200 g</b> de crema de pistacho <b>espesa</b>"
+      ],
+      [
+       "🥄",
+       "<b>1 cucharada</b> de tahini <i style='opacity:.8'>(15 g)</i>"
+      ],
+      [
+       "🧂",
+       "Una pizca de sal"
+      ]
+     ]
+    },
+    {
+     "name": "Y además",
+     "items": [
+      [
+       "📐",
+       "Molde de silicona de <b>20 × 10 cm</b>"
+      ]
+     ]
+    }
+   ],
+   "vo": "Para un molde de veinte por diez. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Antes de empezar",
+   "title": "Kataifi: *¿dónde?*",
+   "chips": [
+    [
+     "🛒",
+     "tiendas árabes, turcas o griegas"
+    ],
+    [
+     "❄️",
+     "suele venderse congelado"
+    ]
+   ],
+   "illus": {
+    "type": "nest",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.6,
+     "gain": 0.5
+    },
+    {
+     "type": "knife",
+     "at": 0.7,
+     "gain": 0.5
+    },
+    {
+     "type": "knife",
+     "at": 0.8,
+     "gain": 0.5
+    }
+   ],
+   "vo": "El kataifi es masa en hilos finísimos: búscalo congelado en tiendas árabes, turcas o griegas. Si no, pasta filo en tiras muy finas."
+  },
+  {
+   "type": "step",
+   "title": "Córtalo en *trocitos*",
+   "chips": [
+    [
+     "✂️",
+     "trozos de 1–2 cm"
+    ]
+   ],
+   "illus": {
+    "type": "snip",
+    "top": 820
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.2,
+     "gain": 0.4
+    },
+    {
+     "type": "knife",
+     "at": 0.32,
+     "gain": 0.4
+    },
+    {
+     "type": "knife",
+     "at": 0.44,
+     "gain": 0.4
+    },
+    {
+     "type": "knife",
+     "at": 0.56,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Corta cien gramos de kataifi con tijeras, en trozos de uno o dos centímetros: así el turrón se corta limpio."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Tuéstalo hasta *dorado avellana*",
+   "titleSize": 86,
+   "chips": [
+    [
+     "🧈",
+     "30 g de mantequilla"
+    ],
+    [
+     "🔥",
+     "fuego medio-bajo · 8–10 min"
+    ]
+   ],
+   "chipsTop": 520,
+   "illus": {
+    "type": "toast",
+    "top": 700
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.04,
+     "durFrac": 0.9,
+     "gain": 0.7
+    },
+    {
+     "type": "crunch",
+     "at": 0.6,
+     "gain": 0.6
+    },
+    {
+     "type": "crunch",
+     "at": 0.75,
+     "gain": 0.6
+    }
+   ],
+   "vo": "El truco: treinta gramos de mantequilla, fuego medio bajo, y remueve sin parar de ocho a diez minutos, hasta dorado avellana. Si se queda pálido, en la crema se ablanda."
+  },
+  {
+   "type": "step",
+   "title": "Frío, y *a la crema*",
+   "chips": [
+    [
+     "💚",
+     "200 g de crema espesa"
+    ],
+    [
+     "🥄",
+     "tahini + pizca de sal"
+    ]
+   ],
+   "illus": {
+    "type": "mix",
+    "top": 860
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.12,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.25,
+     "gain": 0.4
+    },
+    {
+     "type": "pour",
+     "at": 0.45,
+     "dur": 1.2,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Déjalo enfriar, o derretirá el chocolate, y mézclalo con doscientos gramos de crema de pistacho espesa, una cucharada de tahini, como el original, y una pizca de sal."
+  },
+  {
+   "type": "step",
+   "title": "Una cáscara *fina*",
+   "chips": [
+    [
+     "🌡️",
+     "45 °C → 30 °C"
+    ],
+    [
+     "🍫",
+     "capa de 2–3 mm"
+    ]
+   ],
+   "illus": {
+    "type": "mold",
+    "phase": "shell",
+    "top": 760,
+    "tags": [
+     {
+      "t": "como en el día 2",
+      "x": 680,
+      "y": -20,
+      "at": 0.08
+     },
+     {
+      "t": "❄️ 10 min",
+      "x": 430,
+      "y": 560,
+      "at": 0.8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.07,
+     "dur": 2.2,
+     "gain": 0.7
+    },
+    {
+     "type": "whoosh",
+     "at": 0.36,
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "at": 0.62,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Atempera el chocolate como en el día dos: dos tercios a cuarenta y cinco grados, y baja a treinta con el resto. Pinta el molde, escurre el sobrante en el bol y diez minutos de nevera."
+  },
+  {
+   "type": "step",
+   "title": "Rellena *sin huecos*",
+   "chips": [
+    [
+     "🥄",
+     "aprieta con la cuchara"
+    ],
+    [
+     "📏",
+     "½ cm hasta el borde"
+    ]
+   ],
+   "illus": {
+    "type": "mold",
+    "phase": "fill",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.25,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.55,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Rellena apretando con una cuchara, sin huecos, y deja medio centímetro hasta el borde."
+  },
+  {
+   "type": "step",
+   "title": "Tapa y *sella*",
+   "chips": [
+    [
+     "🍫",
+     "el chocolate que escurriste"
+    ],
+    [
+     "❄️",
+     "30 min de nevera"
+    ]
+   ],
+   "illus": {
+    "type": "mold",
+    "phase": "cap",
+    "top": 760,
+    "tags": [
+     {
+      "t": "❄️ 30 min",
+      "x": 430,
+      "y": 560,
+      "at": 0.75
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.06,
+     "dur": 1.8,
+     "gain": 0.6
+    },
+    {
+     "type": "whoosh",
+     "at": 0.3,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Tapa con el chocolate que escurriste, alisa sellando los bordes y treinta minutos de nevera."
+  },
+  {
+   "type": "step",
+   "title": "Desmolda y *corta*",
+   "chips": [
+    [
+     "🔪",
+     "cuchillo caliente y seco"
+    ]
+   ],
+   "illus": {
+    "type": "dbar",
+    "cut": "anim",
+    "top": 820,
+    "labelsAt": 2.8,
+    "labels": [
+     {
+      "t": "¡crac!",
+      "x": 560,
+      "y": 830,
+      "s": 96
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.3,
+     "gain": 0.6
+    },
+    {
+     "type": "crunch",
+     "at": 0.36,
+     "gain": 1
+    },
+    {
+     "type": "crunch",
+     "at": 0.42,
+     "gain": 0.8
+    }
+   ],
+   "vo": "Desmolda y corta con un cuchillo caliente. Escucha ese crujido: eso es kataifi bien tostado."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Ojo",
+   "title": "Mejor *recién hecho*",
+   "chips": [
+    [
+     "🫙",
+     "táper hermético, sitio fresco"
+    ],
+    [
+     "⏳",
+     "mejor pocos días antes"
+    ]
+   ],
+   "illus": {
+    "type": "store",
+    "top": 830
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.25,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Guárdalo en un táper hermético, en sitio fresco. Y hazlo con pocos días de antelación: con el tiempo, el kataifi pierde el crujiente."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Tu chuleta *Dubái*",
+   "titleSize": 92,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "100 g",
+     "Kataifi en trozos de <b>1–2 cm</b>"
+    ],
+    [
+     "8–10′",
+     "Tostar con <b>30 g</b> de mantequilla"
+    ],
+    [
+     "Frío",
+     "+ <b>200 g</b> de crema, tahini y sal"
+    ],
+    [
+     "45 → 30",
+     "Atemperar <b>300 g</b> de chocolate"
+    ],
+    [
+     "10′",
+     "Cáscara fina en la nevera"
+    ],
+    [
+     "½ cm",
+     "Relleno apretado, sin llegar al borde"
+    ],
+    [
+     "30′",
+     "Tapar, sellar y nevera"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo para hacerlo estas fiestas."
+  },
+  {
+   "type": "outro",
+   "title": "¡A *crujir*!",
+   "titleSize": 140,
+   "illus": {
+    "type": "dbar",
+    "top": 880,
+    "scale": 0.62,
+    "left": 230
+   },
+   "sub": "Mándaselo a quien está enganchado al chocolate Dubái",
+   "subTop": 1215,
+   "chips": [
+    [
+     "➕",
+     "Sígueme: quedan 18 recetas"
+    ]
+   ],
+   "chipsTop": 1370,
+   "subs": false,
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Mándaselo a quien está enganchado al chocolate Dubái. Y sígueme: quedan dieciocho recetas."
+  }
+ ]
+}

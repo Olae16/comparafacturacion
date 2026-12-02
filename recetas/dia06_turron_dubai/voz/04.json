@@ -1,0 +1,107 @@
+{
+ "key": "d59eaf2eeb11541e4f6aa772ff640ad85d1139e4",
+ "words": [
+  {
+   "w": "Corta",
+   "start": 0.0,
+   "end": 0.295
+  },
+  {
+   "w": "cien",
+   "start": 0.327,
+   "end": 0.506
+  },
+  {
+   "w": "gramos",
+   "start": 0.527,
+   "end": 0.834
+  },
+  {
+   "w": "de",
+   "start": 0.876,
+   "end": 0.929
+  },
+  {
+   "w": "kataifi",
+   "start": 0.971,
+   "end": 1.425
+  },
+  {
+   "w": "con",
+   "start": 1.477,
+   "end": 1.594
+  },
+  {
+   "w": "tijeras,",
+   "start": 1.636,
+   "end": 2.143
+  },
+  {
+   "w": "en",
+   "start": 2.164,
+   "end": 2.269
+  },
+  {
+   "w": "trozos",
+   "start": 2.322,
+   "end": 2.649
+  },
+  {
+   "w": "de",
+   "start": 2.702,
+   "end": 2.765
+  },
+  {
+   "w": "uno",
+   "start": 2.839,
+   "end": 3.061
+  },
+  {
+   "w": "o",
+   "start": 3.135,
+   "end": 3.166
+  },
+  {
+   "w": "dos",
+   "start": 3.208,
+   "end": 3.335
+  },
+  {
+   "w": "centímetros:",
+   "start": 3.377,
+   "end": 4.127
+  },
+  {
+   "w": "así",
+   "start": 4.338,
+   "end": 4.655
+  },
+  {
+   "w": "el",
+   "start": 4.781,
+   "end": 4.897
+  },
+  {
+   "w": "turrón",
+   "start": 4.95,
+   "end": 5.161
+  },
+  {
+   "w": "se",
+   "start": 5.204,
+   "end": 5.277
+  },
+  {
+   "w": "corta",
+   "start": 5.319,
+   "end": 5.562
+  },
+  {
+   "w": "limpio.",
+   "start": 5.605,
+   "end": 6.291
+  }
+ ],
+ "chars": 108,
+ "tempo": 1.1
+}
