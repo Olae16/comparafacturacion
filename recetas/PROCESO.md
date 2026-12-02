@@ -11,6 +11,13 @@ estilo visual, animaciones, música y efectos se diseñan para ESA receta. Lo ú
   tradición y no ciencia, se dice así. Mejor quitar una frase que decir algo dudoso.
 - **El gancho se cumple:** todo lo que promete el gancho se explica en el vídeo.
 - **Útil de verdad:** cada frase aporta una cantidad, un tiempo, un porqué o un error a evitar.
+- **Chefs y restaurantes famosos:** solo se nombran si la receta o técnica es suya y está publicada
+  (busca y verifica fuentes antes de escribir). Fórmula: "la técnica de los Hermanos Torres…",
+  "la tarta que hizo famosa La Viña…". Nunca presentarla como receta oficial si no lo es, nunca
+  inventar atribuciones, y citar las fuentes en `publicacion.md`. Si no se puede verificar, se hace
+  "estilo restaurante" sin nombres.
+- **Viralidad:** el gancho debe aprovechar lo que hace viral a la receta (nombre famoso, tendencia,
+  técnica sorprendente, ahorro, "como en el restaurante"), siempre cumpliendo lo que promete.
 
 ## 1 · Investigación (antes de escribir nada)
 - Receta del día según `CALENDARIO.md` (puedes mejorar el gancho propuesto).

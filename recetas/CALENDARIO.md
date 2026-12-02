@@ -1,37 +1,55 @@
 # Calendario · 24 recetas de Navidad (1–24 de diciembre)
 
-Criterios: alternar dulce / salado / entrante / principal; recetas útiles y con un "truco" que justifique el gancho;
-rotar estilo (A cálido nocturno · B mantel · C rojo pop), voz (Lydia, Laura López, Gonzalo Varela, Javi Rojas)
-y CTA extra (seguir / comentar) para poder comparar resultados.
+Criterios: **potencial viral** (recetas famosas, tendencias, técnicas sorprendentes, "como en el restaurante"),
+recetas útiles con un truco que justifique el gancho, alternar dulce / salado / entrante / principal.
+Cada receta se diseña a medida (estilo, ilustraciones, voz, música, efectos): ver `PROCESO.md`.
 
-| Día | Receta | Tipo | Gancho (resultado + truco) | Estilo | Voz | CTA extra |
-|---|---|---|---|---|---|---|
-| 1 | Sopa de galets | Primero | Caldo dorado y transparente: 3 claves | A | Lydia | Seguir ✅ |
-| 2 | Turrón de chocolate crujiente | Dulce | Con 3 ingredientes… y que no se pone blanco | C | Laura | Comentar |
-| 3 | Langostinos cocidos en su punto | Entrante | Ni harinosos ni duros: el minuto exacto | C | Javi | — |
-| 4 | Polvorones caseros | Dulce | Que se deshacen en la boca: tuesta la harina | B | Lydia | — |
-| 5 | Croquetas de jamón cremosas | Entrante | Cremosas por dentro, sin romperse al freír | A | Gonzalo | Seguir |
-| 6 | Salmón marinado casero | Entrante | Como el de la tienda, por un tercio del precio | B | Javi | — |
-| 7 | Mazapanes caseros | Dulce | 2 ingredientes y 20 minutos | B | Laura | Comentar |
-| 8 | Pollo de corral relleno | Principal | Jugoso por dentro, piel crujiente | A | Gonzalo | — |
-| 9 | Crema de marisco | Primero | Sabor a marisco de verdad: las cabezas | A | Lydia | — |
-| 10 | Turrón blando casero | Dulce | El de Jijona, sin máquinas | B | Gonzalo | Seguir |
-| 11 | Cordero asado | Principal | Se deshace sin cuchillo: temperatura baja | A | Javi | — |
-| 12 | Ensalada de granada y bacalao | Entrante | Desgranar una granada en 30 segundos | C | Laura | — |
-| 13 | Galletas de jengibre | Dulce | Que no se deforman en el horno | B | Laura | Comentar |
-| 14 | Carrilleras al vino tinto | Principal | Se hacen solas y mejoran de un día a otro | A | Gonzalo | — |
-| 15 | Tronco de Navidad | Dulce | El bizcocho que no se rompe al enrollar | C | Lydia | Seguir |
-| 16 | Vieiras gratinadas | Entrante | Restaurante en 15 minutos | C | Javi | — |
-| 17 | Bacalao confitado | Principal | El punto de lascas perfecto | A | Gonzalo | — |
-| 18 | 5 canapés en 10 minutos | Entrante | Para salvar cualquier visita | C | Laura | Comentar |
-| 19 | Merluza en salsa verde | Principal | La salsa que liga sin harina de más | B | Javi | — |
-| 20 | Solomillo Wellington | Principal | El hojaldre que no se empapa | A | Gonzalo | Seguir |
-| 21 | Roscos de vino | Dulce | La receta de la abuela, sin errores | B | Lydia | — |
-| 22 | Salsa rosa y cóctel de gambas | Entrante | La salsa rosa que no sabe a bote | C | Laura | Comentar |
-| 23 | Nochebuena sin estrés | Plan | Qué preparar hoy para mañana | A | Lydia | Seguir |
-| 24 | Canelones de Sant Esteve | Principal | Con la carne de la sopa del día 1 | B | Gonzalo | Seguir |
+**Recetas atribuidas a chefs o restaurantes:** solo si la receta/técnica es suya y está publicada
+(verificar fuentes antes de producir). Formular como "la técnica de…" / "inspirada en…", nunca como
+receta oficial si no lo es, y citar la fuente en `publicacion.md`.
 
-> El día 24 cierra el círculo con el día 1 (aprovechar la *carn d'olla*): bueno para que la gente vea la serie entera.
+| Día | Receta | Tipo | Gancho propuesto (resultado + truco) | CTA extra |
+|---|---|---|---|---|
+| 1 | Sopa de galets ✅ | Primero | Caldo dorado y transparente: 3 claves | Seguir |
+| 2 | Turrón de chocolate crujiente ✅ | Dulce | Con 3 ingredientes… y que no se pone blanco | Comentar |
+| 3 | Langostinos cocidos en su punto ✅ | Entrante | Ni harinosos ni duros: C, no O | — |
+| 4 | **Pollo asado de los Hermanos Torres** | Principal | El truco de los Torres: cocerlo en leche y 10 min de horno fuerte | Seguir |
+| 5 | Croquetas de jamón cremosas | Entrante | Cremosas por dentro y sin reventar al freír | Comentar |
+| 6 | **Turrón de chocolate Dubái** | Dulce | El turrón viral de pistacho y kataifi, en casa | Seguir |
+| 7 | Salmón marinado casero | Entrante | Como el de la tienda, por mucho menos | — |
+| 8 | **Tarta de queso de La Viña** | Dulce | La tarta de queso más famosa del mundo, en tu horno | Comentar |
+| 9 | Crema de marisco | Primero | Sabor a marisco de verdad: el secreto está en las cabezas | — |
+| 10 | **Pato Pekín casero** | Principal | Piel de cristal como en el restaurante: sécalo 24 h | Seguir |
+| 11 | Cordero asado que se deshace | Principal | Se deshace sin cuchillo: temperatura baja | — |
+| 12 | 5 canapés en 10 minutos | Entrante | Para salvar cualquier visita | Comentar |
+| 13 | Carrilleras al vino tinto | Principal | Se hacen solas y mejoran de un día a otro | — |
+| 14 | Tronco de Navidad | Dulce | El bizcocho que no se rompe al enrollar | Seguir |
+| 15 | Vieiras gratinadas | Entrante | Restaurante en 15 minutos | — |
+| 16 | Bacalao confitado | Principal | Lascas perfectas: el bacalao no debe hervir | Comentar |
+| 17 | Trufas de chocolate | Dulce | 2 ingredientes y quedan como de pastelería | — |
+| 18 | Patatas Hasselback | Guarnición | La guarnición que roba el protagonismo | Seguir |
+| 19 | Merluza en salsa verde | Principal | La salsa que liga sola (sin harina de más) | — |
+| 20 | **Solomillo Wellington** | Principal | El plato estrella de Gordon Ramsay: el hojaldre que no se empapa | Comentar |
+| 21 | **Cochinillo asado** | Principal | Piel de cristal que se corta con un plato | Seguir |
+| 22 | Salsa rosa y cóctel de gambas | Entrante | La salsa rosa que no sabe a bote | — |
+| 23 | Nochebuena sin estrés | Plan | Qué preparar hoy para mañana | Seguir |
+| 24 | Canelones de Sant Esteve | Principal | Con la carne de la sopa del día 1 | Seguir |
+
+> Día 24 cierra el círculo con el día 1 (aprovechar la *carn d'olla*).
+> Retiradas a petición del usuario: polvorones, mazapanes, galletas de jengibre, roscos de vino, ensalada de granada, turrón blando.
+
+## Notas de investigación ya verificadas
+- **Día 4 · Hermanos Torres:** técnica publicada en prensa (2026): cocer el pollo en leche y terminarlo
+  ~10 min en horno muy fuerte/grill para dorar la piel; la cocción en leche se puede hacer con antelación.
+  Fuentes: El Español (Cocinillas), ¡Hola! Cocina (muslos confitados en leche con puré, con canela, anís y guindilla).
+  Verificar cantidades y tiempos en esas fuentes antes de escribir el guion.
+- **Día 6 · Turrón Dubái:** chocolate + crema de pistacho + masa kataifi tostada (tendencia viral 2024–2025).
+  Las cantidades varían según fuentes: fijar una receta propia probada y coherente.
+- **Día 8 · La Viña:** creada por Santiago Rivera (bar La Viña, San Sebastián). Cantidades publicadas por
+  Donostia San Sebastián Turismoa: 1 kg de queso crema, 7 huevos, 400 g de azúcar, 1,5 cucharadas de harina,
+  500 ml de nata. No hay receta "oficial" del bar: decir "la receta que publica el turismo de San Sebastián".
+- **Día 10 · Pato Pekín:** NO atribuir a David Muñoz (no hay receta suya verificada). Enfoque "como en el
+  restaurante": secado de la piel, escaldado, laca, horno; servir con tortitas, cebolleta, pepino y hoisin.
 
 ## Métricas a apuntar de cada reel (Instagram > Estadísticas)
 | Día | Reproducciones | Retención 3 s | % visto medio | Guardados | Compartidos | Comentarios | Seguidores ganados |
