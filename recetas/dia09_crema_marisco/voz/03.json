@@ -1,0 +1,103 @@
+{
+ "key": "920a9b65c1391e63d6f31e7123df5bff5baba4ea",
+ "words": [
+  {
+   "w": "Pela",
+   "start": 0.0,
+   "end": 0.272
+  },
+  {
+   "w": "los",
+   "start": 0.333,
+   "end": 0.444
+  },
+  {
+   "w": "langostinos.",
+   "start": 0.515,
+   "end": 1.363
+  },
+  {
+   "w": "Las",
+   "start": 1.535,
+   "end": 1.666
+  },
+  {
+   "w": "cabezas",
+   "start": 1.717,
+   "end": 2.1
+  },
+  {
+   "w": "y",
+   "start": 2.161,
+   "end": 2.181
+  },
+  {
+   "w": "las",
+   "start": 2.231,
+   "end": 2.343
+  },
+  {
+   "w": "cáscaras,",
+   "start": 2.403,
+   "end": 3.049
+  },
+  {
+   "w": "para",
+   "start": 3.17,
+   "end": 3.352
+  },
+  {
+   "w": "el",
+   "start": 3.372,
+   "end": 3.453
+  },
+  {
+   "w": "caldo.",
+   "start": 3.513,
+   "end": 3.968
+  },
+  {
+   "w": "Las",
+   "start": 4.19,
+   "end": 4.331
+  },
+  {
+   "w": "colas,",
+   "start": 4.391,
+   "end": 4.816
+  },
+  {
+   "w": "a",
+   "start": 4.906,
+   "end": 4.957
+  },
+  {
+   "w": "la",
+   "start": 5.008,
+   "end": 5.068
+  },
+  {
+   "w": "nevera",
+   "start": 5.109,
+   "end": 5.442
+  },
+  {
+   "w": "hasta",
+   "start": 5.663,
+   "end": 5.926
+  },
+  {
+   "w": "el",
+   "start": 5.946,
+   "end": 5.987
+  },
+  {
+   "w": "final.",
+   "start": 6.047,
+   "end": 6.905
+  }
+ ],
+ "chars": 103,
+ "vo": "Pela los langostinos. Las cabezas y las cáscaras, para el caldo. Las colas, a la nevera hasta el final.",
+ "tempo": 1.15
+}

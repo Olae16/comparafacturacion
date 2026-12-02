@@ -1,0 +1,168 @@
+{
+ "key": "30a1a5f183a5c34203c4c805c96920c337d10615",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.111
+  },
+  {
+   "w": "la",
+   "start": 0.162,
+   "end": 0.222
+  },
+  {
+   "w": "misma",
+   "start": 0.272,
+   "end": 0.525
+  },
+  {
+   "w": "olla,",
+   "start": 0.585,
+   "end": 0.979
+  },
+  {
+   "w": "sofríe",
+   "start": 1.1,
+   "end": 1.494
+  },
+  {
+   "w": "cebolla,",
+   "start": 1.524,
+   "end": 2.019
+  },
+  {
+   "w": "puerro,",
+   "start": 2.161,
+   "end": 2.595
+  },
+  {
+   "w": "zanahoria",
+   "start": 2.655,
+   "end": 3.23
+  },
+  {
+   "w": "y",
+   "start": 3.543,
+   "end": 3.635
+  },
+  {
+   "w": "ajo",
+   "start": 3.725,
+   "end": 3.917
+  },
+  {
+   "w": "a",
+   "start": 3.968,
+   "end": 3.998
+  },
+  {
+   "w": "fuego",
+   "start": 4.049,
+   "end": 4.321
+  },
+  {
+   "w": "medio,",
+   "start": 4.362,
+   "end": 4.816
+  },
+  {
+   "w": "unos",
+   "start": 5.078,
+   "end": 5.29
+  },
+  {
+   "w": "doce",
+   "start": 5.35,
+   "end": 5.563
+  },
+  {
+   "w": "minutos,",
+   "start": 5.603,
+   "end": 6.158
+  },
+  {
+   "w": "hasta",
+   "start": 6.279,
+   "end": 6.532
+  },
+  {
+   "w": "que",
+   "start": 6.572,
+   "end": 6.643
+  },
+  {
+   "w": "estén",
+   "start": 6.663,
+   "end": 6.865
+  },
+  {
+   "w": "tiernos:",
+   "start": 6.916,
+   "end": 7.43
+  },
+  {
+   "w": "su",
+   "start": 7.602,
+   "end": 7.723
+  },
+  {
+   "w": "dulzor",
+   "start": 7.774,
+   "end": 8.157
+  },
+  {
+   "w": "equilibra",
+   "start": 8.278,
+   "end": 8.753
+  },
+  {
+   "w": "el",
+   "start": 8.783,
+   "end": 8.843
+  },
+  {
+   "w": "marisco.",
+   "start": 8.904,
+   "end": 9.581
+  },
+  {
+   "w": "Luego,",
+   "start": 9.894,
+   "end": 10.378
+  },
+  {
+   "w": "el",
+   "start": 10.52,
+   "end": 10.661
+  },
+  {
+   "w": "tomate",
+   "start": 10.722,
+   "end": 11.024
+  },
+  {
+   "w": "rallado,",
+   "start": 11.085,
+   "end": 11.62
+  },
+  {
+   "w": "cinco",
+   "start": 11.762,
+   "end": 12.125
+  },
+  {
+   "w": "minutos",
+   "start": 12.165,
+   "end": 12.518
+  },
+  {
+   "w": "más.",
+   "start": 12.569,
+   "end": 13.245
+  }
+ ],
+ "chars": 193,
+ "vo": "En la misma olla, sofríe cebolla, puerro, zanahoria y ajo a fuego medio, unos doce minutos, hasta que estén tiernos: su dulzor equilibra el marisco. Luego, el tomate rallado, cinco minutos más.",
+ "tempo": 1.15
+}

@@ -1,0 +1,88 @@
+{
+ "key": "5921cf99924521f77a7470560f2149cad73e2dfe",
+ "words": [
+  {
+   "w": "Añade",
+   "start": 0.0,
+   "end": 0.403
+  },
+  {
+   "w": "cincuenta",
+   "start": 0.434,
+   "end": 0.848
+  },
+  {
+   "w": "mililitros",
+   "start": 0.889,
+   "end": 1.383
+  },
+  {
+   "w": "de",
+   "start": 1.423,
+   "end": 1.463
+  },
+  {
+   "w": "brandy",
+   "start": 1.504,
+   "end": 1.817
+  },
+  {
+   "w": "y",
+   "start": 2.039,
+   "end": 2.13
+  },
+  {
+   "w": "deja",
+   "start": 2.19,
+   "end": 2.383
+  },
+  {
+   "w": "que",
+   "start": 2.423,
+   "end": 2.494
+  },
+  {
+   "w": "el",
+   "start": 2.514,
+   "end": 2.554
+  },
+  {
+   "w": "alcohol",
+   "start": 2.615,
+   "end": 2.928
+  },
+  {
+   "w": "se",
+   "start": 2.989,
+   "end": 3.059
+  },
+  {
+   "w": "evapore",
+   "start": 3.079,
+   "end": 3.443
+  },
+  {
+   "w": "uno",
+   "start": 3.513,
+   "end": 3.766
+  },
+  {
+   "w": "o",
+   "start": 3.937,
+   "end": 4.008
+  },
+  {
+   "w": "dos",
+   "start": 4.069,
+   "end": 4.2
+  },
+  {
+   "w": "minutos.",
+   "start": 4.25,
+   "end": 5.451
+  }
+ ],
+ "chars": 88,
+ "vo": "Añade cincuenta mililitros de brandy y deja que el alcohol se evapore uno o dos minutos.",
+ "tempo": 1.15
+}

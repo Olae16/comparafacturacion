@@ -1,0 +1,98 @@
+{
+ "key": "1ab2b4fb38123856be30b23a64a3228e8b5a979f",
+ "words": [
+  {
+   "w": "Tritura",
+   "start": 0.0,
+   "end": 0.403
+  },
+  {
+   "w": "muy",
+   "start": 0.434,
+   "end": 0.565
+  },
+  {
+   "w": "fino",
+   "start": 0.616,
+   "end": 0.858
+  },
+  {
+   "w": "y",
+   "start": 0.909,
+   "end": 0.939
+  },
+  {
+   "w": "pásala",
+   "start": 0.999,
+   "end": 1.303
+  },
+  {
+   "w": "por",
+   "start": 1.353,
+   "end": 1.474
+  },
+  {
+   "w": "un",
+   "start": 1.535,
+   "end": 1.585
+  },
+  {
+   "w": "colador",
+   "start": 1.645,
+   "end": 1.979
+  },
+  {
+   "w": "fino.",
+   "start": 2.039,
+   "end": 2.503
+  },
+  {
+   "w": "Así",
+   "start": 2.857,
+   "end": 3.11
+  },
+  {
+   "w": "queda",
+   "start": 3.17,
+   "end": 3.372
+  },
+  {
+   "w": "sedosa,",
+   "start": 3.423,
+   "end": 4.049
+  },
+  {
+   "w": "sin",
+   "start": 4.27,
+   "end": 4.442
+  },
+  {
+   "w": "hebras",
+   "start": 4.492,
+   "end": 4.735
+  },
+  {
+   "w": "de",
+   "start": 4.785,
+   "end": 4.856
+  },
+  {
+   "w": "puerro",
+   "start": 4.906,
+   "end": 5.25
+  },
+  {
+   "w": "ni",
+   "start": 5.3,
+   "end": 5.391
+  },
+  {
+   "w": "trocitos.",
+   "start": 5.431,
+   "end": 6.421
+  }
+ ],
+ "chars": 98,
+ "vo": "Tritura muy fino y pásala por un colador fino. Así queda sedosa, sin hebras de puerro ni trocitos.",
+ "tempo": 1.15
+}

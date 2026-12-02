@@ -1,0 +1,118 @@
+{
+ "key": "d3c72604aff2ba588645f77d90eeeca0c98e7c09",
+ "words": [
+  {
+   "w": "Cuela",
+   "start": 0.0,
+   "end": 0.323
+  },
+  {
+   "w": "el",
+   "start": 0.353,
+   "end": 0.434
+  },
+  {
+   "w": "caldo",
+   "start": 0.504,
+   "end": 0.878
+  },
+  {
+   "w": "apretando",
+   "start": 0.999,
+   "end": 1.524
+  },
+  {
+   "w": "bien",
+   "start": 1.575,
+   "end": 1.747
+  },
+  {
+   "w": "las",
+   "start": 1.817,
+   "end": 1.929
+  },
+  {
+   "w": "cabezas",
+   "start": 1.979,
+   "end": 2.363
+  },
+  {
+   "w": "con",
+   "start": 2.413,
+   "end": 2.523
+  },
+  {
+   "w": "la",
+   "start": 2.575,
+   "end": 2.645
+  },
+  {
+   "w": "cuchara.",
+   "start": 2.685,
+   "end": 3.25
+  },
+  {
+   "w": "Ese",
+   "start": 3.664,
+   "end": 3.897
+  },
+  {
+   "w": "jugo",
+   "start": 3.937,
+   "end": 4.19
+  },
+  {
+   "w": "que",
+   "start": 4.24,
+   "end": 4.321
+  },
+  {
+   "w": "sale",
+   "start": 4.371,
+   "end": 4.583
+  },
+  {
+   "w": "al",
+   "start": 4.614,
+   "end": 4.654
+  },
+  {
+   "w": "final",
+   "start": 4.704,
+   "end": 5.028
+  },
+  {
+   "w": "es",
+   "start": 5.169,
+   "end": 5.341
+  },
+  {
+   "w": "puro",
+   "start": 5.512,
+   "end": 5.845
+  },
+  {
+   "w": "sabor:",
+   "start": 5.886,
+   "end": 6.431
+  },
+  {
+   "w": "no",
+   "start": 6.693,
+   "end": 6.804
+  },
+  {
+   "w": "lo",
+   "start": 6.855,
+   "end": 6.936
+  },
+  {
+   "w": "tires.",
+   "start": 6.986,
+   "end": 8.037
+  }
+ ],
+ "chars": 112,
+ "vo": "Cuela el caldo apretando bien las cabezas con la cuchara. Ese jugo que sale al final es puro sabor: no lo tires.",
+ "tempo": 1.15
+}

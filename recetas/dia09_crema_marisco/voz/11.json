@@ -1,0 +1,168 @@
+{
+ "key": "c5839876e55a88a95af402ddc696411a72d39bf7",
+ "words": [
+  {
+   "w": "Sala",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "al",
+   "start": 0.353,
+   "end": 0.424
+  },
+  {
+   "w": "final:",
+   "start": 0.484,
+   "end": 1.03
+  },
+  {
+   "w": "el",
+   "start": 1.292,
+   "end": 1.413
+  },
+  {
+   "w": "marisco",
+   "start": 1.463,
+   "end": 1.807
+  },
+  {
+   "w": "ya",
+   "start": 1.868,
+   "end": 1.958
+  },
+  {
+   "w": "aporta",
+   "start": 1.999,
+   "end": 2.352
+  },
+  {
+   "w": "sal.",
+   "start": 2.403,
+   "end": 2.867
+  },
+  {
+   "w": "Si",
+   "start": 3.432,
+   "end": 3.554
+  },
+  {
+   "w": "quieres,",
+   "start": 3.604,
+   "end": 4.099
+  },
+  {
+   "w": "cien",
+   "start": 4.22,
+   "end": 4.442
+  },
+  {
+   "w": "mililitros",
+   "start": 4.503,
+   "end": 5.058
+  },
+  {
+   "w": "de",
+   "start": 5.098,
+   "end": 5.159
+  },
+  {
+   "w": "nata.",
+   "start": 5.199,
+   "end": 5.734
+  },
+  {
+   "w": "Y",
+   "start": 5.997,
+   "end": 6.057
+  },
+  {
+   "w": "las",
+   "start": 6.128,
+   "end": 6.239
+  },
+  {
+   "w": "colas,",
+   "start": 6.3,
+   "end": 6.774
+  },
+  {
+   "w": "unos",
+   "start": 6.916,
+   "end": 7.117
+  },
+  {
+   "w": "dos",
+   "start": 7.157,
+   "end": 7.269
+  },
+  {
+   "w": "minutos",
+   "start": 7.319,
+   "end": 7.643
+  },
+  {
+   "w": "en",
+   "start": 7.693,
+   "end": 7.743
+  },
+  {
+   "w": "la",
+   "start": 7.794,
+   "end": 7.844
+  },
+  {
+   "w": "crema",
+   "start": 7.884,
+   "end": 8.097
+  },
+  {
+   "w": "caliente,",
+   "start": 8.127,
+   "end": 8.692
+  },
+  {
+   "w": "hasta",
+   "start": 8.783,
+   "end": 9.005
+  },
+  {
+   "w": "que",
+   "start": 9.046,
+   "end": 9.117
+  },
+  {
+   "w": "estén",
+   "start": 9.137,
+   "end": 9.349
+  },
+  {
+   "w": "rosadas.",
+   "start": 9.409,
+   "end": 10.065
+  },
+  {
+   "w": "Más",
+   "start": 10.722,
+   "end": 10.883
+  },
+  {
+   "w": "tiempo,",
+   "start": 10.923,
+   "end": 11.267
+  },
+  {
+   "w": "se",
+   "start": 11.307,
+   "end": 11.388
+  },
+  {
+   "w": "endurecen.",
+   "start": 11.418,
+   "end": 12.196
+  }
+ ],
+ "chars": 180,
+ "vo": "Sala al final: el marisco ya aporta sal. Si quieres, cien mililitros de nata. Y las colas, unos dos minutos en la crema caliente, hasta que estén rosadas. Más tiempo, se endurecen.",
+ "tempo": 1.15
+}

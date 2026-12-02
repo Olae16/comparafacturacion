@@ -1,0 +1,19 @@
+/* Día 9 · estilo "D9 · Bisque": papel crema, tinta tostada y coral pimentón.
+   Ilustración editorial plana: trazo de tinta grueso y sombra desplazada en coral. */
+.D9{background:radial-gradient(130% 90% at 50% 28%,#FFF7EE 0%,#FBE7D3 58%,#F2CDAE 100%);color:#3A160A;--acc:#E2572B}
+.D9 #snow{display:none}
+.D9 .badge{display:inline-block;font:700 56px/1.05 Caveat;color:#E2572B;padding:0 14px 4px;border-bottom:5px solid #E2572B}
+.D9 .title{font:600 104px/1.0 Fraunces;letter-spacing:-2px;color:#3A160A}
+.D9 .title em{font:italic 500 1em Fraunces;letter-spacing:-1px;color:#E2572B}
+.D9 .sub{font:italic 500 56px/1.15 Fraunces;color:#7A3A1C}
+.D9 .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 26px;border-radius:18px;background:#3A160A;color:#FFF4EA;font:600 36px Inter;white-space:nowrap;box-shadow:0 7px 0 #E2572B}
+.D9 .chip.cta{color:#FFF4EA!important;box-shadow:0 7px 0 #3A160A!important}
+.D9 .card{background:#FFFBF6;border:5px solid #3A160A;border-radius:28px;box-shadow:12px 14px 0 #E2572B}
+.D9 .row{color:#3A160A}.D9 .row b{color:#C2431B}.D9 .grp{color:#E2572B}
+.D9 #progress div{background:rgba(58,22,10,.14)}.D9 #progress i{background:#E2572B}
+.D9 #subs span.box{background:#3A160A;color:#FFF4EA;box-shadow:8px 8px 0 #E2572B}.D9 #subs b.on{color:#FFB48A}
+.D9 .tl{color:#3A160A}.D9 .tl .tt{font:italic 500 42px Fraunces;color:#E2572B}
+.D9 .tl .dot{background:#E2572B;box-shadow:0 0 0 6px #FFFBF6,0 0 0 10px #3A160A}
+.D9 .tl b{color:#C2431B}
+.d9lbl{position:absolute;font:700 50px/1 Caveat;color:#E2572B;white-space:nowrap}
+.d9tag{position:absolute;font:600 32px/1 Inter;color:#FFF4EA;background:#3A160A;padding:10px 18px;border-radius:14px;white-space:nowrap}

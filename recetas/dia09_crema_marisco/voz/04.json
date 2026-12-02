@@ -1,0 +1,208 @@
+{
+ "key": "b79b7a1309a43fd6690496178595de4faedb4917",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "secreto:",
+   "start": 0.212,
+   "end": 0.868
+  },
+  {
+   "w": "tuesta",
+   "start": 0.97,
+   "end": 1.333
+  },
+  {
+   "w": "cabezas",
+   "start": 1.383,
+   "end": 1.797
+  },
+  {
+   "w": "y",
+   "start": 1.857,
+   "end": 1.877
+  },
+  {
+   "w": "cáscaras",
+   "start": 1.929,
+   "end": 2.312
+  },
+  {
+   "w": "en",
+   "start": 2.372,
+   "end": 2.423
+  },
+  {
+   "w": "aceite,",
+   "start": 2.473,
+   "end": 2.989
+  },
+  {
+   "w": "a",
+   "start": 3.11,
+   "end": 3.15
+  },
+  {
+   "w": "fuego",
+   "start": 3.2,
+   "end": 3.432
+  },
+  {
+   "w": "fuerte,",
+   "start": 3.473,
+   "end": 3.887
+  },
+  {
+   "w": "unos",
+   "start": 4.028,
+   "end": 4.23
+  },
+  {
+   "w": "cinco",
+   "start": 4.27,
+   "end": 4.483
+  },
+  {
+   "w": "minutos,",
+   "start": 4.523,
+   "end": 5.048
+  },
+  {
+   "w": "y",
+   "start": 5.19,
+   "end": 5.25
+  },
+  {
+   "w": "aplástalas",
+   "start": 5.32,
+   "end": 5.836
+  },
+  {
+   "w": "para",
+   "start": 5.896,
+   "end": 6.047
+  },
+  {
+   "w": "que",
+   "start": 6.088,
+   "end": 6.178
+  },
+  {
+   "w": "suelten",
+   "start": 6.219,
+   "end": 6.542
+  },
+  {
+   "w": "su",
+   "start": 6.592,
+   "end": 6.673
+  },
+  {
+   "w": "jugo.",
+   "start": 6.714,
+   "end": 7.168
+  },
+  {
+   "w": "El",
+   "start": 7.39,
+   "end": 7.491
+  },
+  {
+   "w": "aceite",
+   "start": 7.551,
+   "end": 7.864
+  },
+  {
+   "w": "se",
+   "start": 7.905,
+   "end": 7.965
+  },
+  {
+   "w": "pone",
+   "start": 8.006,
+   "end": 8.177
+  },
+  {
+   "w": "rojo:",
+   "start": 8.228,
+   "end": 8.683
+  },
+  {
+   "w": "el",
+   "start": 8.803,
+   "end": 8.894
+  },
+  {
+   "w": "pigmento",
+   "start": 8.935,
+   "end": 9.329
+  },
+  {
+   "w": "del",
+   "start": 9.379,
+   "end": 9.47
+  },
+  {
+   "w": "marisco",
+   "start": 9.51,
+   "end": 9.853
+  },
+  {
+   "w": "se",
+   "start": 9.894,
+   "end": 9.975
+  },
+  {
+   "w": "disuelve",
+   "start": 10.025,
+   "end": 10.398
+  },
+  {
+   "w": "en",
+   "start": 10.418,
+   "end": 10.459
+  },
+  {
+   "w": "la",
+   "start": 10.51,
+   "end": 10.57
+  },
+  {
+   "w": "grasa.",
+   "start": 10.61,
+   "end": 11.156
+  },
+  {
+   "w": "Sin",
+   "start": 11.51,
+   "end": 11.67
+  },
+  {
+   "w": "tostar,",
+   "start": 11.711,
+   "end": 12.246
+  },
+  {
+   "w": "sabe",
+   "start": 12.438,
+   "end": 12.741
+  },
+  {
+   "w": "a",
+   "start": 12.791,
+   "end": 12.811
+  },
+  {
+   "w": "hervido.",
+   "start": 12.842,
+   "end": 13.73
+  }
+ ],
+ "chars": 224,
+ "vo": "El secreto: tuesta cabezas y cáscaras en aceite, a fuego fuerte, unos cinco minutos, y aplástalas para que suelten su jugo. El aceite se pone rojo: el pigmento del marisco se disuelve en la grasa. Sin tostar, sabe a hervido.",
+ "tempo": 1.15
+}
