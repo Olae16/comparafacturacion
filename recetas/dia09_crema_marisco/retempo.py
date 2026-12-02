@@ -7,6 +7,7 @@ Motivo: la voz de Gonzalo Varela sale a ~13,5 car/s y build.py no admite tempo p
 import json, os, sys, subprocess, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'plantilla'))
+sys.dont_write_bytecode = True
 import build
 TEMPO = float(sys.argv[1]) if len(sys.argv) > 1 else 1.15
 R = json.load(open(os.path.join(HERE, 'receta.json')))
