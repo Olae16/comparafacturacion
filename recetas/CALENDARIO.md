@@ -21,7 +21,7 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
 | 9 | Crema de marisco | Primero | Sabor a marisco de verdad: el secreto está en las cabezas | — |
 | 10 | **Pato Pekín casero** | Principal | Piel de cristal como en el restaurante: sécalo 24 h | Seguir |
 | 11 | Cordero asado que se deshace | Principal | Se deshace sin cuchillo: temperatura baja | — |
-| 12 | 5 canapés en 10 minutos | Entrante | Para salvar cualquier visita | Comentar |
+| 12 | **Tortilla de patatas chips de Ferran Adrià** | Aperitivo | El aperitivo de Nochebuena que hizo famoso Ferran Adrià: 5 minutos | Comentar |
 | 13 | Carrilleras al vino tinto | Principal | Se hacen solas y mejoran de un día a otro | — |
 | 14 | Tronco de Navidad | Dulce | El bizcocho que no se rompe al enrollar | Seguir |
 | 15 | Vieiras gratinadas | Entrante | Restaurante en 15 minutos | — |
@@ -32,11 +32,12 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
 | 20 | **Solomillo Wellington** | Principal | El plato estrella de Gordon Ramsay: el hojaldre que no se empapa | Comentar |
 | 21 | **Cochinillo asado** | Principal | Piel de cristal que se corta con un plato | Seguir |
 | 22 | Salsa rosa y cóctel de gambas | Entrante | La salsa rosa que no sabe a bote | — |
-| 23 | Nochebuena sin estrés | Plan | Qué preparar hoy para mañana | Seguir |
+| 23 | **Roscón de Reyes XO de Dabiz Muñoz** | Dulce | El roscón de Dabiz Muñoz: guayaba, chile y jengibre. Guárdalo para Reyes | Seguir |
 | 24 | Canelones de Sant Esteve | Principal | Con la carne de la sopa del día 1 | Seguir |
 
 > Día 24 cierra el círculo con el día 1 (aprovechar la *carn d'olla*).
-> Retiradas a petición del usuario: polvorones, mazapanes, galletas de jengibre, roscos de vino, ensalada de granada, turrón blando.
+> Retiradas a petición del usuario: polvorones, mazapanes, galletas de jengibre, roscos de vino, ensalada de granada, turrón blando, 5 canapés, Nochebuena sin estrés.
+> Chefs de la serie: Hermanos Torres (día 4), Ferran Adrià (día 12), Gordon Ramsay (día 20, verificar), Dabiz Muñoz (día 23).
 
 ## Notas de investigación ya verificadas
 - **Día 4 · Hermanos Torres:** técnica publicada en prensa (2026): cocer el pollo en leche y terminarlo
@@ -50,6 +51,18 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
   500 ml de nata. No hay receta "oficial" del bar: decir "la receta que publica el turismo de San Sebastián".
 - **Día 10 · Pato Pekín:** NO atribuir a David Muñoz (no hay receta suya verificada). Enfoque "como en el
   restaurante": secado de la piel, escaldado, laca, horno; servir con tortitas, cebolleta, pepino y hoisin.
+
+- **Día 12 · Ferran Adrià, tortilla de patatas chips:** Adrià la popularizó y dice que la hacía hace más de
+  20 años (con Lay's); el origen exacto se discute → decir "la tortilla que hizo famosa Ferran Adrià".
+  Técnica atribuida a él: batir el huevo en movimientos horizontales para no airearlo y cuajar menos de 2 min.
+  Cantidades orientativas en prensa: 5–6 huevos y 80–150 g de patatas fritas lisas finas, dejarlas empapar en el huevo.
+  Fuentes: Vozpópuli, Directo al Paladar, Irish Times, El Español, Vitónica.
+- **Día 23 · Dabiz Muñoz, Roscón de Reyes XO con chantilly de guayaba, chiles y jengibre:** receta publicada
+  por la Guía Michelin ("Receta para Navidad", ene. 2023):
+  https://guide.michelin.com/es/es/articulo/dining-in/receta-para-navidad-roscon-de-reyes-xo-con-chantilly-de-guayaba-chiles-y-jengibre
+  Leer la receta original y respetarla; si hay que simplificar algo para casa, decirlo.
+- **Otras de Dabiz verificadas (reserva):** alitas al vapor rebozadas solo con maicena (El Español, 2026);
+  gambas al ajillo exprés para Nochevieja (ESdiario, dic. 2025).
 
 ## Métricas a apuntar de cada reel (Instagram > Estadísticas)
 | Día | Reproducciones | Retención 3 s | % visto medio | Guardados | Compartidos | Comentarios | Seguidores ganados |
