@@ -1,0 +1,107 @@
+{
+ "key": "11f3be42d25992e847188bb4e3ec3a1489a2065d",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.609
+  },
+  {
+   "w": "a",
+   "start": 0.638,
+   "end": 0.658
+  },
+  {
+   "w": "quien",
+   "start": 0.697,
+   "end": 0.861
+  },
+  {
+   "w": "siempre",
+   "start": 0.919,
+   "end": 1.2
+  },
+  {
+   "w": "pide",
+   "start": 1.238,
+   "end": 1.423
+  },
+  {
+   "w": "croquetas",
+   "start": 1.471,
+   "end": 1.935
+  },
+  {
+   "w": "en",
+   "start": 1.983,
+   "end": 2.042
+  },
+  {
+   "w": "Navidad.",
+   "start": 2.09,
+   "end": 2.612
+  },
+  {
+   "w": "Y",
+   "start": 2.913,
+   "end": 2.999
+  },
+  {
+   "w": "cuéntame",
+   "start": 3.087,
+   "end": 3.483
+  },
+  {
+   "w": "en",
+   "start": 3.503,
+   "end": 3.551
+  },
+  {
+   "w": "comentarios:",
+   "start": 3.599,
+   "end": 4.412
+  },
+  {
+   "w": "¿tú",
+   "start": 4.527,
+   "end": 4.779
+  },
+  {
+   "w": "las",
+   "start": 4.848,
+   "end": 4.973
+  },
+  {
+   "w": "haces",
+   "start": 5.022,
+   "end": 5.283
+  },
+  {
+   "w": "con",
+   "start": 5.341,
+   "end": 5.476
+  },
+  {
+   "w": "cebolla",
+   "start": 5.515,
+   "end": 5.95
+  },
+  {
+   "w": "o",
+   "start": 6.066,
+   "end": 6.153
+  },
+  {
+   "w": "sin",
+   "start": 6.221,
+   "end": 6.395
+  },
+  {
+   "w": "cebolla?",
+   "start": 6.434,
+   "end": 7.159
+  }
+ ],
+ "chars": 120,
+ "tempo": 1.2
+}

@@ -1,0 +1,77 @@
+{
+ "key": "7a88c85f0f2419d3aa3c17611fa5c13a3870c109",
+ "words": [
+  {
+   "w": "Escúrrelas",
+   "start": 0.0,
+   "end": 0.687
+  },
+  {
+   "w": "sobre",
+   "start": 0.707,
+   "end": 0.938
+  },
+  {
+   "w": "papel",
+   "start": 0.978,
+   "end": 1.278
+  },
+  {
+   "w": "y",
+   "start": 1.326,
+   "end": 1.345
+  },
+  {
+   "w": "a",
+   "start": 1.383,
+   "end": 1.403
+  },
+  {
+   "w": "la",
+   "start": 1.442,
+   "end": 1.509
+  },
+  {
+   "w": "mesa.",
+   "start": 1.558,
+   "end": 2.051
+  },
+  {
+   "w": "¿Las",
+   "start": 2.264,
+   "end": 2.516
+  },
+  {
+   "w": "has",
+   "start": 2.573,
+   "end": 2.661
+  },
+  {
+   "w": "congelado?",
+   "start": 2.728,
+   "end": 3.483
+  },
+  {
+   "w": "Fríelas",
+   "start": 3.88,
+   "end": 4.296
+  },
+  {
+   "w": "directamente,",
+   "start": 4.334,
+   "end": 5.098
+  },
+  {
+   "w": "sin",
+   "start": 5.215,
+   "end": 5.457
+  },
+  {
+   "w": "descongelar.",
+   "start": 5.505,
+   "end": 6.734
+  }
+ ],
+ "chars": 94,
+ "tempo": 1.2
+}
