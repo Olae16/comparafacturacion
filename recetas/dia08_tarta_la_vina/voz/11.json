@@ -4,87 +4,87 @@
   {
    "w": "Desmóldala",
    "start": 0.0,
-   "end": 0.65
+   "end": 0.659
   },
   {
    "w": "fría",
-   "start": 0.724,
-   "end": 1.125
+   "start": 0.733,
+   "end": 1.134
   },
   {
    "w": "y",
-   "start": 1.214,
-   "end": 1.309
+   "start": 1.514,
+   "end": 1.609
   },
   {
    "w": "sácala",
-   "start": 1.415,
-   "end": 1.825
+   "start": 1.715,
+   "end": 2.125
   },
   {
    "w": "de",
-   "start": 1.878,
-   "end": 1.942
+   "start": 2.178,
+   "end": 2.242
   },
   {
    "w": "la",
-   "start": 1.985,
-   "end": 2.058
+   "start": 2.285,
+   "end": 2.358
   },
   {
    "w": "nevera",
-   "start": 2.122,
-   "end": 2.448
+   "start": 2.422,
+   "end": 2.748
   },
   {
    "w": "media",
-   "start": 2.512,
-   "end": 2.786
+   "start": 2.812,
+   "end": 3.086
   },
   {
    "w": "hora",
-   "start": 2.807,
-   "end": 3.029
+   "start": 3.107,
+   "end": 3.329
   },
   {
    "w": "antes",
-   "start": 3.05,
-   "end": 3.335
+   "start": 3.35,
+   "end": 3.635
   },
   {
    "w": "de",
-   "start": 3.377,
-   "end": 3.441
+   "start": 3.677,
+   "end": 3.741
   },
   {
    "w": "servir:",
-   "start": 3.494,
-   "end": 3.923
+   "start": 3.794,
+   "end": 4.321
   },
   {
    "w": "así",
-   "start": 3.992,
-   "end": 4.287
+   "start": 4.701,
+   "end": 4.996
   },
   {
    "w": "vuelve",
-   "start": 4.33,
-   "end": 4.605
+   "start": 5.039,
+   "end": 5.314
   },
   {
    "w": "a",
-   "start": 4.635,
-   "end": 4.657
+   "start": 5.345,
+   "end": 5.366
   },
   {
    "w": "estar",
-   "start": 4.678,
-   "end": 4.91
+   "start": 5.387,
+   "end": 5.619
   },
   {
    "w": "cremosa.",
-   "start": 4.974,
-   "end": 5.591
+   "start": 5.683,
+   "end": 6.5
   }
  ],
  "chars": 93,
@@ -92,6 +92,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 7.384,
-  "new_dur": 5.591
+  "new_dur": 6.5
  }
 }

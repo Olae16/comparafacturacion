@@ -4,142 +4,142 @@
   {
    "w": "Al",
    "start": 0.0,
-   "end": 0.142
+   "end": 0.151
   },
   {
    "w": "enfriarse",
-   "start": 0.195,
-   "end": 0.806
+   "start": 0.204,
+   "end": 0.815
   },
   {
    "w": "se",
-   "start": 0.88,
-   "end": 0.986
+   "start": 0.889,
+   "end": 0.995
   },
   {
    "w": "hunde",
-   "start": 1.007,
-   "end": 1.229
+   "start": 1.016,
+   "end": 1.238
   },
   {
    "w": "un",
-   "start": 1.271,
-   "end": 1.335
+   "start": 1.28,
+   "end": 1.344
   },
   {
    "w": "poco",
-   "start": 1.408,
-   "end": 1.873
+   "start": 1.417,
+   "end": 1.882
   },
   {
    "w": "y",
-   "start": 1.936,
-   "end": 2.01
+   "start": 2.209,
+   "end": 2.283
   },
   {
    "w": "el",
-   "start": 2.074,
-   "end": 2.168
+   "start": 2.346,
+   "end": 2.441
   },
   {
    "w": "centro",
-   "start": 2.242,
-   "end": 2.559
+   "start": 2.515,
+   "end": 2.832
   },
   {
    "w": "termina",
-   "start": 2.612,
-   "end": 3.013
+   "start": 2.885,
+   "end": 3.285
   },
   {
    "w": "de",
-   "start": 3.055,
-   "end": 3.129
+   "start": 3.327,
+   "end": 3.402
   },
   {
    "w": "cuajar:",
-   "start": 3.182,
-   "end": 3.709
+   "start": 3.455,
+   "end": 3.982
   },
   {
    "w": "es",
-   "start": 3.815,
-   "end": 3.973
+   "start": 4.087,
+   "end": 4.245
   },
   {
    "w": "normal.",
-   "start": 4.068,
-   "end": 4.733
+   "start": 4.341,
+   "end": 5.005
   },
   {
    "w": "Dos",
-   "start": 4.831,
-   "end": 5.064
+   "start": 5.122,
+   "end": 5.355
   },
   {
    "w": "horas",
-   "start": 5.126,
-   "end": 5.391
+   "start": 5.417,
+   "end": 5.682
   },
   {
    "w": "fuera,",
-   "start": 5.485,
-   "end": 5.968
+   "start": 5.776,
+   "end": 6.294
   },
   {
    "w": "y",
-   "start": 5.999,
-   "end": 6.073
+   "start": 6.399,
+   "end": 6.473
   },
   {
    "w": "luego",
-   "start": 6.147,
-   "end": 6.432
+   "start": 6.547,
+   "end": 6.832
   },
   {
    "w": "mínimo",
-   "start": 6.485,
-   "end": 6.833
+   "start": 6.885,
+   "end": 7.233
   },
   {
    "w": "cuatro",
-   "start": 6.896,
-   "end": 7.203
+   "start": 7.296,
+   "end": 7.603
   },
   {
    "w": "en",
-   "start": 7.234,
-   "end": 7.276
+   "start": 7.634,
+   "end": 7.676
   },
   {
    "w": "la",
-   "start": 7.318,
-   "end": 7.382
+   "start": 7.718,
+   "end": 7.782
   },
   {
    "w": "nevera,",
-   "start": 7.435,
-   "end": 7.923
+   "start": 7.835,
+   "end": 8.341
   },
   {
    "w": "mejor",
-   "start": 8.016,
-   "end": 8.365
+   "start": 8.444,
+   "end": 8.793
   },
   {
    "w": "toda",
-   "start": 8.428,
-   "end": 8.65
+   "start": 8.855,
+   "end": 9.077
   },
   {
    "w": "la",
-   "start": 8.693,
-   "end": 8.776
+   "start": 9.12,
+   "end": 9.204
   },
   {
    "w": "noche.",
-   "start": 8.829,
-   "end": 9.402
+   "start": 9.256,
+   "end": 9.938
   }
  ],
  "chars": 145,
@@ -147,6 +147,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 11.842,
-  "new_dur": 9.402
+  "new_dur": 9.938
  }
 }

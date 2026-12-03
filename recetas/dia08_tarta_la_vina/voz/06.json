@@ -4,177 +4,177 @@
   {
    "w": "Añade",
    "start": 0.0,
-   "end": 0.435
+   "end": 0.444
   },
   {
    "w": "los",
-   "start": 0.487,
-   "end": 0.645
+   "start": 0.496,
+   "end": 0.655
   },
   {
    "w": "huevos",
-   "start": 0.719,
-   "end": 1.057
+   "start": 0.728,
+   "end": 1.066
   },
   {
    "w": "de",
-   "start": 1.11,
-   "end": 1.184
+   "start": 1.119,
+   "end": 1.193
   },
   {
    "w": "uno",
-   "start": 1.257,
-   "end": 1.426
+   "start": 1.266,
+   "end": 1.435
   },
   {
    "w": "en",
-   "start": 1.468,
-   "end": 1.532
+   "start": 1.477,
+   "end": 1.541
   },
   {
    "w": "uno,",
-   "start": 1.627,
-   "end": 2.028
+   "start": 1.636,
+   "end": 2.037
   },
   {
    "w": "después",
-   "start": 2.13,
-   "end": 2.574
+   "start": 2.248,
+   "end": 2.692
   },
   {
    "w": "la",
-   "start": 2.647,
-   "end": 2.742
+   "start": 2.765,
+   "end": 2.86
   },
   {
    "w": "nata",
-   "start": 2.805,
-   "end": 3.227
+   "start": 2.924,
+   "end": 3.345
   },
   {
    "w": "y,",
-   "start": 3.335,
-   "end": 3.41
+   "start": 3.681,
+   "end": 3.755
   },
   {
    "w": "al",
-   "start": 3.441,
-   "end": 3.536
+   "start": 3.786,
+   "end": 3.882
   },
   {
    "w": "final,",
-   "start": 3.589,
-   "end": 4.095
+   "start": 3.935,
+   "end": 4.567
   },
   {
    "w": "la",
-   "start": 4.17,
-   "end": 4.296
+   "start": 4.779,
+   "end": 4.905
   },
   {
    "w": "harina",
-   "start": 4.328,
-   "end": 4.624
+   "start": 4.937,
+   "end": 5.233
   },
   {
    "w": "tamizada.",
-   "start": 4.687,
-   "end": 5.468
+   "start": 5.296,
+   "end": 6.095
   },
   {
    "w": "A",
-   "start": 5.507,
-   "end": 5.603
+   "start": 6.135,
+   "end": 6.23
   },
   {
    "w": "velocidad",
-   "start": 5.666,
-   "end": 6.246
+   "start": 6.294,
+   "end": 6.874
   },
   {
    "w": "baja",
-   "start": 6.299,
-   "end": 6.647
+   "start": 6.926,
+   "end": 7.275
   },
   {
    "w": "y",
-   "start": 6.69,
-   "end": 6.711
+   "start": 7.317,
+   "end": 7.338
   },
   {
    "w": "lo",
-   "start": 6.775,
-   "end": 6.88
+   "start": 7.402,
+   "end": 7.507
   },
   {
    "w": "justo:",
-   "start": 6.933,
-   "end": 7.559
+   "start": 7.56,
+   "end": 8.245
   },
   {
    "w": "si",
-   "start": 7.647,
-   "end": 7.795
+   "start": 8.402,
+   "end": 8.55
   },
   {
    "w": "metes",
-   "start": 7.848,
-   "end": 8.133
+   "start": 8.603,
+   "end": 8.887
   },
   {
    "w": "aire,",
-   "start": 8.196,
-   "end": 8.595
+   "start": 8.951,
+   "end": 9.395
   },
   {
    "w": "sube",
-   "start": 8.687,
-   "end": 9.025
+   "start": 9.542,
+   "end": 9.88
   },
   {
    "w": "de",
-   "start": 9.078,
-   "end": 9.163
+   "start": 9.933,
+   "end": 10.017
   },
   {
    "w": "más",
-   "start": 9.225,
-   "end": 9.585
+   "start": 10.08,
+   "end": 10.439
   },
   {
    "w": "y",
-   "start": 9.689,
-   "end": 9.764
+   "start": 10.553,
+   "end": 10.627
   },
   {
    "w": "luego",
-   "start": 9.837,
-   "end": 10.112
+   "start": 10.701,
+   "end": 10.975
   },
   {
    "w": "se",
-   "start": 10.165,
-   "end": 10.249
+   "start": 11.028,
+   "end": 11.113
   },
   {
    "w": "agrieta",
-   "start": 10.281,
-   "end": 10.745
+   "start": 11.145,
+   "end": 11.608
   },
   {
    "w": "y",
-   "start": 10.819,
-   "end": 10.861
+   "start": 11.683,
+   "end": 11.725
   },
   {
    "w": "se",
-   "start": 10.956,
-   "end": 11.072
+   "start": 11.82,
+   "end": 11.935
   },
   {
    "w": "hunde.",
-   "start": 11.104,
-   "end": 11.518
+   "start": 11.967,
+   "end": 12.418
   }
  ],
  "chars": 167,
@@ -182,6 +182,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 15.279,
-  "new_dur": 11.518
+  "new_dur": 12.418
  }
 }

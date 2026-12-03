@@ -4,147 +4,147 @@
   {
    "w": "La",
    "start": 0.0,
-   "end": 0.154
+   "end": 0.163
   },
   {
    "w": "creó",
-   "start": 0.206,
-   "end": 0.481
+   "start": 0.215,
+   "end": 0.49
   },
   {
    "w": "Santiago",
-   "start": 0.534,
-   "end": 1.04
+   "start": 0.543,
+   "end": 1.049
   },
   {
    "w": "Rivera",
-   "start": 1.093,
-   "end": 1.505
+   "start": 1.102,
+   "end": 1.514
   },
   {
    "w": "en",
-   "start": 1.568,
-   "end": 1.695
+   "start": 1.577,
+   "end": 1.704
   },
   {
    "w": "el",
-   "start": 1.768,
-   "end": 1.832
+   "start": 1.777,
+   "end": 1.841
   },
   {
    "w": "bar",
-   "start": 1.885,
-   "end": 2.043
+   "start": 1.894,
+   "end": 2.052
   },
   {
    "w": "La",
-   "start": 2.106,
-   "end": 2.18
+   "start": 2.115,
+   "end": 2.189
   },
   {
    "w": "Viña,",
-   "start": 2.244,
-   "end": 2.665
+   "start": 2.253,
+   "end": 2.675
   },
   {
    "w": "en",
-   "start": 2.697,
-   "end": 2.824
+   "start": 2.706,
+   "end": 2.833
   },
   {
    "w": "San",
-   "start": 2.876,
-   "end": 3.014
+   "start": 2.885,
+   "end": 3.023
   },
   {
    "w": "Sebastián.",
-   "start": 3.066,
-   "end": 3.858
+   "start": 3.075,
+   "end": 3.867
   },
   {
    "w": "El",
-   "start": 4.012,
-   "end": 4.17
+   "start": 4.048,
+   "end": 4.206
   },
   {
    "w": "bar",
-   "start": 4.213,
-   "end": 4.381
+   "start": 4.249,
+   "end": 4.417
   },
   {
    "w": "no",
-   "start": 4.445,
-   "end": 4.518
+   "start": 4.481,
+   "end": 4.555
   },
   {
    "w": "publica",
-   "start": 4.561,
-   "end": 4.93
+   "start": 4.597,
+   "end": 4.966
   },
   {
    "w": "su",
-   "start": 4.983,
-   "end": 5.099
+   "start": 5.019,
+   "end": 5.135
   },
   {
    "w": "receta,",
-   "start": 5.173,
-   "end": 5.75
+   "start": 5.209,
+   "end": 5.85
   },
   {
    "w": "así",
-   "start": 5.817,
-   "end": 6.081
+   "start": 5.926,
+   "end": 6.19
   },
   {
    "w": "que",
-   "start": 6.134,
-   "end": 6.207
+   "start": 6.243,
+   "end": 6.316
   },
   {
    "w": "usamos",
-   "start": 6.239,
-   "end": 6.587
+   "start": 6.348,
+   "end": 6.696
   },
   {
    "w": "la",
-   "start": 6.64,
-   "end": 6.704
+   "start": 6.749,
+   "end": 6.813
   },
   {
    "w": "que",
-   "start": 6.766,
-   "end": 6.841
+   "start": 6.875,
+   "end": 6.95
   },
   {
    "w": "publica",
-   "start": 6.894,
-   "end": 7.252
+   "start": 7.003,
+   "end": 7.361
   },
   {
    "w": "el",
-   "start": 7.274,
-   "end": 7.315
+   "start": 7.383,
+   "end": 7.425
   },
   {
    "w": "turismo",
-   "start": 7.379,
-   "end": 7.791
+   "start": 7.488,
+   "end": 7.9
   },
   {
    "w": "de",
-   "start": 7.833,
-   "end": 7.896
+   "start": 7.942,
+   "end": 8.005
   },
   {
    "w": "San",
-   "start": 7.949,
-   "end": 8.086
+   "start": 8.058,
+   "end": 8.195
   },
   {
    "w": "Sebastián.",
-   "start": 8.139,
-   "end": 8.837
+   "start": 8.248,
+   "end": 9.037
   }
  ],
  "chars": 148,
@@ -152,6 +152,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 11.146,
-  "new_dur": 8.836
+  "new_dur": 9.036
  }
 }

@@ -4,62 +4,62 @@
   {
    "w": "Aquí",
    "start": 0.0,
-   "end": 0.27
+   "end": 0.279
   },
   {
    "w": "lo",
-   "start": 0.312,
-   "end": 0.396
+   "start": 0.321,
+   "end": 0.405
   },
   {
    "w": "tienes",
-   "start": 0.438,
-   "end": 0.724
+   "start": 0.447,
+   "end": 0.733
   },
   {
    "w": "todo.",
-   "start": 0.797,
-   "end": 1.195
+   "start": 0.806,
+   "end": 1.26
   },
   {
    "w": "Guarda",
-   "start": 1.295,
-   "end": 1.654
+   "start": 1.376,
+   "end": 1.735
   },
   {
    "w": "el",
-   "start": 1.675,
-   "end": 1.727
+   "start": 1.756,
+   "end": 1.809
   },
   {
    "w": "vídeo",
-   "start": 1.78,
-   "end": 2.076
+   "start": 1.862,
+   "end": 2.158
   },
   {
    "w": "para",
-   "start": 2.118,
-   "end": 2.297
+   "start": 2.2,
+   "end": 2.379
   },
   {
    "w": "el",
-   "start": 2.319,
-   "end": 2.361
+   "start": 2.401,
+   "end": 2.443
   },
   {
    "w": "postre",
-   "start": 2.425,
-   "end": 2.741
+   "start": 2.506,
+   "end": 2.823
   },
   {
    "w": "de",
-   "start": 2.783,
-   "end": 2.846
+   "start": 2.865,
+   "end": 2.928
   },
   {
    "w": "Navidad.",
-   "start": 2.888,
-   "end": 3.464
+   "start": 2.97,
+   "end": 3.564
   }
  ],
  "chars": 63,
@@ -67,6 +67,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 4.69,
-  "new_dur": 3.464
+  "new_dur": 3.564
  }
 }

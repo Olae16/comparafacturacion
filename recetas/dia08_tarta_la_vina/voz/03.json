@@ -4,72 +4,72 @@
   {
    "w": "Es",
    "start": 0.0,
-   "end": 0.176
+   "end": 0.185
   },
   {
    "w": "para",
-   "start": 0.25,
-   "end": 0.504
+   "start": 0.259,
+   "end": 0.513
   },
   {
    "w": "diez",
-   "start": 0.566,
-   "end": 0.82
+   "start": 0.575,
+   "end": 0.829
   },
   {
    "w": "o",
-   "start": 0.946,
-   "end": 1.042
+   "start": 0.955,
+   "end": 1.051
   },
   {
    "w": "doce",
-   "start": 1.095,
-   "end": 1.379
+   "start": 1.104,
+   "end": 1.388
   },
   {
    "w": "raciones.",
-   "start": 1.443,
-   "end": 2.259
+   "start": 1.452,
+   "end": 2.286
   },
   {
    "w": "Guarda",
-   "start": 2.331,
-   "end": 2.711
+   "start": 2.513,
+   "end": 2.893
   },
   {
    "w": "el",
-   "start": 2.732,
-   "end": 2.785
+   "start": 2.914,
+   "end": 2.966
   },
   {
    "w": "vídeo:",
-   "start": 2.837,
-   "end": 3.286
+   "start": 3.019,
+   "end": 3.526
   },
   {
    "w": "las",
-   "start": 3.361,
-   "end": 3.529
+   "start": 3.906,
+   "end": 4.075
   },
   {
    "w": "cantidades,",
-   "start": 3.604,
-   "end": 4.426
+   "start": 4.149,
+   "end": 4.972
   },
   {
    "w": "en",
-   "start": 4.469,
-   "end": 4.585
+   "start": 5.015,
+   "end": 5.13
   },
   {
    "w": "la",
-   "start": 4.637,
-   "end": 4.712
+   "start": 5.183,
+   "end": 5.257
   },
   {
    "w": "descripción.",
-   "start": 4.765,
-   "end": 5.782
+   "start": 5.31,
+   "end": 6.355
   }
  ],
  "chars": 81,
@@ -77,6 +77,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 7.43,
-  "new_dur": 5.782
+  "new_dur": 6.355
  }
 }

@@ -24,132 +24,132 @@
   {
    "w": "molde.",
    "start": 1.274,
-   "end": 1.768
+   "end": 1.855
   },
   {
    "w": "Si",
-   "start": 1.845,
-   "end": 1.983
+   "start": 2.009,
+   "end": 2.146
   },
   {
    "w": "los",
-   "start": 2.035,
-   "end": 2.173
+   "start": 2.199,
+   "end": 2.336
   },
   {
    "w": "bordes",
-   "start": 2.225,
-   "end": 2.531
+   "start": 2.389,
+   "end": 2.695
   },
   {
    "w": "están",
-   "start": 2.584,
-   "end": 2.826
+   "start": 2.747,
+   "end": 2.99
   },
   {
    "w": "firmes",
-   "start": 2.901,
-   "end": 3.334
+   "start": 3.065,
+   "end": 3.497
   },
   {
    "w": "y",
-   "start": 3.407,
-   "end": 3.449
+   "start": 3.571,
+   "end": 3.613
   },
   {
    "w": "el",
-   "start": 3.502,
-   "end": 3.576
+   "start": 3.665,
+   "end": 3.74
   },
   {
    "w": "centro",
-   "start": 3.629,
-   "end": 3.966
+   "start": 3.793,
+   "end": 4.13
   },
   {
    "w": "tiembla",
-   "start": 4.019,
-   "end": 4.357
+   "start": 4.183,
+   "end": 4.521
   },
   {
    "w": "como",
-   "start": 4.41,
-   "end": 4.621
+   "start": 4.574,
+   "end": 4.785
   },
   {
    "w": "un",
-   "start": 4.664,
-   "end": 4.705
+   "start": 4.827,
+   "end": 4.869
   },
   {
    "w": "flan,",
-   "start": 4.779,
-   "end": 5.177
+   "start": 4.943,
+   "end": 5.397
   },
   {
    "w": "sácala.",
-   "start": 5.29,
-   "end": 5.895
+   "start": 5.608,
+   "end": 6.305
   },
   {
    "w": "Si",
-   "start": 5.975,
-   "end": 6.165
+   "start": 6.548,
+   "end": 6.738
   },
   {
    "w": "ya",
-   "start": 6.207,
-   "end": 6.292
+   "start": 6.78,
+   "end": 6.865
   },
   {
    "w": "no",
-   "start": 6.345,
-   "end": 6.419
+   "start": 6.917,
+   "end": 6.992
   },
   {
    "w": "tiembla,",
-   "start": 6.472,
-   "end": 6.977
+   "start": 7.045,
+   "end": 7.625
   },
   {
    "w": "quedará",
-   "start": 7.024,
-   "end": 7.394
+   "start": 7.751,
+   "end": 8.121
   },
   {
    "w": "firme,",
-   "start": 7.467,
-   "end": 7.95
+   "start": 8.195,
+   "end": 8.695
   },
   {
    "w": "como",
-   "start": 7.999,
-   "end": 8.221
+   "start": 8.745,
+   "end": 8.966
   },
   {
    "w": "una",
-   "start": 8.274,
-   "end": 8.411
+   "start": 9.019,
+   "end": 9.156
   },
   {
    "w": "tarta",
-   "start": 8.474,
-   "end": 8.759
+   "start": 9.219,
+   "end": 9.505
   },
   {
    "w": "de",
-   "start": 8.801,
-   "end": 8.865
+   "start": 9.546,
+   "end": 9.61
   },
   {
    "w": "queso",
-   "start": 8.917,
-   "end": 9.139
+   "start": 9.663,
+   "end": 9.885
   },
   {
    "w": "normal.",
-   "start": 9.202,
-   "end": 9.709
+   "start": 9.947,
+   "end": 10.527
   }
  ],
  "chars": 159,
@@ -157,6 +157,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 12.539,
-  "new_dur": 9.709
+  "new_dur": 10.527
  }
 }

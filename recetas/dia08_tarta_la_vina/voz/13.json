@@ -34,52 +34,52 @@
   {
    "w": "postre.",
    "start": 1.71,
-   "end": 2.232
+   "end": 2.25
   },
   {
    "w": "Y",
-   "start": 2.271,
-   "end": 2.345
+   "start": 2.289,
+   "end": 2.364
   },
   {
    "w": "cuéntame",
-   "start": 2.44,
-   "end": 2.862
+   "start": 2.458,
+   "end": 2.88
   },
   {
    "w": "en",
-   "start": 2.884,
-   "end": 2.925
+   "start": 2.902,
+   "end": 2.944
   },
   {
    "w": "comentarios:",
-   "start": 2.978,
-   "end": 3.928
+   "start": 2.996,
+   "end": 3.946
   },
   {
    "w": "¿la",
-   "start": 3.932,
-   "end": 4.095
+   "start": 3.959,
+   "end": 4.131
   },
   {
    "w": "prefieres",
-   "start": 4.147,
-   "end": 4.644
+   "start": 4.184,
+   "end": 4.68
   },
   {
    "w": "líquida",
-   "start": 4.706,
-   "end": 5.182
+   "start": 4.743,
+   "end": 5.218
   },
   {
    "w": "o",
-   "start": 5.276,
-   "end": 5.35
+   "start": 5.313,
+   "end": 5.386
   },
   {
    "w": "cuajada?",
-   "start": 5.403,
-   "end": 6.064
+   "start": 5.439,
+   "end": 6.182
   }
  ],
  "chars": 102,
@@ -87,6 +87,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 7.755,
-  "new_dur": 6.064
+  "new_dur": 6.182
  }
 }

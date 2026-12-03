@@ -24,92 +24,92 @@
   {
    "w": "ambiente,",
    "start": 1.188,
-   "end": 1.841
+   "end": 2.001
   },
   {
    "w": "mezcla",
-   "start": 1.921,
-   "end": 2.333
+   "start": 2.212,
+   "end": 2.624
   },
   {
    "w": "el",
-   "start": 2.354,
-   "end": 2.406
+   "start": 2.645,
+   "end": 2.697
   },
   {
    "w": "queso",
-   "start": 2.48,
-   "end": 2.734
+   "start": 2.771,
+   "end": 3.025
   },
   {
    "w": "con",
-   "start": 2.786,
-   "end": 2.913
+   "start": 3.077,
+   "end": 3.204
   },
   {
    "w": "el",
-   "start": 2.965,
-   "end": 3.04
+   "start": 3.256,
+   "end": 3.331
   },
   {
    "w": "azúcar",
-   "start": 3.103,
-   "end": 3.62
+   "start": 3.394,
+   "end": 3.911
   },
   {
    "w": "hasta",
-   "start": 3.684,
-   "end": 4.032
+   "start": 3.975,
+   "end": 4.323
   },
   {
    "w": "que",
-   "start": 4.074,
-   "end": 4.158
+   "start": 4.365,
+   "end": 4.449
   },
   {
    "w": "no",
-   "start": 4.222,
-   "end": 4.306
+   "start": 4.513,
+   "end": 4.597
   },
   {
    "w": "quede",
-   "start": 4.369,
-   "end": 4.57
+   "start": 4.66,
+   "end": 4.861
   },
   {
    "w": "ningún",
-   "start": 4.623,
-   "end": 4.918
+   "start": 4.914,
+   "end": 5.209
   },
   {
    "w": "grumo.",
-   "start": 4.971,
-   "end": 5.386
+   "start": 5.262,
+   "end": 5.759
   },
   {
    "w": "El",
-   "start": 5.431,
-   "end": 5.568
+   "start": 5.813,
+   "end": 5.95
   },
   {
    "w": "queso",
-   "start": 5.632,
-   "end": 5.875
+   "start": 6.014,
+   "end": 6.256
   },
   {
    "w": "frío",
-   "start": 5.948,
-   "end": 6.191
+   "start": 6.33,
+   "end": 6.573
   },
   {
    "w": "hace",
-   "start": 6.223,
-   "end": 6.413
+   "start": 6.605,
+   "end": 6.795
   },
   {
    "w": "grumos.",
-   "start": 6.465,
-   "end": 7.046
+   "start": 6.847,
+   "end": 7.591
   }
  ],
  "chars": 122,
@@ -117,6 +117,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 9.149,
-  "new_dur": 7.045
+  "new_dur": 7.591
  }
 }

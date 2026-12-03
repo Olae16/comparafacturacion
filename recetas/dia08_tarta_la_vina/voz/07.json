@@ -4,107 +4,107 @@
   {
    "w": "Al",
    "start": 0.0,
-   "end": 0.174
+   "end": 0.183
   },
   {
    "w": "horno",
-   "start": 0.215,
-   "end": 0.469
+   "start": 0.225,
+   "end": 0.478
   },
   {
    "w": "precalentado",
-   "start": 0.522,
-   "end": 1.26
+   "start": 0.531,
+   "end": 1.269
   },
   {
    "w": "a",
-   "start": 1.324,
-   "end": 1.345
+   "start": 1.333,
+   "end": 1.354
   },
   {
    "w": "doscientos",
-   "start": 1.397,
-   "end": 1.967
+   "start": 1.406,
+   "end": 1.976
   },
   {
    "w": "grados,",
-   "start": 2.042,
-   "end": 2.577
+   "start": 2.051,
+   "end": 2.631
   },
   {
    "w": "arriba",
-   "start": 2.633,
-   "end": 3.055
+   "start": 2.842,
+   "end": 3.265
   },
   {
    "w": "y",
-   "start": 3.129,
-   "end": 3.15
+   "start": 3.338,
+   "end": 3.359
   },
   {
    "w": "abajo,",
-   "start": 3.203,
-   "end": 3.72
+   "start": 3.412,
+   "end": 3.929
   },
   {
    "w": "sin",
-   "start": 3.794,
-   "end": 3.984
+   "start": 4.003,
+   "end": 4.193
   },
   {
    "w": "ventilador.",
-   "start": 4.026,
-   "end": 4.805
+   "start": 4.235,
+   "end": 5.077
   },
   {
    "w": "Unos",
-   "start": 4.849,
-   "end": 5.165
+   "start": 5.122,
+   "end": 5.438
   },
   {
    "w": "cincuenta",
-   "start": 5.186,
-   "end": 5.651
+   "start": 5.459,
+   "end": 5.924
   },
   {
    "w": "minutos,",
-   "start": 5.704,
-   "end": 6.35
+   "start": 5.976,
+   "end": 6.705
   },
   {
    "w": "pero",
-   "start": 6.374,
-   "end": 6.595
+   "start": 6.937,
+   "end": 7.159
   },
   {
    "w": "empieza",
-   "start": 6.616,
-   "end": 6.975
+   "start": 7.18,
+   "end": 7.539
   },
   {
    "w": "a",
-   "start": 6.996,
-   "end": 7.017
+   "start": 7.56,
+   "end": 7.581
   },
   {
    "w": "mirarla",
-   "start": 7.07,
-   "end": 7.461
+   "start": 7.634,
+   "end": 8.025
   },
   {
    "w": "a",
-   "start": 7.482,
-   "end": 7.503
+   "start": 8.045,
+   "end": 8.066
   },
   {
    "w": "los",
-   "start": 7.545,
-   "end": 7.683
+   "start": 8.109,
+   "end": 8.246
   },
   {
    "w": "cuarenta.",
-   "start": 7.745,
-   "end": 8.436
+   "start": 8.309,
+   "end": 9.073
   }
  ],
  "chars": 137,
@@ -112,6 +112,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 10.542,
-  "new_dur": 8.436
+  "new_dur": 9.073
  }
 }

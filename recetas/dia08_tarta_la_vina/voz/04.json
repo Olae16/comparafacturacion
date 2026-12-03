@@ -39,72 +39,72 @@
   {
    "w": "arrúgalo:",
    "start": 2.354,
-   "end": 2.995
+   "end": 3.061
   },
   {
    "w": "así",
-   "start": 3.054,
-   "end": 3.349
+   "start": 3.335,
+   "end": 3.631
   },
   {
    "w": "se",
-   "start": 3.412,
-   "end": 3.496
+   "start": 3.694,
+   "end": 3.778
   },
   {
    "w": "adapta",
-   "start": 3.539,
-   "end": 3.876
+   "start": 3.821,
+   "end": 4.158
   },
   {
    "w": "al",
-   "start": 3.898,
-   "end": 3.961
+   "start": 4.18,
+   "end": 4.243
   },
   {
    "w": "molde.",
-   "start": 4.025,
-   "end": 4.459
+   "start": 4.306,
+   "end": 4.759
   },
   {
    "w": "Que",
-   "start": 4.481,
-   "end": 4.607
+   "start": 4.79,
+   "end": 4.916
   },
   {
    "w": "sobresalga",
-   "start": 4.66,
-   "end": 5.23
+   "start": 4.969,
+   "end": 5.539
   },
   {
    "w": "bastante,",
-   "start": 5.272,
-   "end": 5.886
+   "start": 5.581,
+   "end": 6.267
   },
   {
    "w": "porque",
-   "start": 5.912,
-   "end": 6.207
+   "start": 6.394,
+   "end": 6.689
   },
   {
    "w": "la",
-   "start": 6.26,
-   "end": 6.335
+   "start": 6.742,
+   "end": 6.816
   },
   {
    "w": "tarta",
-   "start": 6.397,
-   "end": 6.704
+   "start": 6.879,
+   "end": 7.185
   },
   {
    "w": "sube",
-   "start": 6.756,
-   "end": 6.988
+   "start": 7.238,
+   "end": 7.47
   },
   {
    "w": "mucho.",
-   "start": 7.031,
-   "end": 7.536
+   "start": 7.513,
+   "end": 8.091
   }
  ],
  "chars": 122,
@@ -112,6 +112,6 @@
   "atempo": 1.1,
   "max_pause": 0.26,
   "orig_dur": 9.938,
-  "new_dur": 7.536
+  "new_dur": 8.091
  }
 }
