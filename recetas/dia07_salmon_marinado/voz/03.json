@@ -44,53 +44,54 @@
   {
    "w": "piel.",
    "start": 1.99,
-   "end": 2.345
+   "end": 2.45
   },
   {
    "w": "Guarda",
-   "start": 2.443,
-   "end": 2.805
+   "start": 2.56,
+   "end": 2.922
   },
   {
    "w": "el",
-   "start": 2.826,
-   "end": 2.888
+   "start": 2.943,
+   "end": 3.005
   },
   {
    "w": "vídeo:",
-   "start": 2.951,
-   "end": 3.436
+   "start": 3.068,
+   "end": 3.608
   },
   {
    "w": "las",
-   "start": 3.554,
-   "end": 3.74
+   "start": 3.729,
+   "end": 3.916
   },
   {
    "w": "cantidades,",
-   "start": 3.813,
-   "end": 4.705
+   "start": 3.989,
+   "end": 4.88
   },
   {
    "w": "en",
-   "start": 4.798,
-   "end": 4.922
+   "start": 4.974,
+   "end": 5.098
   },
   {
    "w": "la",
-   "start": 4.984,
-   "end": 5.067
+   "start": 5.16,
+   "end": 5.243
   },
   {
    "w": "descripción.",
-   "start": 5.119,
-   "end": 6.097
+   "start": 5.294,
+   "end": 6.508
   }
  ],
  "chars": 92,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
-  "recortes": 3
+  "ganancia_db": 20.3,
+  "recortes": 2
  }
 }

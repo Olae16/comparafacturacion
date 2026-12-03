@@ -29,153 +29,154 @@
   {
    "w": "gruesa,",
    "start": 1.617,
-   "end": 2.249
+   "end": 2.272
   },
   {
    "w": "doscientos",
-   "start": 2.353,
-   "end": 2.913
+   "start": 2.385,
+   "end": 2.945
   },
   {
    "w": "de",
-   "start": 2.955,
-   "end": 3.007
+   "start": 2.987,
+   "end": 3.038
   },
   {
    "w": "azúcar,",
-   "start": 3.059,
-   "end": 3.694
+   "start": 3.09,
+   "end": 3.752
   },
   {
    "w": "ralladura",
-   "start": 3.832,
-   "end": 4.319
+   "start": 3.91,
+   "end": 4.398
   },
   {
    "w": "de",
-   "start": 4.371,
-   "end": 4.444
+   "start": 4.45,
+   "end": 4.522
   },
   {
    "w": "limón",
-   "start": 4.495,
-   "end": 4.744
+   "start": 4.574,
+   "end": 4.823
   },
   {
    "w": "y",
-   "start": 4.796,
-   "end": 4.817
+   "start": 4.875,
+   "end": 4.895
   },
   {
    "w": "pimienta.",
-   "start": 4.869,
-   "end": 5.528
+   "start": 4.947,
+   "end": 5.681
   },
   {
    "w": "La",
-   "start": 5.615,
-   "end": 5.761
+   "start": 5.774,
+   "end": 5.92
   },
   {
    "w": "sal",
-   "start": 5.812,
-   "end": 6.03
+   "start": 5.971,
+   "end": 6.189
   },
   {
    "w": "saca",
-   "start": 6.092,
-   "end": 6.445
+   "start": 6.251,
+   "end": 6.603
   },
   {
    "w": "agua",
-   "start": 6.465,
-   "end": 6.694
+   "start": 6.624,
+   "end": 6.853
   },
   {
    "w": "y",
-   "start": 6.755,
-   "end": 6.777
+   "start": 6.914,
+   "end": 6.936
   },
   {
    "w": "afirma",
-   "start": 6.828,
-   "end": 7.202
+   "start": 6.987,
+   "end": 7.361
   },
   {
    "w": "la",
-   "start": 7.243,
-   "end": 7.315
+   "start": 7.402,
+   "end": 7.474
   },
   {
    "w": "carne;",
-   "start": 7.367,
-   "end": 7.804
+   "start": 7.526,
+   "end": 7.991
   },
   {
    "w": "el",
-   "start": 7.887,
-   "end": 8.021
+   "start": 8.081,
+   "end": 8.216
   },
   {
    "w": "azúcar",
-   "start": 8.084,
-   "end": 8.436
+   "start": 8.278,
+   "end": 8.63
   },
   {
    "w": "suaviza",
-   "start": 8.498,
-   "end": 8.861
+   "start": 8.693,
+   "end": 9.055
   },
   {
    "w": "el",
-   "start": 8.882,
-   "end": 8.934
+   "start": 9.077,
+   "end": 9.128
   },
   {
    "w": "salado.",
-   "start": 8.995,
-   "end": 9.529
+   "start": 9.19,
+   "end": 9.802
   },
   {
    "w": "Gruesa,",
-   "start": 9.67,
-   "end": 10.271
+   "start": 9.996,
+   "end": 10.597
   },
   {
    "w": "porque",
-   "start": 10.323,
-   "end": 10.593
+   "start": 10.649,
+   "end": 10.918
   },
   {
    "w": "la",
-   "start": 10.634,
-   "end": 10.707
+   "start": 10.959,
+   "end": 11.033
   },
   {
    "w": "fina",
-   "start": 10.759,
-   "end": 10.966
+   "start": 11.084,
+   "end": 11.292
   },
   {
    "w": "sala",
-   "start": 11.028,
-   "end": 11.267
+   "start": 11.354,
+   "end": 11.592
   },
   {
    "w": "demasiado",
-   "start": 11.308,
-   "end": 11.805
+   "start": 11.633,
+   "end": 12.131
   },
   {
    "w": "rápido.",
-   "start": 11.878,
-   "end": 12.707
+   "start": 12.204,
+   "end": 13.033
   }
  ],
  "chars": 203,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 5
  }
 }

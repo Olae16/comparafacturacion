@@ -39,33 +39,34 @@
   {
    "w": "Navidad.",
    "start": 2.062,
-   "end": 2.551
+   "end": 2.573
   },
   {
    "w": "Y",
-   "start": 2.628,
-   "end": 2.69
+   "start": 2.652,
+   "end": 2.714
   },
   {
    "w": "mañana,",
-   "start": 2.783,
-   "end": 3.271
+   "start": 2.807,
+   "end": 3.295
   },
   {
    "w": "otra",
-   "start": 3.343,
-   "end": 3.644
+   "start": 3.367,
+   "end": 3.668
   },
   {
    "w": "receta.",
-   "start": 3.716,
-   "end": 4.483
+   "start": 3.74,
+   "end": 4.507
   }
  ],
  "chars": 71,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 1
  }
 }

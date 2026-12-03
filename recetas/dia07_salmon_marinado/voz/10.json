@@ -38,59 +38,60 @@
   },
   {
    "w": "y",
-   "start": 2.45,
-   "end": 2.543
+   "start": 2.468,
+   "end": 2.561
   },
   {
    "w": "sécalo",
-   "start": 2.647,
-   "end": 3.051
+   "start": 2.665,
+   "end": 3.069
   },
   {
    "w": "muy",
-   "start": 3.103,
-   "end": 3.289
+   "start": 3.121,
+   "end": 3.307
   },
   {
    "w": "bien.",
-   "start": 3.331,
-   "end": 3.633
+   "start": 3.349,
+   "end": 3.743
   },
   {
    "w": "Si",
-   "start": 3.714,
-   "end": 3.901
+   "start": 3.877,
+   "end": 4.064
   },
   {
    "w": "no,",
-   "start": 3.964,
-   "end": 4.171
+   "start": 4.126,
+   "end": 4.333
   },
   {
    "w": "queda",
-   "start": 4.213,
-   "end": 4.43
+   "start": 4.375,
+   "end": 4.592
   },
   {
    "w": "salado",
-   "start": 4.481,
-   "end": 4.814
+   "start": 4.644,
+   "end": 4.976
   },
   {
    "w": "por",
-   "start": 4.865,
-   "end": 4.989
+   "start": 5.028,
+   "end": 5.152
   },
   {
    "w": "fuera.",
-   "start": 5.052,
-   "end": 5.788
+   "start": 5.215,
+   "end": 5.741
   }
  ],
  "chars": 87,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
-  "recortes": 2
+  "ganancia_db": 20.3,
+  "recortes": 3
  }
 }

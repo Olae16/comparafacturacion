@@ -14,148 +14,149 @@
   {
    "w": "fuente:",
    "start": 0.436,
-   "end": 0.947
+   "end": 0.999
   },
   {
    "w": "una",
-   "start": 1.048,
-   "end": 1.235
+   "start": 1.11,
+   "end": 1.297
   },
   {
    "w": "capa",
-   "start": 1.287,
-   "end": 1.536
+   "start": 1.349,
+   "end": 1.598
   },
   {
    "w": "de",
-   "start": 1.577,
-   "end": 1.64
+   "start": 1.639,
+   "end": 1.701
   },
   {
    "w": "mezcla,",
-   "start": 1.702,
-   "end": 2.269
+   "start": 1.764,
+   "end": 2.352
   },
   {
    "w": "el",
-   "start": 2.356,
-   "end": 2.459
+   "start": 2.441,
+   "end": 2.544
   },
   {
    "w": "salmón",
-   "start": 2.522,
-   "end": 2.853
+   "start": 2.607,
+   "end": 2.938
   },
   {
    "w": "con",
-   "start": 2.906,
-   "end": 3.019
+   "start": 2.991,
+   "end": 3.104
   },
   {
    "w": "la",
-   "start": 3.05,
-   "end": 3.113
+   "start": 3.136,
+   "end": 3.198
   },
   {
    "w": "piel",
-   "start": 3.154,
-   "end": 3.331
+   "start": 3.239,
+   "end": 3.416
   },
   {
    "w": "abajo,",
-   "start": 3.392,
-   "end": 3.9
+   "start": 3.478,
+   "end": 4.069
   },
   {
    "w": "y",
-   "start": 3.972,
-   "end": 4.045
+   "start": 4.195,
+   "end": 4.268
   },
   {
    "w": "cúbrelo",
-   "start": 4.138,
-   "end": 4.573
+   "start": 4.361,
+   "end": 4.796
   },
   {
    "w": "con",
-   "start": 4.625,
-   "end": 4.739
+   "start": 4.848,
+   "end": 4.962
   },
   {
    "w": "el",
-   "start": 4.801,
-   "end": 4.853
+   "start": 5.024,
+   "end": 5.076
   },
   {
    "w": "resto",
-   "start": 4.905,
-   "end": 5.174
+   "start": 5.128,
+   "end": 5.397
   },
   {
    "w": "y",
-   "start": 5.237,
-   "end": 5.257
+   "start": 5.46,
+   "end": 5.48
   },
   {
    "w": "el",
-   "start": 5.299,
-   "end": 5.361
+   "start": 5.522,
+   "end": 5.584
   },
   {
    "w": "eneldo.",
-   "start": 5.423,
-   "end": 5.885
+   "start": 5.646,
+   "end": 6.171
   },
   {
    "w": "Film,",
-   "start": 5.949,
-   "end": 6.377
+   "start": 6.316,
+   "end": 6.823
   },
   {
    "w": "y",
-   "start": 6.454,
-   "end": 6.485
+   "start": 6.905,
+   "end": 6.936
   },
   {
    "w": "un",
-   "start": 6.547,
-   "end": 6.598
+   "start": 6.997,
+   "end": 7.049
   },
   {
    "w": "peso",
-   "start": 6.64,
-   "end": 6.858
+   "start": 7.091,
+   "end": 7.309
   },
   {
    "w": "encima",
-   "start": 6.899,
-   "end": 7.221
+   "start": 7.35,
+   "end": 7.672
   },
   {
    "w": "para",
-   "start": 7.272,
-   "end": 7.459
+   "start": 7.723,
+   "end": 7.91
   },
   {
    "w": "que",
-   "start": 7.511,
-   "end": 7.604
+   "start": 7.962,
+   "end": 8.055
   },
   {
    "w": "quede",
-   "start": 7.656,
-   "end": 7.842
+   "start": 8.106,
+   "end": 8.293
   },
   {
    "w": "compacto.",
-   "start": 7.895,
-   "end": 8.993
+   "start": 8.346,
+   "end": 9.444
   }
  ],
  "chars": 147,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 5
  }
 }

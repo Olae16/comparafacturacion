@@ -19,83 +19,84 @@
   {
    "w": "nevera,",
    "start": 1.171,
-   "end": 1.644
+   "end": 1.708
   },
   {
    "w": "unas",
-   "start": 1.752,
-   "end": 1.99
+   "start": 1.821,
+   "end": 2.059
   },
   {
    "w": "veinticuatro",
-   "start": 2.042,
-   "end": 2.675
+   "start": 2.111,
+   "end": 2.744
   },
   {
    "w": "horas,",
-   "start": 2.696,
-   "end": 3.167
+   "start": 2.764,
+   "end": 3.257
   },
   {
    "w": "no",
-   "start": 3.269,
-   "end": 3.383
+   "start": 3.369,
+   "end": 3.484
   },
   {
    "w": "a",
-   "start": 3.435,
-   "end": 3.455
+   "start": 3.535,
+   "end": 3.556
   },
   {
    "w": "temperatura",
-   "start": 3.507,
-   "end": 4.129
+   "start": 3.608,
+   "end": 4.23
   },
   {
    "w": "ambiente.",
-   "start": 4.15,
-   "end": 4.788
+   "start": 4.251,
+   "end": 4.935
   },
   {
    "w": "Y",
-   "start": 4.853,
-   "end": 4.947
+   "start": 5.004,
+   "end": 5.097
   },
   {
    "w": "quita",
-   "start": 5.04,
-   "end": 5.278
+   "start": 5.19,
+   "end": 5.429
   },
   {
    "w": "las",
-   "start": 5.32,
-   "end": 5.444
+   "start": 5.471,
+   "end": 5.595
   },
   {
    "w": "espinas",
-   "start": 5.507,
-   "end": 5.911
+   "start": 5.657,
+   "end": 6.062
   },
   {
    "w": "con",
-   "start": 5.973,
-   "end": 6.098
+   "start": 6.123,
+   "end": 6.248
   },
   {
    "w": "unas",
-   "start": 6.17,
-   "end": 6.388
+   "start": 6.321,
+   "end": 6.539
   },
   {
    "w": "pinzas.",
-   "start": 6.46,
-   "end": 7.028
+   "start": 6.611,
+   "end": 7.382
   }
  ],
  "chars": 115,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 4
  }
 }

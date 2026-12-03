@@ -33,74 +33,75 @@
   },
   {
    "w": "está",
-   "start": 2.048,
-   "end": 2.37
+   "start": 2.067,
+   "end": 2.389
   },
   {
    "w": "firme",
-   "start": 2.463,
-   "end": 2.774
+   "start": 2.483,
+   "end": 2.793
   },
   {
    "w": "al",
-   "start": 2.805,
-   "end": 2.857
+   "start": 2.825,
+   "end": 2.876
   },
   {
    "w": "tocarla,",
-   "start": 2.909,
-   "end": 3.484
+   "start": 2.928,
+   "end": 3.582
   },
   {
    "w": "ha",
-   "start": 3.539,
-   "end": 3.663
+   "start": 3.64,
+   "end": 3.764
   },
   {
    "w": "soltado",
-   "start": 3.726,
-   "end": 4.151
+   "start": 3.826,
+   "end": 4.251
   },
   {
    "w": "líquido",
-   "start": 4.203,
-   "end": 4.711
+   "start": 4.303,
+   "end": 4.811
   },
   {
    "w": "y",
-   "start": 4.829,
-   "end": 4.922
+   "start": 4.955,
+   "end": 5.048
   },
   {
    "w": "el",
-   "start": 4.974,
-   "end": 5.057
+   "start": 5.1,
+   "end": 5.183
   },
   {
    "w": "color",
-   "start": 5.12,
-   "end": 5.358
+   "start": 5.245,
+   "end": 5.484
   },
   {
    "w": "es",
-   "start": 5.41,
-   "end": 5.462
+   "start": 5.535,
+   "end": 5.587
   },
   {
    "w": "más",
-   "start": 5.524,
-   "end": 5.648
+   "start": 5.65,
+   "end": 5.774
   },
   {
    "w": "intenso.",
-   "start": 5.711,
-   "end": 6.46
+   "start": 5.836,
+   "end": 6.643
   }
  ],
  "chars": 102,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 4
  }
 }

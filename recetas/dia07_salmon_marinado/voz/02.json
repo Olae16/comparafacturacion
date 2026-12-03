@@ -58,49 +58,50 @@
   },
   {
    "w": "que",
-   "start": 3.623,
-   "end": 3.727
+   "start": 3.67,
+   "end": 3.773
   },
   {
    "w": "el",
-   "start": 3.748,
-   "end": 3.799
+   "start": 3.794,
+   "end": 3.846
   },
   {
    "w": "salmón",
-   "start": 3.862,
-   "end": 4.173
+   "start": 3.908,
+   "end": 4.219
   },
   {
    "w": "fresco.",
-   "start": 4.235,
-   "end": 4.758
+   "start": 4.281,
+   "end": 4.844
   },
   {
    "w": "Compruébalo",
-   "start": 4.819,
-   "end": 5.473
+   "start": 4.906,
+   "end": 5.56
   },
   {
    "w": "en",
-   "start": 5.504,
-   "end": 5.556
+   "start": 5.591,
+   "end": 5.643
   },
   {
    "w": "la",
-   "start": 5.608,
-   "end": 5.67
+   "start": 5.694,
+   "end": 5.757
   },
   {
    "w": "etiqueta.",
-   "start": 5.691,
-   "end": 6.44
+   "start": 5.777,
+   "end": 6.571
   }
  ],
  "chars": 107,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
-  "recortes": 3
+  "ganancia_db": 20.3,
+  "recortes": 2
  }
 }

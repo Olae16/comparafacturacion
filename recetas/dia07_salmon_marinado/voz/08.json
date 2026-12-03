@@ -39,133 +39,134 @@
   {
    "w": "grosor.",
    "start": 2.042,
-   "end": 2.524
+   "end": 2.569
   },
   {
    "w": "Lomo",
-   "start": 2.622,
-   "end": 2.933
+   "start": 2.671,
+   "end": 2.982
   },
   {
    "w": "de",
-   "start": 2.985,
-   "end": 3.058
+   "start": 3.034,
+   "end": 3.107
   },
   {
    "w": "unos",
-   "start": 3.119,
-   "end": 3.296
+   "start": 3.168,
+   "end": 3.345
   },
   {
    "w": "tres",
-   "start": 3.337,
-   "end": 3.524
+   "start": 3.386,
+   "end": 3.573
   },
   {
    "w": "centímetros:",
-   "start": 3.576,
-   "end": 4.316
+   "start": 3.625,
+   "end": 4.536
   },
   {
    "w": "veinticuatro",
-   "start": 4.404,
-   "end": 5.068
+   "start": 4.639,
+   "end": 5.303
   },
   {
    "w": "horas",
-   "start": 5.089,
-   "end": 5.337
+   "start": 5.324,
+   "end": 5.572
   },
   {
    "w": "en",
-   "start": 5.4,
-   "end": 5.452
+   "start": 5.635,
+   "end": 5.687
   },
   {
    "w": "la",
-   "start": 5.503,
-   "end": 5.576
+   "start": 5.738,
+   "end": 5.811
   },
   {
    "w": "nevera.",
-   "start": 5.638,
-   "end": 6.12
+   "start": 5.873,
+   "end": 6.422
   },
   {
    "w": "Si",
-   "start": 6.191,
-   "end": 6.356
+   "start": 6.59,
+   "end": 6.756
   },
   {
    "w": "es",
-   "start": 6.419,
-   "end": 6.513
+   "start": 6.818,
+   "end": 6.912
   },
   {
    "w": "fino,",
-   "start": 6.585,
-   "end": 6.906
+   "start": 6.984,
+   "end": 7.306
   },
   {
    "w": "como",
-   "start": 6.948,
-   "end": 7.155
+   "start": 7.347,
+   "end": 7.554
   },
   {
    "w": "la",
-   "start": 7.206,
-   "end": 7.28
+   "start": 7.606,
+   "end": 7.679
   },
   {
    "w": "cola,",
-   "start": 7.341,
-   "end": 7.735
+   "start": 7.74,
+   "end": 8.134
   },
   {
    "w": "doce.",
-   "start": 7.912,
-   "end": 8.42
+   "start": 8.311,
+   "end": 8.932
   },
   {
    "w": "Más",
-   "start": 8.523,
-   "end": 8.771
+   "start": 9.079,
+   "end": 9.327
   },
   {
    "w": "tiempo,",
-   "start": 8.833,
-   "end": 9.321
+   "start": 9.39,
+   "end": 9.877
   },
   {
    "w": "más",
-   "start": 9.382,
-   "end": 9.6
+   "start": 9.939,
+   "end": 10.157
   },
   {
    "w": "firme",
-   "start": 9.663,
-   "end": 10.036
+   "start": 10.219,
+   "end": 10.593
   },
   {
    "w": "y",
-   "start": 10.077,
-   "end": 10.15
+   "start": 10.634,
+   "end": 10.707
   },
   {
    "w": "más",
-   "start": 10.212,
-   "end": 10.409
+   "start": 10.768,
+   "end": 10.966
   },
   {
    "w": "salado.",
-   "start": 10.43,
-   "end": 11.061
+   "start": 10.986,
+   "end": 11.753
   }
  ],
  "chars": 171,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 5
  }
 }

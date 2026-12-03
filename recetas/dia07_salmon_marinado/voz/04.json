@@ -9,183 +9,184 @@
   {
    "w": "primero:",
    "start": 0.197,
-   "end": 0.72
+   "end": 0.861
   },
   {
    "w": "la",
-   "start": 0.813,
-   "end": 0.937
+   "start": 1.006,
+   "end": 1.13
   },
   {
    "w": "sal",
-   "start": 1.0,
-   "end": 1.185
+   "start": 1.193,
+   "end": 1.378
   },
   {
    "w": "no",
-   "start": 1.238,
-   "end": 1.32
+   "start": 1.431,
+   "end": 1.513
   },
   {
    "w": "mata",
-   "start": 1.372,
-   "end": 1.601
+   "start": 1.565,
+   "end": 1.794
   },
   {
    "w": "el",
-   "start": 1.632,
-   "end": 1.673
+   "start": 1.825,
+   "end": 1.866
   },
   {
    "w": "anisakis.",
-   "start": 1.735,
-   "end": 2.615
+   "start": 1.928,
+   "end": 2.841
   },
   {
    "w": "Congela",
-   "start": 2.648,
-   "end": 3.125
+   "start": 2.908,
+   "end": 3.385
   },
   {
    "w": "el",
-   "start": 3.145,
-   "end": 3.187
+   "start": 3.405,
+   "end": 3.447
   },
   {
    "w": "salmón",
-   "start": 3.249,
-   "end": 3.633
+   "start": 3.509,
+   "end": 3.893
   },
   {
    "w": "al",
-   "start": 3.695,
-   "end": 3.768
+   "start": 3.955,
+   "end": 4.027
   },
   {
    "w": "menos",
-   "start": 3.809,
-   "end": 4.058
+   "start": 4.069,
+   "end": 4.318
   },
   {
    "w": "cinco",
-   "start": 4.089,
-   "end": 4.42
+   "start": 4.349,
+   "end": 4.68
   },
   {
    "w": "días",
-   "start": 4.472,
-   "end": 4.721
+   "start": 4.732,
+   "end": 4.981
   },
   {
    "w": "a",
-   "start": 4.814,
-   "end": 4.835
+   "start": 5.074,
+   "end": 5.095
   },
   {
    "w": "veinte",
-   "start": 4.887,
-   "end": 5.157
+   "start": 5.147,
+   "end": 5.417
   },
   {
    "w": "bajo",
-   "start": 5.198,
-   "end": 5.468
+   "start": 5.458,
+   "end": 5.727
   },
   {
    "w": "cero,",
-   "start": 5.519,
-   "end": 5.915
+   "start": 5.779,
+   "end": 6.249
   },
   {
    "w": "en",
-   "start": 6.002,
-   "end": 6.126
+   "start": 6.34,
+   "end": 6.464
   },
   {
    "w": "un",
-   "start": 6.2,
-   "end": 6.261
+   "start": 6.537,
+   "end": 6.599
   },
   {
    "w": "congelador",
-   "start": 6.313,
-   "end": 6.925
+   "start": 6.651,
+   "end": 7.262
   },
   {
    "w": "de",
-   "start": 6.987,
-   "end": 7.059
+   "start": 7.325,
+   "end": 7.397
   },
   {
    "w": "tres",
-   "start": 7.111,
-   "end": 7.329
+   "start": 7.449,
+   "end": 7.667
   },
   {
    "w": "estrellas,",
-   "start": 7.391,
-   "end": 8.141
+   "start": 7.729,
+   "end": 8.513
   },
   {
    "w": "como",
-   "start": 8.179,
-   "end": 8.428
+   "start": 8.581,
+   "end": 8.83
   },
   {
    "w": "recomienda",
-   "start": 8.5,
-   "end": 9.019
+   "start": 8.903,
+   "end": 9.421
   },
   {
    "w": "la",
-   "start": 9.06,
-   "end": 9.143
+   "start": 9.462,
+   "end": 9.545
   },
   {
    "w": "Agencia",
-   "start": 9.163,
-   "end": 9.527
+   "start": 9.566,
+   "end": 9.929
   },
   {
    "w": "de",
-   "start": 9.568,
-   "end": 9.64
+   "start": 9.97,
+   "end": 10.043
   },
   {
    "w": "Seguridad",
-   "start": 9.703,
-   "end": 10.19
+   "start": 10.105,
+   "end": 10.593
   },
   {
    "w": "Alimentaria.",
-   "start": 10.252,
-   "end": 11.018
+   "start": 10.654,
+   "end": 11.533
   },
   {
    "w": "O",
-   "start": 11.071,
-   "end": 11.165
+   "start": 11.593,
+   "end": 11.687
   },
   {
    "w": "cómpralo",
-   "start": 11.258,
-   "end": 11.734
+   "start": 11.78,
+   "end": 12.256
   },
   {
    "w": "ya",
-   "start": 11.797,
-   "end": 11.911
+   "start": 12.319,
+   "end": 12.433
   },
   {
    "w": "congelado.",
-   "start": 11.973,
-   "end": 12.721
+   "start": 12.495,
+   "end": 13.37
   }
  ],
  "chars": 211,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 6
  }
 }

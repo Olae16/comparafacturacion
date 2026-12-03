@@ -49,78 +49,79 @@
   {
    "w": "menos.",
    "start": 2.612,
-   "end": 2.948
+   "end": 3.11
   },
   {
    "w": "Solo",
-   "start": 2.948,
-   "end": 3.267
+   "start": 3.277,
+   "end": 3.599
   },
   {
    "w": "sal,",
-   "start": 3.329,
-   "end": 3.672
+   "start": 3.66,
+   "end": 4.003
   },
   {
    "w": "azúcar",
-   "start": 3.724,
-   "end": 4.252
+   "start": 4.055,
+   "end": 4.583
   },
   {
    "w": "y",
-   "start": 4.324,
-   "end": 4.387
+   "start": 4.656,
+   "end": 4.718
   },
   {
    "w": "nevera...",
-   "start": 4.459,
-   "end": 4.9
+   "start": 4.79,
+   "end": 5.308
   },
   {
    "w": "y",
-   "start": 4.965,
-   "end": 5.007
+   "start": 5.419,
+   "end": 5.461
   },
   {
    "w": "un",
-   "start": 5.069,
-   "end": 5.122
+   "start": 5.523,
+   "end": 5.576
   },
   {
    "w": "paso",
-   "start": 5.173,
-   "end": 5.442
+   "start": 5.627,
+   "end": 5.896
   },
   {
    "w": "que",
-   "start": 5.494,
-   "end": 5.556
+   "start": 5.948,
+   "end": 6.01
   },
   {
    "w": "no",
-   "start": 5.608,
-   "end": 5.68
+   "start": 6.062,
+   "end": 6.134
   },
   {
    "w": "te",
-   "start": 5.722,
-   "end": 5.795
+   "start": 6.176,
+   "end": 6.249
   },
   {
    "w": "puedes",
-   "start": 5.837,
-   "end": 6.105
+   "start": 6.291,
+   "end": 6.559
   },
   {
    "w": "saltar.",
-   "start": 6.127,
-   "end": 6.755
+   "start": 6.581,
+   "end": 7.261
   }
  ],
  "chars": 118,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 3
  }
 }

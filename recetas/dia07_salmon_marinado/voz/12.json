@@ -19,63 +19,64 @@
   {
    "w": "todo.",
    "start": 0.861,
-   "end": 1.253
+   "end": 1.286
   },
   {
    "w": "Guarda",
-   "start": 1.346,
-   "end": 1.657
+   "start": 1.454,
+   "end": 1.765
   },
   {
    "w": "el",
-   "start": 1.678,
-   "end": 1.719
+   "start": 1.785,
+   "end": 1.827
   },
   {
    "w": "vídeo",
-   "start": 1.761,
-   "end": 2.123
+   "start": 1.868,
+   "end": 2.231
   },
   {
    "w": "y",
-   "start": 2.217,
-   "end": 2.258
+   "start": 2.325,
+   "end": 2.366
   },
   {
    "w": "empieza",
-   "start": 2.3,
-   "end": 2.642
+   "start": 2.408,
+   "end": 2.75
   },
   {
    "w": "una",
-   "start": 2.683,
-   "end": 2.818
+   "start": 2.791,
+   "end": 2.925
   },
   {
    "w": "semana",
-   "start": 2.88,
-   "end": 3.211
+   "start": 2.988,
+   "end": 3.319
   },
   {
    "w": "antes",
-   "start": 3.233,
-   "end": 3.481
+   "start": 3.341,
+   "end": 3.589
   },
   {
    "w": "de",
-   "start": 3.502,
-   "end": 3.553
+   "start": 3.609,
+   "end": 3.661
   },
   {
    "w": "Nochebuena.",
-   "start": 3.606,
-   "end": 4.359
+   "start": 3.714,
+   "end": 4.505
   }
  ],
  "chars": 78,
  "ajuste": {
   "pausa": 0.26,
   "tempo": 1.12,
+  "ganancia_db": 20.3,
   "recortes": 2
  }
 }
