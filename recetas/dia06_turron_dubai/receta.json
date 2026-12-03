@@ -4,12 +4,12 @@
  "name": "Turrón de chocolate Dubái",
  "theme": "D6",
  "voice": {
-  "id": "1eHrpOW5l98cxiSRjbzJ",
-  "name": "Raquel - Young, Bright and Cheerful",
+  "id": "SDVJaMLoJa7wc3s2sn7d",
+  "name": "Lydia - Warm, Energetic and Confident",
   "settings": {
    "stability": 0.45,
-   "style": 0.35,
-   "speed": 1.07
+   "style": 0.3,
+   "speed": 1.08
   }
  },
  "music": {

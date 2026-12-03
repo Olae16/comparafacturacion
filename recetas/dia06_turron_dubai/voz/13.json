@@ -1,72 +1,71 @@
 {
- "key": "d9098210c3708f47ba3ddcc540c89f75565747c7",
+ "key": "5893f8581c3941ee5290c0804420a6b8693ea714",
  "words": [
   {
    "w": "Mándaselo",
    "start": 0.0,
-   "end": 0.581
+   "end": 0.522
   },
   {
    "w": "a",
-   "start": 0.707,
-   "end": 0.855
+   "start": 0.557,
+   "end": 0.58
   },
   {
    "w": "quien",
-   "start": 0.929,
-   "end": 1.066
+   "start": 0.615,
+   "end": 0.743
   },
   {
    "w": "está",
-   "start": 1.108,
-   "end": 1.277
+   "start": 0.801,
+   "end": 0.952
   },
   {
    "w": "enganchado",
-   "start": 1.298,
-   "end": 1.731
+   "start": 0.987,
+   "end": 1.509
   },
   {
    "w": "al",
-   "start": 1.752,
-   "end": 1.795
+   "start": 1.544,
+   "end": 1.602
   },
   {
    "w": "chocolate",
-   "start": 1.847,
-   "end": 2.259
+   "start": 1.649,
+   "end": 2.101
   },
   {
    "w": "Dubái.",
-   "start": 2.29,
-   "end": 2.723
+   "start": 2.136,
+   "end": 2.601
   },
   {
    "w": "Y",
-   "start": 3.103,
-   "end": 3.177
+   "start": 2.798,
+   "end": 2.879
   },
   {
    "w": "sígueme:",
-   "start": 3.251,
-   "end": 3.715
+   "start": 2.984,
+   "end": 3.437
   },
   {
    "w": "quedan",
-   "start": 3.863,
-   "end": 4.105
+   "start": 3.599,
+   "end": 3.878
   },
   {
    "w": "dieciocho",
-   "start": 4.148,
-   "end": 4.591
+   "start": 3.947,
+   "end": 4.412
   },
   {
    "w": "recetas.",
-   "start": 4.655,
-   "end": 5.404
+   "start": 4.47,
+   "end": 5.155
   }
  ],
- "chars": 90,
- "tempo": 1.1
+ "chars": 90
 }

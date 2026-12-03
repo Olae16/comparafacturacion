@@ -1,77 +1,76 @@
 {
- "key": "fb8fbe32d18e2045ec894a7a9d697eb66ce571cc",
+ "key": "24b60d0b326addd932bbe6743d6a5ffb287e9334",
  "words": [
   {
    "w": "Rellena",
    "start": 0.0,
-   "end": 0.275
+   "end": 0.406
   },
   {
    "w": "apretando",
-   "start": 0.306,
-   "end": 0.655
+   "start": 0.441,
+   "end": 0.917
   },
   {
    "w": "con",
-   "start": 0.707,
-   "end": 0.802
+   "start": 0.964,
+   "end": 1.08
   },
   {
    "w": "una",
-   "start": 0.824,
-   "end": 0.929
+   "start": 1.149,
+   "end": 1.277
   },
   {
    "w": "cuchara,",
-   "start": 0.961,
-   "end": 1.383
+   "start": 1.324,
+   "end": 1.788
   },
   {
    "w": "sin",
-   "start": 1.404,
-   "end": 1.562
+   "start": 1.834,
+   "end": 2.02
   },
   {
    "w": "huecos,",
-   "start": 1.583,
-   "end": 2.153
+   "start": 2.043,
+   "end": 2.531
   },
   {
    "w": "y",
-   "start": 2.301,
-   "end": 2.365
+   "start": 2.635,
+   "end": 2.705
   },
   {
    "w": "deja",
-   "start": 2.438,
-   "end": 2.617
+   "start": 2.775,
+   "end": 3.007
   },
   {
    "w": "medio",
-   "start": 2.649,
-   "end": 2.818
+   "start": 3.065,
+   "end": 3.32
   },
   {
    "w": "centímetro",
-   "start": 2.839,
-   "end": 3.261
+   "start": 3.344,
+   "end": 3.901
   },
   {
    "w": "hasta",
-   "start": 3.283,
-   "end": 3.494
+   "start": 3.936,
+   "end": 4.156
   },
   {
    "w": "el",
-   "start": 3.525,
-   "end": 3.567
+   "start": 4.18,
+   "end": 4.226
   },
   {
    "w": "borde.",
-   "start": 3.631,
-   "end": 4.391
+   "start": 4.284,
+   "end": 4.969
   }
  ],
- "chars": 86,
- "tempo": 1.1
+ "chars": 86
 }

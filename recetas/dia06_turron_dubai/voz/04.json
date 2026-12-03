@@ -1,107 +1,106 @@
 {
- "key": "d59eaf2eeb11541e4f6aa772ff640ad85d1139e4",
+ "key": "464f8cbc0c2b86c96a59518f6999f8490546e2ff",
  "words": [
   {
    "w": "Corta",
    "start": 0.0,
-   "end": 0.295
+   "end": 0.337
   },
   {
    "w": "cien",
-   "start": 0.327,
-   "end": 0.506
+   "start": 0.383,
+   "end": 0.58
   },
   {
    "w": "gramos",
-   "start": 0.527,
-   "end": 0.834
+   "start": 0.615,
+   "end": 0.894
   },
   {
    "w": "de",
-   "start": 0.876,
-   "end": 0.929
+   "start": 0.929,
+   "end": 0.975
   },
   {
    "w": "kataifi",
-   "start": 0.971,
-   "end": 1.425
+   "start": 1.022,
+   "end": 1.428
   },
   {
    "w": "con",
-   "start": 1.477,
-   "end": 1.594
+   "start": 1.486,
+   "end": 1.602
   },
   {
    "w": "tijeras,",
-   "start": 1.636,
-   "end": 2.143
+   "start": 1.649,
+   "end": 2.183
   },
   {
    "w": "en",
-   "start": 2.164,
-   "end": 2.269
+   "start": 2.287,
+   "end": 2.392
   },
   {
    "w": "trozos",
-   "start": 2.322,
-   "end": 2.649
+   "start": 2.45,
+   "end": 2.775
   },
   {
    "w": "de",
-   "start": 2.702,
-   "end": 2.765
+   "start": 2.821,
+   "end": 2.868
   },
   {
    "w": "uno",
-   "start": 2.839,
-   "end": 3.061
+   "start": 2.937,
+   "end": 3.146
   },
   {
    "w": "o",
-   "start": 3.135,
-   "end": 3.166
+   "start": 3.193,
+   "end": 3.216
   },
   {
    "w": "dos",
-   "start": 3.208,
-   "end": 3.335
+   "start": 3.274,
+   "end": 3.448
   },
   {
    "w": "centímetros:",
-   "start": 3.377,
-   "end": 4.127
+   "start": 3.483,
+   "end": 4.261
   },
   {
    "w": "así",
-   "start": 4.338,
-   "end": 4.655
+   "start": 4.458,
+   "end": 4.714
   },
   {
    "w": "el",
-   "start": 4.781,
-   "end": 4.897
+   "start": 4.772,
+   "end": 4.83
   },
   {
    "w": "turrón",
-   "start": 4.95,
-   "end": 5.161
+   "start": 4.899,
+   "end": 5.178
   },
   {
    "w": "se",
-   "start": 5.204,
-   "end": 5.277
+   "start": 5.248,
+   "end": 5.329
   },
   {
    "w": "corta",
-   "start": 5.319,
-   "end": 5.562
+   "start": 5.387,
+   "end": 5.654
   },
   {
    "w": "limpio.",
-   "start": 5.605,
-   "end": 6.291
+   "start": 5.7,
+   "end": 6.455
   }
  ],
- "chars": 108,
- "tempo": 1.1
+ "chars": 108
 }

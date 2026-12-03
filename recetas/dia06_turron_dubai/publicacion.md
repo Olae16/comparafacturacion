@@ -47,4 +47,4 @@ Es masa en hilos finísimos (harina, agua y sal). Búscalo congelado en tiendas 
 - **Tostado 8–10 min a fuego medio-bajo, removiendo:** tiempo habitual en las recetas consultadas (p. ej. Not Quite Nigella, Jo Cooks: "hasta dorado uniforme, unos 10 min").
 - **Crema líquida empapa el kataifi:** aviso recogido en Not Quite Nigella (la crema casera, más húmeda, lo reblandece).
 - **Atemperado:** mismas temperaturas que el día 2 (fundir a ~45 °C, bajar a ~30 °C por siembra). Con chocolate negro, el punto de trabajo ideal es algo más alto (31–32 °C), pero a 30 °C sigue funcionando.
-- **Voz:** Raquel (ElevenLabs, biblioteca pública), acelerada ×1,1 en local con `atempo` (sin coste) para dejar el vídeo en ~107 s.
+- **Voz:** Lydia (ElevenLabs), speed 1.08 → 106,7 s. Primera versión con Raquel descartada por el usuario; total del día ≈ 3.036 caracteres (límite superado con su permiso).

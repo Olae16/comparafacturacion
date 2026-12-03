@@ -1,147 +1,146 @@
 {
- "key": "e53b293bd55fdcdee03f9327d745e9ca0778dc22",
+ "key": "8ead479afcea06ee5ee94465ac7cf03ba9a4a363",
  "words": [
   {
    "w": "Déjalo",
    "start": 0.0,
-   "end": 0.369
+   "end": 0.372
   },
   {
    "w": "enfriar,",
-   "start": 0.391,
-   "end": 0.907
+   "start": 0.406,
+   "end": 0.882
   },
   {
    "w": "o",
-   "start": 1.035,
-   "end": 1.214
+   "start": 0.987,
+   "end": 1.045
   },
   {
    "w": "derretirá",
-   "start": 1.34,
-   "end": 1.9
+   "start": 1.103,
+   "end": 1.533
   },
   {
    "w": "el",
-   "start": 1.995,
-   "end": 2.1
+   "start": 1.567,
+   "end": 1.625
   },
   {
    "w": "chocolate,",
-   "start": 2.195,
-   "end": 2.86
+   "start": 1.695,
+   "end": 2.334
   },
   {
    "w": "y",
-   "start": 3.135,
-   "end": 3.208
+   "start": 2.438,
+   "end": 2.519
   },
   {
    "w": "mézclalo",
-   "start": 3.283,
-   "end": 3.62
+   "start": 2.624,
+   "end": 3.077
   },
   {
    "w": "con",
-   "start": 3.663,
-   "end": 3.757
+   "start": 3.135,
+   "end": 3.251
   },
   {
    "w": "doscientos",
-   "start": 3.789,
-   "end": 4.169
+   "start": 3.297,
+   "end": 3.808
   },
   {
    "w": "gramos",
-   "start": 4.211,
-   "end": 4.538
+   "start": 3.855,
+   "end": 4.168
   },
   {
    "w": "de",
-   "start": 4.591,
-   "end": 4.644
+   "start": 4.214,
+   "end": 4.272
   },
   {
    "w": "crema",
-   "start": 4.675,
-   "end": 4.886
+   "start": 4.307,
+   "end": 4.574
   },
   {
    "w": "de",
-   "start": 4.918,
-   "end": 4.971
+   "start": 4.621,
+   "end": 4.679
   },
   {
    "w": "pistacho",
-   "start": 5.003,
-   "end": 5.394
+   "start": 4.725,
+   "end": 5.155
   },
   {
    "w": "espesa,",
-   "start": 5.415,
-   "end": 5.953
+   "start": 5.201,
+   "end": 5.747
   },
   {
    "w": "una",
-   "start": 6.164,
-   "end": 6.312
+   "start": 5.909,
+   "end": 6.072
   },
   {
    "w": "cucharada",
-   "start": 6.344,
-   "end": 6.734
+   "start": 6.118,
+   "end": 6.56
   },
   {
    "w": "de",
-   "start": 6.755,
-   "end": 6.797
+   "start": 6.606,
+   "end": 6.676
   },
   {
    "w": "tahini,",
-   "start": 6.85,
-   "end": 7.293
+   "start": 6.722,
+   "end": 7.21
   },
   {
    "w": "como",
-   "start": 7.346,
-   "end": 7.536
+   "start": 7.314,
+   "end": 7.558
   },
   {
    "w": "el",
-   "start": 7.557,
-   "end": 7.599
+   "start": 7.593,
+   "end": 7.639
   },
   {
    "w": "original,",
-   "start": 7.642,
-   "end": 8.265
+   "start": 7.686,
+   "end": 8.29
   },
   {
    "w": "y",
-   "start": 8.475,
-   "end": 8.528
+   "start": 8.487,
+   "end": 8.545
   },
   {
    "w": "una",
-   "start": 8.623,
-   "end": 8.75
+   "start": 8.649,
+   "end": 8.835
   },
   {
    "w": "pizca",
-   "start": 8.792,
-   "end": 9.045
+   "start": 8.893,
+   "end": 9.218
   },
   {
    "w": "de",
-   "start": 9.087,
-   "end": 9.151
+   "start": 9.265,
+   "end": 9.334
   },
   {
    "w": "sal.",
-   "start": 9.193,
-   "end": 9.795
+   "start": 9.381,
+   "end": 10.124
   }
  ],
- "chars": 166,
- "tempo": 1.1
+ "chars": 166
 }

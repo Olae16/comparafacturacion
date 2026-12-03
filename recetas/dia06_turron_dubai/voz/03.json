@@ -1,122 +1,121 @@
 {
- "key": "911540242a0ff62397828b122f909d9ec312e684",
+ "key": "5e1da9f5904c80e93b77dd15c653e357bb1e87c6",
  "words": [
   {
    "w": "El",
    "start": 0.0,
-   "end": 0.137
+   "end": 0.197
   },
   {
    "w": "kataifi",
-   "start": 0.19,
-   "end": 0.824
+   "start": 0.255,
+   "end": 0.697
   },
   {
    "w": "es",
-   "start": 1.256,
-   "end": 1.636
+   "start": 0.766,
+   "end": 0.848
   },
   {
    "w": "masa",
-   "start": 2.153,
-   "end": 2.66
+   "start": 0.917,
+   "end": 1.184
   },
   {
    "w": "en",
-   "start": 2.755,
-   "end": 2.882
+   "start": 1.242,
+   "end": 1.324
   },
   {
    "w": "hilos",
-   "start": 2.913,
-   "end": 3.103
+   "start": 1.358,
+   "end": 1.591
   },
   {
    "w": "finísimos:",
-   "start": 3.155,
-   "end": 3.863
+   "start": 1.66,
+   "end": 2.392
   },
   {
    "w": "búscalo",
-   "start": 4.043,
-   "end": 4.433
+   "start": 2.612,
+   "end": 3.042
   },
   {
    "w": "congelado",
-   "start": 4.465,
-   "end": 5.003
+   "start": 3.077,
+   "end": 3.541
   },
   {
    "w": "en",
-   "start": 5.066,
-   "end": 5.151
+   "start": 3.576,
+   "end": 3.634
   },
   {
    "w": "tiendas",
-   "start": 5.225,
-   "end": 5.499
+   "start": 3.68,
+   "end": 4.029
   },
   {
    "w": "árabes,",
-   "start": 5.573,
-   "end": 5.911
+   "start": 4.098,
+   "end": 4.505
   },
   {
    "w": "turcas",
-   "start": 5.942,
-   "end": 6.322
+   "start": 4.528,
+   "end": 4.969
   },
   {
    "w": "o",
-   "start": 6.385,
-   "end": 6.406
+   "start": 5.074,
+   "end": 5.132
   },
   {
    "w": "griegas.",
-   "start": 6.427,
-   "end": 6.955
+   "start": 5.178,
+   "end": 5.793
   },
   {
    "w": "Si",
-   "start": 7.135,
-   "end": 7.272
+   "start": 5.956,
+   "end": 6.084
   },
   {
    "w": "no,",
-   "start": 7.335,
-   "end": 7.684
+   "start": 6.142,
+   "end": 6.374
   },
   {
    "w": "pasta",
-   "start": 7.789,
-   "end": 8.043
+   "start": 6.42,
+   "end": 6.745
   },
   {
    "w": "filo",
-   "start": 8.085,
-   "end": 8.254
+   "start": 6.815,
+   "end": 7.047
   },
   {
    "w": "en",
-   "start": 8.275,
-   "end": 8.317
+   "start": 7.094,
+   "end": 7.152
   },
   {
    "w": "tiras",
-   "start": 8.37,
-   "end": 8.581
+   "start": 7.187,
+   "end": 7.454
   },
   {
    "w": "muy",
-   "start": 8.634,
-   "end": 8.76
+   "start": 7.523,
+   "end": 7.674
   },
   {
    "w": "finas.",
-   "start": 8.803,
-   "end": 9.499
+   "start": 7.732,
+   "end": 8.545
   }
  ],
- "chars": 131,
- "tempo": 1.1
+ "chars": 131
 }

@@ -1,157 +1,156 @@
 {
- "key": "291e79db6cc8e0056540451d4f94cbcb271fae35",
+ "key": "cd9bf1dd2345be0c48b2f8d19926db959c3fb2cf",
  "words": [
   {
    "w": "El",
    "start": 0.0,
-   "end": 0.105
+   "end": 0.163
   },
   {
    "w": "truco:",
-   "start": 0.148,
-   "end": 0.634
+   "start": 0.209,
+   "end": 0.639
   },
   {
    "w": "treinta",
-   "start": 0.728,
-   "end": 1.003
+   "start": 0.755,
+   "end": 1.103
   },
   {
    "w": "gramos",
-   "start": 1.024,
-   "end": 1.266
+   "start": 1.149,
+   "end": 1.428
   },
   {
    "w": "de",
-   "start": 1.298,
-   "end": 1.34
+   "start": 1.451,
+   "end": 1.498
   },
   {
    "w": "mantequilla,",
-   "start": 1.383,
-   "end": 1.91
+   "start": 1.544,
+   "end": 2.241
   },
   {
    "w": "fuego",
-   "start": 1.942,
-   "end": 2.143
+   "start": 2.38,
+   "end": 2.705
   },
   {
    "w": "medio",
-   "start": 2.185,
-   "end": 2.406
+   "start": 2.775,
+   "end": 3.019
   },
   {
    "w": "bajo,",
-   "start": 2.438,
-   "end": 2.892
+   "start": 3.053,
+   "end": 3.483
   },
   {
    "w": "y",
-   "start": 3.072,
-   "end": 3.125
+   "start": 3.599,
+   "end": 3.669
   },
   {
    "w": "remueve",
-   "start": 3.198,
-   "end": 3.473
+   "start": 3.75,
+   "end": 4.11
   },
   {
    "w": "sin",
-   "start": 3.505,
-   "end": 3.61
+   "start": 4.156,
+   "end": 4.296
   },
   {
    "w": "parar",
-   "start": 3.652,
-   "end": 3.853
+   "start": 4.354,
+   "end": 4.621
   },
   {
    "w": "de",
-   "start": 3.905,
-   "end": 3.947
+   "start": 4.69,
+   "end": 4.76
   },
   {
    "w": "ocho",
-   "start": 3.99,
-   "end": 4.148
+   "start": 4.83,
+   "end": 5.05
   },
   {
    "w": "a",
-   "start": 4.201,
-   "end": 4.243
+   "start": 5.085,
+   "end": 5.12
   },
   {
    "w": "diez",
-   "start": 4.264,
-   "end": 4.401
+   "start": 5.166,
+   "end": 5.341
   },
   {
    "w": "minutos,",
-   "start": 4.454,
-   "end": 5.035
+   "start": 5.41,
+   "end": 6.026
   },
   {
    "w": "hasta",
-   "start": 5.108,
-   "end": 5.351
+   "start": 6.13,
+   "end": 6.42
   },
   {
    "w": "dorado",
-   "start": 5.394,
-   "end": 5.689
+   "start": 6.467,
+   "end": 6.803
   },
   {
    "w": "avellana.",
-   "start": 5.721,
-   "end": 6.269
+   "start": 6.85,
+   "end": 7.488
   },
   {
    "w": "Si",
-   "start": 6.544,
-   "end": 6.639
+   "start": 7.686,
+   "end": 7.814
   },
   {
    "w": "se",
-   "start": 6.681,
-   "end": 6.755
+   "start": 7.86,
+   "end": 7.941
   },
   {
    "w": "queda",
-   "start": 6.807,
-   "end": 6.976
+   "start": 7.999,
+   "end": 8.197
   },
   {
    "w": "pálido,",
-   "start": 7.029,
-   "end": 7.462
+   "start": 8.243,
+   "end": 8.661
   },
   {
    "w": "en",
-   "start": 7.505,
-   "end": 7.578
+   "start": 8.696,
+   "end": 8.789
   },
   {
    "w": "la",
-   "start": 7.62,
-   "end": 7.673
+   "start": 8.847,
+   "end": 8.905
   },
   {
    "w": "crema",
-   "start": 7.705,
-   "end": 7.926
+   "start": 8.951,
+   "end": 9.207
   },
   {
    "w": "se",
-   "start": 7.969,
-   "end": 8.032
+   "start": 9.265,
+   "end": 9.346
   },
   {
    "w": "ablanda.",
-   "start": 8.075,
-   "end": 8.739
+   "start": 9.381,
+   "end": 10.17
   }
  ],
- "chars": 169,
- "tempo": 1.1
+ "chars": 169
 }

@@ -1,187 +1,186 @@
 {
- "key": "a74371e10e6deea8cd04fc661b161d87279c7a27",
+ "key": "24bc6e76da629199e29bbfb564d8c08e2cf6569d",
  "words": [
   {
    "w": "Atempera",
    "start": 0.0,
-   "end": 0.496
+   "end": 0.499
   },
   {
    "w": "el",
-   "start": 0.517,
-   "end": 0.559
+   "start": 0.522,
+   "end": 0.569
   },
   {
    "w": "chocolate",
-   "start": 0.623,
-   "end": 1.204
+   "start": 0.627,
+   "end": 1.103
   },
   {
    "w": "como",
-   "start": 1.277,
-   "end": 1.446
+   "start": 1.161,
+   "end": 1.382
   },
   {
    "w": "en",
-   "start": 1.467,
-   "end": 1.509
+   "start": 1.405,
+   "end": 1.451
   },
   {
    "w": "el",
-   "start": 1.552,
-   "end": 1.615
+   "start": 1.509,
+   "end": 1.579
   },
   {
    "w": "día",
-   "start": 1.636,
-   "end": 1.795
+   "start": 1.614,
+   "end": 1.776
   },
   {
    "w": "dos:",
-   "start": 1.857,
-   "end": 2.259
+   "start": 1.823,
+   "end": 2.194
   },
   {
    "w": "dos",
-   "start": 2.406,
-   "end": 2.565
+   "start": 2.357,
+   "end": 2.554
   },
   {
    "w": "tercios",
-   "start": 2.628,
-   "end": 3.125
+   "start": 2.624,
+   "end": 2.984
   },
   {
    "w": "a",
-   "start": 3.251,
-   "end": 3.315
+   "start": 3.042,
+   "end": 3.065
   },
   {
    "w": "cuarenta",
-   "start": 3.377,
-   "end": 3.663
+   "start": 3.111,
+   "end": 3.471
   },
   {
    "w": "y",
-   "start": 3.684,
-   "end": 3.705
+   "start": 3.506,
+   "end": 3.529
   },
   {
    "w": "cinco",
-   "start": 3.725,
-   "end": 3.99
+   "start": 3.564,
+   "end": 3.843
   },
   {
    "w": "grados,",
-   "start": 4.021,
-   "end": 4.465
+   "start": 3.878,
+   "end": 4.342
   },
   {
    "w": "y",
-   "start": 4.56,
-   "end": 4.623
+   "start": 4.481,
+   "end": 4.551
   },
   {
    "w": "baja",
-   "start": 4.686,
-   "end": 4.897
+   "start": 4.621,
+   "end": 4.899
   },
   {
    "w": "a",
-   "start": 4.918,
-   "end": 4.939
+   "start": 4.934,
+   "end": 4.957
   },
   {
    "w": "treinta",
-   "start": 4.971,
-   "end": 5.256
+   "start": 5.016,
+   "end": 5.375
   },
   {
    "w": "con",
-   "start": 5.298,
-   "end": 5.404
+   "start": 5.433,
+   "end": 5.561
   },
   {
    "w": "el",
-   "start": 5.456,
-   "end": 5.509
+   "start": 5.619,
+   "end": 5.677
   },
   {
    "w": "resto.",
-   "start": 5.573,
-   "end": 6.005
+   "start": 5.735,
+   "end": 6.246
   },
   {
    "w": "Pinta",
-   "start": 6.523,
-   "end": 6.786
+   "start": 6.444,
+   "end": 6.792
   },
   {
    "w": "el",
-   "start": 6.807,
-   "end": 6.86
+   "start": 6.827,
+   "end": 6.896
   },
   {
    "w": "molde,",
-   "start": 6.914,
-   "end": 7.315
+   "start": 6.966,
+   "end": 7.407
   },
   {
    "w": "escurre",
-   "start": 7.388,
-   "end": 7.736
+   "start": 7.477,
+   "end": 7.906
   },
   {
    "w": "el",
-   "start": 7.757,
-   "end": 7.8
+   "start": 7.93,
+   "end": 7.976
   },
   {
    "w": "sobrante",
-   "start": 7.853,
-   "end": 8.338
+   "start": 8.034,
+   "end": 8.464
   },
   {
    "w": "en",
-   "start": 8.465,
-   "end": 8.581
+   "start": 8.51,
+   "end": 8.568
   },
   {
    "w": "el",
-   "start": 9.014,
-   "end": 9.066
+   "start": 8.638,
+   "end": 8.696
   },
   {
    "w": "bol",
-   "start": 9.13,
-   "end": 9.362
+   "start": 8.731,
+   "end": 8.963
   },
   {
    "w": "y",
-   "start": 9.953,
-   "end": 10.048
+   "start": 9.16,
+   "end": 9.265
   },
   {
    "w": "diez",
-   "start": 10.122,
-   "end": 10.27
+   "start": 9.369,
+   "end": 9.59
   },
   {
    "w": "minutos",
-   "start": 10.323,
-   "end": 10.596
+   "start": 9.659,
+   "end": 10.101
   },
   {
    "w": "de",
-   "start": 10.628,
-   "end": 10.671
+   "start": 10.136,
+   "end": 10.182
   },
   {
    "w": "nevera.",
-   "start": 10.703,
-   "end": 11.399
+   "start": 10.24,
+   "end": 11.006
   }
  ],
- "chars": 183,
- "tempo": 1.1
+ "chars": 183
 }

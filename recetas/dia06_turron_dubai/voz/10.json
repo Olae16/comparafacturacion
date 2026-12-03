@@ -1,82 +1,81 @@
 {
- "key": "f069e1abed8d0785617c0e5d171ac16a72e962ab",
+ "key": "588cd6c8770cdaf107cc4f1b9b3e68e384c26f87",
  "words": [
   {
    "w": "Desmolda",
    "start": 0.0,
-   "end": 0.485
+   "end": 0.58
   },
   {
    "w": "y",
-   "start": 0.517,
-   "end": 0.538
+   "start": 0.615,
+   "end": 0.65
   },
   {
    "w": "corta",
-   "start": 0.581,
-   "end": 0.792
+   "start": 0.72,
+   "end": 1.022
   },
   {
    "w": "con",
-   "start": 0.834,
-   "end": 0.929
+   "start": 1.068,
+   "end": 1.196
   },
   {
    "w": "un",
-   "start": 0.982,
-   "end": 1.024
+   "start": 1.265,
+   "end": 1.324
   },
   {
    "w": "cuchillo",
-   "start": 1.045,
-   "end": 1.351
+   "start": 1.382,
+   "end": 1.776
   },
   {
    "w": "caliente.",
-   "start": 1.394,
-   "end": 1.942
+   "start": 1.823,
+   "end": 2.485
   },
   {
    "w": "Escucha",
-   "start": 2.037,
-   "end": 2.438
+   "start": 2.647,
+   "end": 3.088
   },
   {
    "w": "ese",
-   "start": 2.459,
-   "end": 2.575
+   "start": 3.135,
+   "end": 3.297
   },
   {
    "w": "crujido:",
-   "start": 2.607,
-   "end": 3.125
+   "start": 3.32,
+   "end": 3.843
   },
   {
    "w": "eso",
-   "start": 3.251,
-   "end": 3.43
+   "start": 3.982,
+   "end": 4.261
   },
   {
    "w": "es",
-   "start": 3.462,
-   "end": 3.505
+   "start": 4.307,
+   "end": 4.377
   },
   {
    "w": "kataifi",
-   "start": 3.546,
-   "end": 3.979
+   "start": 4.435,
+   "end": 4.853
   },
   {
    "w": "bien",
-   "start": 4.032,
-   "end": 4.19
+   "start": 4.911,
+   "end": 5.085
   },
   {
    "w": "tostado.",
-   "start": 4.243,
-   "end": 5.024
+   "start": 5.132,
+   "end": 5.944
   }
  ],
- "chars": 92,
- "tempo": 1.1
+ "chars": 92
 }

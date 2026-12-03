@@ -1,62 +1,61 @@
 {
- "key": "de7e88d08cbb169da522eb22b7d0fa12ad96a0a6",
+ "key": "6a1e140371ba9631a38ceba761c8f301cc5f6343",
  "words": [
   {
    "w": "Aquí",
    "start": 0.0,
-   "end": 0.179
+   "end": 0.302
   },
   {
    "w": "lo",
-   "start": 0.222,
-   "end": 0.285
+   "start": 0.337,
+   "end": 0.43
   },
   {
    "w": "tienes",
-   "start": 0.316,
-   "end": 0.57
+   "start": 0.476,
+   "end": 0.731
   },
   {
    "w": "todo.",
-   "start": 0.634,
-   "end": 1.055
+   "start": 0.778,
+   "end": 1.149
   },
   {
    "w": "Guarda",
-   "start": 1.573,
-   "end": 1.868
+   "start": 1.37,
+   "end": 1.707
   },
   {
    "w": "el",
-   "start": 1.889,
-   "end": 1.942
+   "start": 1.73,
+   "end": 1.776
   },
   {
    "w": "vídeo",
-   "start": 1.995,
-   "end": 2.406
+   "start": 1.834,
+   "end": 2.113
   },
   {
    "w": "para",
-   "start": 2.47,
-   "end": 2.638
+   "start": 2.159,
+   "end": 2.345
   },
   {
    "w": "hacerlo",
-   "start": 2.66,
-   "end": 2.924
+   "start": 2.368,
+   "end": 2.694
   },
   {
    "w": "estas",
-   "start": 2.945,
-   "end": 3.135
+   "start": 2.74,
+   "end": 2.961
   },
   {
    "w": "fiestas.",
-   "start": 3.198,
-   "end": 3.968
+   "start": 3.007,
+   "end": 3.808
   }
  ],
- "chars": 64,
- "tempo": 1.1
+ "chars": 64
 }
