@@ -1,67 +1,61 @@
 {
- "key": "14490d9630751180f714c867f174da8df25c193f",
+ "key": "7f0f2b760994557eb68ad71de0b7743e42ced288",
  "words": [
   {
    "w": "Para",
    "start": 0.0,
-   "end": 0.261
+   "end": 0.221
   },
   {
    "w": "unas",
-   "start": 0.31,
-   "end": 0.503
+   "start": 0.267,
+   "end": 0.464
   },
   {
-   "w": "treinta",
-   "start": 0.552,
-   "end": 0.861
-  },
-  {
-   "w": "croquetas.",
-   "start": 0.909,
-   "end": 1.723
+   "w": "treinta.",
+   "start": 0.488,
+   "end": 0.964
   },
   {
    "w": "Guarda",
-   "start": 1.973,
-   "end": 2.293
+   "start": 1.37,
+   "end": 1.66
   },
   {
    "w": "el",
-   "start": 2.312,
-   "end": 2.361
+   "start": 1.683,
+   "end": 1.73
   },
   {
    "w": "vídeo:",
-   "start": 2.399,
-   "end": 2.932
+   "start": 1.788,
+   "end": 2.206
   },
   {
    "w": "las",
-   "start": 3.232,
-   "end": 3.406
+   "start": 2.763,
+   "end": 2.914
   },
   {
    "w": "cantidades,",
-   "start": 3.473,
-   "end": 4.248
+   "start": 2.961,
+   "end": 3.611
   },
   {
    "w": "en",
-   "start": 4.334,
-   "end": 4.451
+   "start": 3.669,
+   "end": 3.796
   },
   {
    "w": "la",
-   "start": 4.489,
-   "end": 4.557
+   "start": 3.831,
+   "end": 3.878
   },
   {
    "w": "descripción.",
-   "start": 4.615,
-   "end": 5.843
+   "start": 3.924,
+   "end": 4.876
   }
  ],
- "chars": 80,
- "tempo": 1.2
+ "chars": 70
 }

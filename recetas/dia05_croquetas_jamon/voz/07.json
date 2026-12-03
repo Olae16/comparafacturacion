@@ -1,222 +1,116 @@
 {
- "key": "0c0807523693e0e54bebef8e25a70ec62d6d014f",
+ "key": "0a9048e65790b2f6660a1df836c41f4b6c3a2380",
  "words": [
   {
-   "w": "Primera",
+   "w": "Error",
    "start": 0.0,
-   "end": 0.407
+   "end": 0.313
   },
   {
-   "w": "clave",
-   "start": 0.464,
-   "end": 0.726
+   "w": "dos:",
+   "start": 0.383,
+   "end": 0.662
   },
   {
-   "w": "para",
-   "start": 0.774,
-   "end": 0.938
+   "w": "un",
+   "start": 0.778,
+   "end": 0.882
   },
   {
-   "w": "que",
-   "start": 0.987,
-   "end": 1.064
-  },
-  {
-   "w": "no",
-   "start": 1.113,
-   "end": 1.19
-  },
-  {
-   "w": "revienten:",
-   "start": 1.238,
-   "end": 1.877
-  },
-  {
-   "w": "el",
-   "start": 1.945,
-   "end": 2.08
-  },
-  {
-   "w": "frío.",
-   "start": 2.158,
-   "end": 2.622
-  },
-  {
-   "w": "Extiéndela",
-   "start": 2.951,
-   "end": 3.618
-  },
-  {
-   "w": "en",
-   "start": 3.638,
-   "end": 3.677
-  },
-  {
-   "w": "una",
-   "start": 3.744,
-   "end": 3.87
-  },
-  {
-   "w": "fuente,",
-   "start": 3.938,
-   "end": 4.489
+   "w": "empanado",
+   "start": 0.929,
+   "end": 1.277
   },
   {
    "w": "con",
-   "start": 4.577,
-   "end": 4.75
+   "start": 1.312,
+   "end": 1.44
   },
   {
-   "w": "film",
-   "start": 4.818,
-   "end": 5.041
+   "w": "huecos.",
+   "start": 1.463,
+   "end": 1.962
   },
   {
-   "w": "pegado",
-   "start": 5.098,
-   "end": 5.438
+   "w": "Huevo,",
+   "start": 2.368,
+   "end": 2.868
   },
   {
-   "w": "a",
-   "start": 5.476,
-   "end": 5.495
+   "w": "pan",
+   "start": 2.914,
+   "end": 3.111
+  },
+  {
+   "w": "rallado…",
+   "start": 3.181,
+   "end": 3.773
+  },
+  {
+   "w": "y",
+   "start": 4.18,
+   "end": 4.238
+  },
+  {
+   "w": "otra",
+   "start": 4.307,
+   "end": 4.47
+  },
+  {
+   "w": "vez",
+   "start": 4.505,
+   "end": 4.702
+  },
+  {
+   "w": "huevo",
+   "start": 4.807,
+   "end": 5.236
+  },
+  {
+   "w": "y",
+   "start": 5.317,
+   "end": 5.399
+  },
+  {
+   "w": "pan.",
+   "start": 5.468,
+   "end": 5.782
+  },
+  {
+   "w": "Sin",
+   "start": 6.258,
+   "end": 6.467
+  },
+  {
+   "w": "huecos,",
+   "start": 6.49,
+   "end": 6.931
   },
   {
    "w": "la",
-   "start": 5.515,
-   "end": 5.583
+   "start": 7.036,
+   "end": 7.129
   },
   {
    "w": "masa",
-   "start": 5.631,
-   "end": 5.853
-  },
-  {
-   "w": "para",
-   "start": 5.902,
-   "end": 6.047
-  },
-  {
-   "w": "que",
-   "start": 6.086,
-   "end": 6.163
+   "start": 7.175,
+   "end": 7.384
   },
   {
    "w": "no",
-   "start": 6.212,
-   "end": 6.269
-  },
-  {
-   "w": "haga",
-   "start": 6.298,
-   "end": 6.453
-  },
-  {
-   "w": "costra,",
-   "start": 6.512,
-   "end": 7.053
-  },
-  {
-   "w": "y",
-   "start": 7.256,
-   "end": 7.295
-  },
-  {
-   "w": "a",
-   "start": 7.363,
-   "end": 7.382
-  },
-  {
-   "w": "la",
-   "start": 7.44,
-   "end": 7.508
-  },
-  {
-   "w": "nevera,",
-   "start": 7.556,
-   "end": 7.982
-  },
-  {
-   "w": "mínimo",
-   "start": 8.049,
-   "end": 8.378
-  },
-  {
-   "w": "cuatro",
-   "start": 8.427,
-   "end": 8.775
-  },
-  {
-   "w": "horas;",
-   "start": 8.794,
-   "end": 9.268
-  },
-  {
-   "w": "mejor",
-   "start": 9.52,
-   "end": 9.878
-  },
-  {
-   "w": "toda",
-   "start": 9.946,
-   "end": 10.168
-  },
-  {
-   "w": "la",
-   "start": 10.217,
-   "end": 10.294
-  },
-  {
-   "w": "noche.",
-   "start": 10.342,
-   "end": 10.836
-  },
-  {
-   "w": "Fría,",
-   "start": 11.358,
-   "end": 11.726
+   "start": 7.442,
+   "end": 7.512
   },
   {
    "w": "se",
-   "start": 11.755,
-   "end": 11.842
+   "start": 7.558,
+   "end": 7.616
   },
   {
-   "w": "pone",
-   "start": 11.89,
-   "end": 12.084
-  },
-  {
-   "w": "firme",
-   "start": 12.133,
-   "end": 12.529
-  },
-  {
-   "w": "y",
-   "start": 12.616,
-   "end": 12.655
-  },
-  {
-   "w": "aguanta",
-   "start": 12.713,
-   "end": 13.042
-  },
-  {
-   "w": "en",
-   "start": 13.061,
-   "end": 13.109
-  },
-  {
-   "w": "el",
-   "start": 13.177,
-   "end": 13.235
-  },
-  {
-   "w": "aceite.",
-   "start": 13.293,
-   "end": 14.125
+   "w": "escapa.",
+   "start": 7.639,
+   "end": 8.777
   }
  ],
- "chars": 223,
- "tempo": 1.2
+ "chars": 112
 }

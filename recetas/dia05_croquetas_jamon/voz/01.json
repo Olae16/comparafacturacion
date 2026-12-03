@@ -1,132 +1,86 @@
 {
- "key": "0c07dd269f8ccb45e6383bc298e11aa1a9b9f2c7",
+ "key": "1a4831e437fb3557e6a5f59dd418d9aa4c6c90ba",
  "words": [
   {
-   "w": "Croquetas",
+   "w": "¿Te",
    "start": 0.0,
-   "end": 0.561
-  },
-  {
-   "w": "de",
-   "start": 0.6,
-   "end": 0.658
-  },
-  {
-   "w": "jamón",
-   "start": 0.716,
-   "end": 1.006
-  },
-  {
-   "w": "cremosas",
-   "start": 1.074,
-   "end": 1.606
-  },
-  {
-   "w": "por",
-   "start": 1.693,
-   "end": 1.868
-  },
-  {
-   "w": "dentro",
-   "start": 1.935,
-   "end": 2.37
-  },
-  {
-   "w": "y",
-   "start": 2.844,
-   "end": 2.961
-  },
-  {
-   "w": "que",
-   "start": 3.058,
-   "end": 3.154
-  },
-  {
-   "w": "no",
-   "start": 3.222,
-   "end": 3.328
+   "end": 0.151
   },
   {
    "w": "revientan",
-   "start": 3.396,
-   "end": 3.841
+   "start": 0.197,
+   "end": 0.662
+  },
+  {
+   "w": "las",
+   "start": 0.859,
+   "end": 1.01
+  },
+  {
+   "w": "croquetas",
+   "start": 1.045,
+   "end": 1.382
   },
   {
    "w": "al",
-   "start": 3.908,
-   "end": 3.967
+   "start": 1.44,
+   "end": 1.498
   },
   {
-   "w": "freír.",
-   "start": 4.025,
-   "end": 4.538
+   "w": "freír?",
+   "start": 1.544,
+   "end": 1.927
   },
   {
-   "w": "El",
-   "start": 4.886,
-   "end": 5.031
+   "w": "Hoy",
+   "start": 2.183,
+   "end": 2.415
   },
   {
-   "w": "secreto:",
-   "start": 5.118,
-   "end": 5.834
+   "w": "salen",
+   "start": 2.461,
+   "end": 2.67
   },
   {
-   "w": "la",
-   "start": 5.998,
-   "end": 6.105
+   "w": "cremosas",
+   "start": 2.705,
+   "end": 3.065
   },
   {
-   "w": "proporción,",
-   "start": 6.163,
-   "end": 7.111
+   "w": "por",
+   "start": 3.123,
+   "end": 3.239
   },
   {
-   "w": "el",
-   "start": 7.305,
-   "end": 7.43
-  },
-  {
-   "w": "frío",
-   "start": 7.527,
-   "end": 7.914
+   "w": "dentro",
+   "start": 3.309,
+   "end": 3.564
   },
   {
    "w": "y",
-   "start": 8.05,
-   "end": 8.098
+   "start": 3.587,
+   "end": 3.611
   },
   {
-   "w": "el",
-   "start": 8.147,
-   "end": 8.223
+   "w": "enteras,",
+   "start": 3.646,
+   "end": 4.063
   },
   {
-   "w": "aceite",
-   "start": 8.292,
-   "end": 8.64
+   "w": "evitando",
+   "start": 4.11,
+   "end": 4.516
   },
   {
-   "w": "a",
-   "start": 8.659,
-   "end": 8.678
+   "w": "tres",
+   "start": 4.563,
+   "end": 4.725
   },
   {
-   "w": "ciento",
-   "start": 8.707,
-   "end": 9.027
-  },
-  {
-   "w": "ochenta",
-   "start": 9.046,
-   "end": 9.404
-  },
-  {
-   "w": "grados.",
-   "start": 9.453,
-   "end": 10.294
+   "w": "errores.",
+   "start": 4.783,
+   "end": 5.619
   }
  ],
- "chars": 139,
- "tempo": 1.2
+ "chars": 101
 }

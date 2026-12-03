@@ -4,46 +4,46 @@
  "name": "Croquetas de jamón cremosas",
  "theme": "D5",
  "voice": {
-  "id": "HIboPuuVSCxtUQGPBv0v",
-  "name": "Gloria - Warm, Charismatic & Engaging",
+  "id": "kwNLkNjbQHMw9YUFZsHI",
+  "name": "Alejandra - Credible, Warm and Appealing",
   "settings": {
    "stability": 0.45,
    "style": 0.3,
-   "speed": 1.07
+   "speed": 1.08
   }
  },
  "music": {
-  "bpm": 104,
-  "volume": 0.3
+  "bpm": 116,
+  "volume": 0.22
  },
  "scenes": [
   {
    "type": "hook",
    "badge": "Día 5 · 24 recetas de Navidad",
-   "title": "Croquetas<br>*cremosas*",
-   "titleSize": 150,
-   "sub": "por dentro… y sin reventar al freír",
-   "subTop": 655,
+   "title": "Croquetas que<br>*no revientan*",
+   "titleSize": 118,
+   "sub": "y cremosas por dentro",
+   "subTop": 600,
    "illus": {
-    "type": "croq",
+    "type": "vs",
     "instant": true,
-    "top": 800
+    "top": 730
    },
    "subs": false,
    "sfx": [
     {
-     "type": "crunch",
-     "t": 0.05,
-     "gain": 0.8
+     "type": "sizzle",
+     "t": 0,
+     "dur": 3,
+     "gain": 0.4
     },
     {
-     "type": "sizzle",
-     "t": 0.0,
-     "dur": 2.5,
-     "gain": 0.35
+     "type": "crunch",
+     "t": 0.1,
+     "gain": 0.7
     }
    ],
-   "vo": "Croquetas de jamón cremosas por dentro y que no revientan al freír. El secreto: la proporción, el frío y el aceite a ciento ochenta grados."
+   "vo": "¿Te revientan las croquetas al freír? Hoy salen cremosas por dentro y enteras, evitando tres errores."
   },
   {
    "type": "ingredients",
@@ -51,7 +51,7 @@
    "title": "Ingredientes",
    "cardTop": 450,
    "subs": false,
-   "minDur": 8,
+   "minDur": 7.5,
    "groups": [
     {
      "name": "La masa",
@@ -70,16 +70,16 @@
       ],
       [
        "🍖",
-       "<b>150 g</b> de jamón serrano, muy picado"
+       "<b>150 g</b> de jamón serrano muy picado"
       ],
       [
        "🧂",
-       "Nuez moscada y <b>sal al final</b> (el jamón ya sala)"
+       "Nuez moscada y <b>sal al final</b>"
       ]
      ]
     },
     {
-     "name": "Para empanar y freír",
+     "name": "Empanar y freír",
      "items": [
       [
        "🥚",
@@ -96,147 +96,107 @@
      ]
     }
    ],
-   "vo": "Para unas treinta croquetas. Guarda el vídeo: las cantidades, en la descripción."
+   "vo": "Para unas treinta. Guarda el vídeo: las cantidades, en la descripción."
   },
   {
    "type": "step",
-   "title": "Jamón en la *mantequilla*",
+   "title": "Jamón, mantequilla<br>y *harina*",
+   "titleSize": 90,
    "chips": [
     [
-     "🔥",
-     "fuego medio"
-    ],
-    [
      "⏱️",
-     "1 minuto"
+     "2 min removiendo"
     ]
    ],
    "illus": {
-    "type": "cazo",
-    "stage": "jamon"
+    "type": "olla",
+    "stage": "roux"
    },
    "sfx": [
     {
      "type": "sizzle",
-     "at": 0.15,
-     "durFrac": 0.8,
-     "gain": 0.55
+     "at": 0.05,
+     "durFrac": 0.85,
+     "gain": 0.5
     }
    ],
-   "vo": "Derrite la mantequilla a fuego medio y sofríe el jamón, muy picado, un minuto. La grasa se queda con su sabor."
+   "vo": "Sofríe el jamón picado en la mantequilla y añade la harina: dos minutos removiendo, para que no sepa a crudo."
   },
   {
    "type": "step",
-   "title": "Harina, *2 minutos*",
+   "title": "Leche, *poco a poco*",
    "chips": [
-    [
-     "🌾",
-     "100 g"
-    ],
-    [
-     "🥄",
-     "sin parar de remover"
-    ]
-   ],
-   "illus": {
-    "type": "cazo",
-    "stage": "harina",
-    "timer": 2
-   },
-   "sfx": [
-    {
-     "type": "pour",
-     "at": 0.12,
-     "dur": 1.2,
-     "gain": 0.45
-    },
-    {
-     "type": "ding",
-     "at": 0.85,
-     "gain": 0.4
-    }
-   ],
-   "vo": "Añade la harina y remueve dos minutos, para que se cocine y la croqueta no sepa a harina cruda."
-  },
-  {
-   "type": "step",
-   "title": "La leche, *poco a poco*",
-   "chips": [
-    [
-     "🥛",
-     "1 L, en varias veces"
-    ],
     [
      "⚖️",
-     "100 g harina / litro"
+     "100 g de harina por litro"
     ]
    ],
    "illus": {
-    "type": "cazo",
+    "type": "olla",
     "stage": "leche"
    },
    "sfx": [
     {
      "type": "pour",
      "at": 0.1,
-     "dur": 2.6,
-     "gain": 0.7
+     "dur": 2.2,
+     "gain": 0.6
     },
     {
      "type": "pour",
      "at": 0.5,
      "dur": 2.0,
-     "gain": 0.55
+     "gain": 0.5
     }
    ],
-   "vo": "Ahora la leche, poco a poco y sin dejar de remover, para que no haga grumos. Cien gramos de harina por litro: cremosa, pero se puede formar."
+   "vo": "Añade el litro de leche poco a poco, sin dejar de remover. Cien gramos de harina por litro: cremosa, pero se puede formar."
   },
   {
    "type": "step",
-   "title": "Cuécela *10–15 min*",
+   "title": "Hasta que *se despegue*",
+   "titleSize": 90,
    "chips": [
+    [
+     "⏱️",
+     "10–15 min"
+    ],
     [
      "🔥",
      "fuego suave"
-    ],
-    [
-     "👀",
-     "se despega del cazo"
     ]
    ],
    "illus": {
-    "type": "cazo",
-    "stage": "cocer",
-    "timer": 15
+    "type": "olla",
+    "stage": "cocer"
    },
    "sfx": [
     {
      "type": "pop",
-     "at": 0.2,
-     "gain": 0.5
-    },
-    {
-     "type": "pop",
-     "at": 0.45,
+     "at": 0.25,
      "gain": 0.4
     },
     {
      "type": "pop",
-     "at": 0.7,
-     "gain": 0.5
+     "at": 0.5,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.75,
+     "gain": 0.4
     }
    ],
-   "vo": "Cuécela a fuego suave, de diez a quince minutos, removiendo, hasta que se despegue de las paredes. Nuez moscada, y prueba antes de salar: el jamón ya sala."
+   "vo": "Diez o quince minutos a fuego suave, hasta que se despegue del cazo. Sal al final: el jamón ya sala."
   },
   {
    "type": "step",
    "trick": true,
-   "badge": "Clave 1 · el frío",
+   "badge": "Error 1 · masa templada",
    "title": "Fría *toda la noche*",
    "chips": [
     [
      "🎞️",
-     "film pegado a la masa"
+     "film pegado"
     ],
     [
      "❄️",
@@ -244,24 +204,26 @@
     ]
    ],
    "illus": {
-    "type": "fuente"
+    "type": "nevera"
    },
    "sfx": [
     {
      "type": "whoosh",
-     "at": 0.2,
+     "at": 0.3,
      "gain": 0.5
     },
     {
-     "type": "ice",
-     "at": 0.55,
-     "gain": 0.5
+     "type": "clink",
+     "at": 0.45,
+     "gain": 0.4
     }
    ],
-   "vo": "Primera clave para que no revienten: el frío. Extiéndela en una fuente, con film pegado a la masa para que no haga costra, y a la nevera, mínimo cuatro horas; mejor toda la noche. Fría, se pone firme y aguanta en el aceite."
+   "vo": "Error uno: freírlas con la masa templada. Film pegado a la masa y a la nevera, mínimo cuatro horas; mejor toda la noche. Fría, aguanta firme."
   },
   {
    "type": "step",
+   "trick": true,
+   "badge": "Error 2 · empanado con huecos",
    "title": "Empana *dos veces*",
    "chips": [
     [
@@ -282,43 +244,29 @@
     ]
    ],
    "illus": {
-    "type": "empanar"
+    "type": "capas"
    },
    "sfx": [
     {
-     "type": "pop",
-     "at": 0.18,
+     "type": "crunch",
+     "at": 0.3,
      "gain": 0.5
     },
     {
      "type": "crunch",
-     "at": 0.36,
-     "gain": 0.5
-    },
-    {
-     "type": "pop",
-     "at": 0.56,
-     "gain": 0.5
-    },
-    {
-     "type": "crunch",
-     "at": 0.74,
+     "at": 0.6,
      "gain": 0.5
     }
    ],
-   "vo": "Forma las croquetas y pásalas por huevo y pan rallado. Si te suelen reventar, repite: huevo y pan otra vez. Una costra sin huecos no deja escapar la masa."
+   "vo": "Error dos: un empanado con huecos. Huevo, pan rallado… y otra vez huevo y pan. Sin huecos, la masa no se escapa."
   },
   {
    "type": "step",
    "trick": true,
-   "badge": "Clave 2 · el aceite",
-   "title": "Aceite a *180 grados*",
-   "titleSize": 96,
+   "badge": "Error 3 · aceite frío",
+   "title": "*180 °C*, pocas a la vez",
+   "titleSize": 88,
    "chips": [
-    [
-     "🔥",
-     "pocas a la vez"
-    ],
     [
      "⏱️",
      "1–2 min"
@@ -329,17 +277,17 @@
     ]
    ],
    "illus": {
-    "type": "freir"
+    "type": "fritura"
    },
    "sfx": [
     {
      "type": "sizzle",
      "at": 0.05,
      "durFrac": 0.9,
-     "gain": 0.75
+     "gain": 0.6
     }
    ],
-   "vo": "Segunda clave: aceite abundante a ciento ochenta grados, y pocas a la vez para que no se enfríe. Uno o dos minutos, hasta que estén doradas. Con el aceite frío tardan, se ablandan y revientan."
+   "vo": "Error tres: aceite frío o demasiadas a la vez. A ciento ochenta grados, pocas, uno o dos minutos. Con el aceite frío se ablandan antes de hacer costra y revientan."
   },
   {
    "type": "step",
@@ -351,25 +299,25 @@
     ],
     [
      "🧊",
-     "¿congeladas? sin descongelar"
+     "congeladas: sin descongelar"
     ]
    ],
    "illus": {
-    "type": "plato"
+    "type": "fuente"
    },
    "sfx": [
     {
      "type": "clink",
      "at": 0.2,
-     "gain": 0.5
+     "gain": 0.4
     },
     {
      "type": "crunch",
-     "at": 0.55,
+     "at": 0.6,
      "gain": 0.6
     }
    ],
-   "vo": "Escúrrelas sobre papel y a la mesa. ¿Las has congelado? Fríelas directamente, sin descongelar."
+   "vo": "Escúrrelas sobre papel. ¿Las tienes congeladas? Directas al aceite, sin descongelar."
   },
   {
    "type": "timeline",
@@ -377,15 +325,11 @@
    "title": "Todo en *una pantalla*",
    "titleSize": 84,
    "subs": false,
-   "minDur": 8,
+   "minDur": 7.5,
    "items": [
     [
-     "1 min",
-     "Jamón en <b>100 g de mantequilla</b>"
-    ],
-    [
      "2 min",
-     "<b>100 g de harina</b>, removiendo"
+     "Jamón, mantequilla y <b>harina</b>"
     ],
     [
      "1 L",
@@ -393,7 +337,7 @@
     ],
     [
      "10–15'",
-     "Cocer hasta que se despegue"
+     "Hasta que se despegue"
     ],
     [
      "4–12 h",
@@ -401,33 +345,34 @@
     ],
     [
      "×2",
-     "Huevo y pan, dos veces"
+     "Huevo y pan, <b>dos veces</b>"
     ],
     [
      "180 °C",
      "Pocas a la vez, <b>1–2 min</b>"
     ]
    ],
-   "vo": "Aquí lo tienes todo. Guarda el vídeo para cuando te pongas a hacerlas."
+   "vo": "Todo en una pantalla. Guarda el vídeo para tu próxima tanda."
   },
   {
    "type": "outro",
    "title": "¡A *por ellas*!",
    "titleSize": 130,
    "illus": {
-    "type": "croq",
+    "type": "vs",
     "outro": true,
-    "top": 770
+    "top": 760
    },
+   "sub": "Mándaselo a quien siempre las pide",
+   "subTop": 1300,
    "chips": [
     [
      "💬",
      "¿Con cebolla o sin cebolla?"
     ]
    ],
-   "chipsTop": 1340,
-   "sub": "Mándaselo a quien siempre las pide",
-   "subTop": 1245,
+   "chipsTop": 1390,
+   "subs": false,
    "sfx": [
     {
      "type": "ding",
@@ -435,8 +380,7 @@
      "gain": 0.5
     }
    ],
-   "vo": "Mándaselo a quien siempre pide croquetas en Navidad. Y cuéntame en comentarios: ¿tú las haces con cebolla o sin cebolla?",
-   "subs": false
+   "vo": "Mándaselo a quien siempre pide croquetas. Y en comentarios: ¿con cebolla o sin cebolla?"
   }
  ]
 }

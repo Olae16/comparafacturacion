@@ -1,112 +1,106 @@
 {
- "key": "fc23f4e66e50ad6c1299325da6108265d0958e3d",
+ "key": "05d38e89079bf7e87a48bc38e1bf3ed7f05164a3",
  "words": [
   {
-   "w": "Derrite",
+   "w": "Sofríe",
    "start": 0.0,
-   "end": 0.416
-  },
-  {
-   "w": "la",
-   "start": 0.464,
-   "end": 0.533
-  },
-  {
-   "w": "mantequilla",
-   "start": 0.571,
-   "end": 1.054
-  },
-  {
-   "w": "a",
-   "start": 1.123,
-   "end": 1.161
-  },
-  {
-   "w": "fuego",
-   "start": 1.228,
-   "end": 1.509
-  },
-  {
-   "w": "medio",
-   "start": 1.568,
-   "end": 1.964
-  },
-  {
-   "w": "y",
-   "start": 2.312,
-   "end": 2.399
-  },
-  {
-   "w": "sofríe",
-   "start": 2.487,
-   "end": 2.844
+   "end": 0.499
   },
   {
    "w": "el",
-   "start": 2.864,
-   "end": 2.922
+   "start": 0.569,
+   "end": 0.685
   },
   {
-   "w": "jamón,",
-   "start": 2.989,
-   "end": 3.532
+   "w": "jamón",
+   "start": 0.743,
+   "end": 0.975
   },
   {
-   "w": "muy",
-   "start": 3.744,
-   "end": 3.957
+   "w": "picado",
+   "start": 1.022,
+   "end": 1.428
   },
   {
-   "w": "picado,",
-   "start": 4.006,
-   "end": 4.615
+   "w": "en",
+   "start": 1.834,
+   "end": 1.962
   },
   {
-   "w": "un",
-   "start": 4.75,
-   "end": 4.876
+   "w": "la",
+   "start": 1.997,
+   "end": 2.043
   },
   {
-   "w": "minuto.",
-   "start": 4.924,
-   "end": 5.476
+   "w": "mantequilla",
+   "start": 2.101,
+   "end": 2.682
   },
   {
-   "w": "La",
-   "start": 5.776,
-   "end": 5.912
+   "w": "y",
+   "start": 3.042,
+   "end": 3.123
   },
   {
-   "w": "grasa",
-   "start": 5.95,
-   "end": 6.231
+   "w": "añade",
+   "start": 3.17,
+   "end": 3.437
   },
   {
-   "w": "se",
-   "start": 6.279,
-   "end": 6.366
+   "w": "la",
+   "start": 3.483,
+   "end": 3.541
   },
   {
-   "w": "queda",
-   "start": 6.414,
-   "end": 6.608
+   "w": "harina:",
+   "start": 3.564,
+   "end": 3.994
   },
   {
-   "w": "con",
-   "start": 6.657,
-   "end": 6.782
+   "w": "dos",
+   "start": 4.214,
+   "end": 4.389
   },
   {
-   "w": "su",
-   "start": 6.821,
-   "end": 6.918
+   "w": "minutos",
+   "start": 4.447,
+   "end": 4.783
   },
   {
-   "w": "sabor.",
-   "start": 6.976,
-   "end": 7.778
+   "w": "removiendo,",
+   "start": 4.807,
+   "end": 5.526
+  },
+  {
+   "w": "para",
+   "start": 5.886,
+   "end": 6.072
+  },
+  {
+   "w": "que",
+   "start": 6.118,
+   "end": 6.188
+  },
+  {
+   "w": "no",
+   "start": 6.235,
+   "end": 6.304
+  },
+  {
+   "w": "sepa",
+   "start": 6.351,
+   "end": 6.699
+  },
+  {
+   "w": "a",
+   "start": 6.92,
+   "end": 7.001
+  },
+  {
+   "w": "crudo.",
+   "start": 7.059,
+   "end": 7.941
   }
  ],
- "chars": 110,
- "tempo": 1.2
+ "chars": 109
 }

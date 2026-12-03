@@ -1,142 +1,106 @@
 {
- "key": "d5b185b8f95180f4fd532d033e5e3710b9fee9fb",
+ "key": "b977a4842c476bc9803aa6261f67098ed36db38e",
  "words": [
   {
-   "w": "Ahora",
+   "w": "Diez",
    "start": 0.0,
-   "end": 0.378
+   "end": 0.302
   },
   {
-   "w": "la",
-   "start": 0.426,
-   "end": 0.503
+   "w": "o",
+   "start": 0.372,
+   "end": 0.395
   },
   {
-   "w": "leche,",
-   "start": 0.571,
-   "end": 0.948
+   "w": "quince",
+   "start": 0.453,
+   "end": 0.731
   },
   {
-   "w": "poco",
-   "start": 1.035,
-   "end": 1.287
+   "w": "minutos",
+   "start": 0.778,
+   "end": 1.254
   },
   {
    "w": "a",
-   "start": 1.316,
-   "end": 1.345
+   "start": 1.358,
+   "end": 1.416
   },
   {
-   "w": "poco",
-   "start": 1.393,
-   "end": 1.771
+   "w": "fuego",
+   "start": 1.486,
+   "end": 1.707
   },
   {
-   "w": "y",
-   "start": 1.887,
-   "end": 1.954
+   "w": "suave,",
+   "start": 1.753,
+   "end": 2.241
   },
   {
-   "w": "sin",
-   "start": 2.042,
-   "end": 2.225
-  },
-  {
-   "w": "dejar",
-   "start": 2.273,
-   "end": 2.573
-  },
-  {
-   "w": "de",
-   "start": 2.642,
-   "end": 2.699
-  },
-  {
-   "w": "remover,",
-   "start": 2.758,
-   "end": 3.357
-  },
-  {
-   "w": "para",
-   "start": 3.551,
-   "end": 3.783
+   "w": "hasta",
+   "start": 2.601,
+   "end": 2.856
   },
   {
    "w": "que",
-   "start": 3.841,
-   "end": 3.938
-  },
-  {
-   "w": "no",
-   "start": 3.986,
-   "end": 4.073
-  },
-  {
-   "w": "haga",
-   "start": 4.122,
-   "end": 4.315
-  },
-  {
-   "w": "grumos.",
-   "start": 4.383,
-   "end": 4.857
-  },
-  {
-   "w": "Cien",
-   "start": 5.07,
-   "end": 5.331
-  },
-  {
-   "w": "gramos",
-   "start": 5.379,
-   "end": 5.689
-  },
-  {
-   "w": "de",
-   "start": 5.728,
-   "end": 5.767
-  },
-  {
-   "w": "harina",
-   "start": 5.805,
-   "end": 6.057
-  },
-  {
-   "w": "por",
-   "start": 6.105,
-   "end": 6.25
-  },
-  {
-   "w": "litro:",
-   "start": 6.298,
-   "end": 6.685
-  },
-  {
-   "w": "cremosa,",
-   "start": 6.753,
-   "end": 7.411
-  },
-  {
-   "w": "pero",
-   "start": 7.45,
-   "end": 7.673
+   "start": 2.902,
+   "end": 2.972
   },
   {
    "w": "se",
-   "start": 7.711,
-   "end": 7.798
+   "start": 3.007,
+   "end": 3.111
   },
   {
-   "w": "puede",
-   "start": 7.847,
-   "end": 8.059
+   "w": "despegue",
+   "start": 3.135,
+   "end": 3.495
   },
   {
-   "w": "formar.",
-   "start": 8.117,
-   "end": 9.094
+   "w": "del",
+   "start": 3.541,
+   "end": 3.657
+  },
+  {
+   "w": "cazo.",
+   "start": 3.715,
+   "end": 4.075
+  },
+  {
+   "w": "Sal",
+   "start": 4.83,
+   "end": 5.039
+  },
+  {
+   "w": "al",
+   "start": 5.097,
+   "end": 5.143
+  },
+  {
+   "w": "final:",
+   "start": 5.19,
+   "end": 5.608
+  },
+  {
+   "w": "el",
+   "start": 6.014,
+   "end": 6.142
+  },
+  {
+   "w": "jamón",
+   "start": 6.211,
+   "end": 6.548
+  },
+  {
+   "w": "ya",
+   "start": 6.803,
+   "end": 6.966
+  },
+  {
+   "w": "sala.",
+   "start": 7.024,
+   "end": 7.848
   }
  ],
- "chars": 140,
- "tempo": 1.2
+ "chars": 100
 }

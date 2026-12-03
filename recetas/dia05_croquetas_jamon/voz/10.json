@@ -1,77 +1,61 @@
 {
- "key": "7a88c85f0f2419d3aa3c17611fa5c13a3870c109",
+ "key": "7f31ba8cee5e06a1a72e5ee732d66ab529906132",
  "words": [
   {
-   "w": "Escúrrelas",
+   "w": "Todo",
    "start": 0.0,
-   "end": 0.687
+   "end": 0.313
   },
   {
-   "w": "sobre",
-   "start": 0.707,
-   "end": 0.938
+   "w": "en",
+   "start": 0.476,
+   "end": 0.534
   },
   {
-   "w": "papel",
-   "start": 0.978,
-   "end": 1.278
+   "w": "una",
+   "start": 0.604,
+   "end": 0.731
   },
   {
-   "w": "y",
-   "start": 1.326,
-   "end": 1.345
+   "w": "pantalla.",
+   "start": 0.778,
+   "end": 1.335
   },
   {
-   "w": "a",
-   "start": 1.383,
-   "end": 1.403
+   "w": "Guarda",
+   "start": 1.637,
+   "end": 1.927
   },
   {
-   "w": "la",
-   "start": 1.442,
-   "end": 1.509
+   "w": "el",
+   "start": 1.95,
+   "end": 2.009
   },
   {
-   "w": "mesa.",
-   "start": 1.558,
-   "end": 2.051
+   "w": "vídeo",
+   "start": 2.067,
+   "end": 2.357
   },
   {
-   "w": "¿Las",
-   "start": 2.264,
-   "end": 2.516
+   "w": "para",
+   "start": 2.438,
+   "end": 2.624
   },
   {
-   "w": "has",
-   "start": 2.573,
-   "end": 2.661
+   "w": "tu",
+   "start": 2.67,
+   "end": 2.74
   },
   {
-   "w": "congelado?",
-   "start": 2.728,
-   "end": 3.483
+   "w": "próxima",
+   "start": 2.775,
+   "end": 3.146
   },
   {
-   "w": "Fríelas",
-   "start": 3.88,
-   "end": 4.296
-  },
-  {
-   "w": "directamente,",
-   "start": 4.334,
-   "end": 5.098
-  },
-  {
-   "w": "sin",
-   "start": 5.215,
-   "end": 5.457
-  },
-  {
-   "w": "descongelar.",
-   "start": 5.505,
-   "end": 6.734
+   "w": "tanda.",
+   "start": 3.193,
+   "end": 3.715
   }
  ],
- "chars": 94,
- "tempo": 1.2
+ "chars": 60
 }

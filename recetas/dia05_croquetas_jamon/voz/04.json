@@ -1,102 +1,121 @@
 {
- "key": "0e38c698d4ad3a57bb2e75a58d8d1e7422ec0160",
+ "key": "541fa851fa5e8608a1975eb5d21b56a4c8d521a4",
  "words": [
   {
    "w": "Añade",
    "start": 0.0,
-   "end": 0.358
+   "end": 0.511
   },
   {
-   "w": "la",
-   "start": 0.407,
-   "end": 0.464
+   "w": "el",
+   "start": 0.673,
+   "end": 0.801
   },
   {
-   "w": "harina",
-   "start": 0.483,
-   "end": 0.852
+   "w": "litro",
+   "start": 0.836,
+   "end": 1.091
   },
   {
-   "w": "y",
-   "start": 0.938,
-   "end": 0.978
+   "w": "de",
+   "start": 1.138,
+   "end": 1.196
   },
   {
-   "w": "remueve",
-   "start": 1.064,
-   "end": 1.423
+   "w": "leche",
+   "start": 1.242,
+   "end": 1.556
   },
   {
-   "w": "dos",
-   "start": 1.461,
-   "end": 1.587
-  },
-  {
-   "w": "minutos,",
-   "start": 1.654,
-   "end": 2.225
-  },
-  {
-   "w": "para",
-   "start": 2.312,
-   "end": 2.516
-  },
-  {
-   "w": "que",
-   "start": 2.564,
-   "end": 2.642
-  },
-  {
-   "w": "se",
-   "start": 2.69,
-   "end": 2.767
-  },
-  {
-   "w": "cocine",
-   "start": 2.816,
-   "end": 3.27
-  },
-  {
-   "w": "y",
-   "start": 3.328,
-   "end": 3.396
-  },
-  {
-   "w": "la",
-   "start": 3.463,
-   "end": 3.532
-  },
-  {
-   "w": "croqueta",
-   "start": 3.58,
-   "end": 3.977
-  },
-  {
-   "w": "no",
-   "start": 4.034,
-   "end": 4.112
-  },
-  {
-   "w": "sepa",
-   "start": 4.17,
-   "end": 4.431
+   "w": "poco",
+   "start": 1.637,
+   "end": 1.927
   },
   {
    "w": "a",
-   "start": 4.518,
-   "end": 4.586
+   "start": 1.985,
+   "end": 2.02
+  },
+  {
+   "w": "poco,",
+   "start": 2.055,
+   "end": 2.485
+  },
+  {
+   "w": "sin",
+   "start": 2.566,
+   "end": 2.752
+  },
+  {
+   "w": "dejar",
+   "start": 2.798,
+   "end": 3.053
+  },
+  {
+   "w": "de",
+   "start": 3.123,
+   "end": 3.17
+  },
+  {
+   "w": "remover.",
+   "start": 3.228,
+   "end": 3.762
+  },
+  {
+   "w": "Cien",
+   "start": 4.412,
+   "end": 4.667
+  },
+  {
+   "w": "gramos",
+   "start": 4.69,
+   "end": 5.085
+  },
+  {
+   "w": "de",
+   "start": 5.341,
+   "end": 5.422
   },
   {
    "w": "harina",
-   "start": 4.605,
-   "end": 4.944
+   "start": 5.457,
+   "end": 5.805
   },
   {
-   "w": "cruda.",
-   "start": 5.002,
-   "end": 5.96
+   "w": "por",
+   "start": 6.002,
+   "end": 6.177
+  },
+  {
+   "w": "litro:",
+   "start": 6.235,
+   "end": 6.676
+  },
+  {
+   "w": "cremosa,",
+   "start": 6.78,
+   "end": 7.361
+  },
+  {
+   "w": "pero",
+   "start": 7.43,
+   "end": 7.651
+  },
+  {
+   "w": "se",
+   "start": 7.686,
+   "end": 7.767
+  },
+  {
+   "w": "puede",
+   "start": 7.802,
+   "end": 7.999
+  },
+  {
+   "w": "formar.",
+   "start": 8.046,
+   "end": 8.916
   }
  ],
- "chars": 95,
- "tempo": 1.2
+ "chars": 122
 }
