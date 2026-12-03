@@ -37,6 +37,6 @@ Empanar y freír:
 #croquetas #croquetasdejamon #recetasdenavidad #navidad #tapas #cocinaespañola #trucosdecocina #cocinacasera #24recetasdenavidad #aperitivosnavidad
 
 ## Notas de producción
-- Voz: Alejandra (ElevenLabs, biblioteca pública, castellano peninsular).
+- Voz: Alejandra (ElevenLabs, biblioteca pública, castellano peninsular), +9 dB con `normalizar_voz.py` para que quede muy por encima de la música (voz −16,7 LUFS / música −28 LUFS antes del ducking).
 - Estilo "azulejo de la abuela" (tema D5), música propia `music.py` (pasacalles en Sol: acordeón sintetizado, castañuelas y cascabeles).
 - Sin atribuciones a chefs: receta casera clásica con las proporciones habituales en España (100 g de harina y 100 g de mantequilla por litro de leche; fritura a unos 180 °C).
