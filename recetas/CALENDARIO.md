@@ -14,7 +14,7 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
 | 2 | Turrón de chocolate crujiente ✅ | Dulce | Con 3 ingredientes… y que no se pone blanco | Comentar |
 | 3 | Langostinos cocidos en su punto ✅ | Entrante | Ni harinosos ni duros: C, no O | — |
 | 4 | **Pollo asado de los Hermanos Torres** | Principal | El truco de los Torres: cocerlo en leche y 10 min de horno fuerte | Seguir |
-| 5 | Croquetas de jamón cremosas | Entrante | Cremosas por dentro y sin reventar al freír | Comentar |
+| 5 | *(por decidir: sustituye a las croquetas, retiradas)* | Entrante | — | Comentar |
 | 6 | **Turrón de chocolate Dubái** | Dulce | El turrón viral de pistacho y kataifi, en casa | Seguir |
 | 7 | Salmón marinado casero | Entrante | Como el de la tienda, por mucho menos | — |
 | 8 | **Tarta de queso de La Viña** | Dulce | La tarta de queso más famosa del mundo, en tu horno | Comentar |
@@ -36,7 +36,7 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
 | 24 | Canelones de Sant Esteve | Principal | Con la carne de la sopa del día 1 | Seguir |
 
 > Día 24 cierra el círculo con el día 1 (aprovechar la *carn d'olla*).
-> Retiradas a petición del usuario: polvorones, mazapanes, galletas de jengibre, roscos de vino, ensalada de granada, turrón blando, 5 canapés, Nochebuena sin estrés.
+> Retiradas a petición del usuario: polvorones, mazapanes, galletas de jengibre, roscos de vino, ensalada de granada, turrón blando, 5 canapés, Nochebuena sin estrés, croquetas de jamón (reel hecho y descartado el 4 dic).
 > Chefs de la serie: Hermanos Torres (día 4), Ferran Adrià (día 12), Gordon Ramsay (día 20, verificar), Dabiz Muñoz (día 23).
 
 ## Notas de investigación ya verificadas
