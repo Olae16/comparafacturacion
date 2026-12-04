@@ -1,0 +1,451 @@
+{
+  "slug": "dia05_gambas_ajillo",
+  "day": 5,
+  "name": "Gambas al ajillo exprés",
+  "theme": "T",
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.06
+    }
+  },
+  "music": {
+    "transpose": -3,
+    "bpm": 116,
+    "timbre": "pluck",
+    "bells": 0.25,
+    "pad": 0.7,
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Día 5 · 24 recetas de Navidad",
+      "title": "Gambas al ajillo<br>*en 5 minutos*",
+      "titleSize": 108,
+      "sub": "jugosas y con el ajo dorado, no amargo",
+      "subTop": 580,
+      "illus": {
+        "type": "cazuela",
+        "instant": true,
+        "top": 780,
+        "garlic": 1,
+        "chili": true,
+        "shrimps": 9,
+        "cooked": true,
+        "parsley": true,
+        "sizzle": 0.9,
+        "fire": 0.7,
+        "steam": 1
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "sizzle",
+          "t": 0,
+          "dur": 3.5,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Gambas al ajillo en cinco minutos: jugosas, con el ajo dorado y no amargo. Y con un toque de restaurante que casi nadie usa."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 4 · de entrante",
+      "title": "Ingredientes",
+      "cardTop": 440,
+      "subs": false,
+      "minDur": 8,
+      "groups": [
+        {
+          "name": "Necesitas",
+          "items": [
+            [
+              "🦐",
+              "<b>400 g</b> de gambas o langostinos <b>crudos y pelados</b>"
+            ],
+            [
+              "🧄",
+              "<b>4</b> dientes de ajo, en láminas"
+            ],
+            [
+              "🌶️",
+              "<b>2</b> guindillas (cayenas)"
+            ],
+            [
+              "🫒",
+              "<b>100 ml</b> de aceite de oliva virgen extra"
+            ],
+            [
+              "🧂",
+              "Sal, perejil fresco y limón"
+            ]
+          ]
+        },
+        {
+          "name": "El toque de restaurante",
+          "items": [
+            [
+              "🥄",
+              "<b>1 cucharada</b> de salsa XO <i style='opacity:.8'>(tiendas asiáticas)</i>"
+            ]
+          ]
+        },
+        {
+          "name": "Ojo",
+          "items": [
+            [
+              "❄️",
+              "¿Congeladas? Descongela <b>en la nevera</b>"
+            ],
+            [
+              "🥖",
+              "Y pan, mucho pan"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para cuatro, de entrante. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "title": "Sécalas *muy bien*",
+      "chips": [
+        [
+          "🧻",
+          "con papel de cocina"
+        ],
+        [
+          "🧂",
+          "y un poco de sal"
+        ]
+      ],
+      "illus": {
+        "type": "papel",
+        "top": 800
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.12,
+          "gain": 0.5
+        },
+        {
+          "type": "pour",
+          "at": 0.62,
+          "dur": 1.2,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Primero, seca muy bien las gambas con papel y sálalas. Si entran mojadas, salpican, enfrían el aceite y se cuecen en vez de saltearse."
+    },
+    {
+      "type": "step",
+      "title": "Ajo y guindilla,<br>*fuego medio*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "🫒",
+          "100 ml de aceite"
+        ],
+        [
+          "⏱️",
+          "unos 2 min, moviendo"
+        ]
+      ],
+      "illus": {
+        "type": "cazuela",
+        "top": 830,
+        "garlicDrop": true,
+        "garlic": 0,
+        "garlicTo": 1,
+        "chili": true,
+        "fire": 0.4,
+        "sizzle": 0.35,
+        "timer": {
+          "to": 2,
+          "unit": "'",
+          "from": 0.3,
+          "span": 0.55
+        }
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.12,
+          "gain": 0.5
+        },
+        {
+          "type": "sizzle",
+          "at": 0.2,
+          "durFrac": 0.8,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Aceite, ajo en láminas y guindilla, a fuego medio. Unos dos minutos, moviendo, hasta que el ajo empiece a dorarse por los bordes."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El error que lo arruina",
+      "title": "Dorado, *no marrón*",
+      "illus": {
+        "type": "ajos",
+        "top": 620
+      },
+      "sfx": [
+        {
+          "type": "ding",
+          "at": 0.12,
+          "gain": 0.5
+        },
+        {
+          "type": "crunch",
+          "at": 0.42,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Ojo aquí: el ajo, dorado claro. Si llega a marrón, amarga todo el plato y ya no tiene arreglo."
+    },
+    {
+      "type": "step",
+      "title": "Fuego fuerte y<br>*gambas dentro*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "🔥",
+          "fuego al máximo"
+        ],
+        [
+          "⏱️",
+          "1 min por cada lado"
+        ]
+      ],
+      "illus": {
+        "type": "cazuela",
+        "top": 830,
+        "garlic": 1,
+        "chili": true,
+        "shrimps": 9,
+        "shrimpDrop": true,
+        "cook": true,
+        "fire": 0.4,
+        "fireTo": 1,
+        "sizzle": 1,
+        "steam": 0.6,
+        "timer": {
+          "to": 2,
+          "unit": "'",
+          "from": 0.25,
+          "span": 0.6
+        }
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.05,
+          "gain": 0.5
+        },
+        {
+          "type": "sizzle",
+          "at": 0.1,
+          "durFrac": 0.9,
+          "gain": 0.95
+        },
+        {
+          "type": "ding",
+          "at": 0.9,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Ahora sube el fuego al máximo y echa las gambas, bien repartidas. Un minuto por cada lado. Nada más."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "¿Cuándo sacarlas?",
+      "title": "Jugosas: *en C*",
+      "illus": {
+        "type": "punto",
+        "top": 640
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.15
+        },
+        {
+          "type": "pop",
+          "at": 0.26,
+          "gain": 0.8
+        },
+        {
+          "type": "pop",
+          "at": 0.37,
+          "gain": 0.8
+        }
+      ],
+      "vo": "Sácalas cuando estén rosas, opacas y en forma de C. Se terminan de hacer con el calor del aceite. Si se cierran en O, se han pasado."
+    },
+    {
+      "type": "step",
+      "title": "Fuera del fuego, *el toque*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "🥄",
+          "1 cucharada de salsa XO"
+        ],
+        [
+          "🌿",
+          "perejil"
+        ],
+        [
+          "🍋",
+          "gotas de limón"
+        ]
+      ],
+      "illus": {
+        "type": "cazuela",
+        "top": 880,
+        "garlic": 1,
+        "chili": true,
+        "shrimps": 9,
+        "cooked": true,
+        "fire": 0,
+        "sizzle": 0.35,
+        "steam": 0.7,
+        "xo": "drop",
+        "parsley": "drop",
+        "lemon": true
+      },
+      "sfx": [
+        {
+          "type": "clink",
+          "at": 0.3,
+          "gain": 0.5
+        },
+        {
+          "type": "sizzle",
+          "at": 0.32,
+          "dur": 1.5,
+          "gain": 0.5
+        },
+        {
+          "type": "pop",
+          "at": 0.75,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Y fuera del fuego, el toque de restaurante: una cucharada de salsa equis o. Marisco seco, jamón y chile: puro umami. ¿No tienes? Están buenísimas igual. Perejil y unas gotas de limón."
+    },
+    {
+      "type": "step",
+      "title": "A la mesa, *chisporroteando*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "⚡",
+          "al momento"
+        ],
+        [
+          "🥖",
+          "con pan para mojar"
+        ]
+      ],
+      "illus": {
+        "type": "cazuela",
+        "top": 820,
+        "garlic": 1,
+        "chili": true,
+        "shrimps": 9,
+        "cooked": true,
+        "xo": true,
+        "parsley": true,
+        "sizzle": 0.7,
+        "steam": 1,
+        "bread": true
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0,
+          "durFrac": 1,
+          "gain": 0.6
+        },
+        {
+          "type": "clink",
+          "at": 0.3,
+          "gain": 0.5
+        }
+      ],
+      "vo": "A la mesa en la misma cazuela, chisporroteando, y con mucho pan para mojar."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "subs": false,
+      "minDur": 7.5,
+      "items": [
+        [
+          "Antes",
+          "Gambas <b>secas</b> y con sal"
+        ],
+        [
+          "2 min",
+          "Ajo y guindilla, <b>fuego medio</b>"
+        ],
+        [
+          "Ojo",
+          "Ajo <b>dorado claro</b>, nunca marrón"
+        ],
+        [
+          "1 + 1",
+          "Fuego máximo: <b>1 min por lado</b>"
+        ],
+        [
+          "Punto",
+          "Rosas, opacas y <b>en C</b>"
+        ],
+        [
+          "Fuera",
+          "<b>Salsa XO</b>, perejil y limón"
+        ],
+        [
+          "Ya",
+          "A la mesa, con pan"
+        ]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo para Nochevieja."
+    },
+    {
+      "type": "outro",
+      "title": "¿Con guindilla<br>*o sin*?",
+      "titleSize": 120,
+      "emoji": "🌶️",
+      "emojiTop": 480,
+      "chips": [
+        [
+          "💬",
+          "Te leo en comentarios"
+        ]
+      ],
+      "chipsTop": 1000,
+      "sub": "Mándaselo a quien pone los entrantes",
+      "subTop": 1140,
+      "sfx": [
+        {
+          "type": "ding",
+          "at": 0.08,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Y tú, ¿con guindilla o sin guindilla? Te leo en comentarios. Mándaselo a quien pone los entrantes. Y esta noche, otra receta de Navidad."
+    }
+  ]
+}

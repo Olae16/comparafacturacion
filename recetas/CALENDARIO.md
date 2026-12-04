@@ -14,7 +14,7 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
 | 2 | Turrón de chocolate crujiente ✅ | Dulce | Con 3 ingredientes… y que no se pone blanco | Comentar |
 | 3 | Langostinos cocidos en su punto ✅ | Entrante | Ni harinosos ni duros: C, no O | — |
 | 4 | **Pollo asado de los Hermanos Torres** | Principal | El truco de los Torres: cocerlo en leche y 10 min de horno fuerte | Seguir |
-| 5 | *(por decidir: sustituye a las croquetas, retiradas)* | Entrante | — | Comentar |
+| 5 | Gambas al ajillo exprés ✅ | Entrante | En 5 minutos: jugosas, ajo dorado (no amargo) y el toque de restaurante, salsa XO | Comentar |
 | 6 | **Turrón de chocolate Dubái** | Dulce | El turrón viral de pistacho y kataifi, en casa | Seguir |
 | 7 | Salmón marinado casero | Entrante | Como el de la tienda, por mucho menos | — |
 | 8 | **Tarta de queso de La Viña** | Dulce | La tarta de queso más famosa del mundo, en tu horno | Comentar |
@@ -37,7 +37,7 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
 
 > Día 24 cierra el círculo con el día 1 (aprovechar la *carn d'olla*).
 > Retiradas a petición del usuario: polvorones, mazapanes, galletas de jengibre, roscos de vino, ensalada de granada, turrón blando, 5 canapés, Nochebuena sin estrés, croquetas de jamón (reel hecho y descartado el 4 dic).
-> Chefs de la serie: Hermanos Torres (día 4), Ferran Adrià (día 12), Gordon Ramsay (día 20, verificar), Dabiz Muñoz (día 23).
+> Chefs de la serie: Hermanos Torres (día 4), Ferran Adrià (día 12), Gordon Ramsay (día 20, verificar), Dabiz Muñoz (día 23). El día 5 no nombra a ningún chef.
 
 ## Notas de investigación ya verificadas
 - **Día 4 · Hermanos Torres:** técnica publicada en prensa (2026): cocer el pollo en leche y terminarlo
@@ -63,6 +63,9 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
   Leer la receta original y respetarla; si hay que simplificar algo para casa, decirlo.
 - **Otras de Dabiz verificadas (reserva):** alitas al vapor rebozadas solo con maicena (El Español, 2026);
   gambas al ajillo exprés para Nochevieja (ESdiario, dic. 2025).
+- **Día 5 · Gambas al ajillo exprés:** hecho «estilo restaurante» SIN nombrar a Dabiz Muñoz: el artículo de
+  ESdiario no se pudo leer entero (host bloqueado en el entorno), no da cantidades en los resúmenes y no se
+  encontró la publicación original del chef. Si se verifica, se puede añadir la atribución en una versión futura.
 
 ## Métricas a apuntar de cada reel (Instagram > Estadísticas)
 | Día | Reproducciones | Retención 3 s | % visto medio | Guardados | Compartidos | Comentarios | Seguidores ganados |

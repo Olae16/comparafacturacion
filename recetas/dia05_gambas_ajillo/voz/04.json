@@ -1,0 +1,127 @@
+{
+ "key": "458d475307c2a189e922508051627444eb5bd515",
+ "words": [
+  {
+   "w": "Aceite,",
+   "start": 0.0,
+   "end": 0.585
+  },
+  {
+   "w": "ajo",
+   "start": 0.684,
+   "end": 0.903
+  },
+  {
+   "w": "en",
+   "start": 0.936,
+   "end": 0.979
+  },
+  {
+   "w": "láminas",
+   "start": 1.045,
+   "end": 1.44
+  },
+  {
+   "w": "y",
+   "start": 1.516,
+   "end": 1.559
+  },
+  {
+   "w": "guindilla,",
+   "start": 1.592,
+   "end": 2.184
+  },
+  {
+   "w": "a",
+   "start": 2.283,
+   "end": 2.338
+  },
+  {
+   "w": "fuego",
+   "start": 2.414,
+   "end": 2.655
+  },
+  {
+   "w": "medio.",
+   "start": 2.709,
+   "end": 3.071
+  },
+  {
+   "w": "Unos",
+   "start": 3.116,
+   "end": 3.368
+  },
+  {
+   "w": "dos",
+   "start": 3.401,
+   "end": 3.554
+  },
+  {
+   "w": "minutos,",
+   "start": 3.608,
+   "end": 4.157
+  },
+  {
+   "w": "moviendo,",
+   "start": 4.309,
+   "end": 4.958
+  },
+  {
+   "w": "hasta",
+   "start": 4.994,
+   "end": 5.246
+  },
+  {
+   "w": "que",
+   "start": 5.301,
+   "end": 5.367
+  },
+  {
+   "w": "el",
+   "start": 5.389,
+   "end": 5.432
+  },
+  {
+   "w": "ajo",
+   "start": 5.498,
+   "end": 5.662
+  },
+  {
+   "w": "empiece",
+   "start": 5.684,
+   "end": 6.013
+  },
+  {
+   "w": "a",
+   "start": 6.035,
+   "end": 6.057
+  },
+  {
+   "w": "dorarse",
+   "start": 6.09,
+   "end": 6.44
+  },
+  {
+   "w": "por",
+   "start": 6.494,
+   "end": 6.605
+  },
+  {
+   "w": "los",
+   "start": 6.637,
+   "end": 6.746
+  },
+  {
+   "w": "bordes.",
+   "start": 6.802,
+   "end": 7.302
+  }
+ ],
+ "chars": 129,
+ "tempo": {
+  "atempo": 1.06,
+  "max_pause": 0.26,
+  "orig_dur": 9.938,
+  "new_dur": 7.302
+ }
+}

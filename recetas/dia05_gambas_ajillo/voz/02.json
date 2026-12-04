@@ -1,0 +1,72 @@
+{
+ "key": "7381557daddda1ddea735d81317eb1c25913d86a",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "cuatro,",
+   "start": 0.241,
+   "end": 0.69
+  },
+  {
+   "w": "de",
+   "start": 0.843,
+   "end": 0.92
+  },
+  {
+   "w": "entrante.",
+   "start": 0.953,
+   "end": 1.495
+  },
+  {
+   "w": "Guarda",
+   "start": 1.592,
+   "end": 1.888
+  },
+  {
+   "w": "el",
+   "start": 1.909,
+   "end": 1.953
+  },
+  {
+   "w": "vídeo:",
+   "start": 2.008,
+   "end": 2.457
+  },
+  {
+   "w": "las",
+   "start": 2.566,
+   "end": 2.698
+  },
+  {
+   "w": "cantidades,",
+   "start": 2.753,
+   "end": 3.454
+  },
+  {
+   "w": "en",
+   "start": 3.508,
+   "end": 3.607
+  },
+  {
+   "w": "la",
+   "start": 3.661,
+   "end": 3.727
+  },
+  {
+   "w": "descripción.",
+   "start": 3.772,
+   "end": 4.453
+  }
+ ],
+ "chars": 77,
+ "tempo": {
+  "atempo": 1.06,
+  "max_pause": 0.26,
+  "orig_dur": 5.991,
+  "new_dur": 4.453
+ }
+}

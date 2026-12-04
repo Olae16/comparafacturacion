@@ -1,0 +1,19 @@
+/* Día 5 · estilo "taberna": brasa, barro cocido y aceite dorado */
+.T{background:radial-gradient(120% 70% at 50% 64%,#5c1e10 0%,#2b100b 48%,#130706 100%);color:#FFF1DC;--acc:#FFB830}
+.T #snow{display:none}
+.T .badge{display:inline-block;background:#D4321F;color:#FFF1DC;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.T .title{font:800 104px/1.03 Fraunces;letter-spacing:-1px;color:#FFF1DC;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.T .title em{font-style:normal;color:#FFB830}
+.T .sub{font:700 60px/1.12 Caveat;color:#FFD9A0}
+.T .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,184,48,.12);border:2px solid rgba(255,184,48,.5);font:600 38px Inter;color:#FFF1DC;white-space:nowrap}
+.T .card{background:rgba(20,8,6,.55);border:2px solid rgba(255,184,48,.35);border-radius:40px}
+.T .row b{color:#FFB830}.T .grp{color:#FF8A5B}
+.T #progress div{background:rgba(255,241,220,.18)}.T #progress i{background:#FFB830}
+.T #subs span.box{background:rgba(15,6,5,.82);color:#FFF1DC}.T #subs b.on{color:#FFB830}
+.T .chip.cta{color:#2b100b!important}
+.T .tl .tt{font:800 42px Fraunces}
+.ember{position:absolute;border-radius:50%;background:#ffb347;box-shadow:0 0 12px 3px rgba(255,120,30,.7)}
+.tw{position:absolute;color:#ffe2a8;font-size:26px}
+.lbl5{position:absolute;font:800 44px Inter;text-align:center;white-space:nowrap;color:#FFF1DC}
+.tag5{position:absolute;font:800 40px Inter;white-space:nowrap;color:#2b100b;background:#FFB830;padding:10px 24px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.papel{position:absolute;border-radius:18px;background-color:#fbf8f1;background-image:radial-gradient(#e3ddd0 3px,transparent 3.5px);background-size:34px 34px;box-shadow:0 18px 50px rgba(0,0,0,.45)}

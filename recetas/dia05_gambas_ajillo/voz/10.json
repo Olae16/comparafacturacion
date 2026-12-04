@@ -1,0 +1,57 @@
+{
+ "key": "ae739ef4802e7b845022d310e62291a906cdc971",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.285
+  },
+  {
+   "w": "lo",
+   "start": 0.34,
+   "end": 0.416
+  },
+  {
+   "w": "tienes",
+   "start": 0.46,
+   "end": 0.712
+  },
+  {
+   "w": "todo.",
+   "start": 0.756,
+   "end": 1.108
+  },
+  {
+   "w": "Guarda",
+   "start": 1.165,
+   "end": 1.472
+  },
+  {
+   "w": "el",
+   "start": 1.493,
+   "end": 1.548
+  },
+  {
+   "w": "vídeo",
+   "start": 1.614,
+   "end": 1.866
+  },
+  {
+   "w": "para",
+   "start": 1.909,
+   "end": 2.063
+  },
+  {
+   "w": "Nochevieja.",
+   "start": 2.107,
+   "end": 2.802
+  }
+ ],
+ "chars": 53,
+ "tempo": {
+  "atempo": 1.06,
+  "max_pause": 0.26,
+  "orig_dur": 3.483,
+  "new_dur": 2.802
+ }
+}

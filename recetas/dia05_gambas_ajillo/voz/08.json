@@ -1,0 +1,167 @@
+{
+ "key": "f1fbcd922d5818090a8e77990311cd5df2442cee",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.051
+  },
+  {
+   "w": "fuera",
+   "start": 0.15,
+   "end": 0.38
+  },
+  {
+   "w": "del",
+   "start": 0.424,
+   "end": 0.523
+  },
+  {
+   "w": "fuego,",
+   "start": 0.577,
+   "end": 1.048
+  },
+  {
+   "w": "el",
+   "start": 1.136,
+   "end": 1.267
+  },
+  {
+   "w": "toque",
+   "start": 1.343,
+   "end": 1.585
+  },
+  {
+   "w": "de",
+   "start": 1.628,
+   "end": 1.683
+  },
+  {
+   "w": "restaurante:",
+   "start": 1.738,
+   "end": 2.476
+  },
+  {
+   "w": "una",
+   "start": 2.55,
+   "end": 2.736
+  },
+  {
+   "w": "cucharada",
+   "start": 2.78,
+   "end": 3.251
+  },
+  {
+   "w": "de",
+   "start": 3.295,
+   "end": 3.36
+  },
+  {
+   "w": "salsa",
+   "start": 3.415,
+   "end": 3.788
+  },
+  {
+   "w": "XO.",
+   "start": 3.875,
+   "end": 4.51
+  },
+  {
+   "w": "Marisco",
+   "start": 4.532,
+   "end": 4.938
+  },
+  {
+   "w": "seco,",
+   "start": 4.992,
+   "end": 5.42
+  },
+  {
+   "w": "jamón",
+   "start": 5.511,
+   "end": 5.906
+  },
+  {
+   "w": "y",
+   "start": 5.96,
+   "end": 5.993
+  },
+  {
+   "w": "chile:",
+   "start": 6.048,
+   "end": 6.476
+  },
+  {
+   "w": "puro",
+   "start": 6.495,
+   "end": 6.78
+  },
+  {
+   "w": "umami.",
+   "start": 6.835,
+   "end": 7.269
+  },
+  {
+   "w": "¿No",
+   "start": 7.269,
+   "end": 7.484
+  },
+  {
+   "w": "tienes?",
+   "start": 7.527,
+   "end": 8.005
+  },
+  {
+   "w": "Están",
+   "start": 8.047,
+   "end": 8.343
+  },
+  {
+   "w": "buenísimas",
+   "start": 8.387,
+   "end": 8.957
+  },
+  {
+   "w": "igual.",
+   "start": 9.022,
+   "end": 9.382
+  },
+  {
+   "w": "Perejil",
+   "start": 9.401,
+   "end": 9.873
+  },
+  {
+   "w": "y",
+   "start": 10.092,
+   "end": 10.146
+  },
+  {
+   "w": "unas",
+   "start": 10.234,
+   "end": 10.409
+  },
+  {
+   "w": "gotas",
+   "start": 10.464,
+   "end": 10.738
+  },
+  {
+   "w": "de",
+   "start": 10.781,
+   "end": 10.825
+  },
+  {
+   "w": "limón.",
+   "start": 10.88,
+   "end": 11.292
+  }
+ ],
+ "chars": 183,
+ "tempo": {
+  "atempo": 1.06,
+  "max_pause": 0.26,
+  "orig_dur": 14.721,
+  "new_dur": 11.292
+ }
+}

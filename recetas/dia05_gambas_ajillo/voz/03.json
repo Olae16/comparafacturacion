@@ -1,0 +1,132 @@
+{
+ "key": "96284aab493b8c5a8073edeba75b5b917276869c",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.494
+  },
+  {
+   "w": "seca",
+   "start": 0.625,
+   "end": 0.899
+  },
+  {
+   "w": "muy",
+   "start": 0.943,
+   "end": 1.075
+  },
+  {
+   "w": "bien",
+   "start": 1.118,
+   "end": 1.272
+  },
+  {
+   "w": "las",
+   "start": 1.315,
+   "end": 1.436
+  },
+  {
+   "w": "gambas",
+   "start": 1.491,
+   "end": 1.797
+  },
+  {
+   "w": "con",
+   "start": 1.852,
+   "end": 1.973
+  },
+  {
+   "w": "papel",
+   "start": 2.027,
+   "end": 2.334
+  },
+  {
+   "w": "y",
+   "start": 2.422,
+   "end": 2.498
+  },
+  {
+   "w": "sálalas.",
+   "start": 2.597,
+   "end": 3.203
+  },
+  {
+   "w": "Si",
+   "start": 3.278,
+   "end": 3.421
+  },
+  {
+   "w": "entran",
+   "start": 3.464,
+   "end": 3.694
+  },
+  {
+   "w": "mojadas,",
+   "start": 3.716,
+   "end": 4.341
+  },
+  {
+   "w": "salpican,",
+   "start": 4.472,
+   "end": 5.272
+  },
+  {
+   "w": "enfrían",
+   "start": 5.315,
+   "end": 5.775
+  },
+  {
+   "w": "el",
+   "start": 5.83,
+   "end": 5.896
+  },
+  {
+   "w": "aceite",
+   "start": 5.961,
+   "end": 6.422
+  },
+  {
+   "w": "y",
+   "start": 6.494,
+   "end": 6.592
+  },
+  {
+   "w": "se",
+   "start": 6.658,
+   "end": 6.768
+  },
+  {
+   "w": "cuecen",
+   "start": 6.823,
+   "end": 7.141
+  },
+  {
+   "w": "en",
+   "start": 7.195,
+   "end": 7.239
+  },
+  {
+   "w": "vez",
+   "start": 7.283,
+   "end": 7.404
+  },
+  {
+   "w": "de",
+   "start": 7.447,
+   "end": 7.502
+  },
+  {
+   "w": "saltearse.",
+   "start": 7.546,
+   "end": 8.217
+  }
+ ],
+ "chars": 134,
+ "tempo": {
+  "atempo": 1.06,
+  "max_pause": 0.26,
+  "orig_dur": 9.752,
+  "new_dur": 8.217
+ }
+}

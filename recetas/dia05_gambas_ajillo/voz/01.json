@@ -1,0 +1,132 @@
+{
+ "key": "bbef98564feb39053ed8ff9afafa811ed32b0090",
+ "words": [
+  {
+   "w": "Gambas",
+   "start": 0.0,
+   "end": 0.388
+  },
+  {
+   "w": "al",
+   "start": 0.453,
+   "end": 0.53
+  },
+  {
+   "w": "ajillo",
+   "start": 0.585,
+   "end": 0.903
+  },
+  {
+   "w": "en",
+   "start": 0.946,
+   "end": 1.001
+  },
+  {
+   "w": "cinco",
+   "start": 1.044,
+   "end": 1.296
+  },
+  {
+   "w": "minutos:",
+   "start": 1.341,
+   "end": 1.863
+  },
+  {
+   "w": "jugosas,",
+   "start": 1.913,
+   "end": 2.604
+  },
+  {
+   "w": "con",
+   "start": 2.636,
+   "end": 2.768
+  },
+  {
+   "w": "el",
+   "start": 2.833,
+   "end": 2.888
+  },
+  {
+   "w": "ajo",
+   "start": 2.942,
+   "end": 3.118
+  },
+  {
+   "w": "dorado",
+   "start": 3.162,
+   "end": 3.545
+  },
+  {
+   "w": "y",
+   "start": 3.643,
+   "end": 3.688
+  },
+  {
+   "w": "no",
+   "start": 3.764,
+   "end": 3.841
+  },
+  {
+   "w": "amargo.",
+   "start": 3.874,
+   "end": 4.335
+  },
+  {
+   "w": "Y",
+   "start": 4.357,
+   "end": 4.433
+  },
+  {
+   "w": "con",
+   "start": 4.509,
+   "end": 4.62
+  },
+  {
+   "w": "un",
+   "start": 4.675,
+   "end": 4.729
+  },
+  {
+   "w": "toque",
+   "start": 4.784,
+   "end": 4.981
+  },
+  {
+   "w": "de",
+   "start": 5.025,
+   "end": 5.079
+  },
+  {
+   "w": "restaurante",
+   "start": 5.124,
+   "end": 5.649
+  },
+  {
+   "w": "que",
+   "start": 5.715,
+   "end": 5.792
+  },
+  {
+   "w": "casi",
+   "start": 5.835,
+   "end": 6.055
+  },
+  {
+   "w": "nadie",
+   "start": 6.098,
+   "end": 6.307
+  },
+  {
+   "w": "usa.",
+   "start": 6.35,
+   "end": 6.717
+  }
+ ],
+ "chars": 124,
+ "tempo": {
+  "atempo": 1.06,
+  "max_pause": 0.26,
+  "orig_dur": 8.638,
+  "new_dur": 6.717
+ }
+}

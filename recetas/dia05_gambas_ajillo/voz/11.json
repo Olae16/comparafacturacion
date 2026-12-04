@@ -1,0 +1,132 @@
+{
+ "key": "97c22aa2e010798459cd01187e4f8e66e8449aba",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.072
+  },
+  {
+   "w": "tú,",
+   "start": 0.159,
+   "end": 0.439
+  },
+  {
+   "w": "¿con",
+   "start": 0.439,
+   "end": 0.631
+  },
+  {
+   "w": "guindilla",
+   "start": 0.697,
+   "end": 1.135
+  },
+  {
+   "w": "o",
+   "start": 1.322,
+   "end": 1.42
+  },
+  {
+   "w": "sin",
+   "start": 1.463,
+   "end": 1.617
+  },
+  {
+   "w": "guindilla?",
+   "start": 1.66,
+   "end": 2.222
+  },
+  {
+   "w": "Te",
+   "start": 2.249,
+   "end": 2.369
+  },
+  {
+   "w": "leo",
+   "start": 2.413,
+   "end": 2.534
+  },
+  {
+   "w": "en",
+   "start": 2.566,
+   "end": 2.61
+  },
+  {
+   "w": "comentarios.",
+   "start": 2.654,
+   "end": 3.409
+  },
+  {
+   "w": "Mándaselo",
+   "start": 3.474,
+   "end": 3.977
+  },
+  {
+   "w": "a",
+   "start": 3.999,
+   "end": 4.021
+  },
+  {
+   "w": "quien",
+   "start": 4.065,
+   "end": 4.196
+  },
+  {
+   "w": "pone",
+   "start": 4.24,
+   "end": 4.448
+  },
+  {
+   "w": "los",
+   "start": 4.481,
+   "end": 4.602
+  },
+  {
+   "w": "entrantes.",
+   "start": 4.657,
+   "end": 5.25
+  },
+  {
+   "w": "Y",
+   "start": 5.313,
+   "end": 5.391
+  },
+  {
+   "w": "esta",
+   "start": 5.456,
+   "end": 5.631
+  },
+  {
+   "w": "noche,",
+   "start": 5.675,
+   "end": 6.102
+  },
+  {
+   "w": "otra",
+   "start": 6.234,
+   "end": 6.508
+  },
+  {
+   "w": "receta",
+   "start": 6.574,
+   "end": 6.891
+  },
+  {
+   "w": "de",
+   "start": 6.935,
+   "end": 6.99
+  },
+  {
+   "w": "Navidad.",
+   "start": 7.033,
+   "end": 7.481
+  }
+ ],
+ "chars": 136,
+ "tempo": {
+  "atempo": 1.06,
+  "max_pause": 0.26,
+  "orig_dur": 9.52,
+  "new_dur": 7.481
+ }
+}

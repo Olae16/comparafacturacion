@@ -1,0 +1,76 @@
+{
+ "key": "12c97b5975babf2bb854ff9214ac66c8ce7adfb4",
+ "words": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "la",
+   "start": 0.163,
+   "end": 0.232
+  },
+  {
+   "w": "mesa",
+   "start": 0.29,
+   "end": 0.499
+  },
+  {
+   "w": "en",
+   "start": 0.522,
+   "end": 0.569
+  },
+  {
+   "w": "la",
+   "start": 0.615,
+   "end": 0.673
+  },
+  {
+   "w": "misma",
+   "start": 0.731,
+   "end": 0.975
+  },
+  {
+   "w": "cazuela,",
+   "start": 1.01,
+   "end": 1.637
+  },
+  {
+   "w": "chisporroteando,",
+   "start": 1.695,
+   "end": 2.728
+  },
+  {
+   "w": "y",
+   "start": 2.786,
+   "end": 2.868
+  },
+  {
+   "w": "con",
+   "start": 2.949,
+   "end": 3.053
+  },
+  {
+   "w": "mucho",
+   "start": 3.088,
+   "end": 3.379
+  },
+  {
+   "w": "pan",
+   "start": 3.425,
+   "end": 3.587
+  },
+  {
+   "w": "para",
+   "start": 3.646,
+   "end": 3.831
+  },
+  {
+   "w": "mojar.",
+   "start": 3.866,
+   "end": 4.923
+  }
+ ],
+ "chars": 75
+}
