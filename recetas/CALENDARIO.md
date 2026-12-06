@@ -20,7 +20,7 @@ receta oficial si no lo es, y citar la fuente en `publicacion.md`.
 | 8 | **Tarta de queso de La Viña** | Dulce | La tarta de queso más famosa del mundo, en tu horno | Comentar |
 | 9 | Crema de marisco | Primero | Sabor a marisco de verdad: el secreto está en las cabezas | — |
 | 10 | **Pato Pekín casero** | Principal | Piel de cristal como en el restaurante: sécalo 24 h | Seguir |
-| 11 | Cordero asado que se deshace | Principal | Se deshace sin cuchillo: temperatura baja | — |
+| 11 | Cordero asado que se deshace ✅ | Principal | Se deshace sin cuchillo: temperatura baja | — |
 | 12 | **Tortilla de patatas chips de Ferran Adrià** | Aperitivo | El aperitivo de Nochebuena que hizo famoso Ferran Adrià: 5 minutos | Comentar |
 | 13 | Carrilleras al vino tinto | Principal | Se hacen solas y mejoran de un día a otro | — |
 | 14 | Tronco de Navidad | Dulce | El bizcocho que no se rompe al enrollar | Seguir |

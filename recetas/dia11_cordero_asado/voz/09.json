@@ -1,0 +1,41 @@
+{
+ "key": "08aa7db10fef3be9622fe989db1ecf9f9ac3239b",
+ "words": [
+  {
+   "w": "Está",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "w": "lista",
+   "start": 0.313,
+   "end": 0.546
+  },
+  {
+   "w": "cuando",
+   "start": 0.592,
+   "end": 0.824
+  },
+  {
+   "w": "el",
+   "start": 0.848,
+   "end": 0.906
+  },
+  {
+   "w": "hueso",
+   "start": 0.94,
+   "end": 1.173
+  },
+  {
+   "w": "sale",
+   "start": 1.219,
+   "end": 1.416
+  },
+  {
+   "w": "limpio.",
+   "start": 1.463,
+   "end": 2.136
+  }
+ ],
+ "chars": 39
+}

@@ -1,0 +1,66 @@
+{
+ "key": "7a6c2ede5a25aaf24dd3351dc256eb453a0cfda0",
+ "words": [
+  {
+   "w": "Tápala",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "bien",
+   "start": 0.406,
+   "end": 0.592
+  },
+  {
+   "w": "con",
+   "start": 0.65,
+   "end": 0.766
+  },
+  {
+   "w": "papel",
+   "start": 0.824,
+   "end": 1.057
+  },
+  {
+   "w": "de",
+   "start": 1.115,
+   "end": 1.161
+  },
+  {
+   "w": "aluminio,",
+   "start": 1.184,
+   "end": 1.753
+  },
+  {
+   "w": "que",
+   "start": 1.858,
+   "end": 1.962
+  },
+  {
+   "w": "no",
+   "start": 2.032,
+   "end": 2.136
+  },
+  {
+   "w": "se",
+   "start": 2.194,
+   "end": 2.276
+  },
+  {
+   "w": "escape",
+   "start": 2.322,
+   "end": 2.682
+  },
+  {
+   "w": "el",
+   "start": 2.717,
+   "end": 2.775
+  },
+  {
+   "w": "vapor.",
+   "start": 2.833,
+   "end": 3.622
+  }
+ ],
+ "chars": 61
+}

@@ -1,0 +1,99 @@
+{
+  "slug": "dia11_cordero_asado",
+  "day": 11,
+  "name": "Cordero asado que se deshace",
+  "theme": "K",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.3},
+  "voice": {
+    "id": "SDVJaMLoJa7wc3s2sn7d",
+    "name": "Lydia",
+    "settings": {"stability": 0.42, "style": 0.3, "speed": 1.1}
+  },
+  "music": {"transpose": -2, "bpm": 108, "timbre": "epiano", "bells": 0.3, "pad": 0.8, "volume": 0.26},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Día 11 · 24 recetas de Navidad",
+      "title": "Se deshace<br>*con una cuchara*",
+      "sub": "horno bajo · tapado · 4 h",
+      "illus": {"type": "fuente", "instant": true, "top": 620, "w": 1280, "left": -70, "state": "gold", "shred": true, "aromatics": true, "steam": 1},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0, "dur": 2.6, "gain": 0.5}, {"type": "clink", "t": 0.05, "gain": 0.4}],
+      "vo": "Este cordero se deshace con una cuchara."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El error",
+      "title": "Horno fuerte:<br>*seco y duro*",
+      "illus": {"type": "fuente", "top": 800, "state": "gold", "stateTo": "dry", "temp": {"to": 200, "color": "#ff5a47"}, "cross": true, "steam": 0.2},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.5}, {"type": "crunch", "at": 0.55, "gain": 0.5}],
+      "vo": "El error: asarlo a horno fuerte. Se seca por fuera antes de ablandarse por dentro."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El truco",
+      "title": "*140 °C* y tapado",
+      "titleSize": 112,
+      "chips": [["🐢", "sin prisa"]],
+      "illus": {"type": "fuente", "top": 800, "state": "pale", "foil": "on", "temp": {"to": 140, "color": "#FFC857"}, "steam": 0.5},
+      "sfx": [{"type": "ding", "t": 0.05, "gain": 0.5}],
+      "vo": "El truco es justo al revés: ciento cuarenta grados, tapado y sin prisa."
+    },
+    {
+      "type": "step", "trick": true, "badge": "Por qué funciona",
+      "title": "Colágeno → *gelatina*",
+      "titleSize": 88,
+      "illus": {"type": "colageno", "top": 640},
+      "sfx": [{"type": "pop", "at": 0.35, "gain": 0.5}, {"type": "pop", "at": 0.5, "gain": 0.4}],
+      "vo": "Así el colágeno se funde en gelatina, y la carne se suelta sola."
+    },
+    {
+      "type": "step",
+      "title": "Paletilla de *1,5 kg*",
+      "chips": [["🧂", "sal"], ["🧄", "ajo"], ["🌿", "romero"], ["🥂", "1 vaso de vino blanco"]],
+      "illus": {"type": "fuente", "top": 830, "state": "raw", "aromatics": "drop", "wine": true},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pop", "at": 0.3, "gain": 0.4}, {"type": "pour", "at": 0.6, "dur": 1.2, "gain": 0.5}],
+      "vo": "Paletilla de kilo y medio, con sal, ajo, romero y un vaso de vino blanco."
+    },
+    {
+      "type": "step",
+      "title": "Tápala *bien*",
+      "titleSize": 112,
+      "chips": [["🔒", "aluminio, bien sellado"]],
+      "illus": {"type": "fuente", "top": 800, "state": "raw", "aromatics": true, "foil": "cover", "steam": 0.3},
+      "sfx": [{"type": "crunch", "at": 0.2, "gain": 0.35}, {"type": "whoosh", "at": 0.15, "gain": 0.4}],
+      "vo": "Tápala bien con papel de aluminio, que no se escape el vapor."
+    },
+    {
+      "type": "step",
+      "title": "*4 horas* a 140 °C",
+      "chips": [["🚫", "sin abrir el horno"]],
+      "illus": {"type": "fuente", "top": 800, "state": "raw", "foil": "on", "glow": true, "timer": {"to": 4, "unit": "h"}, "steam": 0.6},
+      "sfx": [{"type": "boil", "at": 0.05, "durFrac": 0.9, "gain": 0.3}, {"type": "ding", "at": 0.8, "gain": 0.5}],
+      "vo": "Cuatro horas a ciento cuarenta grados, sin abrir el horno."
+    },
+    {
+      "type": "step",
+      "title": "Destapa y *220 °C*",
+      "chips": [["⏱️", "20 min, para dorar"]],
+      "illus": {"type": "fuente", "top": 800, "state": "pale", "stateTo": "gold", "aromatics": true, "foil": "off", "glow": true, "timer": {"to": 20, "unit": "'"}, "steam": 0.9},
+      "sfx": [{"type": "whoosh", "t": 0.1, "gain": 0.4}, {"type": "sizzle", "at": 0.3, "durFrac": 0.7, "gain": 0.6}],
+      "vo": "Destápala y sube a doscientos veinte: veinte minutos, para dorarla."
+    },
+    {
+      "type": "step", "trick": true, "badge": "¿Está lista?",
+      "title": "El hueso<br>*sale limpio*",
+      "illus": {"type": "fuente", "top": 800, "state": "gold", "aromatics": true, "bone": "pull", "steam": 0.9},
+      "sfx": [{"type": "pop", "at": 0.45, "gain": 0.6}, {"type": "ding", "at": 0.6, "gain": 0.4}],
+      "vo": "Está lista cuando el hueso sale limpio."
+    },
+    {
+      "type": "cierre",
+      "title": "Guárdalo para<br>*Navidad*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Mándaselo a quien asa el cordero",
+      "illus": {"type": "fuente", "top": 800, "w": 940, "left": 70, "state": "gold", "shred": true, "aromatics": true, "steam": 1},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0, "dur": 2.5, "gain": 0.4}, {"type": "ding", "t": 0.3, "gain": 0.4}],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

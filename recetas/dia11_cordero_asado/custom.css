@@ -1,0 +1,18 @@
+/* Día 11 · estilo "asador": horno encendido, bandeja de hierro, dorado y romero */
+.K{background:radial-gradient(120% 70% at 50% 60%,#5a2a12 0%,#2a120a 50%,#120806 100%);color:#FFF3E0;--acc:#FFC857}
+.K #snow{display:none}
+.K .badge{display:inline-block;background:#3f6b3a;color:#FFF3E0;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.K .title{font:800 100px/1.03 Fraunces;letter-spacing:-1px;color:#FFF3E0;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.K .title em{font-style:normal;color:#FFC857}
+.K .sub{font:700 58px/1.12 Caveat;color:#FFDCA8}
+.K .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,200,87,.12);border:2px solid rgba(255,200,87,.5);font:600 38px Inter;color:#FFF3E0;white-space:nowrap}
+.K .chip.cta{color:#2a120a!important}
+.K #progress div{background:rgba(255,243,224,.18)}.K #progress i{background:#FFC857}
+.K #subs span.box{background:rgba(18,8,6,.84);color:#FFF3E0}.K #subs b.on{color:#FFC857}
+/* gancho: distintivo pequeño en la esquina y título grande */
+.K .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#FFF3E0;background:rgba(63,107,58,.92);padding:9px 18px;border-radius:999px}
+.K .title.hk{font-size:118px;line-height:1.0}
+.K .sub.hk{font:800 40px Inter;letter-spacing:1px;color:#2a120a}
+.K .sub.hk span{display:inline-block;background:#FFC857;padding:12px 30px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
+.brasa{position:absolute;border-radius:50%;background:#ffb347;box-shadow:0 0 12px 3px rgba(255,120,30,.7)}
+.tag11{position:absolute;font:800 40px Inter;white-space:nowrap;padding:10px 26px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}

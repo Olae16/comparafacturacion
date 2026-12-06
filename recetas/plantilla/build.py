@@ -69,18 +69,23 @@ def main():
     sc = R["scenes"]
     spent = 0
     t = 0.0
+    # opcional (formato corto, día 11+): receta.json -> "timing": {"lead", "tail", "hookLead", "endTail"} en segundos.
+    # Sin "timing" se usan los valores de siempre (días 1-10 no cambian).
+    tm = R.get("timing", {})
+    lead_n, tail_n = tm.get("lead", LEAD), tm.get("tail", TAIL)
+    hook_lead, end_tail = tm.get("hookLead", HOOK_LEAD), tm.get("endTail", 1.6)
     for i, s in enumerate(sc):
         mp3 = os.path.join(rdir, "voz", f"{i+1:02d}.mp3")
         meta, new = tts(vid, s["vo"], sc[i-1]["vo"] if i else "", sc[i+1]["vo"] if i + 1 < len(sc) else "",
                         mp3, mp3.replace(".mp3", ".json"), {**SETTINGS, **R["voice"].get("settings", {})})
         if new: spent += meta["chars"]
         d = dur(mp3)
-        lead = HOOK_LEAD if i == 0 else LEAD
+        lead = hook_lead if i == 0 else lead_n
         s["start"] = round(t, 3)
         s["voStart"] = round(t + lead, 3)
         s["words"] = [{"w": w["w"], "start": round(t + lead + w["start"], 3), "end": round(t + lead + w["end"], 3)}
                       for w in meta["words"]]
-        t += max(lead + d + (TAIL if i + 1 < len(sc) else 1.6), s.get("minDur", 0))
+        t += max(lead + d + (tail_n if i + 1 < len(sc) else end_tail), s.get("minDur", 0))
         s["end"] = round(t, 3)
         s["_mp3"] = mp3
     R["total"] = round(t, 3)
