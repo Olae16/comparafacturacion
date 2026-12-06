@@ -6,7 +6,7 @@ estilo visual, animaciones, música y efectos se diseñan para ESA receta. Lo ú
 
 ## Reglas inamovibles
 - **Coste:** no usar Higgsfield, Canva ni ningún servicio de pago. Solo ElevenLabs (plan del usuario),
-  máx. ~2.500 caracteres nuevos por receta (un reel ≈ 1.100–1.700). Todo lo demás se hace en local.
+  máx. ~2.500 caracteres nuevos por receta (un reel de 35–50 s ≈ 600–900). Todo lo demás se hace en local.
 - **Verdad culinaria:** cada cantidad, tiempo y "porqué" tiene que ser correcto. Si un consejo es
   tradición y no ciencia, se dice así. Mejor quitar una frase que decir algo dudoso.
 - **El gancho se cumple:** todo lo que promete el gancho se explica en el vídeo.
@@ -26,22 +26,32 @@ estilo visual, animaciones, música y efectos se diseñan para ESA receta. Lo ú
 - Errores típicos y cómo detectarlos (señal visual: color, forma, textura, sonido).
 - Avisos útiles (seguridad alimentaria, congelados, conservación, sustituciones).
 
-## 2 · Guion
-Estructura base (adaptable): **gancho → ingredientes → pasos con porqué → el truco → comprobación →
-resumen → cierre**.
-- **Gancho (0–3 s):** "resultado + truco/claves", en pantalla desde el primer fotograma. Concreto
-  ("ni harinosos ni duros", "que no se pone blanco"), nunca genérico.
+## 2 · Guion (formato desde el día 11)
+**Por qué cambió:** los días 1–5 (87–125 s, con un rótulo de título casi quieto durante los primeros
+~2,5 s) tuvieron entre 3 y 125 visualizaciones en 24 h y se vieron de media entre 1 y 8 s: la gente se iba
+antes de que empezara la receta. El usuario aprobó este formato el 6 de diciembre para los días 11 en
+adelante. **Los días 1–10 ya hechos no se tocan.**
+
+- **Duración: 35–50 s** (60 como máximo absoluto). Son unas 100–140 palabras de voz. El detalle
+  (cantidades completas, avisos, sustituciones, conservación) va en la descripción, no en el vídeo.
+- **Primer segundo:** el plato terminado, grande y **en movimiento** (vapor, corte, brillo, salsa que cae,
+  cuchara que entra…), el gancho en texto corto (6 palabras como mucho) y la voz diciendo el gancho desde
+  el segundo 0,0–0,3. Nada de rótulo quieto, ni silencio inicial, ni el distintivo «Día N» como
+  protagonista (puede ir pequeño en una esquina).
+- **Antes del segundo 3:** primer corte, al truco o al error que arruina el plato. A partir de ahí, un
+  cambio visual cada 2–4 s como mucho.
+- **Estructura:** gancho con el resultado (0–3 s) → el truco o el error (3–12 s) → los 3–4 pasos
+  imprescindibles, cada uno con su cifra clave (12–38 s) → resultado otra vez y cierre (últimos 5–8 s).
+- **Gancho concreto** ("ni harinosos ni duros", "que no se pone blanco"), nunca genérico, y se cumple.
 - **Tiempos en orden lógico:** primero la duración total, luego los hitos.
 - **Pantalla resume, voz explica.** No repetir el mismo texto en título + subtítulo + voz.
-- **Duración:** lo justo para que se entienda (hasta ahora 88–103 s). Recortar palabras, no información.
 - Frases cortas y naturales para la voz; números escritos en letra en `vo` ("cuarenta grados").
 
-## 3 · CTAs (muy importantes)
-- **Guardar + descripción** en todos: en ingredientes ("Guarda el vídeo: las cantidades, en la
-  descripción") y en el resumen ("Guarda el vídeo para…").
-- **Cierre:** compartir adaptado a la receta ("mándaselo a quien…").
-- **Seguir** solo en algunos (ver calendario), con chip destacado en el `outro`.
-- **Comentar** alternando: pregunta concreta y fácil de responder.
+## 3 · CTAs
+En 35–50 s solo cabe **uno hablado**; el resto va en texto en pantalla y en la descripción.
+- **Guardar + descripción** (hablado, en todos): "Guarda el vídeo: las cantidades, en la descripción".
+- **Cierre** (texto en pantalla, 2–3 s): compartir adaptado a la receta ("mándaselo a quien…"), o
+  **seguir** / **comentar** según el calendario. La pregunta de comentario, concreta y fácil de responder.
 
 ## 4 · Diseño a medida
 Cada receta tiene en su carpeta:
@@ -86,13 +96,18 @@ python3 build.py ../diaNN_nombre             # vídeo final -> diaNN_nombre/diaN
 
 ## 8 · Control de calidad (obligatorio antes de entregar)
 - [ ] Contenido revisado escena a escena: ¿es cierto? ¿se entiende sin contexto? ¿el gancho se cumple?
-- [ ] **Fotograma 0 completo:** el gancho (título, badge e ilustración) se ve entero en el primer fotograma
-      (`node render.cjs build/data.json build/h0.mp4 30 --preview 0`). Nada de entradas desde cero en el hook.
+- [ ] **Fotograma 0 completo:** el plato terminado y el gancho se ven enteros en el primer fotograma, que
+      además es la portada (`node render.cjs build/data.json build/h0.mp4 30 --preview 0`). Nada de entradas
+      desde cero en el gancho.
+- [ ] **Movimiento desde el principio:** el fotograma del segundo 1 no puede ser casi igual que el 0, y antes
+      del segundo 3 ya ha habido un corte. La voz empieza antes del segundo 0,3.
 - [ ] Hoja de contacto de los fotogramas de prueba: nada se corta ni se solapa (badge/título/chips),
       títulos sin palabras huérfanas, texto legible, nada en la franja inferior (>1600 px).
 - [ ] Ilustraciones correctas en cada escena (cantidades, objetos, que no aparezca nada que no toca).
-- [ ] Vídeo final: 1080×1920, 30 fps, −14 LUFS aprox., duración razonable.
-- [ ] `publicacion.md` dice exactamente lo mismo que el vídeo (cantidades, tiempos, porqués) + CTAs + hashtags.
+- [ ] Vídeo final: 1080×1920, 30 fps, −14 LUFS aprox., **entre 35 y 50 s** (nunca más de 60).
+- [ ] `publicacion.md` no contradice al vídeo y lleva lo que el vídeo ya no cuenta (cantidades completas, avisos,
+      sustituciones) + CTAs + **5 hashtags como máximo** (Instagram bajó el límite de 30 a 5 en diciembre de 2025
+      y el publicador rechaza más): 3 del plato y 2 generales. Menos de 2.200 caracteres en total.
 
 ## 9 · Entrega
 - Commit en la rama de trabajo y `git push`.
@@ -105,3 +120,6 @@ python3 build.py ../diaNN_nombre             # vídeo final -> diaNN_nombre/diaN
 - Día 2: en estilos con badge alto, dejar margen entre badge y título.
 - Día 3: comprobar valores 0 en opciones (`o.shrimps ?? 4`, no `||`).
 - Día 3: las ilustraciones del gancho deben usar `o.instant` y verse completas en t=0.
+- Días 1–5 (datos de Instagram del 6 dic.): 3–125 visualizaciones en 24 h y 1–8 s vistos de media en reels de
+  87–125 s. El arranque con rótulo quieto y la duración eran el problema: ver el formato nuevo en «2 · Guion».
+- Hashtags: 5 como máximo desde diciembre de 2025.
