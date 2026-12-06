@@ -16,3 +16,5 @@
 .K .sub.hk span{display:inline-block;background:#FFC857;padding:12px 30px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
 .brasa{position:absolute;border-radius:50%;background:#ffb347;box-shadow:0 0 12px 3px rgba(255,120,30,.7)}
 .tag11{position:absolute;font:800 40px Inter;white-space:nowrap;padding:10px 26px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+/* cifras en Inter: el 4 de Fraunces tiene la diagonal muy fina y «140» se leía «1 10» en pequeño */
+.K .title .n{font-family:Inter;font-weight:800;font-size:.9em;letter-spacing:-2px}

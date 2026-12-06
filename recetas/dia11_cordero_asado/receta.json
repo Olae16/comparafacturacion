@@ -30,7 +30,7 @@
     },
     {
       "type": "step", "trick": true, "badge": "El truco",
-      "title": "*140 °C* y tapado",
+      "title": "*<span class='n'>140 °C</span>* y tapado",
       "titleSize": 112,
       "chips": [["🐢", "sin prisa"]],
       "illus": {"type": "fuente", "top": 800, "state": "pale", "foil": "on", "temp": {"to": 140, "color": "#FFC857"}, "steam": 0.5},
@@ -47,7 +47,7 @@
     },
     {
       "type": "step",
-      "title": "Paletilla de *1,5 kg*",
+      "title": "Paletilla de *<span class='n'>1,5 kg</span>*",
       "chips": [["🧂", "sal"], ["🧄", "ajo"], ["🌿", "romero"], ["🥂", "1 vaso de vino blanco"]],
       "illus": {"type": "fuente", "top": 830, "state": "raw", "aromatics": "drop", "wine": true},
       "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pop", "at": 0.3, "gain": 0.4}, {"type": "pour", "at": 0.6, "dur": 1.2, "gain": 0.5}],
@@ -64,7 +64,7 @@
     },
     {
       "type": "step",
-      "title": "*4 horas* a 140 °C",
+      "title": "*<span class='n'>4</span> horas* a <span class='n'>140 °C</span>",
       "chips": [["🚫", "sin abrir el horno"]],
       "illus": {"type": "fuente", "top": 800, "state": "raw", "foil": "on", "glow": true, "timer": {"to": 4, "unit": "h"}, "steam": 0.6},
       "sfx": [{"type": "boil", "at": 0.05, "durFrac": 0.9, "gain": 0.3}, {"type": "ding", "at": 0.8, "gain": 0.5}],
@@ -72,7 +72,7 @@
     },
     {
       "type": "step",
-      "title": "Destapa y *220 °C*",
+      "title": "Destapa y *<span class='n'>220 °C</span>*",
       "chips": [["⏱️", "20 min, para dorar"]],
       "illus": {"type": "fuente", "top": 800, "state": "pale", "stateTo": "gold", "aromatics": true, "foil": "off", "glow": true, "timer": {"to": 20, "unit": "'"}, "steam": 0.9},
       "sfx": [{"type": "whoosh", "t": 0.1, "gain": 0.4}, {"type": "sizzle", "at": 0.3, "durFrac": 0.7, "gain": 0.6}],
