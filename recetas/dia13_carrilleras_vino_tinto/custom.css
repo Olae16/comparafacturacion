@@ -1,0 +1,21 @@
+/* Día 13 · estilo "bodega": burdeos profundo, barro de cazuela, crema y ámbar */
+.V{background:radial-gradient(120% 70% at 50% 58%,#6a1730 0%,#35091a 52%,#14040b 100%);color:#FBEBDD;--acc:#F6B94B}
+.V #snow{display:none}
+.V .badge{display:inline-block;background:#FBEBDD;color:#5b1226;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.V .title{font:400 104px/1.04 'DM Serif Display';color:#FBEBDD;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.V .title em{font-style:normal;color:#F6B94B}
+.V .sub{font:700 58px/1.12 Caveat;color:#FFD9A0}
+.V .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(246,185,75,.13);border:2px solid rgba(246,185,75,.55);font:600 38px Inter;color:#FBEBDD;white-space:nowrap}
+.V .chip .n{font-weight:800;color:#F6B94B}
+.V .chip.cta{color:#35091a!important}
+.V #progress div{background:rgba(251,235,221,.18)}.V #progress i{background:#F6B94B}
+.V #subs span.box{background:rgba(20,4,11,.86);color:#FBEBDD}.V #subs b.on{color:#F6B94B}
+/* gancho: distintivo pequeño en la esquina y título grande */
+.V .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#5b1226;background:rgba(251,235,221,.95);padding:9px 18px;border-radius:999px}
+.V .title.hk{font-size:120px;line-height:1.0}
+.V .sub.hk{font:800 42px Inter;letter-spacing:.5px;color:#35091a}
+.V .sub.hk span{display:inline-block;background:#F6B94B;padding:12px 32px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
+.burb{position:absolute;border-radius:50%;border:3px solid rgba(255,143,163,.5);background:rgba(255,143,163,.08)}
+.tag13{position:absolute;font:800 40px Inter;white-space:nowrap;padding:10px 26px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+/* cifras en Inter 800: números sólidos, legibles en pequeño */
+.V .title .n{font-family:Inter;font-weight:800;font-size:.9em;letter-spacing:-2px}

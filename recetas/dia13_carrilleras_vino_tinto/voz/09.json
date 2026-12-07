@@ -1,0 +1,81 @@
+{
+ "key": "1c528e6dd2fe2e146b35bc9312aa3c342cc0ba4a",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "mejor",
+   "start": 0.163,
+   "end": 0.406
+  },
+  {
+   "w": "hazlas",
+   "start": 0.453,
+   "end": 0.778
+  },
+  {
+   "w": "la",
+   "start": 0.848,
+   "end": 0.929
+  },
+  {
+   "w": "víspera:",
+   "start": 0.975,
+   "end": 1.567
+  },
+  {
+   "w": "con",
+   "start": 1.788,
+   "end": 1.939
+  },
+  {
+   "w": "el",
+   "start": 1.997,
+   "end": 2.067
+  },
+  {
+   "w": "reposo,",
+   "start": 2.125,
+   "end": 2.728
+  },
+  {
+   "w": "la",
+   "start": 2.879,
+   "end": 2.972
+  },
+  {
+   "w": "salsa",
+   "start": 3.019,
+   "end": 3.332
+  },
+  {
+   "w": "coge",
+   "start": 3.39,
+   "end": 3.646
+  },
+  {
+   "w": "cuerpo",
+   "start": 3.68,
+   "end": 4.11
+  },
+  {
+   "w": "y",
+   "start": 4.145,
+   "end": 4.168
+  },
+  {
+   "w": "ganan",
+   "start": 4.214,
+   "end": 4.516
+  },
+  {
+   "w": "sabor.",
+   "start": 4.574,
+   "end": 5.759
+  }
+ ],
+ "chars": 77
+}

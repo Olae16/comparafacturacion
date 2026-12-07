@@ -1,0 +1,31 @@
+{
+ "key": "ecfde6b1991fd2654c013f332c8491316d32be02",
+ "words": [
+  {
+   "w": "Estas",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "w": "carrilleras",
+   "start": 0.372,
+   "end": 0.917
+  },
+  {
+   "w": "se",
+   "start": 0.952,
+   "end": 1.045
+  },
+  {
+   "w": "hacen",
+   "start": 1.08,
+   "end": 1.277
+  },
+  {
+   "w": "solas.",
+   "start": 1.324,
+   "end": 2.09
+  }
+ ],
+ "chars": 33
+}
