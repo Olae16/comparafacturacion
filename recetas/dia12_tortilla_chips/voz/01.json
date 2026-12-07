@@ -1,0 +1,36 @@
+{
+ "key": "cf9dbe5e6f6163997513883f7a7d67a59a816b99",
+ "words": [
+  {
+   "w": "Tortilla",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "de",
+   "start": 0.488,
+   "end": 0.546
+  },
+  {
+   "w": "patatas",
+   "start": 0.592,
+   "end": 0.964
+  },
+  {
+   "w": "en",
+   "start": 1.022,
+   "end": 1.08
+  },
+  {
+   "w": "cinco",
+   "start": 1.126,
+   "end": 1.37
+  },
+  {
+   "w": "minutos.",
+   "start": 1.416,
+   "end": 2.136
+  }
+ ],
+ "chars": 37
+}

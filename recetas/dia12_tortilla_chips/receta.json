@@ -1,0 +1,92 @@
+{
+  "slug": "dia12_tortilla_chips",
+  "day": 12,
+  "name": "Tortilla de patatas chips",
+  "theme": "T",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.3},
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {"stability": 0.42, "style": 0.3, "speed": 1.08}
+  },
+  "music": {"transpose": 3, "bpm": 122, "timbre": "marimba", "bells": 0.2, "pad": 0.6, "volume": 0.26},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Día 12 · 24 recetas de Navidad",
+      "title": "Tortilla de patatas<br>*en <span class='n'>5</span> minutos*",
+      "sub": "sin pelar · sin freír",
+      "illus": {"type": "tortilla", "instant": true, "top": 590, "w": 1120, "cut": "pull", "steam": 1},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0, "dur": 2.2, "gain": 0.4}, {"type": "clink", "t": 0.05, "gain": 0.4}, {"type": "pop", "t": 0.9, "gain": 0.4}],
+      "vo": "Tortilla de patatas en cinco minutos."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El truco",
+      "title": "Patatas<br>*de bolsa*",
+      "titleSize": 112,
+      "chips": [["⭐", "la que hizo famosa Ferran Adrià"]],
+      "chipsTop": 560,
+      "illus": {"type": "bolsa", "top": 720},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.5}, {"type": "crunch", "t": 0.35, "gain": 0.6}, {"type": "crunch", "at": 0.5, "gain": 0.4}],
+      "vo": "La hizo famosa Ferran Adrià, y el truco es no pelar nada: las patatas son de bolsa."
+    },
+    {
+      "type": "step",
+      "title": "*<span class='n'>6</span>* huevos y<br>*<span class='n'>80 g</span>* de chips",
+      "chips": [["🥔", "lisas y finas"], ["🧂", "sin sal: ya la llevan"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "top": 800, "mode": "eggs"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pop", "at": 0.15, "gain": 0.4}, {"type": "pop", "at": 0.28, "gain": 0.4}, {"type": "pop", "at": 0.4, "gain": 0.4}, {"type": "crunch", "at": 0.62, "gain": 0.45}],
+      "vo": "Para un aperitivo de cuatro: seis huevos y ochenta gramos de patatas chips lisas, de las finas."
+    },
+    {
+      "type": "step", "trick": true, "badge": "Técnica de Adrià",
+      "title": "Bate *en horizontal*",
+      "titleSize": 92,
+      "chips": [["↔️", "de lado a lado, sin meter aire"]],
+      "chipsTop": 470,
+      "illus": {"type": "bol", "top": 800, "mode": "beat"},
+      "sfx": [{"type": "clink", "at": 0.15, "gain": 0.35}, {"type": "clink", "at": 0.35, "gain": 0.35}, {"type": "clink", "at": 0.55, "gain": 0.35}, {"type": "clink", "at": 0.75, "gain": 0.35}],
+      "vo": "Su técnica: bate los huevos en horizontal, de lado a lado, para no meterles aire."
+    },
+    {
+      "type": "step",
+      "title": "Chips dentro:<br>*<span class='n'>1 min</span>* de reposo",
+      "titleSize": 90,
+      "chips": [["👊", "rómpelas un poco"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "top": 800, "mode": "soak"},
+      "sfx": [{"type": "crunch", "at": 0.12, "gain": 0.55}, {"type": "crunch", "at": 0.3, "gain": 0.45}, {"type": "ding", "at": 0.85, "gain": 0.45}],
+      "vo": "Echa las patatas, rómpelas un poco y espera un minuto: se empapan de huevo."
+    },
+    {
+      "type": "step",
+      "title": "*<span class='n'>1 min</span>* por lado",
+      "titleSize": 104,
+      "chips": [["🔥", "sartén bien caliente"], ["🫒", "un hilo de aceite"]],
+      "chipsTop": 480,
+      "illus": {"type": "sarten", "top": 760},
+      "sfx": [{"type": "sizzle", "at": 0.03, "durFrac": 0.95, "gain": 0.6}, {"type": "whoosh", "at": 0.47, "gain": 0.5}, {"type": "ding", "at": 0.9, "gain": 0.45}],
+      "vo": "Sartén bien caliente con un hilo de aceite, y un minuto por cada lado. Menos de dos en total."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El resultado",
+      "title": "Jugosa<br>*por dentro*",
+      "titleSize": 112,
+      "illus": {"type": "tortilla", "top": 570, "w": 1040, "cut": "pull", "steam": 0.8, "ooze": true},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pop", "at": 0.4, "gain": 0.45}],
+      "vo": "Queda jugosa por dentro, y nadie adivina que las patatas son de bolsa."
+    },
+    {
+      "type": "cierre",
+      "title": "Guárdala para<br>*Nochebuena*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "¿Con cebolla o sin cebolla?",
+      "illus": {"type": "tortilla", "top": 800, "w": 940, "cut": "out", "steam": 1, "ooze": true, "zoom": true},
+      "subs": false,
+      "sfx": [{"type": "ding", "t": 0.3, "gain": 0.4}],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+ "key": "f258491d985fdb10d105fbe2aa92a30fe4da81ff",
+ "words": [
+  {
+   "w": "Echa",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "las",
+   "start": 0.29,
+   "end": 0.418
+  },
+  {
+   "w": "patatas,",
+   "start": 0.476,
+   "end": 1.091
+  },
+  {
+   "w": "rómpelas",
+   "start": 1.196,
+   "end": 1.66
+  },
+  {
+   "w": "un",
+   "start": 1.741,
+   "end": 1.8
+  },
+  {
+   "w": "poco",
+   "start": 1.858,
+   "end": 2.252
+  },
+  {
+   "w": "y",
+   "start": 2.554,
+   "end": 2.612
+  },
+  {
+   "w": "espera",
+   "start": 2.694,
+   "end": 2.995
+  },
+  {
+   "w": "un",
+   "start": 3.03,
+   "end": 3.077
+  },
+  {
+   "w": "minuto:",
+   "start": 3.123,
+   "end": 3.715
+  },
+  {
+   "w": "se",
+   "start": 4.122,
+   "end": 4.238
+  },
+  {
+   "w": "empapan",
+   "start": 4.261,
+   "end": 4.644
+  },
+  {
+   "w": "de",
+   "start": 4.679,
+   "end": 4.737
+  },
+  {
+   "w": "huevo.",
+   "start": 4.76,
+   "end": 5.48
+  }
+ ],
+ "chars": 75
+}

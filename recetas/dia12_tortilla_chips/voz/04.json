@@ -1,0 +1,81 @@
+{
+ "key": "b29376a25b23c406c63abc91b0a0ebf0200afa29",
+ "words": [
+  {
+   "w": "Su",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "técnica:",
+   "start": 0.244,
+   "end": 0.882
+  },
+  {
+   "w": "bate",
+   "start": 1.103,
+   "end": 1.37
+  },
+  {
+   "w": "los",
+   "start": 1.416,
+   "end": 1.544
+  },
+  {
+   "w": "huevos",
+   "start": 1.579,
+   "end": 1.881
+  },
+  {
+   "w": "en",
+   "start": 1.95,
+   "end": 2.02
+  },
+  {
+   "w": "horizontal,",
+   "start": 2.043,
+   "end": 2.81
+  },
+  {
+   "w": "de",
+   "start": 3.007,
+   "end": 3.1
+  },
+  {
+   "w": "lado",
+   "start": 3.158,
+   "end": 3.402
+  },
+  {
+   "w": "a",
+   "start": 3.448,
+   "end": 3.471
+  },
+  {
+   "w": "lado,",
+   "start": 3.506,
+   "end": 3.878
+  },
+  {
+   "w": "para",
+   "start": 3.982,
+   "end": 4.191
+  },
+  {
+   "w": "no",
+   "start": 4.249,
+   "end": 4.319
+  },
+  {
+   "w": "meterles",
+   "start": 4.377,
+   "end": 4.83
+  },
+  {
+   "w": "aire.",
+   "start": 4.888,
+   "end": 5.851
+  }
+ ],
+ "chars": 81
+}

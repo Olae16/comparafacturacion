@@ -1,0 +1,91 @@
+{
+ "key": "28153ef3bc5b82f8d671a62d52326d2a2054d607",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "un",
+   "start": 0.302,
+   "end": 0.383
+  },
+  {
+   "w": "aperitivo",
+   "start": 0.441,
+   "end": 0.917
+  },
+  {
+   "w": "de",
+   "start": 0.964,
+   "end": 1.033
+  },
+  {
+   "w": "cuatro:",
+   "start": 1.08,
+   "end": 1.544
+  },
+  {
+   "w": "seis",
+   "start": 1.683,
+   "end": 1.927
+  },
+  {
+   "w": "huevos",
+   "start": 1.974,
+   "end": 2.31
+  },
+  {
+   "w": "y",
+   "start": 2.38,
+   "end": 2.403
+  },
+  {
+   "w": "ochenta",
+   "start": 2.461,
+   "end": 2.81
+  },
+  {
+   "w": "gramos",
+   "start": 2.856,
+   "end": 3.181
+  },
+  {
+   "w": "de",
+   "start": 3.216,
+   "end": 3.274
+  },
+  {
+   "w": "patatas",
+   "start": 3.32,
+   "end": 3.762
+  },
+  {
+   "w": "chips",
+   "start": 3.82,
+   "end": 4.087
+  },
+  {
+   "w": "lisas,",
+   "start": 4.156,
+   "end": 4.69
+  },
+  {
+   "w": "de",
+   "start": 4.853,
+   "end": 4.934
+  },
+  {
+   "w": "las",
+   "start": 4.992,
+   "end": 5.108
+  },
+  {
+   "w": "finas.",
+   "start": 5.155,
+   "end": 5.991
+  }
+ ],
+ "chars": 95
+}

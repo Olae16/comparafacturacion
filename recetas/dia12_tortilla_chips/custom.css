@@ -1,0 +1,19 @@
+/* Día 12 · estilo "barra de tapas": azulejo verde azulado, tortilla dorada, bolsa roja */
+.T{background:radial-gradient(120% 70% at 50% 58%,#1d6076 0%,#0c3644 52%,#061f28 100%);color:#FFF7E0;--acc:#FFD23F}
+.T #snow{display:none}
+.T .badge{display:inline-block;background:#E63946;color:#fff;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:12px;text-transform:uppercase;transform:rotate(-2deg);box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.T .title{font:800 100px/1.03 Fraunces;letter-spacing:-1px;color:#FFF7E0;text-shadow:0 6px 0 rgba(0,0,0,.22),0 10px 30px rgba(0,0,0,.4)}
+.T .title em{font-style:normal;color:#FFD23F}
+.T .sub{font:700 62px/1.12 Caveat;color:#FFE9A6}
+.T .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:18px;background:#FFF7E0;border:3px solid #06202a;box-shadow:5px 6px 0 rgba(0,0,0,.35);font:700 37px Inter;color:#06202a;white-space:nowrap}
+.T .chip.cta{color:#06202a!important;border-color:#06202a!important}
+.T #progress div{background:rgba(255,247,224,.2)}.T #progress i{background:#FFD23F}
+.T #subs span.box{background:rgba(4,22,29,.88);color:#FFF7E0}.T #subs b.on{color:#FFD23F}
+/* gancho: distintivo pequeño en la esquina y título grande */
+.T .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#fff;background:rgba(230,57,70,.95);padding:9px 18px;border-radius:10px}
+.T .title.hk{font-size:104px;line-height:1.02}
+.T .sub.hk{font:800 40px Inter;letter-spacing:1px;color:#06202a}
+.T .sub.hk span{display:inline-block;background:#FFD23F;padding:12px 30px;border-radius:16px;box-shadow:5px 6px 0 rgba(0,0,0,.35)}
+/* cifras en Inter 800 (números sólidos, se leen en pequeño) */
+.T .title .n{font-family:Inter;font-weight:800;font-size:.92em;letter-spacing:-2px}
+.chipbg{position:absolute;width:120px;height:90px;opacity:.16}
