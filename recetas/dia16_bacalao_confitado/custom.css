@@ -1,0 +1,22 @@
+/* Día 16 · estilo "aceitera": verde petróleo, oro de aceite de oliva y marfil de bacalao */
+.O{background:radial-gradient(120% 70% at 50% 58%,#1f5050 0%,#0e2b2c 52%,#071516 100%);color:#FBF3DF;--acc:#F6C445}
+.O #snow{display:none}
+.O .badge{display:inline-block;background:transparent;color:#F6C445;border:3px solid #F6C445;font:800 28px Inter;letter-spacing:4px;padding:10px 26px;border-radius:14px;text-transform:uppercase}
+.O .title{font:400 108px/1.03 'DM Serif Display';color:#FBF3DF;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.O .title em{font-style:normal;color:#F6C445}
+.O .sub{font:700 60px/1.12 Caveat;color:#FBE7A8}
+.O .sub .emo{font-family:'Noto Color Emoji';font-size:.8em}
+.O .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:18px;background:rgba(251,243,223,.1);border:2px solid rgba(251,243,223,.38);font:600 38px Inter;color:#FBF3DF;white-space:nowrap}
+.O .chip.cta{color:#0e2b2c!important}
+.O #progress div{background:rgba(251,243,223,.18)}.O #progress i{background:#F6C445}
+.O #subs span.box{background:rgba(7,21,22,.86);color:#FBF3DF}.O #subs b.on{color:#F6C445}
+/* gancho: distintivo pequeño en la esquina y título grande */
+.O .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#0e2b2c;background:#F6C445;padding:9px 18px;border-radius:10px}
+.O .title.hk{font-size:136px;line-height:.98}
+.O .sub.hk{font:700 42px Inter;letter-spacing:.5px;color:#0e2b2c}
+.O .sub.hk b{font-weight:800}
+.O .sub.hk span{display:inline-block;background:#FBF3DF;padding:13px 32px;border-radius:16px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
+.gota{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3b8,#F6C445 45%,#b98312);opacity:.3}
+.tag16{position:absolute;font:800 38px Inter;white-space:nowrap;padding:10px 24px;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+/* cifras en Inter 800: números sólidos que se leen en pequeño */
+.O .title .n{font-family:Inter;font-weight:800;font-size:.86em;letter-spacing:-2px}

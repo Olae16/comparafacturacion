@@ -1,0 +1,56 @@
+{
+ "key": "171d865cfacd0404b8551eb9ad004f02724c0018",
+ "words": [
+  {
+   "w": "Está",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "listo",
+   "start": 0.348,
+   "end": 0.627
+  },
+  {
+   "w": "cuando",
+   "start": 0.685,
+   "end": 0.964
+  },
+  {
+   "w": "las",
+   "start": 1.01,
+   "end": 1.138
+  },
+  {
+   "w": "lascas",
+   "start": 1.219,
+   "end": 1.556
+  },
+  {
+   "w": "se",
+   "start": 1.579,
+   "end": 1.672
+  },
+  {
+   "w": "separan",
+   "start": 1.73,
+   "end": 2.09
+  },
+  {
+   "w": "solas",
+   "start": 2.148,
+   "end": 2.461
+  },
+  {
+   "w": "al",
+   "start": 2.519,
+   "end": 2.577
+  },
+  {
+   "w": "presionar.",
+   "start": 2.635,
+   "end": 3.669
+  }
+ ],
+ "chars": 59
+}

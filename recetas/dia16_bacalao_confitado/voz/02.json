@@ -1,0 +1,76 @@
+{
+ "key": "caa27fd37617ea78c0ea95711e7f20abf81268b5",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "error:",
+   "start": 0.221,
+   "end": 0.627
+  },
+  {
+   "w": "el",
+   "start": 0.975,
+   "end": 1.091
+  },
+  {
+   "w": "aceite",
+   "start": 1.149,
+   "end": 1.463
+  },
+  {
+   "w": "demasiado",
+   "start": 1.521,
+   "end": 1.95
+  },
+  {
+   "w": "caliente.",
+   "start": 1.997,
+   "end": 2.566
+  },
+  {
+   "w": "Si",
+   "start": 2.856,
+   "end": 2.972
+  },
+  {
+   "w": "burbujea,",
+   "start": 3.019,
+   "end": 3.657
+  },
+  {
+   "w": "lo",
+   "start": 3.762,
+   "end": 3.866
+  },
+  {
+   "w": "estás",
+   "start": 3.913,
+   "end": 4.168
+  },
+  {
+   "w": "friendo,",
+   "start": 4.226,
+   "end": 4.748
+  },
+  {
+   "w": "y",
+   "start": 4.83,
+   "end": 4.934
+  },
+  {
+   "w": "queda",
+   "start": 5.004,
+   "end": 5.213
+  },
+  {
+   "w": "seco.",
+   "start": 5.271,
+   "end": 5.805
+  }
+ ],
+ "chars": 84
+}

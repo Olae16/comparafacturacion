@@ -1,0 +1,41 @@
+{
+ "key": "3c7cc06ab296ead9903040c8a016e416f7ddc701",
+ "words": [
+  {
+   "w": "Bacalao",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "confitado",
+   "start": 0.476,
+   "end": 1.022
+  },
+  {
+   "w": "que",
+   "start": 1.08,
+   "end": 1.161
+  },
+  {
+   "w": "se",
+   "start": 1.207,
+   "end": 1.3
+  },
+  {
+   "w": "abre",
+   "start": 1.347,
+   "end": 1.544
+  },
+  {
+   "w": "en",
+   "start": 1.567,
+   "end": 1.625
+  },
+  {
+   "w": "lascas.",
+   "start": 1.683,
+   "end": 2.647
+  }
+ ],
+ "chars": 40
+}
