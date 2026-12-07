@@ -1,0 +1,61 @@
+{
+ "key": "e570aa1d1e307a67bcba4e72862977cf4517d178",
+ "words": [
+  {
+   "w": "Una",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "cucharada",
+   "start": 0.302,
+   "end": 0.801
+  },
+  {
+   "w": "sobre",
+   "start": 0.848,
+   "end": 1.091
+  },
+  {
+   "w": "cada",
+   "start": 1.138,
+   "end": 1.335
+  },
+  {
+   "w": "vieira",
+   "start": 1.382,
+   "end": 1.707
+  },
+  {
+   "w": "y",
+   "start": 1.788,
+   "end": 1.811
+  },
+  {
+   "w": "una",
+   "start": 1.858,
+   "end": 1.997
+  },
+  {
+   "w": "pizca",
+   "start": 2.055,
+   "end": 2.345
+  },
+  {
+   "w": "de",
+   "start": 2.392,
+   "end": 2.473
+  },
+  {
+   "w": "pan",
+   "start": 2.531,
+   "end": 2.67
+  },
+  {
+   "w": "rallado.",
+   "start": 2.728,
+   "end": 3.808
+  }
+ ],
+ "chars": 59
+}

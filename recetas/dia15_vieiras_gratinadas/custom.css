@@ -1,0 +1,19 @@
+/* Día 15 · estilo "marisquería de noche": azul petróleo, nácar, dorado de gratén y coral */
+.V{background:radial-gradient(120% 70% at 50% 58%,#1c5266 0%,#0c2c39 52%,#051820 100%);color:#FFF6E6;--acc:#FFC94D}
+.V #snow{display:none}
+.V .badge{display:inline-block;background:#FF8A5C;color:#0b2a36;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.V .title{font:400 100px/1.04 'DM Serif Display';color:#FFF6E6;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.V .title em{font-style:normal;color:#FFC94D}
+.V .sub{font:700 58px/1.12 Caveat;color:#BFE6F2}
+.V .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(191,230,242,.12);border:2px solid rgba(191,230,242,.45);font:600 38px Inter;color:#FFF6E6;white-space:nowrap}
+.V .chip.cta{color:#0b2a36!important}
+.V #progress div{background:rgba(255,246,230,.18)}.V #progress i{background:#FFC94D}
+.V #subs span.box{background:rgba(5,24,32,.86);color:#FFF6E6}.V #subs b.on{color:#FFC94D}
+/* gancho: distintivo pequeño en la esquina, título grande */
+.V .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#0b2a36;background:rgba(255,138,92,.95);padding:9px 18px;border-radius:999px}
+.V .title.hk{font-size:124px;line-height:1.0}
+.V .sub.hk{font:800 40px Inter;letter-spacing:1px;color:#0b2a36}
+.V .sub.hk span{display:inline-block;background:#FFC94D;padding:12px 30px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
+.luz15{position:absolute;border-radius:50%;background:#ffe2a0;box-shadow:0 0 16px 5px rgba(255,201,77,.45)}
+/* cifras en Inter 800: números sólidos que se leen en pequeño */
+.V .title .n{font-family:Inter;font-weight:800;font-size:.9em;letter-spacing:-2px}

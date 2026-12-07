@@ -1,0 +1,98 @@
+{
+  "slug": "dia15_vieiras_gratinadas",
+  "day": 15,
+  "name": "Vieiras gratinadas de restaurante",
+  "theme": "V",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.3},
+  "voice": {
+    "id": "aYbngTsp5kp0sibI3Z0T",
+    "name": "Javi Rojas",
+    "settings": {"stability": 0.42, "style": 0.3, "speed": 1.1}
+  },
+  "music": {"transpose": 3, "bpm": 112, "timbre": "pluck", "bells": 0.25, "pad": 0.6, "volume": 0.26},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Día 15 · 24 recetas de Navidad",
+      "title": "Restaurante<br>*en <span class='n'>15</span> minutos*",
+      "sub": "vieiras gratinadas",
+      "illus": {"type": "plato", "instant": true, "top": 690, "w": 1040, "left": 20, "spoon": true},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0, "dur": 2.4, "gain": 0.45}, {"type": "clink", "t": 0.05, "gain": 0.4}],
+      "vo": "Vieiras de restaurante, en quince minutos."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El error",
+      "title": "De más en el horno:<br>*como goma*",
+      "illus": {"type": "vieira", "state": "gold", "stateTo": "dry", "cross": true, "steam": 0.3},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.5}, {"type": "crunch", "at": 0.55, "gain": 0.5}],
+      "vo": "El error: dejarlas de más en el horno. Se encogen y quedan como goma."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El truco",
+      "title": "Horno fuerte,<br>*poco tiempo*",
+      "illus": {"type": "vieira", "state": "crumb", "grill": true, "temp": {"to": 220}, "steam": 0.4},
+      "sfx": [{"type": "ding", "t": 0.05, "gain": 0.5}, {"type": "sizzle", "at": 0.3, "durFrac": 0.6, "gain": 0.4}],
+      "vo": "El truco: horno muy fuerte y muy poco tiempo."
+    },
+    {
+      "type": "step", "trick": true, "badge": "Antes de nada",
+      "title": "Sécalas *bien*",
+      "titleSize": 112,
+      "chips": [["💧", "el agua las cuece"]],
+      "illus": {"type": "vieira", "state": "raw", "dry": true},
+      "sfx": [{"type": "pop", "at": 0.3, "gain": 0.4}, {"type": "whoosh", "at": 0.55, "gain": 0.4}],
+      "vo": "Y antes, sécalas bien: si sueltan agua, se cuecen en vez de gratinarse."
+    },
+    {
+      "type": "step",
+      "title": "Cebolla y jamón<br>*<span class='n'>5 min</span>*",
+      "chips": [["🧅", "muy picada"], ["🔥", "fuego medio"]],
+      "illus": {"type": "sarten", "top": 770, "timer": {"to": 5}},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "sizzle", "at": 0.1, "durFrac": 0.85, "gain": 0.6}],
+      "vo": "Sofríe cebolla muy picada con jamón, cinco minutos."
+    },
+    {
+      "type": "step",
+      "title": "Vino blanco<br>*<span class='n'>1 min</span>*",
+      "chips": [["🥂", "que reduzca"]],
+      "illus": {"type": "sarten", "top": 770, "cooked": true, "wine": true, "timer": {"to": 1}},
+      "sfx": [{"type": "pour", "at": 0.2, "dur": 1.0, "gain": 0.5}, {"type": "sizzle", "at": 0.3, "durFrac": 0.65, "gain": 0.6}],
+      "vo": "Un chorro de vino blanco, y que reduzca un minuto."
+    },
+    {
+      "type": "step",
+      "title": "Sofrito y<br>*pan rallado*",
+      "chips": [["🤏", "solo una pizca"]],
+      "illus": {"type": "vieira", "state": "raw", "stateTo": "sofrito", "stateTo2": "crumb", "sprinkle": "crumb"},
+      "sfx": [{"type": "pop", "at": 0.25, "gain": 0.5}, {"type": "crunch", "at": 0.6, "gain": 0.3}],
+      "vo": "Una cucharada sobre cada vieira y una pizca de pan rallado."
+    },
+    {
+      "type": "step",
+      "title": "*<span class='n'>220 °C</span>* · *<span class='n'>7 min</span>*",
+      "titleSize": 104,
+      "chips": [["🔥", "y grill al final, 1–2 min"]],
+      "illus": {"type": "vieira", "top": 720, "state": "crumb", "stateTo": "gold", "grill": true, "temp": {"to": 220}, "timer": {"to": 7}, "steam": 0.8},
+      "sfx": [{"type": "sizzle", "at": 0.1, "durFrac": 0.85, "gain": 0.55}, {"type": "ding", "at": 0.8, "gain": 0.5}],
+      "vo": "Horno a doscientos veinte, siete minutos, y un golpe de grill para dorarlas."
+    },
+    {
+      "type": "step", "trick": true, "badge": "¿Están listas?",
+      "title": "Doradas y<br>*burbujeando*",
+      "illus": {"type": "vieira", "state": "gold", "steam": 1, "bubbles": 2, "glint": true, "zoom": true},
+      "sfx": [{"type": "boil", "at": 0.05, "durFrac": 0.9, "gain": 0.35}, {"type": "ding", "at": 0.6, "gain": 0.4}],
+      "vo": "Están listas cuando el pan está dorado y el borde burbujea."
+    },
+    {
+      "type": "cierre",
+      "title": "Guárdalo para<br>*Nochebuena*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Mándaselo a quien pone los entrantes",
+      "illus": {"type": "plato", "top": 800, "w": 900, "left": 90, "spoon": true},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0, "dur": 2.5, "gain": 0.35}, {"type": "ding", "t": 0.3, "gain": 0.4}],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

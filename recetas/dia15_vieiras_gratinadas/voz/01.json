@@ -1,0 +1,36 @@
+{
+ "key": "357e24598b730096f991504d49737fbf90e03d7e",
+ "words": [
+  {
+   "w": "Vieiras",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "de",
+   "start": 0.488,
+   "end": 0.546
+  },
+  {
+   "w": "restaurante,",
+   "start": 0.604,
+   "end": 1.3
+  },
+  {
+   "w": "en",
+   "start": 1.416,
+   "end": 1.521
+  },
+  {
+   "w": "quince",
+   "start": 1.579,
+   "end": 1.834
+  },
+  {
+   "w": "minutos.",
+   "start": 1.881,
+   "end": 2.461
+  }
+ ],
+ "chars": 42
+}

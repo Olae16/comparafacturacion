@@ -1,0 +1,71 @@
+{
+ "key": "2cd970f375683db434cb2a8c78a07eac3ce4cdaf",
+ "words": [
+  {
+   "w": "Horno",
+   "start": 0.0,
+   "end": 0.348
+  },
+  {
+   "w": "a",
+   "start": 0.383,
+   "end": 0.406
+  },
+  {
+   "w": "doscientos",
+   "start": 0.453,
+   "end": 0.929
+  },
+  {
+   "w": "veinte,",
+   "start": 0.987,
+   "end": 1.277
+  },
+  {
+   "w": "siete",
+   "start": 1.312,
+   "end": 1.556
+  },
+  {
+   "w": "minutos,",
+   "start": 1.602,
+   "end": 1.997
+  },
+  {
+   "w": "y",
+   "start": 2.032,
+   "end": 2.055
+  },
+  {
+   "w": "un",
+   "start": 2.113,
+   "end": 2.171
+  },
+  {
+   "w": "golpe",
+   "start": 2.218,
+   "end": 2.485
+  },
+  {
+   "w": "de",
+   "start": 2.519,
+   "end": 2.589
+  },
+  {
+   "w": "grill",
+   "start": 2.624,
+   "end": 2.833
+  },
+  {
+   "w": "para",
+   "start": 2.891,
+   "end": 3.077
+  },
+  {
+   "w": "dorarlas.",
+   "start": 3.135,
+   "end": 4.18
+  }
+ ],
+ "chars": 76
+}
