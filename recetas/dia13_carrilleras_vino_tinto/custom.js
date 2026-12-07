@@ -78,6 +78,7 @@ ILL.cazuela = (box, o) => {
       <g class="veg"></g><g class="bub"></g><g class="chk"></g><g class="bub2"></g><g class="salt"></g>
     </g>
     <path class="strm" fill="none" stroke-linecap="round" stroke-width="34" opacity="0"/>
+    <g class="ves" opacity="0"></g>
     <g class="lid" opacity="0">
       <ellipse cx="450" cy="226" rx="376" ry="116" fill="#b85a2c" stroke="#4f1c0b" stroke-width="7"/>
       <path d="M96,212 C150,92 750,92 804,212 C720,262 180,262 96,212Z" fill="url(#li${id})" stroke="#4f1c0b" stroke-width="6"/>
@@ -138,6 +139,10 @@ ILL.cazuela = (box, o) => {
       t1: div('tag13', 'hoy', `left:${cxp - 330}px;top:${T + 30}px;background:#FBEBDD;color:#35091a;opacity:0`, box), t2: div('tag13', 'mañana', `left:${cxp + 150}px;top:${T + 30}px;background:#F6B94B;color:#35091a;opacity:0`, box) };
   }
   const lid = q('.lid'), tim = q('.tim'), liq = q('.liq'), strm = q('.strm');
+  // recipiente del que nace el chorro (siempre por debajo de los chips): botella para el vino, cazo para el caldo
+  const ves = q('.ves');
+  if (o.pour === 'wine') ves.innerHTML = `<path d="M0,-13 L74,-13 C96,-13 100,-40 124,-40 L330,-40 Q344,-40 344,-26 L344,26 Q344,40 330,40 L124,40 C100,40 96,13 74,13 L0,13Z" fill="#1f4d2e" stroke="#0e2a18" stroke-width="6" stroke-linejoin="round"/><rect x="-4" y="-17" width="20" height="34" rx="5" fill="#16351f" stroke="#0e2a18" stroke-width="4"/><rect x="170" y="-34" width="120" height="68" rx="6" fill="#FBEBDD"/><rect x="186" y="-10" width="88" height="8" rx="4" fill="#8a1a3f"/><rect x="186" y="6" width="60" height="6" rx="3" fill="#c9b9a6"/><path d="M130,-28 L320,-28" stroke="#fff" stroke-width="6" opacity=".25" stroke-linecap="round"/>`;
+  else if (o.pour) ves.innerHTML = `<path d="M60,0 L360,30" stroke="url(#mt${id})" stroke-width="24" stroke-linecap="round"/><path d="M-78,-8 C-70,62 96,62 104,-8Z" fill="url(#mt${id})" stroke="#7d868e" stroke-width="5"/><ellipse cx="13" cy="-8" rx="91" ry="26" fill="#e9eef1" stroke="#7d868e" stroke-width="5"/><ellipse cx="13" cy="-6" rx="76" ry="18" fill="#d79a34"/>`;
   const l0 = q('.l0'), l1 = q('.l1');
   return (lt, D, t) => {
     const k0 = eBack(p(lt, 0, .5));
@@ -165,7 +170,9 @@ ILL.cazuela = (box, o) => {
     // chorro (vino o caldo)
     if (o.pour) { const a0 = D * .08, a1 = D * .4, on = lt > a0 && lt < a1, kk = p(lt, a0, .25), out = p(lt, a1 - .2, .2);
       strm.setAttribute('stroke', o.pour === 'wine' ? '#8a1a3f' : '#d79a34'); strm.setAttribute('opacity', on ? 1 : 0);
-      const y1 = lerp(-420, 240, kk), y0 = lerp(-420, 240, out), wob = Math.sin(t * 16) * 5;
+      const YS = -84, y1 = lerp(YS, 240, kk), y0 = lerp(YS, 240, out), wob = Math.sin(t * 16) * 5;
+      const vin = eOut(p(lt, a0 - .3, .3)), vout = p(lt, a1, .3), tilt = eInOut(p(lt, a0 - .15, .25)) * (1 - vout);
+      ves.setAttribute('opacity', clamp(p(lt, .12, .15)) * (1 - vout)); ves.setAttribute('transform', o.pour === 'wine' ? `translate(${470 + (1 - vin) * 260 + vout * 200},${YS - 8}) rotate(${lerp(-22, 4, tilt)})` : `translate(${548 + (1 - vin) * 260 + vout * 200},${YS - 14}) rotate(${lerp(6, -8, tilt)} -78 0)`);
       strm.setAttribute('d', `M${470 + wob * .3},${y0} Q${462 + wob},${(y0 + y1) / 2} ${452},${y1}`) }
     // burbujas
     bubs.forEach((b, i) => { const ph = (t * b.sp * (.5 + boil * 1.1) + b.ph) % 1, R = (6 + 26 * boil) * (.5 + .5 * b.sp / 1.5), live = !none && lev > .3 && boil > 0 && lidK < .6 ? 1 : 0;
