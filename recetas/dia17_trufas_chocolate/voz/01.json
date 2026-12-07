@@ -1,0 +1,41 @@
+{
+ "key": "85c45a2b148e59c49f25e39651cae781a3c845ae",
+ "words": [
+  {
+   "w": "Trufas",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "de",
+   "start": 0.395,
+   "end": 0.453
+  },
+  {
+   "w": "pastelería",
+   "start": 0.511,
+   "end": 1.01
+  },
+  {
+   "w": "con",
+   "start": 1.068,
+   "end": 1.219
+  },
+  {
+   "w": "solo",
+   "start": 1.277,
+   "end": 1.486
+  },
+  {
+   "w": "dos",
+   "start": 1.533,
+   "end": 1.672
+  },
+  {
+   "w": "ingredientes.",
+   "start": 1.73,
+   "end": 2.74
+  }
+ ],
+ "chars": 47
+}

@@ -1,0 +1,21 @@
+/* Día 17 · estilo "chocolatería": cacao oscuro, crema y oro; polvo de cacao que cae */
+.T{background:radial-gradient(120% 70% at 50% 58%,#5b3220 0%,#2c160d 52%,#140906 100%);color:#FFF1DC;--acc:#E8B96A}
+.T #snow{display:none}
+.T .badge{display:inline-block;background:#E8B96A;color:#2c160d;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.T .title{font:400 104px/1.04 'DM Serif Display';color:#FFF1DC;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.T .title em{font-style:italic;color:#E8B96A}
+.T .sub{font:700 58px/1.12 Caveat;color:#F6D9A8}
+.T .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,241,220,.1);border:2px solid rgba(232,185,106,.55);font:600 38px Inter;color:#FFF1DC;white-space:nowrap}
+.T .chip.cta{color:#2c160d!important}
+.T #progress div{background:rgba(255,241,220,.18)}.T #progress i{background:#E8B96A}
+.T #subs span.box{background:rgba(20,9,6,.86);color:#FFF1DC}.T #subs b.on{color:#E8B96A}
+/* gancho: distintivo pequeño en la esquina, título grande */
+.T .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#2c160d;background:rgba(232,185,106,.95);padding:9px 18px;border-radius:999px}
+.T .title.hk{font-size:108px;line-height:1.02}
+.T .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#2c160d}
+.T .sub.hk span{display:inline-block;background:#FFF1DC;padding:12px 32px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras en Inter 800: números sólidos que se leen en pequeño */
+.T .title .n,.T .chip .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-2px}
+.T .title .n{font-size:.88em}
+.mota{position:absolute;border-radius:50%;background:#b98152}
+.luz{position:absolute;border-radius:50%;filter:blur(30px);background:#E8B96A;mix-blend-mode:screen}

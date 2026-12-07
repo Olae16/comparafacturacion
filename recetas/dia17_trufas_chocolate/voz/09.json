@@ -1,0 +1,61 @@
+{
+ "key": "11d4be65ab72b534903a999d82dfe47ebf511ef7",
+ "words": [
+  {
+   "w": "Sácalas",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "w": "diez",
+   "start": 0.522,
+   "end": 0.673
+  },
+  {
+   "w": "minutos",
+   "start": 0.731,
+   "end": 1.091
+  },
+  {
+   "w": "antes",
+   "start": 1.149,
+   "end": 1.405
+  },
+  {
+   "w": "de",
+   "start": 1.44,
+   "end": 1.486
+  },
+  {
+   "w": "servir:",
+   "start": 1.533,
+   "end": 2.02
+  },
+  {
+   "w": "se",
+   "start": 2.101,
+   "end": 2.218
+  },
+  {
+   "w": "funden",
+   "start": 2.276,
+   "end": 2.577
+  },
+  {
+   "w": "en",
+   "start": 2.624,
+   "end": 2.67
+  },
+  {
+   "w": "la",
+   "start": 2.717,
+   "end": 2.775
+  },
+  {
+   "w": "boca.",
+   "start": 2.821,
+   "end": 3.715
+  }
+ ],
+ "chars": 59
+}

@@ -1,0 +1,51 @@
+{
+ "key": "aff03c670c6550cf670894bb49ec6b53a3b8364b",
+ "words": [
+  {
+   "w": "Calienta",
+   "start": 0.0,
+   "end": 0.476
+  },
+  {
+   "w": "la",
+   "start": 0.522,
+   "end": 0.592
+  },
+  {
+   "w": "nata",
+   "start": 0.65,
+   "end": 0.906
+  },
+  {
+   "w": "solo",
+   "start": 0.964,
+   "end": 1.219
+  },
+  {
+   "w": "hasta",
+   "start": 1.242,
+   "end": 1.451
+  },
+  {
+   "w": "que",
+   "start": 1.498,
+   "end": 1.567
+  },
+  {
+   "w": "empiece",
+   "start": 1.591,
+   "end": 1.916
+  },
+  {
+   "w": "a",
+   "start": 1.939,
+   "end": 1.985
+  },
+  {
+   "w": "hervir.",
+   "start": 2.032,
+   "end": 2.833
+  }
+ ],
+ "chars": 49
+}
