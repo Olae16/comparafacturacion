@@ -22,7 +22,7 @@ La que hizo famosa Ferran Adrià: sin pelar, sin freír, con patatas de bolsa.
 💡 POR QUÉ FUNCIONA
 • Las chips ya están fritas y saladas: te ahorras pelar, cortar y freír.
 • En 1 minuto de reposo se ablandan y dejan de crujir. Si las dejas mucho más, se deshacen.
-• Al batir en horizontal entra menos aire. Así lo explica Adrià: «emulsiona y no airea».
+• Al batir en horizontal entra menos aire: según explica Adrià, así el huevo emulsiona sin airearse.
 
 📌 APUNTES
 • Con 1 minuto por lado queda jugosa, con el centro poco cuajado. ¿Te gusta más hecha? Fuego medio y 2 minutos por lado.
@@ -50,12 +50,14 @@ La que hizo famosa Ferran Adrià: sin pelar, sin freír, con patatas de bolsa.
 - **Atribución:** siempre «la que hizo famosa Ferran Adrià», nunca «la receta de» ni «receta oficial». Él la
   popularizó y dice que la hace desde hace más de 20 años (anuncio de Lay's), pero el origen exacto se discute
   (Directo al Paladar advierte de que no hay pruebas de que la inventara). La bolsa del vídeo no lleva marca.
-  «Técnica de Adrià» se usa solo para el batido en horizontal, que sí está citado con sus palabras.
+  «Técnica de Adrià» se usa solo para el batido en horizontal, que las fuentes le atribuyen; el pie lo
+  parafrasea, sin cita literal, porque no se pudo abrir la página para comprobar sus palabras exactas.
 - **Fuentes** (no se pudieron abrir las páginas desde el entorno; los datos vienen de los resúmenes del
   buscador, cruzados entre sí):
   - MarketingDirecto, receta del anuncio de Lay's con Adrià: 300 g de huevo (unos 6) batidos sin airear, 80 g de
     patatas, 1 minuto de reposo. https://www.marketingdirecto.com/anunciantes-general/receta-tortilla-patatas-lays-ferran-adria
-  - Vitónica: «Los huevos se baten en horizontal», «emulsiona y no airea»; las patatas reposan un minuto.
+  - Vitónica: recoge que Adrià bate los huevos en horizontal para emulsionar sin airear (palabras exactas sin
+    comprobar); las patatas reposan un minuto.
     https://www.vitonica.com/profesional/ferran-adria-chef-como-hacer-mejor-tortilla-patatas-huevos-se-baten-movimientos-horizontales-emulsion-no-airee
   - El Español (Adrià en «La Revuelta»): batir en horizontal y cuajarla menos de 2 minutos; 6 huevos.
     https://www.elespanol.com/cocinillas/recetas/20260930/ferran-adria-chef-tortilla-patata-perfecta-batir-huevo-horizontal-cuajarla-minutos-rwt-kw/1003744402779_30.html
