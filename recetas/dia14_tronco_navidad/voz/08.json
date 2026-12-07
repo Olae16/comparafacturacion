@@ -1,0 +1,61 @@
+{
+ "key": "62eef1f5d8107639652701b2bd9864ab40212edf",
+ "words": [
+  {
+   "w": "Ya",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "frío,",
+   "start": 0.244,
+   "end": 0.639
+  },
+  {
+   "w": "desenróllalo,",
+   "start": 0.766,
+   "end": 1.521
+  },
+  {
+   "w": "rellénalo",
+   "start": 1.66,
+   "end": 2.067
+  },
+  {
+   "w": "de",
+   "start": 2.101,
+   "end": 2.148
+  },
+  {
+   "w": "nata",
+   "start": 2.183,
+   "end": 2.368
+  },
+  {
+   "w": "montada",
+   "start": 2.403,
+   "end": 2.81
+  },
+  {
+   "w": "y",
+   "start": 2.949,
+   "end": 3.03
+  },
+  {
+   "w": "vuelve",
+   "start": 3.1,
+   "end": 3.355
+  },
+  {
+   "w": "a",
+   "start": 3.379,
+   "end": 3.402
+  },
+  {
+   "w": "enrollar.",
+   "start": 3.46,
+   "end": 4.783
+  }
+ ],
+ "chars": 69
+}

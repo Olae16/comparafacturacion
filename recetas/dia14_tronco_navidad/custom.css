@@ -1,0 +1,21 @@
+/* Día 14 · estilo "bosque de Navidad": verde abeto de noche, luces cálidas, chocolate y azúcar glas */
+.T{background:radial-gradient(120% 70% at 50% 58%,#1c5a43 0%,#0e3527 48%,#061a13 100%);color:#FFF6E6;--acc:#FFD27A}
+.T #snow{opacity:.45}
+.T .badge{display:inline-block;background:#C8352B;color:#FFF6E6;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.T .title{font:400 104px/1.04 'DM Serif Display';color:#FFF6E6;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.T .title em{font-style:normal;color:#FFD27A}
+.T .sub{font:700 60px/1.12 Caveat;color:#FFE7B8}
+.T .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,246,230,.12);border:2px solid rgba(255,210,122,.55);font:600 38px Inter;color:#FFF6E6;white-space:nowrap}
+.T .chip.cta{color:#0b2a1f!important}
+.T #progress div{background:rgba(255,246,230,.18)}.T #progress i{background:#FFD27A}
+.T #subs span.box{background:rgba(6,26,19,.86);color:#FFF6E6}.T #subs b.on{color:#FFD27A}
+/* cifras en Inter 800: números sólidos que se leen en pequeño */
+.T .title .n{font-family:Inter;font-weight:800;font-size:.88em;letter-spacing:-2px}
+/* gancho: distintivo pequeño en la esquina y título grande */
+.T .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#FFF6E6;background:rgba(200,53,43,.94);padding:9px 18px;border-radius:999px}
+.T .title.hk{font-size:128px;line-height:1.0}
+.T .sub.hk{font:800 40px Inter;letter-spacing:1px;color:#0b2a1f}
+.T .sub.hk span{display:inline-block;background:#FFD27A;padding:12px 30px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
+.luz14{position:absolute;border-radius:50%;filter:blur(28px)}
+.tag14{position:absolute;font:800 38px Inter;white-space:nowrap;padding:10px 26px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.tag14 .emo{margin-right:10px}

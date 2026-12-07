@@ -1,0 +1,102 @@
+{
+  "slug": "dia14_tronco_navidad",
+  "day": 14,
+  "name": "Tronco de Navidad que no se rompe",
+  "theme": "T",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.3},
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {"stability": 0.42, "style": 0.3, "speed": 1.2}
+  },
+  "music": {"transpose": 3, "bpm": 112, "timbre": "musicbox", "bells": 0.55, "pad": 0.7, "volume": 0.26},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Día 14 · 24 recetas de Navidad",
+      "title": "No se rompe<br>*al enrollar*",
+      "sub": "bizcocho flexible · sin grietas",
+      "illus": {"type": "tronco", "instant": true, "top": 640, "w": 1180, "left": -125, "slice": true, "sugar": true},
+      "subs": false,
+      "sfx": [{"type": "whoosh", "t": 0.05, "gain": 0.45}, {"type": "ding", "t": 0.1, "gain": 0.4}],
+      "vo": "Este tronco de Navidad no se rompe al enrollarlo."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El error",
+      "title": "Frío y plano:<br>*se agrieta*",
+      "illus": {"type": "rollo", "top": 800, "mode": "crack"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.5}, {"type": "crunch", "at": 0.5, "gain": 0.55}, {"type": "crunch", "at": 0.62, "gain": 0.4}],
+      "vo": "El error: dejar que el bizcocho se enfríe plano. En frío, se agrieta."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El truco",
+      "title": "Enróllalo<br>*en caliente*",
+      "chips": [["📄", "con su papel de horno"]],
+      "chipsTop": 570,
+      "illus": {"type": "rollo", "top": 800, "mode": "hot"},
+      "sfx": [{"type": "ding", "t": 0.05, "gain": 0.5}, {"type": "whoosh", "at": 0.3, "gain": 0.35}],
+      "vo": "El truco: enróllalo recién salido del horno, con su papel, y déjalo enfriar así."
+    },
+    {
+      "type": "step", "trick": true, "badge": "Por qué funciona",
+      "title": "Guarda *la forma*",
+      "titleSize": 104,
+      "illus": {"type": "rollo", "top": 760, "mode": "memory"},
+      "sfx": [{"type": "pop", "at": 0.3, "gain": 0.5}, {"type": "pop", "at": 0.62, "gain": 0.45}],
+      "vo": "Caliente es flexible, y al enfriarse enrollado guarda la forma."
+    },
+    {
+      "type": "step",
+      "title": "*<span class='n'>4</span> huevos*<br><span class='n'>120 g</span> de azúcar",
+      "chips": [["🥣", "batir hasta que tripliquen"]],
+      "chipsTop": 570,
+      "illus": {"type": "bol", "top": 720, "mode": "whip"},
+      "sfx": [{"type": "pop", "t": 0.3, "gain": 0.4}, {"type": "pop", "t": 0.5, "gain": 0.4}, {"type": "boil", "at": 0.25, "durFrac": 0.6, "gain": 0.3}],
+      "vo": "Bate cuatro huevos con ciento veinte gramos de azúcar hasta que tripliquen."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>100 g</span> de harina<br>*<span class='n'>20 g</span> de cacao*",
+      "chips": [["🥄", "tamizados · mezcla suave"]],
+      "chipsTop": 570,
+      "illus": {"type": "bol", "top": 720, "mode": "fold"},
+      "sfx": [{"type": "pour", "at": 0.15, "durFrac": 0.5, "gain": 0.35}, {"type": "whoosh", "at": 0.6, "gain": 0.3}],
+      "vo": "Añade cien gramos de harina y veinte de cacao, tamizados y con movimientos suaves."
+    },
+    {
+      "type": "step",
+      "title": "*<span class='n'>180 °C</span>* · <span class='n'>10 min</span>",
+      "titleSize": 104,
+      "chips": [["⚠️", "si se pasa, se seca y se rompe"]],
+      "chipsTop": 470,
+      "illus": {"type": "horno", "top": 660, "temp": 180, "timer": 10},
+      "sfx": [{"type": "sizzle", "at": 0.1, "durFrac": 0.7, "gain": 0.3}, {"type": "ding", "at": 0.72, "gain": 0.55}],
+      "vo": "Horno a ciento ochenta grados, solo diez minutos: si se pasa, se seca y se rompe."
+    },
+    {
+      "type": "step",
+      "title": "Rellena de *nata*<br>y enrolla",
+      "illus": {"type": "rollo", "top": 800, "mode": "fill"},
+      "sfx": [{"type": "whoosh", "at": 0.08, "gain": 0.35}, {"type": "splash", "at": 0.38, "gain": 0.3}, {"type": "whoosh", "at": 0.6, "gain": 0.35}],
+      "vo": "Ya frío, desenróllalo, rellénalo de nata montada y vuelve a enrollar."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El acabado",
+      "title": "Ganache y *tenedor*",
+      "titleSize": 104,
+      "illus": {"type": "tronco", "top": 760, "mode": "cover", "sugar": true},
+      "sfx": [{"type": "pour", "at": 0.1, "durFrac": 0.3, "gain": 0.4}, {"type": "knife", "at": 0.5, "gain": 0.3}, {"type": "pop", "at": 0.84, "gain": 0.5}],
+      "vo": "Cúbrelo con ganache de chocolate y ráyalo con un tenedor."
+    },
+    {
+      "type": "cierre",
+      "title": "Guárdalo para<br>*Navidad*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Síguenos: mañana, receta 15",
+      "illus": {"type": "tronco", "top": 820, "w": 940, "left": 25, "slice": true, "sugar": true},
+      "subs": false,
+      "sfx": [{"type": "ding", "t": 0.3, "gain": 0.45}],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

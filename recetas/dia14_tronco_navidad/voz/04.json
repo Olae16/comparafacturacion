@@ -1,0 +1,56 @@
+{
+ "key": "cec9ed40eed90c5d92c159e90e5eb70c56ff7cbe",
+ "words": [
+  {
+   "w": "Caliente",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "es",
+   "start": 0.464,
+   "end": 0.511
+  },
+  {
+   "w": "flexible,",
+   "start": 0.546,
+   "end": 1.173
+  },
+  {
+   "w": "y",
+   "start": 1.44,
+   "end": 1.486
+  },
+  {
+   "w": "al",
+   "start": 1.521,
+   "end": 1.579
+  },
+  {
+   "w": "enfriarse",
+   "start": 1.625,
+   "end": 2.055
+  },
+  {
+   "w": "enrollado",
+   "start": 2.078,
+   "end": 2.519
+  },
+  {
+   "w": "guarda",
+   "start": 2.566,
+   "end": 2.786
+  },
+  {
+   "w": "la",
+   "start": 2.81,
+   "end": 2.856
+  },
+  {
+   "w": "forma.",
+   "start": 2.902,
+   "end": 3.901
+  }
+ ],
+ "chars": 63
+}

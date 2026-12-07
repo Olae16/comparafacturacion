@@ -1,0 +1,46 @@
+{
+ "key": "e32819c7b053ad8057f5465fb7cc70acbb28c9d7",
+ "words": [
+  {
+   "w": "Guarda",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "w": "el",
+   "start": 0.279,
+   "end": 0.325
+  },
+  {
+   "w": "vídeo:",
+   "start": 0.372,
+   "end": 0.72
+  },
+  {
+   "w": "las",
+   "start": 0.801,
+   "end": 0.94
+  },
+  {
+   "w": "cantidades,",
+   "start": 0.987,
+   "end": 1.637
+  },
+  {
+   "w": "en",
+   "start": 1.66,
+   "end": 1.765
+  },
+  {
+   "w": "la",
+   "start": 1.811,
+   "end": 1.858
+  },
+  {
+   "w": "descripción.",
+   "start": 1.904,
+   "end": 2.833
+  }
+ ],
+ "chars": 51
+}

@@ -1,0 +1,66 @@
+{
+ "key": "c73aac5e6c23c036a6e69efa75fc0d9885ee8a79",
+ "words": [
+  {
+   "w": "Bate",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "cuatro",
+   "start": 0.325,
+   "end": 0.604
+  },
+  {
+   "w": "huevos",
+   "start": 0.627,
+   "end": 0.906
+  },
+  {
+   "w": "con",
+   "start": 0.975,
+   "end": 1.103
+  },
+  {
+   "w": "ciento",
+   "start": 1.149,
+   "end": 1.428
+  },
+  {
+   "w": "veinte",
+   "start": 1.451,
+   "end": 1.637
+  },
+  {
+   "w": "gramos",
+   "start": 1.672,
+   "end": 1.892
+  },
+  {
+   "w": "de",
+   "start": 1.927,
+   "end": 1.974
+  },
+  {
+   "w": "azúcar",
+   "start": 1.997,
+   "end": 2.345
+  },
+  {
+   "w": "hasta",
+   "start": 2.368,
+   "end": 2.531
+  },
+  {
+   "w": "que",
+   "start": 2.566,
+   "end": 2.635
+  },
+  {
+   "w": "tripliquen.",
+   "start": 2.67,
+   "end": 3.669
+  }
+ ],
+ "chars": 75
+}

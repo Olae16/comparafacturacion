@@ -1,0 +1,51 @@
+{
+ "key": "e33b08ec5707b160fee5eaa88b6596b0067cf948",
+ "words": [
+  {
+   "w": "Este",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "tronco",
+   "start": 0.255,
+   "end": 0.488
+  },
+  {
+   "w": "de",
+   "start": 0.511,
+   "end": 0.557
+  },
+  {
+   "w": "Navidad",
+   "start": 0.592,
+   "end": 0.964
+  },
+  {
+   "w": "no",
+   "start": 1.033,
+   "end": 1.091
+  },
+  {
+   "w": "se",
+   "start": 1.126,
+   "end": 1.184
+  },
+  {
+   "w": "rompe",
+   "start": 1.231,
+   "end": 1.44
+  },
+  {
+   "w": "al",
+   "start": 1.463,
+   "end": 1.509
+  },
+  {
+   "w": "enrollarlo.",
+   "start": 1.556,
+   "end": 2.554
+  }
+ ],
+ "chars": 49
+}
