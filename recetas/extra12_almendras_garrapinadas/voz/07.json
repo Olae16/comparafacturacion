@@ -1,70 +1,70 @@
 {
- "key": "fd5cdfb0ca3e9c6824742b4e15512c4e27b4450b",
+ "key": "13f4eb9f99490323fbaff08f8c7f4dc93892db49",
  "words": [
   {
    "w": "En",
    "start": 0.0,
-   "end": 0.151
+   "end": 0.186
   },
   {
    "w": "total,",
-   "start": 0.197,
-   "end": 0.592
+   "start": 0.232,
+   "end": 0.697
   },
   {
    "w": "de",
-   "start": 0.766,
-   "end": 0.848
+   "start": 0.836,
+   "end": 0.894
   },
   {
    "w": "veinte",
-   "start": 0.894,
-   "end": 1.173
+   "start": 0.929,
+   "end": 1.242
   },
   {
    "w": "a",
-   "start": 1.196,
-   "end": 1.219
+   "start": 1.289,
+   "end": 1.312
   },
   {
    "w": "veinticinco",
-   "start": 1.242,
-   "end": 1.695
+   "start": 1.335,
+   "end": 1.765
   },
   {
    "w": "minutos:",
-   "start": 1.73,
-   "end": 2.241
+   "start": 1.8,
+   "end": 2.345
   },
   {
    "w": "fuera",
-   "start": 2.508,
-   "end": 2.74
+   "start": 2.612,
+   "end": 2.856
   },
   {
    "w": "cuando",
-   "start": 2.775,
-   "end": 2.961
+   "start": 2.902,
+   "end": 3.1
   },
   {
    "w": "brillen,",
-   "start": 2.984,
-   "end": 3.355
+   "start": 3.123,
+   "end": 3.402
   },
   {
    "w": "de",
-   "start": 3.379,
-   "end": 3.425
+   "start": 3.425,
+   "end": 3.471
   },
   {
    "w": "color",
-   "start": 3.46,
-   "end": 3.646
+   "start": 3.506,
+   "end": 3.704
   },
   {
    "w": "caramelo.",
-   "start": 3.68,
-   "end": 4.644
+   "start": 3.75,
+   "end": 4.69
   }
  ],
  "chars": 83

@@ -57,12 +57,12 @@
     },
     {
       "type": "step",
-      "title": "*<span class='n'>≈10 min</span>*<br>llega la arena",
-      "titleSize": 108, "chipsTop": 566,
+      "title": "Se seca de golpe:<br>*llega la arena*",
+      "titleSize": 104, "chipsTop": 566,
       "chips": [["🔥", "baja el fuego y sigue"]],
-      "illus": {"type": "sarten", "state": "wet", "stateTo": "sand", "from": 0.15, "span": 0.4, "bubbles": [1, 1], "dial": {"to": 10}},
+      "illus": {"type": "sarten", "state": "wet", "stateTo": "sand", "from": 0.15, "span": 0.4, "bubbles": [1, 1]},
       "sfx": [{"type": "boil", "t": 0, "dur": 1.2, "gain": 0.4}, {"type": "crunch", "at": 0.45, "gain": 0.45}, {"type": "ding", "at": 0.6, "gain": 0.4}],
-      "vo": "A los diez minutos, más o menos, llega la arena. Baja el fuego y sigue."
+      "vo": "Cuando el almíbar espese y se seque de golpe, llega la arena. Baja el fuego y sigue."
     },
     {
       "type": "step", "trick": true, "badge": "El punto",

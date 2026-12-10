@@ -15,7 +15,7 @@ A media cocción el azúcar se seca y parece que se ha estropeado. No lo está: 
 1. Antes de encender el fuego, deja a mano una bandeja con papel de horno y dos cucharas: al final no hay tiempo.
 2. Almendras, azúcar y agua, todo junto, en una sartén amplia (mejor antiadherente). Fuego medio.
 3. Remueve sin parar con cuchara de madera. Primero hierve; al evaporarse el agua las burbujas se hacen grandes y lentas.
-4. Hacia los 10 minutos el almíbar se seca de golpe y queda como arena blanca pegada a la almendra. Baja un poco el fuego y sigue removiendo.
+4. A mitad de cocción el almíbar espesa, se seca de golpe y queda como arena blanca pegada a la almendra. Baja un poco el fuego y sigue removiendo.
 5. Poco a poco esa arena se funde y se vuelve caramelo. Fuera cuando estén brillantes y de color caramelo: de 20 a 25 minutos en total, según el fuego y la sartén. Manda el color, no el reloj.
 6. Vuelca sobre el papel y sepáralas enseguida con las dos cucharas. Deja enfriar del todo: al enfriarse se ponen crujientes.
 
@@ -47,7 +47,7 @@ El caramelo quema mucho más que el agua hirviendo y se pega a la piel. Ni tocar
   (`PROCESO.md`, «2 · Guion»). Distintivo en la esquina: «Recetas de Navidad», sin número.
 - **Gancho:** en pantalla «¿Parece arena? No pares» (4 palabras); voz: «Garrapiñadas de feria: si parece arena, no
   pares». Se cumple: el susto (el azúcar se seca), el truco (seguir removiendo: se vuelve a fundir), 4 pasos con su
-  cifra (200 g / 150 g / 100 ml; fuego medio y burbujas grandes; ≈10 min hasta la arena; al papel y separar),
+  cifra (200 g / 150 g / 100 ml; fuego medio y burbujas grandes; la arena cuando se seca de golpe; al papel y separar),
   el punto (brillo, 20–25 min en total) y el aviso de quemaduras.
 - **Fuentes y contraste.** No se pudo abrir ninguna página (la red bloquea esos dominios): todo viene de los
   resúmenes del buscador, cruzados entre sí. No se nombra a ningún chef.
@@ -74,8 +74,9 @@ El caramelo quema mucho más que el agua hirviendo y se pega a la piel. Ni tocar
   - Cantidades 200/150/100: cotejadas con la página de Directo al Paladar (por el publicador). Otras fuentes usan
     proporciones distintas (Consumer: igual peso de almendra y azúcar y la mitad de agua), todas compatibles.
   - Fase de arena y refundido: confirmada en varias fuentes (≥ 2).
-  - «≈10 min hasta la arena»: solo en el resumen del buscador, no confirmado en la lectura directa → en vídeo «a
-    los diez minutos, más o menos» y «≈10 min»; el pie dice «hacia los 10 minutos». Es el dato más débil.
+  - «≈10 min hasta la arena»: QUITADO. Solo salía en el resumen del buscador; el publicador comprobó que no está ni
+    en la página de DAP ni en la de eldiario.es (solo dan el total: 25 y ~30 min). El paso 3 usa ahora la señal
+    visual («cuando el almíbar espese y se seque de golpe») y ya no lleva reloj; el pie dice «a mitad de cocción».
   - «20–25 min en total»: DAP da 25 de cocción; su otra receta de garrapiñado, 20. Se insiste en la señal (brillo y
     color caramelo).
   - Fuego: medio y bajarlo al llegar la arena, coherente con DAP (suave → hervir → bajar → suave).
@@ -87,9 +88,9 @@ El caramelo quema mucho más que el agua hirviendo y se pega a la piel. Ni tocar
   - «2–3 cucuruchos» es una estimación propia (≈ 350 g de producto), no un dato de las fuentes.
 - **Variables de producción (para el análisis):**
   - Voz: Laura López (`yiWEefwu5z3DQCM79clN`), `eleven_multilingual_v2`, `stability` 0.42, `style` 0.3, `speed` 1.2
-    (los días 12 y 17 la llevan a 1.08–1.1; el 14, a 1.2). 131 palabras.
-  - ElevenLabs: 1.890 caracteres en total (752 de una primera pasada a `speed` 1.12, que salía de 52,7 s; 740 de
-    la segunda con el guion recortado; y 398 al corregir fuego y tiempos: cambian dos frases, pero la plantilla
+    (los días 12 y 17 la llevan a 1.08–1.1; el 14, a 1.2). 132 palabras.
+  - ElevenLabs: 2.133 caracteres en total (752 de una primera pasada a `speed` 1.12, que salía de 52,7 s; 740 de
+    la segunda con el guion recortado; 398 al corregir fuego y tiempos y 243 al quitar los 10 minutos: cambian pocas frases, pero la plantilla
     regenera también las vecinas porque cada una se sintetiza con el contexto de la anterior y la siguiente).
   - Al `voz/01.mp3` del gancho se le recortó el silencio final (de 2,95 s a 2,72 s; la voz acaba en 2,65 s) para que
     el primer corte cayera antes del segundo 3. Es un recorte local con ffmpeg, sin gasto.
@@ -105,7 +106,7 @@ El caramelo quema mucho más que el agua hirviendo y se pega a la piel. Ni tocar
   - El paso de cantidades no lleva título: son tres tarjetas con la cifra grande (200 g · 150 g · 100 ml) que
     entran sincronizadas con la voz (escena propia `cantidades` en `custom.js`).
   - Lleva una escena de aviso de seguridad («Ojo: el caramelo quema mucho») que los otros no tienen.
-  - Los minutos (10 y 20–25) van además en un reloj dentro de la ilustración.
+  - Los minutos totales (20–25) van además en un reloj dentro de la ilustración.
   - Gancho: las garrapiñadas caen del cucurucho, rebotan en el montón y saltan a la derecha, el montón se sacude
     y hay un acercamiento continuo (revisión del publicador: la primera versión se movía poco).
   - Es un dulce para picar o regalar y se publica a mediodía (13:30), no por la noche.
