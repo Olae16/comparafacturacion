@@ -1,0 +1,81 @@
+{
+ "key": "ca6f095bc91e907ef00f20dc2a81579cb07ee229",
+ "words": [
+  {
+   "w": "Pinta",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "con",
+   "start": 0.348,
+   "end": 0.464
+  },
+  {
+   "w": "huevo",
+   "start": 0.488,
+   "end": 0.708
+  },
+  {
+   "w": "solo",
+   "start": 0.743,
+   "end": 0.929
+  },
+  {
+   "w": "por",
+   "start": 0.964,
+   "end": 1.057
+  },
+  {
+   "w": "encima:",
+   "start": 1.103,
+   "end": 1.521
+  },
+  {
+   "w": "si",
+   "start": 1.707,
+   "end": 1.811
+  },
+  {
+   "w": "gotea",
+   "start": 1.846,
+   "end": 2.09
+  },
+  {
+   "w": "por",
+   "start": 2.125,
+   "end": 2.218
+  },
+  {
+   "w": "los",
+   "start": 2.252,
+   "end": 2.357
+  },
+  {
+   "w": "cortes,",
+   "start": 2.403,
+   "end": 2.775
+  },
+  {
+   "w": "puede",
+   "start": 2.81,
+   "end": 2.995
+  },
+  {
+   "w": "pegar",
+   "start": 3.03,
+   "end": 3.251
+  },
+  {
+   "w": "las",
+   "start": 3.297,
+   "end": 3.402
+  },
+  {
+   "w": "capas.",
+   "start": 3.448,
+   "end": 4.18
+  }
+ ],
+ "chars": 80
+}

@@ -1,0 +1,96 @@
+{
+ "key": "a435fc045571eae20229997cc2d3d290430d9ef0",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "error:",
+   "start": 0.209,
+   "end": 0.58
+  },
+  {
+   "w": "sacarlo",
+   "start": 0.685,
+   "end": 1.08
+  },
+  {
+   "w": "pronto",
+   "start": 1.126,
+   "end": 1.393
+  },
+  {
+   "w": "de",
+   "start": 1.44,
+   "end": 1.486
+  },
+  {
+   "w": "la",
+   "start": 1.521,
+   "end": 1.579
+  },
+  {
+   "w": "nevera.",
+   "start": 1.614,
+   "end": 2.113
+  },
+  {
+   "w": "Se",
+   "start": 2.322,
+   "end": 2.45
+  },
+  {
+   "w": "templa,",
+   "start": 2.485,
+   "end": 2.926
+  },
+  {
+   "w": "la",
+   "start": 3.053,
+   "end": 3.135
+  },
+  {
+   "w": "mantequilla",
+   "start": 3.17,
+   "end": 3.634
+  },
+  {
+   "w": "se",
+   "start": 3.692,
+   "end": 3.762
+  },
+  {
+   "w": "ablanda",
+   "start": 3.796,
+   "end": 4.145
+  },
+  {
+   "w": "y",
+   "start": 4.249,
+   "end": 4.331
+  },
+  {
+   "w": "la",
+   "start": 4.4,
+   "end": 4.47
+  },
+  {
+   "w": "corona",
+   "start": 4.505,
+   "end": 4.818
+  },
+  {
+   "w": "sale",
+   "start": 4.876,
+   "end": 5.12
+  },
+  {
+   "w": "plana.",
+   "start": 5.155,
+   "end": 5.898
+  }
+ ],
+ "chars": 99
+}

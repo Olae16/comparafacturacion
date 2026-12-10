@@ -1,0 +1,61 @@
+{
+ "key": "f2babe107d2dac0bf1523b44ff57b7f71327a8fc",
+ "words": [
+  {
+   "w": "Veinte",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "o",
+   "start": 0.337,
+   "end": 0.36
+  },
+  {
+   "w": "veinticinco",
+   "start": 0.395,
+   "end": 0.836
+  },
+  {
+   "w": "minutos,",
+   "start": 0.871,
+   "end": 1.3
+  },
+  {
+   "w": "hasta",
+   "start": 1.324,
+   "end": 1.533
+  },
+  {
+   "w": "que",
+   "start": 1.567,
+   "end": 1.649
+  },
+  {
+   "w": "suba",
+   "start": 1.683,
+   "end": 1.892
+  },
+  {
+   "w": "y",
+   "start": 1.962,
+   "end": 1.985
+  },
+  {
+   "w": "esté",
+   "start": 2.02,
+   "end": 2.171
+  },
+  {
+   "w": "bien",
+   "start": 2.229,
+   "end": 2.392
+  },
+  {
+   "w": "dorada.",
+   "start": 2.426,
+   "end": 3.111
+  }
+ ],
+ "chars": 64
+}
