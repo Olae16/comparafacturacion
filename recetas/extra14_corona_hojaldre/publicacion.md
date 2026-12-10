@@ -98,7 +98,7 @@ Puedes montarla unas horas antes y guardarla en la nevera, cruda y tapada; pínt
     marimba), 126 bpm, `transpose` +2, `bells` 0.3, `pad` 0.5, volumen 0.25.
   - Escenas: 9 (gancho, error, truco, 4 pasos, aviso del huevo y cierre). Una menos que las garrapiñadas y que los
     días 11–17 (10).
-  - Voz desde el segundo 0,0; primer corte en el segundo 2,14. Vídeo final: ver resumen de entrega.
+  - Voz desde el segundo 0,0; primer corte en el segundo 2,14. Vídeo final: 45,4 s, 1080×1920, 30 fps, −14,1 LUFS.
 - **Diferencias respecto a los cortos de los días 11–17 y las garrapiñadas:**
   - Distintivo «Recetas de Navidad» en vez de «Día N».
   - Primer tema CLARO de los cortos (`CH` «obrador de Nochebuena»: fondo crema de harina y mantequilla, rojo de
