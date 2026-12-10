@@ -1,0 +1,133 @@
+{
+ "key": "4c59eb5e78bbf00308bb4a59b842357c33c1b091",
+ "words": [
+  {
+   "w": "Cubre",
+   "start": 0.0,
+   "end": 0.303
+  },
+  {
+   "w": "con",
+   "start": 0.353,
+   "end": 0.475
+  },
+  {
+   "w": "un",
+   "start": 0.545,
+   "end": 0.606
+  },
+  {
+   "w": "litro",
+   "start": 0.666,
+   "end": 0.959
+  },
+  {
+   "w": "y",
+   "start": 0.999,
+   "end": 1.04
+  },
+  {
+   "w": "tres",
+   "start": 1.11,
+   "end": 1.292
+  },
+  {
+   "w": "cuartos",
+   "start": 1.343,
+   "end": 1.676
+  },
+  {
+   "w": "de",
+   "start": 1.706,
+   "end": 1.757
+  },
+  {
+   "w": "agua",
+   "start": 1.807,
+   "end": 1.958
+  },
+  {
+   "w": "fría",
+   "start": 2.009,
+   "end": 2.231
+  },
+  {
+   "w": "y",
+   "start": 2.403,
+   "end": 2.494
+  },
+  {
+   "w": "cuece",
+   "start": 2.564,
+   "end": 2.837
+  },
+  {
+   "w": "veinticinco",
+   "start": 2.887,
+   "end": 3.443
+  },
+  {
+   "w": "minutos",
+   "start": 3.483,
+   "end": 3.837
+  },
+  {
+   "w": "a",
+   "start": 3.907,
+   "end": 3.927
+  },
+  {
+   "w": "fuego",
+   "start": 3.988,
+   "end": 4.26
+  },
+  {
+   "w": "suave.",
+   "start": 4.301,
+   "end": 4.735
+  },
+  {
+   "w": "Si",
+   "start": 5.088,
+   "end": 5.26
+  },
+  {
+   "w": "hierve",
+   "start": 5.28,
+   "end": 5.593
+  },
+  {
+   "w": "a",
+   "start": 5.643,
+   "end": 5.674
+  },
+  {
+   "w": "borbotones,",
+   "start": 5.724,
+   "end": 6.381
+  },
+  {
+   "w": "el",
+   "start": 6.522,
+   "end": 6.643
+  },
+  {
+   "w": "caldo",
+   "start": 6.703,
+   "end": 6.966
+  },
+  {
+   "w": "se",
+   "start": 7.017,
+   "end": 7.087
+  },
+  {
+   "w": "enturbia.",
+   "start": 7.107,
+   "end": 7.956
+  }
+ ],
+ "chars": 135,
+ "vo": "Cubre con un litro y tres cuartos de agua fría y cuece veinticinco minutos a fuego suave. Si hierve a borbotones, el caldo se enturbia.",
+ "tempo": 1.15
+}

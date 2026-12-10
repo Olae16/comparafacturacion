@@ -1,0 +1,143 @@
+{
+ "key": "7b8d18d4466a22fea8d9a89cb0683f47d7287021",
+ "words": [
+  {
+   "w": "Cuece",
+   "start": 0.0,
+   "end": 0.394
+  },
+  {
+   "w": "de",
+   "start": 0.535,
+   "end": 0.646
+  },
+  {
+   "w": "dieciséis",
+   "start": 0.697,
+   "end": 1.242
+  },
+  {
+   "w": "a",
+   "start": 1.413,
+   "end": 1.504
+  },
+  {
+   "w": "dieciocho",
+   "start": 1.565,
+   "end": 2.09
+  },
+  {
+   "w": "minutos,",
+   "start": 2.13,
+   "end": 2.736
+  },
+  {
+   "w": "fuerte",
+   "start": 2.827,
+   "end": 3.15
+  },
+  {
+   "w": "al",
+   "start": 3.19,
+   "end": 3.25
+  },
+  {
+   "w": "principio",
+   "start": 3.301,
+   "end": 3.817
+  },
+  {
+   "w": "y",
+   "start": 4.008,
+   "end": 4.078
+  },
+  {
+   "w": "luego",
+   "start": 4.139,
+   "end": 4.371
+  },
+  {
+   "w": "a",
+   "start": 4.402,
+   "end": 4.432
+  },
+  {
+   "w": "fuego",
+   "start": 4.492,
+   "end": 4.724
+  },
+  {
+   "w": "medio.",
+   "start": 4.765,
+   "end": 5.24
+  },
+  {
+   "w": "Prueba",
+   "start": 5.502,
+   "end": 5.805
+  },
+  {
+   "w": "de",
+   "start": 5.845,
+   "end": 5.916
+  },
+  {
+   "w": "sal",
+   "start": 5.966,
+   "end": 6.158
+  },
+  {
+   "w": "al",
+   "start": 6.219,
+   "end": 6.279
+  },
+  {
+   "w": "empezar:",
+   "start": 6.32,
+   "end": 6.905
+  },
+  {
+   "w": "el",
+   "start": 7.047,
+   "end": 7.168
+  },
+  {
+   "w": "arroz",
+   "start": 7.229,
+   "end": 7.47
+  },
+  {
+   "w": "absorbe",
+   "start": 7.542,
+   "end": 8.016
+  },
+  {
+   "w": "ese",
+   "start": 8.046,
+   "end": 8.208
+  },
+  {
+   "w": "caldo",
+   "start": 8.258,
+   "end": 8.561
+  },
+  {
+   "w": "y",
+   "start": 8.622,
+   "end": 8.662
+  },
+  {
+   "w": "su",
+   "start": 8.712,
+   "end": 8.803
+  },
+  {
+   "w": "sal.",
+   "start": 8.864,
+   "end": 9.692
+  }
+ ],
+ "chars": 145,
+ "vo": "Cuece de dieciséis a dieciocho minutos, fuerte al principio y luego a fuego medio. Prueba de sal al empezar: el arroz absorbe ese caldo y su sal.",
+ "tempo": 1.15
+}

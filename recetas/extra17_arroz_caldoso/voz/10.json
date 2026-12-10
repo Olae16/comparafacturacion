@@ -1,0 +1,98 @@
+{
+ "key": "013b99ded27db20a634ae82cda0f6d962d31835f",
+ "words": [
+  {
+   "w": "Las",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "colas,",
+   "start": 0.212,
+   "end": 0.697
+  },
+  {
+   "w": "cuando",
+   "start": 0.767,
+   "end": 1.01
+  },
+  {
+   "w": "falten",
+   "start": 1.05,
+   "end": 1.292
+  },
+  {
+   "w": "unos",
+   "start": 1.353,
+   "end": 1.524
+  },
+  {
+   "w": "cinco",
+   "start": 1.565,
+   "end": 1.807
+  },
+  {
+   "w": "minutos:",
+   "start": 1.848,
+   "end": 2.383
+  },
+  {
+   "w": "se",
+   "start": 2.554,
+   "end": 2.676
+  },
+  {
+   "w": "hacen",
+   "start": 2.716,
+   "end": 2.948
+  },
+  {
+   "w": "en",
+   "start": 3.009,
+   "end": 3.069
+  },
+  {
+   "w": "el",
+   "start": 3.119,
+   "end": 3.19
+  },
+  {
+   "w": "caldo.",
+   "start": 3.241,
+   "end": 3.685
+  },
+  {
+   "w": "Si",
+   "start": 3.907,
+   "end": 4.018
+  },
+  {
+   "w": "las",
+   "start": 4.078,
+   "end": 4.2
+  },
+  {
+   "w": "echas",
+   "start": 4.26,
+   "end": 4.483
+  },
+  {
+   "w": "antes,",
+   "start": 4.533,
+   "end": 4.906
+  },
+  {
+   "w": "se",
+   "start": 5.028,
+   "end": 5.138
+  },
+  {
+   "w": "endurecen.",
+   "start": 5.19,
+   "end": 6.138
+  }
+ ],
+ "chars": 100,
+ "vo": "Las colas, cuando falten unos cinco minutos: se hacen en el caldo. Si las echas antes, se endurecen.",
+ "tempo": 1.15
+}

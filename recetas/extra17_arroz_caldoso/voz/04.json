@@ -1,0 +1,238 @@
+{
+ "key": "cca062024e4288f95507d04ccf3a48c515c83575",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.162
+  },
+  {
+   "w": "secreto:",
+   "start": 0.222,
+   "end": 0.848
+  },
+  {
+   "w": "tuesta",
+   "start": 1.07,
+   "end": 1.393
+  },
+  {
+   "w": "las",
+   "start": 1.434,
+   "end": 1.544
+  },
+  {
+   "w": "cabezas",
+   "start": 1.595,
+   "end": 1.979
+  },
+  {
+   "w": "y",
+   "start": 2.039,
+   "end": 2.07
+  },
+  {
+   "w": "las",
+   "start": 2.12,
+   "end": 2.241
+  },
+  {
+   "w": "cáscaras",
+   "start": 2.291,
+   "end": 2.705
+  },
+  {
+   "w": "en",
+   "start": 2.766,
+   "end": 2.817
+  },
+  {
+   "w": "aceite,",
+   "start": 2.867,
+   "end": 3.342
+  },
+  {
+   "w": "a",
+   "start": 3.372,
+   "end": 3.412
+  },
+  {
+   "w": "fuego",
+   "start": 3.463,
+   "end": 3.695
+  },
+  {
+   "w": "fuerte,",
+   "start": 3.745,
+   "end": 4.19
+  },
+  {
+   "w": "unos",
+   "start": 4.31,
+   "end": 4.523
+  },
+  {
+   "w": "cinco",
+   "start": 4.563,
+   "end": 4.816
+  },
+  {
+   "w": "minutos,",
+   "start": 4.856,
+   "end": 5.35
+  },
+  {
+   "w": "y",
+   "start": 5.523,
+   "end": 5.583
+  },
+  {
+   "w": "aplástalas",
+   "start": 5.643,
+   "end": 6.169
+  },
+  {
+   "w": "para",
+   "start": 6.229,
+   "end": 6.39
+  },
+  {
+   "w": "que",
+   "start": 6.431,
+   "end": 6.502
+  },
+  {
+   "w": "suelten",
+   "start": 6.542,
+   "end": 6.896
+  },
+  {
+   "w": "su",
+   "start": 6.936,
+   "end": 7.037
+  },
+  {
+   "w": "jugo.",
+   "start": 7.077,
+   "end": 7.562
+  },
+  {
+   "w": "El",
+   "start": 8.046,
+   "end": 8.188
+  },
+  {
+   "w": "aceite",
+   "start": 8.238,
+   "end": 8.581
+  },
+  {
+   "w": "se",
+   "start": 8.632,
+   "end": 8.723
+  },
+  {
+   "w": "pone",
+   "start": 8.773,
+   "end": 8.965
+  },
+  {
+   "w": "rojo:",
+   "start": 9.025,
+   "end": 9.48
+  },
+  {
+   "w": "el",
+   "start": 9.651,
+   "end": 9.772
+  },
+  {
+   "w": "pigmento",
+   "start": 9.833,
+   "end": 10.257
+  },
+  {
+   "w": "del",
+   "start": 10.308,
+   "end": 10.409
+  },
+  {
+   "w": "marisco",
+   "start": 10.47,
+   "end": 10.853
+  },
+  {
+   "w": "se",
+   "start": 10.903,
+   "end": 10.974
+  },
+  {
+   "w": "disuelve",
+   "start": 11.024,
+   "end": 11.438
+  },
+  {
+   "w": "en",
+   "start": 11.459,
+   "end": 11.499
+  },
+  {
+   "w": "la",
+   "start": 11.55,
+   "end": 11.61
+  },
+  {
+   "w": "grasa.",
+   "start": 11.65,
+   "end": 12.216
+  },
+  {
+   "w": "Crudas,",
+   "start": 12.408,
+   "end": 12.791
+  },
+  {
+   "w": "mejor:",
+   "start": 12.811,
+   "end": 13.216
+  },
+  {
+   "w": "las",
+   "start": 13.407,
+   "end": 13.538
+  },
+  {
+   "w": "ya",
+   "start": 13.579,
+   "end": 13.66
+  },
+  {
+   "w": "cocidas",
+   "start": 13.7,
+   "end": 14.104
+  },
+  {
+   "w": "dan",
+   "start": 14.155,
+   "end": 14.276
+  },
+  {
+   "w": "mucho",
+   "start": 14.326,
+   "end": 14.558
+  },
+  {
+   "w": "menos",
+   "start": 14.598,
+   "end": 14.821
+  },
+  {
+   "w": "sabor.",
+   "start": 14.841,
+   "end": 15.507
+  }
+ ],
+ "chars": 257,
+ "vo": "El secreto: tuesta las cabezas y las cáscaras en aceite, a fuego fuerte, unos cinco minutos, y aplástalas para que suelten su jugo. El aceite se pone rojo: el pigmento del marisco se disuelve en la grasa. Crudas, mejor: las ya cocidas dan mucho menos sabor.",
+ "tempo": 1.15
+}

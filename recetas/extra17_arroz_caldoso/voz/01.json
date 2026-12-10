@@ -1,0 +1,118 @@
+{
+ "key": "828f77bdfb11dd5463102236b2e27f03a48dbae3",
+ "words": [
+  {
+   "w": "Arroz",
+   "start": 0.0,
+   "end": 0.343
+  },
+  {
+   "w": "caldoso",
+   "start": 0.394,
+   "end": 0.828
+  },
+  {
+   "w": "con",
+   "start": 0.878,
+   "end": 0.999
+  },
+  {
+   "w": "sabor",
+   "start": 1.04,
+   "end": 1.262
+  },
+  {
+   "w": "a",
+   "start": 1.292,
+   "end": 1.312
+  },
+  {
+   "w": "marisco",
+   "start": 1.343,
+   "end": 1.717
+  },
+  {
+   "w": "de",
+   "start": 1.747,
+   "end": 1.807
+  },
+  {
+   "w": "verdad.",
+   "start": 1.848,
+   "end": 2.343
+  },
+  {
+   "w": "No",
+   "start": 2.604,
+   "end": 2.726
+  },
+  {
+   "w": "tires",
+   "start": 2.766,
+   "end": 2.998
+  },
+  {
+   "w": "las",
+   "start": 3.049,
+   "end": 3.16
+  },
+  {
+   "w": "cabezas",
+   "start": 3.21,
+   "end": 3.594
+  },
+  {
+   "w": "de",
+   "start": 3.655,
+   "end": 3.705
+  },
+  {
+   "w": "los",
+   "start": 3.745,
+   "end": 3.857
+  },
+  {
+   "w": "langostinos:",
+   "start": 3.917,
+   "end": 4.603
+  },
+  {
+   "w": "tostadas",
+   "start": 4.724,
+   "end": 5.199
+  },
+  {
+   "w": "y",
+   "start": 5.26,
+   "end": 5.28
+  },
+  {
+   "w": "bien",
+   "start": 5.32,
+   "end": 5.472
+  },
+  {
+   "w": "aplastadas,",
+   "start": 5.512,
+   "end": 6.209
+  },
+  {
+   "w": "son",
+   "start": 6.401,
+   "end": 6.623
+  },
+  {
+   "w": "el",
+   "start": 6.673,
+   "end": 6.734
+  },
+  {
+   "w": "secreto.",
+   "start": 6.795,
+   "end": 7.511
+  }
+ ],
+ "chars": 129,
+ "vo": "Arroz caldoso con sabor a marisco de verdad. No tires las cabezas de los langostinos: tostadas y bien aplastadas, son el secreto.",
+ "tempo": 1.15
+}

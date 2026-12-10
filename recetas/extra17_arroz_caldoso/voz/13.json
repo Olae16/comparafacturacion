@@ -1,0 +1,93 @@
+{
+ "key": "ec95c82bc7d69acc37391d9cd21b6454d1111993",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.475
+  },
+  {
+   "w": "a",
+   "start": 0.525,
+   "end": 0.545
+  },
+  {
+   "w": "quien",
+   "start": 0.596,
+   "end": 0.757
+  },
+  {
+   "w": "siempre",
+   "start": 0.808,
+   "end": 1.08
+  },
+  {
+   "w": "tira",
+   "start": 1.11,
+   "end": 1.292
+  },
+  {
+   "w": "las",
+   "start": 1.343,
+   "end": 1.443
+  },
+  {
+   "w": "cabezas",
+   "start": 1.494,
+   "end": 1.848
+  },
+  {
+   "w": "de",
+   "start": 1.888,
+   "end": 1.938
+  },
+  {
+   "w": "los",
+   "start": 1.979,
+   "end": 2.1
+  },
+  {
+   "w": "langostinos.",
+   "start": 2.17,
+   "end": 2.989
+  },
+  {
+   "w": "Y",
+   "start": 3.554,
+   "end": 3.695
+  },
+  {
+   "w": "esta",
+   "start": 3.745,
+   "end": 3.907
+  },
+  {
+   "w": "noche,",
+   "start": 3.948,
+   "end": 4.26
+  },
+  {
+   "w": "otra",
+   "start": 4.523,
+   "end": 4.796
+  },
+  {
+   "w": "receta",
+   "start": 4.886,
+   "end": 5.25
+  },
+  {
+   "w": "de",
+   "start": 5.3,
+   "end": 5.361
+  },
+  {
+   "w": "Navidad.",
+   "start": 5.401,
+   "end": 5.977
+  }
+ ],
+ "chars": 100,
+ "vo": "Mándaselo a quien siempre tira las cabezas de los langostinos. Y esta noche, otra receta de Navidad.",
+ "tempo": 1.15
+}

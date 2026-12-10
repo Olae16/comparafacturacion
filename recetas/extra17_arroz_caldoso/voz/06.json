@@ -1,0 +1,113 @@
+{
+ "key": "254b2c4a6f8d9a460733888807e90a75161a41ea",
+ "words": [
+  {
+   "w": "Cuela",
+   "start": 0.0,
+   "end": 0.272
+  },
+  {
+   "w": "apretando",
+   "start": 0.293,
+   "end": 0.697
+  },
+  {
+   "w": "bien",
+   "start": 0.747,
+   "end": 0.889
+  },
+  {
+   "w": "las",
+   "start": 0.919,
+   "end": 1.03
+  },
+  {
+   "w": "cabezas",
+   "start": 1.08,
+   "end": 1.443
+  },
+  {
+   "w": "con",
+   "start": 1.504,
+   "end": 1.605
+  },
+  {
+   "w": "la",
+   "start": 1.645,
+   "end": 1.696
+  },
+  {
+   "w": "cuchara:",
+   "start": 1.737,
+   "end": 2.352
+  },
+  {
+   "w": "ese",
+   "start": 2.705,
+   "end": 2.897
+  },
+  {
+   "w": "jugo",
+   "start": 2.938,
+   "end": 3.17
+  },
+  {
+   "w": "del",
+   "start": 3.221,
+   "end": 3.322
+  },
+  {
+   "w": "final",
+   "start": 3.372,
+   "end": 3.675
+  },
+  {
+   "w": "es",
+   "start": 3.846,
+   "end": 3.977
+  },
+  {
+   "w": "puro",
+   "start": 4.049,
+   "end": 4.26
+  },
+  {
+   "w": "sabor.",
+   "start": 4.31,
+   "end": 4.826
+  },
+  {
+   "w": "Necesitas",
+   "start": 5.138,
+   "end": 5.663
+  },
+  {
+   "w": "litro",
+   "start": 5.785,
+   "end": 6.118
+  },
+  {
+   "w": "y",
+   "start": 6.138,
+   "end": 6.158
+  },
+  {
+   "w": "medio",
+   "start": 6.209,
+   "end": 6.471
+  },
+  {
+   "w": "de",
+   "start": 6.511,
+   "end": 6.572
+  },
+  {
+   "w": "caldo.",
+   "start": 6.613,
+   "end": 7.39
+  }
+ ],
+ "chars": 116,
+ "vo": "Cuela apretando bien las cabezas con la cuchara: ese jugo del final es puro sabor. Necesitas litro y medio de caldo.",
+ "tempo": 1.15
+}

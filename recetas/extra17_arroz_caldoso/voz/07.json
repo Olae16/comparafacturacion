@@ -1,0 +1,163 @@
+{
+ "key": "42d0e64324370e7a2178d0a21b7594c29940c612",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.131
+  },
+  {
+   "w": "una",
+   "start": 0.182,
+   "end": 0.303
+  },
+  {
+   "w": "cazuela",
+   "start": 0.343,
+   "end": 0.686
+  },
+  {
+   "w": "ancha,",
+   "start": 0.727,
+   "end": 1.151
+  },
+  {
+   "w": "sofríe",
+   "start": 1.292,
+   "end": 1.686
+  },
+  {
+   "w": "cebolla,",
+   "start": 1.717,
+   "end": 2.19
+  },
+  {
+   "w": "pimiento",
+   "start": 2.221,
+   "end": 2.676
+  },
+  {
+   "w": "y",
+   "start": 2.847,
+   "end": 2.908
+  },
+  {
+   "w": "ajo",
+   "start": 2.998,
+   "end": 3.241
+  },
+  {
+   "w": "a",
+   "start": 3.382,
+   "end": 3.453
+  },
+  {
+   "w": "fuego",
+   "start": 3.513,
+   "end": 3.776
+  },
+  {
+   "w": "medio,",
+   "start": 3.826,
+   "end": 4.24
+  },
+  {
+   "w": "unos",
+   "start": 4.463,
+   "end": 4.664
+  },
+  {
+   "w": "diez",
+   "start": 4.704,
+   "end": 4.856
+  },
+  {
+   "w": "minutos.",
+   "start": 4.917,
+   "end": 5.502
+  },
+  {
+   "w": "Luego",
+   "start": 5.916,
+   "end": 6.199
+  },
+  {
+   "w": "el",
+   "start": 6.219,
+   "end": 6.27
+  },
+  {
+   "w": "tomate",
+   "start": 6.33,
+   "end": 6.623
+  },
+  {
+   "w": "rallado,",
+   "start": 6.683,
+   "end": 7.198
+  },
+  {
+   "w": "unos",
+   "start": 7.319,
+   "end": 7.511
+  },
+  {
+   "w": "quince,",
+   "start": 7.562,
+   "end": 7.996
+  },
+  {
+   "w": "hasta",
+   "start": 8.087,
+   "end": 8.298
+  },
+  {
+   "w": "que",
+   "start": 8.339,
+   "end": 8.399
+  },
+  {
+   "w": "pierda",
+   "start": 8.43,
+   "end": 8.703
+  },
+  {
+   "w": "el",
+   "start": 8.733,
+   "end": 8.783
+  },
+  {
+   "w": "agua,",
+   "start": 8.843,
+   "end": 9.177
+  },
+  {
+   "w": "y",
+   "start": 9.278,
+   "end": 9.329
+  },
+  {
+   "w": "una",
+   "start": 9.389,
+   "end": 9.51
+  },
+  {
+   "w": "cucharadita",
+   "start": 9.55,
+   "end": 10.076
+  },
+  {
+   "w": "de",
+   "start": 10.126,
+   "end": 10.177
+  },
+  {
+   "w": "pimentón.",
+   "start": 10.217,
+   "end": 11.711
+  }
+ ],
+ "chars": 181,
+ "vo": "En una cazuela ancha, sofríe cebolla, pimiento y ajo a fuego medio, unos diez minutos. Luego el tomate rallado, unos quince, hasta que pierda el agua, y una cucharadita de pimentón.",
+ "tempo": 1.15
+}

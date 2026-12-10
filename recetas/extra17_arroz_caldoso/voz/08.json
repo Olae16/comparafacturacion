@@ -1,0 +1,143 @@
+{
+ "key": "50fb61c3d639be863a97f5a39117dc781d12d077",
+ "words": [
+  {
+   "w": "Añade",
+   "start": 0.0,
+   "end": 0.403
+  },
+  {
+   "w": "doscientos",
+   "start": 0.454,
+   "end": 0.959
+  },
+  {
+   "w": "cincuenta",
+   "start": 0.99,
+   "end": 1.383
+  },
+  {
+   "w": "gramos",
+   "start": 1.423,
+   "end": 1.717
+  },
+  {
+   "w": "de",
+   "start": 1.767,
+   "end": 1.827
+  },
+  {
+   "w": "arroz",
+   "start": 1.857,
+   "end": 2.11
+  },
+  {
+   "w": "redondo,",
+   "start": 2.201,
+   "end": 2.797
+  },
+  {
+   "w": "mézclalo",
+   "start": 2.968,
+   "end": 3.412
+  },
+  {
+   "w": "con",
+   "start": 3.453,
+   "end": 3.574
+  },
+  {
+   "w": "el",
+   "start": 3.624,
+   "end": 3.685
+  },
+  {
+   "w": "sofrito",
+   "start": 3.725,
+   "end": 4.15
+  },
+  {
+   "w": "y",
+   "start": 4.18,
+   "end": 4.21
+  },
+  {
+   "w": "vierte",
+   "start": 4.25,
+   "end": 4.533
+  },
+  {
+   "w": "el",
+   "start": 4.553,
+   "end": 4.614
+  },
+  {
+   "w": "caldo",
+   "start": 4.674,
+   "end": 4.917
+  },
+  {
+   "w": "caliente:",
+   "start": 4.957,
+   "end": 5.583
+  },
+  {
+   "w": "cuatro",
+   "start": 5.845,
+   "end": 6.158
+  },
+  {
+   "w": "o",
+   "start": 6.189,
+   "end": 6.219
+  },
+  {
+   "w": "cinco",
+   "start": 6.25,
+   "end": 6.491
+  },
+  {
+   "w": "veces",
+   "start": 6.542,
+   "end": 6.865
+  },
+  {
+   "w": "su",
+   "start": 6.885,
+   "end": 6.986
+  },
+  {
+   "w": "volumen.",
+   "start": 7.027,
+   "end": 7.562
+  },
+  {
+   "w": "Así",
+   "start": 8.329,
+   "end": 8.541
+  },
+  {
+   "w": "queda",
+   "start": 8.591,
+   "end": 8.783
+  },
+  {
+   "w": "caldoso,",
+   "start": 8.823,
+   "end": 9.329
+  },
+  {
+   "w": "no",
+   "start": 9.5,
+   "end": 9.611
+  },
+  {
+   "w": "sopa.",
+   "start": 9.662,
+   "end": 10.459
+  }
+ ],
+ "chars": 164,
+ "vo": "Añade doscientos cincuenta gramos de arroz redondo, mézclalo con el sofrito y vierte el caldo caliente: cuatro o cinco veces su volumen. Así queda caldoso, no sopa.",
+ "tempo": 1.15
+}

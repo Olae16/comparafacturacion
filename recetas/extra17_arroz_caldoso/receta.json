@@ -1,0 +1,498 @@
+{
+  "slug": "extra17_arroz_caldoso",
+  "name": "Arroz caldoso de marisco (extra, formato largo)",
+  "theme": "AC",
+  "voice": {
+    "id": "XJPGNjKfwXiN0kGtutbV",
+    "name": "Gonzalo Varela - Vivid & Natural",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.35,
+      "speed": 1.08
+    }
+  },
+  "music": {
+    "bpm": 92,
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Recetas de Navidad",
+      "title": "Arroz caldoso<br>*de verdad*",
+      "titleSize": 108,
+      "sub": "no tires las cabezas de los langostinos",
+      "subTop": 570,
+      "illus": {
+        "type": "hookAC",
+        "top": 730
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0.05,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Arroz caldoso con sabor a marisco de verdad. No tires las cabezas de los langostinos: tostadas y bien aplastadas, son el secreto."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 4 personas",
+      "title": "Ingredientes",
+      "cardTop": 440,
+      "subs": false,
+      "minDur": 7,
+      "groups": [
+        {
+          "name": "Marisco",
+          "items": [
+            [
+              "🦐",
+              "<b>500 g</b> de langostinos o gambas <b>crudos</b>"
+            ],
+            [
+              "💧",
+              "<b>1,75 L</b> de agua fría"
+            ]
+          ]
+        },
+        {
+          "name": "Sofrito",
+          "items": [
+            [
+              "🧅",
+              "<b>1</b> cebolla y <b>1</b> pimiento verde"
+            ],
+            [
+              "🧄",
+              "<b>2</b> dientes de ajo"
+            ],
+            [
+              "🍅",
+              "<b>2</b> tomates maduros rallados"
+            ],
+            [
+              "🌶️",
+              "<b>1</b> cucharadita de pimentón dulce"
+            ]
+          ]
+        },
+        {
+          "name": "Y además",
+          "items": [
+            [
+              "🍚",
+              "<b>250 g</b> de arroz redondo <i style='opacity:.75'>(bomba, senia…)</i>"
+            ],
+            [
+              "🌼",
+              "Unas hebras de azafrán <i style='opacity:.75'>(opcional)</i>"
+            ],
+            [
+              "🫒",
+              "Aceite de oliva y sal"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para cuatro personas. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "title": "Pela y *separa*",
+      "chips": [
+        [
+          "🦐",
+          "cabezas y cáscaras: caldo"
+        ],
+        [
+          "❄️",
+          "colas: nevera"
+        ]
+      ],
+      "illus": {
+        "type": "peel",
+        "top": 760
+      },
+      "sfx": [
+        {
+          "type": "crunch",
+          "at": 0.25,
+          "gain": 0.7
+        },
+        {
+          "type": "crunch",
+          "at": 0.4,
+          "gain": 0.5
+        },
+        {
+          "type": "pop",
+          "at": 0.55
+        }
+      ],
+      "vo": "Pela los langostinos. Las cabezas y las cáscaras, para el caldo. Las colas, a la nevera hasta el final."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El secreto",
+      "title": "Tuesta y *aplasta*",
+      "chips": [
+        [
+          "🔥",
+          "fuego fuerte · <b>5 min</b>"
+        ],
+        [
+          "🥄",
+          "cabezas <b>crudas</b>"
+        ]
+      ],
+      "illus": {
+        "type": "toast",
+        "top": 820,
+        "timer": true
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.05,
+          "durFrac": 0.93,
+          "gain": 0.8
+        },
+        {
+          "type": "crunch",
+          "at": 0.4,
+          "gain": 0.6
+        },
+        {
+          "type": "crunch",
+          "at": 0.6,
+          "gain": 0.6
+        },
+        {
+          "type": "crunch",
+          "at": 0.8,
+          "gain": 0.5
+        }
+      ],
+      "vo": "El secreto: tuesta las cabezas y las cáscaras en aceite, a fuego fuerte, unos cinco minutos, y aplástalas para que suelten su jugo. El aceite se pone rojo: el pigmento del marisco se disuelve en la grasa. Crudas, mejor: las ya cocidas dan mucho menos sabor."
+    },
+    {
+      "type": "step",
+      "title": "Agua fría y *fuego suave*",
+      "chips": [
+        [
+          "💧",
+          "<b>1,75 L</b>"
+        ],
+        [
+          "⏱️",
+          "<b>25 min</b>"
+        ],
+        [
+          "♨️",
+          "sin borbotones"
+        ]
+      ],
+      "illus": {
+        "type": "simmer",
+        "top": 860,
+        "minutes": 25
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.05,
+          "dur": 2.4,
+          "gain": 0.8
+        },
+        {
+          "type": "boil",
+          "at": 0.35,
+          "durFrac": 0.65,
+          "gain": 0.45
+        }
+      ],
+      "vo": "Cubre con un litro y tres cuartos de agua fría y cuece veinticinco minutos a fuego suave. Si hierve a borbotones, el caldo se enturbia."
+    },
+    {
+      "type": "step",
+      "title": "Cuela y *exprime*",
+      "chips": [
+        [
+          "🥄",
+          "aprieta las cabezas"
+        ],
+        [
+          "🫙",
+          "necesitas <b>1,5 L</b>"
+        ]
+      ],
+      "illus": {
+        "type": "strain",
+        "top": 780
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.1,
+          "durFrac": 0.8,
+          "gain": 0.6
+        },
+        {
+          "type": "crunch",
+          "at": 0.35,
+          "gain": 0.5
+        },
+        {
+          "type": "crunch",
+          "at": 0.6,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Cuela apretando bien las cabezas con la cuchara: ese jugo del final es puro sabor. Necesitas litro y medio de caldo."
+    },
+    {
+      "type": "step",
+      "title": "Sofrito *sin prisa*",
+      "chips": [
+        [
+          "🧅",
+          "<b>10 min</b> a fuego medio"
+        ],
+        [
+          "🍅",
+          "+ tomate <b>15 min</b>"
+        ]
+      ],
+      "illus": {
+        "type": "sofritoAC",
+        "top": 860,
+        "minutes": 10
+      },
+      "sfx": [
+        {
+          "type": "knife",
+          "at": 0.05,
+          "gain": 0.6
+        },
+        {
+          "type": "sizzle",
+          "at": 0.1,
+          "durFrac": 0.88,
+          "gain": 0.6
+        },
+        {
+          "type": "pour",
+          "at": 0.55,
+          "dur": 1.2,
+          "gain": 0.5
+        }
+      ],
+      "vo": "En una cazuela ancha, sofríe cebolla, pimiento y ajo a fuego medio, unos diez minutos. Luego el tomate rallado, unos quince, hasta que pierda el agua, y una cucharadita de pimentón."
+    },
+    {
+      "type": "step",
+      "title": "Arroz y *el caldo*",
+      "chips": [
+        [
+          "🍚",
+          "<b>250 g</b>"
+        ],
+        [
+          "🫕",
+          "<b>1,5 L</b> caliente"
+        ]
+      ],
+      "illus": {
+        "type": "riceAC",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.08,
+          "dur": 1.2,
+          "gain": 0.5
+        },
+        {
+          "type": "pour",
+          "at": 0.5,
+          "dur": 2.4,
+          "gain": 0.7
+        }
+      ],
+      "vo": "Añade doscientos cincuenta gramos de arroz redondo, mézclalo con el sofrito y vierte el caldo caliente: cuatro o cinco veces su volumen. Así queda caldoso, no sopa."
+    },
+    {
+      "type": "step",
+      "title": "Cuece y *prueba de sal*",
+      "chips": [
+        [
+          "⏱️",
+          "<b>16–18 min</b>"
+        ],
+        [
+          "🔥",
+          "fuerte y luego medio"
+        ]
+      ],
+      "illus": {
+        "type": "cookAC",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "boil",
+          "at": 0.05,
+          "durFrac": 0.9,
+          "gain": 0.5
+        },
+        {
+          "type": "clink",
+          "at": 0.6,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Cuece de dieciséis a dieciocho minutos, fuerte al principio y luego a fuego medio. Prueba de sal al empezar: el arroz absorbe ese caldo y su sal."
+    },
+    {
+      "type": "step",
+      "title": "Las colas, *al final*",
+      "chips": [
+        [
+          "🦐",
+          "faltan <b>5 min</b>"
+        ],
+        [
+          "⚠️",
+          "antes, se endurecen"
+        ]
+      ],
+      "illus": {
+        "type": "tailsAC",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.2
+        },
+        {
+          "type": "pop",
+          "at": 0.27
+        },
+        {
+          "type": "pop",
+          "at": 0.34
+        },
+        {
+          "type": "boil",
+          "at": 0.4,
+          "durFrac": 0.55,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Las colas, cuando falten unos cinco minutos: se hacen en el caldo. Si las echas antes, se endurecen."
+    },
+    {
+      "type": "step",
+      "title": "Reposo corto y *a la mesa*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "⏱️",
+          "<b>1–3 min</b>"
+        ],
+        [
+          "🍽️",
+          "sírvelo al momento"
+        ]
+      ],
+      "illus": {
+        "type": "serveAC",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "clink",
+          "at": 0.15,
+          "gain": 0.45
+        },
+        {
+          "type": "clink",
+          "at": 0.55,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Apaga, reposo corto, un par de minutos, y a la mesa. El arroz no espera: sigue absorbiendo caldo y se pasa."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 7,
+      "items": [
+        [
+          "Pelar",
+          "Cabezas y cáscaras, al caldo"
+        ],
+        [
+          "5 min",
+          "Tostar y <b>aplastar</b>, fuego fuerte"
+        ],
+        [
+          "25 min",
+          "1,75 L de agua fría, fuego suave"
+        ],
+        [
+          "Colar",
+          "<b>Apretando</b> las cabezas"
+        ],
+        [
+          "25 min",
+          "Sofrito 10 + tomate 15"
+        ],
+        [
+          "250 g",
+          "Arroz + 1,5 L de caldo caliente"
+        ],
+        [
+          "16–18'",
+          "Fuerte y luego medio"
+        ],
+        [
+          "−5 min",
+          "Las colas"
+        ],
+        [
+          "1–3 min",
+          "Reposo corto y <b>a la mesa</b>"
+        ]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo para la comida de Navidad."
+    },
+    {
+      "type": "outro",
+      "title": "¡Que *aproveche*!",
+      "titleSize": 130,
+      "emoji": "🥘",
+      "emojiTop": 900,
+      "sub": "Mándaselo a quien tira las cabezas de los langostinos",
+      "subTop": 1110,
+      "sfx": [
+        {
+          "type": "ding",
+          "at": 0.1,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Mándaselo a quien siempre tira las cabezas de los langostinos. Y esta noche, otra receta de Navidad."
+    }
+  ]
+}

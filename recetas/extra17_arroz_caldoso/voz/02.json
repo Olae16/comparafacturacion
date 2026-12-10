@@ -1,0 +1,63 @@
+{
+ "key": "709319fea5cf33b1c3988ee425491f17cf218bc3",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.222
+  },
+  {
+   "w": "cuatro",
+   "start": 0.272,
+   "end": 0.556
+  },
+  {
+   "w": "personas.",
+   "start": 0.596,
+   "end": 1.222
+  },
+  {
+   "w": "Guarda",
+   "start": 1.443,
+   "end": 1.747
+  },
+  {
+   "w": "el",
+   "start": 1.777,
+   "end": 1.827
+  },
+  {
+   "w": "vídeo:",
+   "start": 1.877,
+   "end": 2.302
+  },
+  {
+   "w": "las",
+   "start": 2.473,
+   "end": 2.604
+  },
+  {
+   "w": "cantidades,",
+   "start": 2.665,
+   "end": 3.301
+  },
+  {
+   "w": "en",
+   "start": 3.392,
+   "end": 3.513
+  },
+  {
+   "w": "la",
+   "start": 3.563,
+   "end": 3.624
+  },
+  {
+   "w": "descripción.",
+   "start": 3.675,
+   "end": 4.805
+  }
+ ],
+ "chars": 73,
+ "vo": "Para cuatro personas. Guarda el vídeo: las cantidades, en la descripción.",
+ "tempo": 1.15
+}

@@ -1,0 +1,113 @@
+{
+ "key": "5553e5f73bf8a3da15776446eb0609a77b37dd6e",
+ "words": [
+  {
+   "w": "Apaga,",
+   "start": 0.0,
+   "end": 0.515
+  },
+  {
+   "w": "reposo",
+   "start": 0.686,
+   "end": 0.979
+  },
+  {
+   "w": "corto,",
+   "start": 1.03,
+   "end": 1.282
+  },
+  {
+   "w": "un",
+   "start": 1.312,
+   "end": 1.353
+  },
+  {
+   "w": "par",
+   "start": 1.413,
+   "end": 1.544
+  },
+  {
+   "w": "de",
+   "start": 1.605,
+   "end": 1.656
+  },
+  {
+   "w": "minutos,",
+   "start": 1.696,
+   "end": 2.161
+  },
+  {
+   "w": "y",
+   "start": 2.282,
+   "end": 2.343
+  },
+  {
+   "w": "a",
+   "start": 2.403,
+   "end": 2.423
+  },
+  {
+   "w": "la",
+   "start": 2.463,
+   "end": 2.523
+  },
+  {
+   "w": "mesa.",
+   "start": 2.564,
+   "end": 3.039
+  },
+  {
+   "w": "El",
+   "start": 3.301,
+   "end": 3.432
+  },
+  {
+   "w": "arroz",
+   "start": 3.483,
+   "end": 3.736
+  },
+  {
+   "w": "no",
+   "start": 3.857,
+   "end": 4.008
+  },
+  {
+   "w": "espera:",
+   "start": 4.069,
+   "end": 4.483
+  },
+  {
+   "w": "sigue",
+   "start": 4.674,
+   "end": 4.917
+  },
+  {
+   "w": "absorbiendo",
+   "start": 4.947,
+   "end": 5.462
+  },
+  {
+   "w": "caldo",
+   "start": 5.502,
+   "end": 5.755
+  },
+  {
+   "w": "y",
+   "start": 5.795,
+   "end": 5.825
+  },
+  {
+   "w": "se",
+   "start": 5.865,
+   "end": 5.946
+  },
+  {
+   "w": "pasa.",
+   "start": 6.007,
+   "end": 6.743
+  }
+ ],
+ "chars": 107,
+ "vo": "Apaga, reposo corto, un par de minutos, y a la mesa. El arroz no espera: sigue absorbiendo caldo y se pasa.",
+ "tempo": 1.15
+}
