@@ -1,0 +1,117 @@
+{
+ "key": "89c5fc9d0b47a7ddfd978906aa353ec46e29b7cb",
+ "words": [
+  {
+   "w": "Pásalas",
+   "start": 0.0,
+   "end": 0.484
+  },
+  {
+   "w": "a",
+   "start": 0.555,
+   "end": 0.575
+  },
+  {
+   "w": "una",
+   "start": 0.636,
+   "end": 0.777
+  },
+  {
+   "w": "placa",
+   "start": 0.828,
+   "end": 1.1
+  },
+  {
+   "w": "de",
+   "start": 1.15,
+   "end": 1.231
+  },
+  {
+   "w": "horno",
+   "start": 1.282,
+   "end": 1.635
+  },
+  {
+   "w": "y",
+   "start": 1.726,
+   "end": 1.787
+  },
+  {
+   "w": "extiéndelas",
+   "start": 1.847,
+   "end": 2.523
+  },
+  {
+   "w": "bien:",
+   "start": 2.594,
+   "end": 2.996
+  },
+  {
+   "w": "son",
+   "start": 3.111,
+   "end": 3.313
+  },
+  {
+   "w": "la",
+   "start": 3.383,
+   "end": 3.454
+  },
+  {
+   "w": "cama",
+   "start": 3.515,
+   "end": 3.757
+  },
+  {
+   "w": "del",
+   "start": 3.808,
+   "end": 3.919
+  },
+  {
+   "w": "besugo.",
+   "start": 3.97,
+   "end": 4.578
+  },
+  {
+   "w": "Y",
+   "start": 4.618,
+   "end": 4.709
+  },
+  {
+   "w": "enciende",
+   "start": 4.8,
+   "end": 5.244
+  },
+  {
+   "w": "el",
+   "start": 5.264,
+   "end": 5.324
+  },
+  {
+   "w": "horno",
+   "start": 5.375,
+   "end": 5.628
+  },
+  {
+   "w": "a",
+   "start": 5.658,
+   "end": 5.678
+  },
+  {
+   "w": "doscientos",
+   "start": 5.718,
+   "end": 6.294
+  },
+  {
+   "w": "grados.",
+   "start": 6.355,
+   "end": 6.984
+  }
+ ],
+ "chars": 113,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 9.242,
+  "new_dur": 6.984
+ }
+}

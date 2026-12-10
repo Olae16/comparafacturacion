@@ -1,0 +1,112 @@
+{
+ "key": "637aa466508f70c9ab7c2e96c6d2c9f9c9ac88a8",
+ "words": [
+  {
+   "w": "Salpimienta",
+   "start": 0.0,
+   "end": 0.717
+  },
+  {
+   "w": "el",
+   "start": 0.737,
+   "end": 0.788
+  },
+  {
+   "w": "besugo,",
+   "start": 0.848,
+   "end": 1.448
+  },
+  {
+   "w": "colócalo",
+   "start": 1.487,
+   "end": 2.022
+  },
+  {
+   "w": "abierto",
+   "start": 2.052,
+   "end": 2.416
+  },
+  {
+   "w": "encima",
+   "start": 2.446,
+   "end": 2.799
+  },
+  {
+   "w": "de",
+   "start": 2.84,
+   "end": 2.89
+  },
+  {
+   "w": "las",
+   "start": 2.941,
+   "end": 3.062
+  },
+  {
+   "w": "patatas",
+   "start": 3.133,
+   "end": 3.698
+  },
+  {
+   "w": "y",
+   "start": 3.886,
+   "end": 3.957
+  },
+  {
+   "w": "riégalo",
+   "start": 4.077,
+   "end": 4.572
+  },
+  {
+   "w": "con",
+   "start": 4.623,
+   "end": 4.734
+  },
+  {
+   "w": "un",
+   "start": 4.804,
+   "end": 4.855
+  },
+  {
+   "w": "chorrito",
+   "start": 4.916,
+   "end": 5.31
+  },
+  {
+   "w": "de",
+   "start": 5.36,
+   "end": 5.42
+  },
+  {
+   "w": "aceite",
+   "start": 5.45,
+   "end": 5.824
+  },
+  {
+   "w": "de",
+   "start": 5.875,
+   "end": 5.925
+  },
+  {
+   "w": "oliva",
+   "start": 5.965,
+   "end": 6.248
+  },
+  {
+   "w": "virgen",
+   "start": 6.299,
+   "end": 6.652
+  },
+  {
+   "w": "extra.",
+   "start": 6.713,
+   "end": 7.226
+  }
+ ],
+ "chars": 120,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 9.381,
+  "new_dur": 7.226
+ }
+}

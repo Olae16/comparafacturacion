@@ -1,0 +1,96 @@
+{
+ "key": "53153bbdf71015b8145775bd2810ef9869193c63",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.65
+  },
+  {
+   "w": "el",
+   "start": 0.882,
+   "end": 1.022
+  },
+  {
+   "w": "vinagre",
+   "start": 1.091,
+   "end": 1.591
+  },
+  {
+   "w": "y",
+   "start": 1.614,
+   "end": 1.637
+  },
+  {
+   "w": "los",
+   "start": 1.683,
+   "end": 1.834
+  },
+  {
+   "w": "cincuenta",
+   "start": 1.858,
+   "end": 2.403
+  },
+  {
+   "w": "mililitros",
+   "start": 2.461,
+   "end": 3.1
+  },
+  {
+   "w": "de",
+   "start": 3.158,
+   "end": 3.239
+  },
+  {
+   "w": "txakoli,",
+   "start": 3.274,
+   "end": 4.017
+  },
+  {
+   "w": "con",
+   "start": 4.272,
+   "end": 4.47
+  },
+  {
+   "w": "cuidado,",
+   "start": 4.54,
+   "end": 5.143
+  },
+  {
+   "w": "que",
+   "start": 5.213,
+   "end": 5.341
+  },
+  {
+   "w": "salpica.",
+   "start": 5.41,
+   "end": 6.235
+  },
+  {
+   "w": "Y",
+   "start": 6.594,
+   "end": 6.676
+  },
+  {
+   "w": "dale",
+   "start": 6.78,
+   "end": 7.012
+  },
+  {
+   "w": "un",
+   "start": 7.047,
+   "end": 7.105
+  },
+  {
+   "w": "buen",
+   "start": 7.14,
+   "end": 7.326
+  },
+  {
+   "w": "hervor.",
+   "start": 7.361,
+   "end": 8.22
+  }
+ ],
+ "chars": 105
+}

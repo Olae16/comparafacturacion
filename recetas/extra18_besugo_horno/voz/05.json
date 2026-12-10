@@ -1,0 +1,137 @@
+{
+ "key": "2b081ef22d058f25abd4fccc05d28a630aacbddf",
+ "words": [
+  {
+   "w": "Ponlo",
+   "start": 0.0,
+   "end": 0.275
+  },
+  {
+   "w": "todo",
+   "start": 0.346,
+   "end": 0.537
+  },
+  {
+   "w": "en",
+   "start": 0.557,
+   "end": 0.598
+  },
+  {
+   "w": "una",
+   "start": 0.669,
+   "end": 0.81
+  },
+  {
+   "w": "sartén",
+   "start": 0.861,
+   "end": 1.194
+  },
+  {
+   "w": "con",
+   "start": 1.234,
+   "end": 1.365
+  },
+  {
+   "w": "aceite,",
+   "start": 1.436,
+   "end": 1.93
+  },
+  {
+   "w": "sazona",
+   "start": 2.022,
+   "end": 2.617
+  },
+  {
+   "w": "y",
+   "start": 2.93,
+   "end": 3.021
+  },
+  {
+   "w": "cocínalo",
+   "start": 3.112,
+   "end": 3.627
+  },
+  {
+   "w": "a",
+   "start": 3.647,
+   "end": 3.667
+  },
+  {
+   "w": "fuego",
+   "start": 3.708,
+   "end": 4.01
+  },
+  {
+   "w": "medio,",
+   "start": 4.061,
+   "end": 4.525
+  },
+  {
+   "w": "unos",
+   "start": 4.667,
+   "end": 4.93
+  },
+  {
+   "w": "quince",
+   "start": 5.0,
+   "end": 5.293
+  },
+  {
+   "w": "minutos.",
+   "start": 5.343,
+   "end": 5.99
+  },
+  {
+   "w": "Así",
+   "start": 6.101,
+   "end": 6.363
+  },
+  {
+   "w": "las",
+   "start": 6.435,
+   "end": 6.556
+  },
+  {
+   "w": "patatas",
+   "start": 6.606,
+   "end": 7.01
+  },
+  {
+   "w": "entran",
+   "start": 7.081,
+   "end": 7.353
+  },
+  {
+   "w": "en",
+   "start": 7.414,
+   "end": 7.474
+  },
+  {
+   "w": "el",
+   "start": 7.535,
+   "end": 7.626
+  },
+  {
+   "w": "horno",
+   "start": 7.677,
+   "end": 7.918
+  },
+  {
+   "w": "casi",
+   "start": 7.969,
+   "end": 8.262
+  },
+  {
+   "w": "hechas.",
+   "start": 8.292,
+   "end": 8.853
+  }
+ ],
+ "chars": 138,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 11.146,
+  "new_dur": 8.852
+ }
+}

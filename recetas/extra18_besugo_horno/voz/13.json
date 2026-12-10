@@ -1,0 +1,87 @@
+{
+ "key": "29ef2da2ea3a7f4d165db32b38c917a382f773b5",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.697
+  },
+  {
+   "w": "a",
+   "start": 0.788,
+   "end": 0.848
+  },
+  {
+   "w": "quien",
+   "start": 0.919,
+   "end": 1.09
+  },
+  {
+   "w": "todavía",
+   "start": 1.151,
+   "end": 1.625
+  },
+  {
+   "w": "hace",
+   "start": 1.686,
+   "end": 1.949
+  },
+  {
+   "w": "el",
+   "start": 1.969,
+   "end": 2.03
+  },
+  {
+   "w": "besugo",
+   "start": 2.09,
+   "end": 2.463
+  },
+  {
+   "w": "sin",
+   "start": 2.514,
+   "end": 2.635
+  },
+  {
+   "w": "refrito.",
+   "start": 2.705,
+   "end": 3.291
+  },
+  {
+   "w": "Y",
+   "start": 3.319,
+   "end": 3.39
+  },
+  {
+   "w": "mañana,",
+   "start": 3.48,
+   "end": 4.097
+  },
+  {
+   "w": "otra",
+   "start": 4.167,
+   "end": 4.47
+  },
+  {
+   "w": "receta",
+   "start": 4.53,
+   "end": 4.924
+  },
+  {
+   "w": "de",
+   "start": 4.964,
+   "end": 5.025
+  },
+  {
+   "w": "Navidad.",
+   "start": 5.076,
+   "end": 5.626
+  }
+ ],
+ "chars": 87,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 6.92,
+  "new_dur": 5.626
+ }
+}

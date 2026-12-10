@@ -1,0 +1,23 @@
+/* Extra 18 · Besugo al horno · estilo "puerto en invierno": fondo azul marino oscuro con luces frías y cálidas desenfocadas,
+   coral (el color del besugo) y crema. Títulos en DM Serif Display; cifras siempre en Inter 800 (también dentro de los
+   títulos, con <span class="n">). Ninguna animación pasa por encima de un texto: todo vive en la caja de la ilustración. */
+.BH{background:radial-gradient(120% 75% at 50% 42%,#1b3a55 0%,#0f2438 52%,#06111c 100%);color:#F6EFE6;--acc:#FF9468}
+.BH #snow{display:none}
+.BH .badge{display:inline-block;background:#FF9468;color:#0b1b2b;font:800 28px Inter;letter-spacing:3px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.BH .title{font:400 104px/1.04 'DM Serif Display';color:#F6EFE6;text-shadow:0 6px 28px rgba(0,0,0,.45)}
+.BH .title em{font-style:italic;color:#FF9468}
+.BH .title .n{font-family:Inter;font-style:normal;font-weight:800;letter-spacing:-3px}
+.BH .sub{font:700 66px/1.1 Caveat;color:#FFC7A6}
+.BH .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 26px;border-radius:999px;background:rgba(246,239,230,.09);border:3px solid rgba(255,148,104,.75);font:600 37px Inter;color:#F6EFE6;white-space:nowrap}
+.BH .chip b{font-weight:800;color:#FF9468}
+.BH .chip.cta{color:#0b1b2b!important}
+.BH .card{background:rgba(246,239,230,.06);border:3px solid rgba(255,148,104,.5);border-radius:36px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.BH .row{color:#F6EFE6;font-size:37px;padding:5px 0}.BH .row b{font-weight:800;color:#FF9468}.BH .grp{color:#FFC7A6;font-size:52px;margin:4px 0 0}
+.BH .tl{color:#F6EFE6;font-size:36px;gap:22px;padding:15px 0}
+.BH .tl .tt{font:800 36px Inter;color:#FF9468;width:210px;letter-spacing:-.5px}
+.BH .tl .dot{background:#FF9468;box-shadow:0 0 0 6px #0f2438,0 0 0 9px rgba(255,148,104,.6)}
+.BH .tl b{font-weight:800;color:#FF9468}
+.BH .tlwrap:before{left:242px;background:#FF9468}
+.BH #progress div{background:rgba(246,239,230,.16)}.BH #progress i{background:#FF9468}
+.BH #subs span.box{background:rgba(4,12,20,.84);color:#F6EFE6}.BH #subs b.on{color:#FF9468}
+.luceBH{position:absolute;border-radius:50%;filter:blur(52px)}

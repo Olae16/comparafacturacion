@@ -1,0 +1,137 @@
+{
+ "key": "de7f9c0c18a2a6a3608f6316c5f32f831c2e4756",
+ "words": [
+  {
+   "w": "Paso",
+   "start": 0.0,
+   "end": 0.318
+  },
+  {
+   "w": "uno:",
+   "start": 0.39,
+   "end": 0.743
+  },
+  {
+   "w": "la",
+   "start": 1.005,
+   "end": 1.126
+  },
+  {
+   "w": "cama.",
+   "start": 1.197,
+   "end": 1.651
+  },
+  {
+   "w": "Pela",
+   "start": 1.869,
+   "end": 2.121
+  },
+  {
+   "w": "las",
+   "start": 2.171,
+   "end": 2.303
+  },
+  {
+   "w": "patatas",
+   "start": 2.373,
+   "end": 2.817
+  },
+  {
+   "w": "y",
+   "start": 2.878,
+   "end": 2.909
+  },
+  {
+   "w": "córtalas",
+   "start": 2.959,
+   "end": 3.413
+  },
+  {
+   "w": "en",
+   "start": 3.483,
+   "end": 3.534
+  },
+  {
+   "w": "lonchas",
+   "start": 3.584,
+   "end": 3.897
+  },
+  {
+   "w": "de",
+   "start": 3.918,
+   "end": 3.958
+  },
+  {
+   "w": "un",
+   "start": 4.029,
+   "end": 4.09
+  },
+  {
+   "w": "centímetro.",
+   "start": 4.13,
+   "end": 4.917
+  },
+  {
+   "w": "Las",
+   "start": 5.131,
+   "end": 5.313
+  },
+  {
+   "w": "cebolletas,",
+   "start": 5.333,
+   "end": 6.161
+  },
+  {
+   "w": "en",
+   "start": 6.202,
+   "end": 6.323
+  },
+  {
+   "w": "juliana",
+   "start": 6.363,
+   "end": 6.767
+  },
+  {
+   "w": "fina,",
+   "start": 6.827,
+   "end": 7.251
+  },
+  {
+   "w": "y",
+   "start": 7.474,
+   "end": 7.564
+  },
+  {
+   "w": "tres",
+   "start": 7.655,
+   "end": 7.867
+  },
+  {
+   "w": "dientes",
+   "start": 7.897,
+   "end": 8.241
+  },
+  {
+   "w": "de",
+   "start": 8.281,
+   "end": 8.342
+  },
+  {
+   "w": "ajo,",
+   "start": 8.432,
+   "end": 8.796
+  },
+  {
+   "w": "laminados.",
+   "start": 8.917,
+   "end": 9.948
+  }
+ ],
+ "chars": 142,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 11.889,
+  "new_dur": 9.948
+ }
+}

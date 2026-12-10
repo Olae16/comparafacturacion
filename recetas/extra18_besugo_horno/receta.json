@@ -1,0 +1,529 @@
+{
+  "slug": "extra18_besugo_horno",
+  "name": "Besugo al horno (extra, formato largo)",
+  "theme": "BH",
+  "voice": {
+    "id": "HIboPuuVSCxtUQGPBv0v",
+    "name": "Gloria - Warm, Charismatic & Engaging",
+    "settings": {
+      "stability": 0.5,
+      "style": 0.3,
+      "speed": 1.07
+    }
+  },
+  "music": {
+    "bpm": 92,
+    "volume": 0.26
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Recetas de Navidad",
+      "title": "Besugo al horno<br>*de Arguiñano*",
+      "titleSize": 100,
+      "sub": "el secreto: el refrito final",
+      "subTop": 560,
+      "illus": {
+        "type": "fuente",
+        "instant": true,
+        "top": 660
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0.05,
+          "gain": 0.6
+        },
+        {
+          "type": "sizzle",
+          "t": 0.3,
+          "dur": 2.5,
+          "gain": 0.25
+        }
+      ],
+      "vo": "Besugo al horno, la receta de Karlos Arguiñano. Patatas panadera debajo, el besugo encima y, al final, el secreto: un refrito de ajo y guindilla con vinagre."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 4 personas",
+      "title": "Ingredientes",
+      "cardTop": 430,
+      "subs": false,
+      "minDur": 7,
+      "groups": [
+        {
+          "name": "El pescado",
+          "items": [
+            [
+              "🐟",
+              "<b>1</b> besugo de unos <b>1,2 kg</b>, limpio"
+            ],
+            [
+              "🧂",
+              "Sal y pimienta"
+            ]
+          ]
+        },
+        {
+          "name": "La cama de patatas",
+          "items": [
+            [
+              "🥔",
+              "<b>3</b> patatas"
+            ],
+            [
+              "🧅",
+              "<b>2</b> cebolletas"
+            ],
+            [
+              "🧄",
+              "<b>3</b> dientes de ajo"
+            ],
+            [
+              "🫒",
+              "Aceite de oliva virgen extra"
+            ]
+          ]
+        },
+        {
+          "name": "El refrito",
+          "items": [
+            [
+              "🧄",
+              "<b>4</b> dientes de ajo"
+            ],
+            [
+              "🌶️",
+              "Guindilla"
+            ],
+            [
+              "🍷",
+              "Vinagre y <b>50 ml</b> de txakoli"
+            ],
+            [
+              "🌿",
+              "Perejil"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para cuatro personas: un besugo de un kilo doscientos, patatas, cebolletas, siete dientes de ajo, guindilla, vinagre y txakoli. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Primero, en la pescadería",
+      "title": "Ábrelo *como un libro*",
+      "chips": [
+        [
+          "👁️",
+          "ojos brillantes"
+        ],
+        [
+          "🔴",
+          "agallas rojas"
+        ]
+      ],
+      "illus": {
+        "type": "pescadero",
+        "top": 760
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.2
+        },
+        {
+          "type": "pop",
+          "at": 0.3
+        },
+        {
+          "type": "knife",
+          "at": 0.5,
+          "gain": 0.5
+        },
+        {
+          "type": "ding",
+          "at": 0.72,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Primero, el pescado: ojos brillantes y agallas rojas. Pide que te lo limpien, sin vísceras ni escamas, y que te lo abran como un libro."
+    },
+    {
+      "type": "step",
+      "title": "Patatas *de <span class=\"n\">1 cm</span>*",
+      "chips": [
+        [
+          "🥔",
+          "lonchas de <b>1 cm</b>"
+        ],
+        [
+          "🧅",
+          "cebolleta en juliana fina"
+        ],
+        [
+          "🧄",
+          "<b>3</b> ajos laminados"
+        ]
+      ],
+      "illus": {
+        "type": "tabla",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "knife",
+          "at": 0.15,
+          "gain": 0.5
+        },
+        {
+          "type": "knife",
+          "at": 0.24,
+          "gain": 0.5
+        },
+        {
+          "type": "knife",
+          "at": 0.33,
+          "gain": 0.5
+        },
+        {
+          "type": "knife",
+          "at": 0.5,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.58,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.75,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Paso uno: la cama. Pela las patatas y córtalas en lonchas de un centímetro. Las cebolletas, en juliana fina, y tres dientes de ajo, laminados."
+    },
+    {
+      "type": "step",
+      "title": "A la sartén, *<span class=\"n\">15</span> minutos*",
+      "titleSize": 92,
+      "chips": [
+        [
+          "🫒",
+          "con aceite y sal"
+        ],
+        [
+          "🔥",
+          "fuego medio, unos <b>15 min</b>"
+        ]
+      ],
+      "illus": {
+        "type": "sarten",
+        "top": 830
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.08,
+          "durFrac": 0.85,
+          "gain": 0.45
+        }
+      ],
+      "vo": "Ponlo todo en una sartén con aceite, sazona y cocínalo a fuego medio, unos quince minutos. Así las patatas entran en el horno casi hechas."
+    },
+    {
+      "type": "step",
+      "title": "La cama, *en la placa*",
+      "titleSize": 92,
+      "chips": [
+        [
+          "🥔",
+          "bien extendidas"
+        ],
+        [
+          "🔥",
+          "horno a <b>200 °C</b>"
+        ]
+      ],
+      "illus": {
+        "type": "placa",
+        "top": 830
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.15,
+          "gain": 0.4
+        },
+        {
+          "type": "pour",
+          "at": 0.2,
+          "dur": 1.2,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.7,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Pásalas a una placa de horno y extiéndelas bien: son la cama del besugo. Y enciende el horno a doscientos grados."
+    },
+    {
+      "type": "step",
+      "title": "El besugo, *encima*",
+      "chips": [
+        [
+          "🧂",
+          "salpimentado"
+        ],
+        [
+          "🐟",
+          "abierto, sobre las patatas"
+        ],
+        [
+          "🫒",
+          "un chorrito de aceite"
+        ]
+      ],
+      "illus": {
+        "type": "encima",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.3,
+          "gain": 0.4
+        },
+        {
+          "type": "pop",
+          "at": 0.42
+        },
+        {
+          "type": "pour",
+          "at": 0.62,
+          "dur": 1.4,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Salpimienta el besugo, colócalo abierto encima de las patatas y riégalo con un chorrito de aceite de oliva virgen extra."
+    },
+    {
+      "type": "step",
+      "title": "*<span class=\"n\">200 °C</span>*, <span class=\"n\">20</span> min",
+      "chips": [
+        [
+          "🍴",
+          "listo si se separa de la espina"
+        ]
+      ],
+      "illus": {
+        "type": "horno",
+        "top": 700
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.05,
+          "durFrac": 0.55,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.6,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Al horno, a doscientos grados, veinte minutos. Está en su punto cuando la carne se separa fácilmente de la espina. No lo dejes más, que se seca."
+    },
+    {
+      "type": "step",
+      "title": "El refrito: *ajo y guindilla*",
+      "titleSize": 86,
+      "chips": [
+        [
+          "🧄",
+          "<b>4</b> ajos laminados"
+        ],
+        [
+          "🫒",
+          "buena cantidad de aceite"
+        ],
+        [
+          "🌶️",
+          "guindilla y perejil"
+        ]
+      ],
+      "illus": {
+        "type": "refrito",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.12,
+          "durFrac": 0.8,
+          "gain": 0.45
+        },
+        {
+          "type": "pop",
+          "at": 0.55
+        },
+        {
+          "type": "pop",
+          "at": 0.62
+        },
+        {
+          "type": "pop",
+          "at": 0.69
+        }
+      ],
+      "vo": "Mientras, el refrito. Lamina los otros cuatro dientes de ajo y fríelos en un cazo con una buena cantidad de aceite. Añade guindilla en rodajas y perejil picado."
+    },
+    {
+      "type": "step",
+      "title": "Vinagre y *txakoli*",
+      "chips": [
+        [
+          "🍷",
+          "<b>50 ml</b> de txakoli"
+        ],
+        [
+          "⚠️",
+          "con cuidado: salpica"
+        ],
+        [
+          "♨️",
+          "un buen hervor"
+        ]
+      ],
+      "illus": {
+        "type": "hervor",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.15,
+          "dur": 1.0,
+          "gain": 0.45
+        },
+        {
+          "type": "pour",
+          "at": 0.35,
+          "dur": 1.0,
+          "gain": 0.45
+        },
+        {
+          "type": "sizzle",
+          "at": 0.2,
+          "durFrac": 0.7,
+          "gain": 0.55
+        },
+        {
+          "type": "boil",
+          "at": 0.5,
+          "durFrac": 0.45,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Ahora, el vinagre y los cincuenta mililitros de txakoli, con cuidado, que salpica. Y dale un buen hervor."
+    },
+    {
+      "type": "step",
+      "title": "Riégalo *y a la mesa*",
+      "chips": [
+        [
+          "🥄",
+          "el refrito, bien caliente"
+        ],
+        [
+          "🌿",
+          "unas hojas de perejil"
+        ]
+      ],
+      "illus": {
+        "type": "riega",
+        "top": 800
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.2,
+          "dur": 1.8,
+          "gain": 0.5
+        },
+        {
+          "type": "sizzle",
+          "at": 0.25,
+          "durFrac": 0.4,
+          "gain": 0.35
+        },
+        {
+          "type": "ding",
+          "at": 0.75,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Sirve el besugo con sus patatas, riégalo con el refrito bien caliente y unas hojas de perejil por encima. Y a la mesa, recién hecho."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 7,
+      "items": [
+        [
+          "1 cm",
+          "Patatas, con cebolleta y <b>3</b> ajos"
+        ],
+        [
+          "15 min",
+          "En la sartén, a fuego medio"
+        ],
+        [
+          "Placa",
+          "Las patatas, de cama"
+        ],
+        [
+          "Abierto",
+          "Besugo salpimentado, encima"
+        ],
+        [
+          "200 °C",
+          "<b>20 min</b>, hasta que se separe"
+        ],
+        [
+          "4 ajos",
+          "Fritos, con guindilla y perejil"
+        ],
+        [
+          "Hervor",
+          "Vinagre y <b>50 ml</b> de txakoli"
+        ],
+        [
+          "Al servir",
+          "El refrito por encima"
+        ]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Navidad."
+    },
+    {
+      "type": "outro",
+      "title": "¡Que *aproveche*!",
+      "titleSize": 130,
+      "emoji": "🐟",
+      "emojiTop": 900,
+      "sub": "Mándaselo a quien todavía hace el besugo sin refrito",
+      "subTop": 1110,
+      "vo": "Mándaselo a quien todavía hace el besugo sin refrito. Y mañana, otra receta de Navidad."
+    }
+  ]
+}

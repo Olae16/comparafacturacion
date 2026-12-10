@@ -1,0 +1,147 @@
+{
+ "key": "4ee590924ce5abd0fc35bbbb5be94de21f3c212f",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.191
+  },
+  {
+   "w": "cuatro",
+   "start": 0.242,
+   "end": 0.535
+  },
+  {
+   "w": "personas:",
+   "start": 0.575,
+   "end": 1.323
+  },
+  {
+   "w": "un",
+   "start": 1.584,
+   "end": 1.686
+  },
+  {
+   "w": "besugo",
+   "start": 1.726,
+   "end": 2.12
+  },
+  {
+   "w": "de",
+   "start": 2.17,
+   "end": 2.221
+  },
+  {
+   "w": "un",
+   "start": 2.261,
+   "end": 2.311
+  },
+  {
+   "w": "kilo",
+   "start": 2.372,
+   "end": 2.594
+  },
+  {
+   "w": "doscientos,",
+   "start": 2.635,
+   "end": 3.483
+  },
+  {
+   "w": "patatas,",
+   "start": 3.641,
+   "end": 4.499
+  },
+  {
+   "w": "cebolletas,",
+   "start": 4.59,
+   "end": 5.491
+  },
+  {
+   "w": "siete",
+   "start": 5.608,
+   "end": 5.971
+  },
+  {
+   "w": "dientes",
+   "start": 6.022,
+   "end": 6.385
+  },
+  {
+   "w": "de",
+   "start": 6.445,
+   "end": 6.506
+  },
+  {
+   "w": "ajo,",
+   "start": 6.597,
+   "end": 7.061
+  },
+  {
+   "w": "guindilla,",
+   "start": 7.233,
+   "end": 7.98
+  },
+  {
+   "w": "vinagre",
+   "start": 8.03,
+   "end": 8.616
+  },
+  {
+   "w": "y",
+   "start": 8.707,
+   "end": 8.777
+  },
+  {
+   "w": "txakoli.",
+   "start": 8.869,
+   "end": 9.57
+  },
+  {
+   "w": "Guarda",
+   "start": 9.651,
+   "end": 10.005
+  },
+  {
+   "w": "el",
+   "start": 10.025,
+   "end": 10.086
+  },
+  {
+   "w": "vídeo:",
+   "start": 10.137,
+   "end": 10.543
+  },
+  {
+   "w": "las",
+   "start": 10.632,
+   "end": 10.814
+  },
+  {
+   "w": "cantidades,",
+   "start": 10.875,
+   "end": 11.632
+  },
+  {
+   "w": "en",
+   "start": 11.672,
+   "end": 11.783
+  },
+  {
+   "w": "la",
+   "start": 11.844,
+   "end": 11.915
+  },
+  {
+   "w": "descripción.",
+   "start": 11.965,
+   "end": 12.766
+  }
+ ],
+ "chars": 179,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 16.115,
+  "new_dur": 12.765
+ }
+}

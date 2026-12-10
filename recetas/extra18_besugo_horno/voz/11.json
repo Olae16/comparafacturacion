@@ -1,0 +1,137 @@
+{
+ "key": "9e7add1efe3d19931b048c508f967f9285f5df3e",
+ "words": [
+  {
+   "w": "Sirve",
+   "start": 0.0,
+   "end": 0.333
+  },
+  {
+   "w": "el",
+   "start": 0.353,
+   "end": 0.403
+  },
+  {
+   "w": "besugo",
+   "start": 0.454,
+   "end": 0.828
+  },
+  {
+   "w": "con",
+   "start": 0.889,
+   "end": 1.01
+  },
+  {
+   "w": "sus",
+   "start": 1.05,
+   "end": 1.191
+  },
+  {
+   "w": "patatas,",
+   "start": 1.252,
+   "end": 1.961
+  },
+  {
+   "w": "riégalo",
+   "start": 2.082,
+   "end": 2.506
+  },
+  {
+   "w": "con",
+   "start": 2.546,
+   "end": 2.657
+  },
+  {
+   "w": "el",
+   "start": 2.718,
+   "end": 2.758
+  },
+  {
+   "w": "refrito",
+   "start": 2.809,
+   "end": 3.172
+  },
+  {
+   "w": "bien",
+   "start": 3.223,
+   "end": 3.374
+  },
+  {
+   "w": "caliente",
+   "start": 3.424,
+   "end": 4.0
+  },
+  {
+   "w": "y",
+   "start": 4.313,
+   "end": 4.363
+  },
+  {
+   "w": "unas",
+   "start": 4.424,
+   "end": 4.616
+  },
+  {
+   "w": "hojas",
+   "start": 4.677,
+   "end": 4.919
+  },
+  {
+   "w": "de",
+   "start": 4.949,
+   "end": 5.01
+  },
+  {
+   "w": "perejil",
+   "start": 5.06,
+   "end": 5.413
+  },
+  {
+   "w": "por",
+   "start": 5.464,
+   "end": 5.605
+  },
+  {
+   "w": "encima.",
+   "start": 5.656,
+   "end": 6.242
+  },
+  {
+   "w": "Y",
+   "start": 6.396,
+   "end": 6.457
+  },
+  {
+   "w": "a",
+   "start": 6.527,
+   "end": 6.548
+  },
+  {
+   "w": "la",
+   "start": 6.598,
+   "end": 6.669
+  },
+  {
+   "w": "mesa,",
+   "start": 6.73,
+   "end": 7.196
+  },
+  {
+   "w": "recién",
+   "start": 7.329,
+   "end": 7.682
+  },
+  {
+   "w": "hecho.",
+   "start": 7.732,
+   "end": 8.513
+  }
+ ],
+ "chars": 132,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 10.31,
+  "new_dur": 8.513
+ }
+}

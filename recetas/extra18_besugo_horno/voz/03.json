@@ -1,0 +1,137 @@
+{
+ "key": "125136a610c47bad2ffa7938e845e672a1213be8",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.542
+  },
+  {
+   "w": "el",
+   "start": 0.583,
+   "end": 0.714
+  },
+  {
+   "w": "pescado:",
+   "start": 0.784,
+   "end": 1.501
+  },
+  {
+   "w": "ojos",
+   "start": 1.703,
+   "end": 1.965
+  },
+  {
+   "w": "brillantes",
+   "start": 2.026,
+   "end": 2.652
+  },
+  {
+   "w": "y",
+   "start": 2.773,
+   "end": 2.823
+  },
+  {
+   "w": "agallas",
+   "start": 2.874,
+   "end": 3.257
+  },
+  {
+   "w": "rojas.",
+   "start": 3.349,
+   "end": 3.943
+  },
+  {
+   "w": "Pide",
+   "start": 4.069,
+   "end": 4.361
+  },
+  {
+   "w": "que",
+   "start": 4.411,
+   "end": 4.483
+  },
+  {
+   "w": "te",
+   "start": 4.533,
+   "end": 4.614
+  },
+  {
+   "w": "lo",
+   "start": 4.654,
+   "end": 4.745
+  },
+  {
+   "w": "limpien,",
+   "start": 4.796,
+   "end": 5.335
+  },
+  {
+   "w": "sin",
+   "start": 5.433,
+   "end": 5.645
+  },
+  {
+   "w": "vísceras",
+   "start": 5.696,
+   "end": 6.21
+  },
+  {
+   "w": "ni",
+   "start": 6.302,
+   "end": 6.383
+  },
+  {
+   "w": "escamas,",
+   "start": 6.423,
+   "end": 7.057
+  },
+  {
+   "w": "y",
+   "start": 7.097,
+   "end": 7.157
+  },
+  {
+   "w": "que",
+   "start": 7.229,
+   "end": 7.299
+  },
+  {
+   "w": "te",
+   "start": 7.35,
+   "end": 7.42
+  },
+  {
+   "w": "lo",
+   "start": 7.461,
+   "end": 7.541
+  },
+  {
+   "w": "abran",
+   "start": 7.602,
+   "end": 7.834
+  },
+  {
+   "w": "como",
+   "start": 7.895,
+   "end": 8.077
+  },
+  {
+   "w": "un",
+   "start": 8.107,
+   "end": 8.157
+  },
+  {
+   "w": "libro.",
+   "start": 8.217,
+   "end": 8.939
+  }
+ ],
+ "chars": 135,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 11.006,
+  "new_dur": 8.939
+ }
+}

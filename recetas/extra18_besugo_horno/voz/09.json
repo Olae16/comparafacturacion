@@ -1,0 +1,152 @@
+{
+ "key": "dff9df2e46334e428b7cd84e8718db7e6434d538",
+ "words": [
+  {
+   "w": "Mientras,",
+   "start": 0.0,
+   "end": 0.596
+  },
+  {
+   "w": "el",
+   "start": 0.626,
+   "end": 0.727
+  },
+  {
+   "w": "refrito.",
+   "start": 0.797,
+   "end": 1.423
+  },
+  {
+   "w": "Lamina",
+   "start": 1.528,
+   "end": 1.922
+  },
+  {
+   "w": "los",
+   "start": 1.972,
+   "end": 2.113
+  },
+  {
+   "w": "otros",
+   "start": 2.174,
+   "end": 2.437
+  },
+  {
+   "w": "cuatro",
+   "start": 2.507,
+   "end": 2.79
+  },
+  {
+   "w": "dientes",
+   "start": 2.83,
+   "end": 3.173
+  },
+  {
+   "w": "de",
+   "start": 3.223,
+   "end": 3.304
+  },
+  {
+   "w": "ajo",
+   "start": 3.376,
+   "end": 3.648
+  },
+  {
+   "w": "y",
+   "start": 3.785,
+   "end": 3.876
+  },
+  {
+   "w": "fríelos",
+   "start": 4.048,
+   "end": 4.573
+  },
+  {
+   "w": "en",
+   "start": 4.663,
+   "end": 4.764
+  },
+  {
+   "w": "un",
+   "start": 4.856,
+   "end": 4.916
+  },
+  {
+   "w": "cazo",
+   "start": 4.977,
+   "end": 5.39
+  },
+  {
+   "w": "con",
+   "start": 5.653,
+   "end": 5.815
+  },
+  {
+   "w": "una",
+   "start": 5.905,
+   "end": 6.057
+  },
+  {
+   "w": "buena",
+   "start": 6.097,
+   "end": 6.36
+  },
+  {
+   "w": "cantidad",
+   "start": 6.41,
+   "end": 6.854
+  },
+  {
+   "w": "de",
+   "start": 6.875,
+   "end": 6.935
+  },
+  {
+   "w": "aceite.",
+   "start": 6.985,
+   "end": 7.613
+  },
+  {
+   "w": "Añade",
+   "start": 7.673,
+   "end": 8.057
+  },
+  {
+   "w": "guindilla",
+   "start": 8.108,
+   "end": 8.501
+  },
+  {
+   "w": "en",
+   "start": 8.542,
+   "end": 8.582
+  },
+  {
+   "w": "rodajas",
+   "start": 8.652,
+   "end": 9.238
+  },
+  {
+   "w": "y",
+   "start": 9.36,
+   "end": 9.43
+  },
+  {
+   "w": "perejil",
+   "start": 9.501,
+   "end": 9.895
+  },
+  {
+   "w": "picado.",
+   "start": 9.956,
+   "end": 10.661
+  }
+ ],
+ "chars": 160,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 13.607,
+  "new_dur": 10.661
+ }
+}

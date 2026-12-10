@@ -1,0 +1,147 @@
+{
+ "key": "980a5553f47428328b91ea65335a307b6ad143c5",
+ "words": [
+  {
+   "w": "Besugo",
+   "start": 0.0,
+   "end": 0.535
+  },
+  {
+   "w": "al",
+   "start": 0.626,
+   "end": 0.757
+  },
+  {
+   "w": "horno,",
+   "start": 0.817,
+   "end": 1.363
+  },
+  {
+   "w": "la",
+   "start": 1.454,
+   "end": 1.565
+  },
+  {
+   "w": "receta",
+   "start": 1.636,
+   "end": 2.019
+  },
+  {
+   "w": "de",
+   "start": 2.059,
+   "end": 2.13
+  },
+  {
+   "w": "Karlos",
+   "start": 2.19,
+   "end": 2.503
+  },
+  {
+   "w": "Arguiñano.",
+   "start": 2.575,
+   "end": 3.283
+  },
+  {
+   "w": "Patatas",
+   "start": 3.412,
+   "end": 3.886
+  },
+  {
+   "w": "panadera",
+   "start": 3.947,
+   "end": 4.422
+  },
+  {
+   "w": "debajo,",
+   "start": 4.472,
+   "end": 5.138
+  },
+  {
+   "w": "el",
+   "start": 5.31,
+   "end": 5.431
+  },
+  {
+   "w": "besugo",
+   "start": 5.491,
+   "end": 5.876
+  },
+  {
+   "w": "encima",
+   "start": 5.905,
+   "end": 6.441
+  },
+  {
+   "w": "y,",
+   "start": 6.703,
+   "end": 6.814
+  },
+  {
+   "w": "al",
+   "start": 6.855,
+   "end": 6.945
+  },
+  {
+   "w": "final,",
+   "start": 7.017,
+   "end": 7.51
+  },
+  {
+   "w": "el",
+   "start": 7.582,
+   "end": 7.723
+  },
+  {
+   "w": "secreto:",
+   "start": 7.814,
+   "end": 8.46
+  },
+  {
+   "w": "un",
+   "start": 8.587,
+   "end": 8.708
+  },
+  {
+   "w": "refrito",
+   "start": 8.778,
+   "end": 9.192
+  },
+  {
+   "w": "de",
+   "start": 9.253,
+   "end": 9.323
+  },
+  {
+   "w": "ajo",
+   "start": 9.395,
+   "end": 9.647
+  },
+  {
+   "w": "y",
+   "start": 9.717,
+   "end": 9.757
+  },
+  {
+   "w": "guindilla",
+   "start": 9.829,
+   "end": 10.273
+  },
+  {
+   "w": "con",
+   "start": 10.333,
+   "end": 10.455
+  },
+  {
+   "w": "vinagre.",
+   "start": 10.505,
+   "end": 11.176
+  }
+ ],
+ "chars": 157,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 13.932,
+  "new_dur": 11.176
+ }
+}

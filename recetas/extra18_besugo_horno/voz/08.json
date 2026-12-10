@@ -1,0 +1,147 @@
+{
+ "key": "7e6afcb700be5121adac2ca0c4f2e8f8bdd24168",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "horno,",
+   "start": 0.192,
+   "end": 0.626
+  },
+  {
+   "w": "a",
+   "start": 0.727,
+   "end": 0.788
+  },
+  {
+   "w": "doscientos",
+   "start": 0.848,
+   "end": 1.383
+  },
+  {
+   "w": "grados,",
+   "start": 1.434,
+   "end": 2.019
+  },
+  {
+   "w": "veinte",
+   "start": 2.11,
+   "end": 2.433
+  },
+  {
+   "w": "minutos.",
+   "start": 2.483,
+   "end": 3.16
+  },
+  {
+   "w": "Está",
+   "start": 3.402,
+   "end": 3.684
+  },
+  {
+   "w": "en",
+   "start": 3.715,
+   "end": 3.755
+  },
+  {
+   "w": "su",
+   "start": 3.816,
+   "end": 3.917
+  },
+  {
+   "w": "punto",
+   "start": 3.977,
+   "end": 4.3
+  },
+  {
+   "w": "cuando",
+   "start": 4.35,
+   "end": 4.573
+  },
+  {
+   "w": "la",
+   "start": 4.623,
+   "end": 4.683
+  },
+  {
+   "w": "carne",
+   "start": 4.734,
+   "end": 5.017
+  },
+  {
+   "w": "se",
+   "start": 5.057,
+   "end": 5.138
+  },
+  {
+   "w": "separa",
+   "start": 5.189,
+   "end": 5.522
+  },
+  {
+   "w": "fácilmente",
+   "start": 5.583,
+   "end": 6.188
+  },
+  {
+   "w": "de",
+   "start": 6.238,
+   "end": 6.299
+  },
+  {
+   "w": "la",
+   "start": 6.35,
+   "end": 6.41
+  },
+  {
+   "w": "espina.",
+   "start": 6.43,
+   "end": 7.026
+  },
+  {
+   "w": "No",
+   "start": 7.269,
+   "end": 7.41
+  },
+  {
+   "w": "lo",
+   "start": 7.45,
+   "end": 7.521
+  },
+  {
+   "w": "dejes",
+   "start": 7.571,
+   "end": 7.854
+  },
+  {
+   "w": "más,",
+   "start": 7.924,
+   "end": 8.298
+  },
+  {
+   "w": "que",
+   "start": 8.389,
+   "end": 8.5
+  },
+  {
+   "w": "se",
+   "start": 8.55,
+   "end": 8.651
+  },
+  {
+   "w": "seca.",
+   "start": 8.712,
+   "end": 9.392
+  }
+ ],
+ "chars": 144,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 11.471,
+  "new_dur": 9.391
+ }
+}
