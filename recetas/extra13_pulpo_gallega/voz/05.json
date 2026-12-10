@@ -1,0 +1,113 @@
+{
+ "key": "513145b40dec4f8189934118765186fbb61efee8",
+ "words": [
+  {
+   "w": "Pon",
+   "start": 0.0,
+   "end": 0.222
+  },
+  {
+   "w": "a",
+   "start": 0.283,
+   "end": 0.303
+  },
+  {
+   "w": "hervir",
+   "start": 0.333,
+   "end": 0.626
+  },
+  {
+   "w": "una",
+   "start": 0.677,
+   "end": 0.817
+  },
+  {
+   "w": "olla",
+   "start": 0.878,
+   "end": 1.04
+  },
+  {
+   "w": "grande",
+   "start": 1.08,
+   "end": 1.363
+  },
+  {
+   "w": "con",
+   "start": 1.413,
+   "end": 1.535
+  },
+  {
+   "w": "mucha",
+   "start": 1.565,
+   "end": 1.837
+  },
+  {
+   "w": "agua.",
+   "start": 1.868,
+   "end": 2.322
+  },
+  {
+   "w": "Sin",
+   "start": 2.544,
+   "end": 2.736
+  },
+  {
+   "w": "sal:",
+   "start": 2.786,
+   "end": 3.19
+  },
+  {
+   "w": "la",
+   "start": 3.503,
+   "end": 3.574
+  },
+  {
+   "w": "costumbre",
+   "start": 3.624,
+   "end": 4.028
+  },
+  {
+   "w": "es",
+   "start": 4.058,
+   "end": 4.109
+  },
+  {
+   "w": "salarlo",
+   "start": 4.129,
+   "end": 4.463
+  },
+  {
+   "w": "al",
+   "start": 4.492,
+   "end": 4.533
+  },
+  {
+   "w": "final,",
+   "start": 4.594,
+   "end": 4.977
+  },
+  {
+   "w": "ya",
+   "start": 5.017,
+   "end": 5.138
+  },
+  {
+   "w": "en",
+   "start": 5.199,
+   "end": 5.27
+  },
+  {
+   "w": "el",
+   "start": 5.32,
+   "end": 5.381
+  },
+  {
+   "w": "plato.",
+   "start": 5.431,
+   "end": 6.219
+  }
+ ],
+ "chars": 103,
+ "vo": "Pon a hervir una olla grande con mucha agua. Sin sal: la costumbre es salarlo al final, ya en el plato.",
+ "tempo": 1.15
+}

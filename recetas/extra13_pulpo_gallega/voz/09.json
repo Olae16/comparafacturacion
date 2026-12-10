@@ -1,0 +1,123 @@
+{
+ "key": "e2859d84a40efb53847ea852106ae100f2c22386",
+ "words": [
+  {
+   "w": "Apaga",
+   "start": 0.0,
+   "end": 0.303
+  },
+  {
+   "w": "el",
+   "start": 0.323,
+   "end": 0.374
+  },
+  {
+   "w": "fuego",
+   "start": 0.434,
+   "end": 0.777
+  },
+  {
+   "w": "y",
+   "start": 0.808,
+   "end": 0.828
+  },
+  {
+   "w": "déjalo",
+   "start": 0.889,
+   "end": 1.202
+  },
+  {
+   "w": "reposar",
+   "start": 1.262,
+   "end": 1.605
+  },
+  {
+   "w": "en",
+   "start": 1.666,
+   "end": 1.706
+  },
+  {
+   "w": "su",
+   "start": 1.747,
+   "end": 1.848
+  },
+  {
+   "w": "agua",
+   "start": 1.908,
+   "end": 2.13
+  },
+  {
+   "w": "unos",
+   "start": 2.221,
+   "end": 2.463
+  },
+  {
+   "w": "quince",
+   "start": 2.554,
+   "end": 2.817
+  },
+  {
+   "w": "minutos.",
+   "start": 2.847,
+   "end": 3.403
+  },
+  {
+   "w": "Así",
+   "start": 3.664,
+   "end": 3.877
+  },
+  {
+   "w": "la",
+   "start": 3.927,
+   "end": 3.988
+  },
+  {
+   "w": "piel",
+   "start": 4.028,
+   "end": 4.21
+  },
+  {
+   "w": "se",
+   "start": 4.26,
+   "end": 4.331
+  },
+  {
+   "w": "asienta",
+   "start": 4.371,
+   "end": 4.785
+  },
+  {
+   "w": "y",
+   "start": 5.048,
+   "end": 5.118
+  },
+  {
+   "w": "no",
+   "start": 5.179,
+   "end": 5.26
+  },
+  {
+   "w": "se",
+   "start": 5.31,
+   "end": 5.391
+  },
+  {
+   "w": "cae",
+   "start": 5.431,
+   "end": 5.623
+  },
+  {
+   "w": "al",
+   "start": 5.643,
+   "end": 5.704
+  },
+  {
+   "w": "cortarlo.",
+   "start": 5.764,
+   "end": 6.743
+  }
+ ],
+ "chars": 111,
+ "vo": "Apaga el fuego y déjalo reposar en su agua unos quince minutos. Así la piel se asienta y no se cae al cortarlo.",
+ "tempo": 1.15
+}

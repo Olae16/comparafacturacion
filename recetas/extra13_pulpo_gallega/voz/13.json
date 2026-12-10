@@ -1,0 +1,103 @@
+{
+ "key": "fb42be74c9756164ef0f6707923fc97d88825b63",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.545
+  },
+  {
+   "w": "a",
+   "start": 0.596,
+   "end": 0.616
+  },
+  {
+   "w": "quien",
+   "start": 0.666,
+   "end": 0.817
+  },
+  {
+   "w": "dice",
+   "start": 0.868,
+   "end": 1.11
+  },
+  {
+   "w": "que",
+   "start": 1.161,
+   "end": 1.252
+  },
+  {
+   "w": "el",
+   "start": 1.272,
+   "end": 1.323
+  },
+  {
+   "w": "pulpo",
+   "start": 1.383,
+   "end": 1.645
+  },
+  {
+   "w": "en",
+   "start": 1.666,
+   "end": 1.717
+  },
+  {
+   "w": "casa",
+   "start": 1.777,
+   "end": 2.03
+  },
+  {
+   "w": "siempre",
+   "start": 2.08,
+   "end": 2.433
+  },
+  {
+   "w": "queda",
+   "start": 2.473,
+   "end": 2.676
+  },
+  {
+   "w": "duro.",
+   "start": 2.716,
+   "end": 3.119
+  },
+  {
+   "w": "Y",
+   "start": 3.432,
+   "end": 3.503
+  },
+  {
+   "w": "esta",
+   "start": 3.563,
+   "end": 3.736
+  },
+  {
+   "w": "noche,",
+   "start": 3.776,
+   "end": 4.139
+  },
+  {
+   "w": "otra",
+   "start": 4.402,
+   "end": 4.724
+  },
+  {
+   "w": "receta",
+   "start": 4.785,
+   "end": 5.21
+  },
+  {
+   "w": "de",
+   "start": 5.25,
+   "end": 5.3
+  },
+  {
+   "w": "Navidad.",
+   "start": 5.35,
+   "end": 6.017
+  }
+ ],
+ "chars": 101,
+ "vo": "Mándaselo a quien dice que el pulpo en casa siempre queda duro. Y esta noche, otra receta de Navidad.",
+ "tempo": 1.15
+}

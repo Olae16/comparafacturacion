@@ -1,0 +1,179 @@
+{
+ "key": "34af7a6f1b15b923333e6d35f329698700554653",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.131
+  },
+  {
+   "w": "secreto:",
+   "start": 0.192,
+   "end": 0.757
+  },
+  {
+   "w": "el",
+   "start": 0.878,
+   "end": 1.02
+  },
+  {
+   "w": "pulpo",
+   "start": 1.09,
+   "end": 1.413
+  },
+  {
+   "w": "tiene",
+   "start": 1.463,
+   "end": 1.676
+  },
+  {
+   "w": "que",
+   "start": 1.726,
+   "end": 1.787
+  },
+  {
+   "w": "haber",
+   "start": 1.807,
+   "end": 1.979
+  },
+  {
+   "w": "estado",
+   "start": 2.03,
+   "end": 2.322
+  },
+  {
+   "w": "congelado.",
+   "start": 2.372,
+   "end": 3.049
+  },
+  {
+   "w": "Si",
+   "start": 3.311,
+   "end": 3.412
+  },
+  {
+   "w": "lo",
+   "start": 3.473,
+   "end": 3.533
+  },
+  {
+   "w": "compras",
+   "start": 3.574,
+   "end": 3.877
+  },
+  {
+   "w": "fresco,",
+   "start": 3.927,
+   "end": 4.29
+  },
+  {
+   "w": "congélalo",
+   "start": 4.321,
+   "end": 4.866
+  },
+  {
+   "w": "al",
+   "start": 4.957,
+   "end": 5.088
+  },
+  {
+   "w": "menos",
+   "start": 5.138,
+   "end": 5.371
+  },
+  {
+   "w": "un",
+   "start": 5.462,
+   "end": 5.523
+  },
+  {
+   "w": "día",
+   "start": 5.563,
+   "end": 5.674
+  },
+  {
+   "w": "entero.",
+   "start": 5.694,
+   "end": 6.229
+  },
+  {
+   "w": "El",
+   "start": 6.795,
+   "end": 6.946
+  },
+  {
+   "w": "hielo",
+   "start": 7.006,
+   "end": 7.229
+  },
+  {
+   "w": "rompe",
+   "start": 7.289,
+   "end": 7.562
+  },
+  {
+   "w": "sus",
+   "start": 7.592,
+   "end": 7.733
+  },
+  {
+   "w": "fibras",
+   "start": 7.774,
+   "end": 8.097
+  },
+  {
+   "w": "y",
+   "start": 8.157,
+   "end": 8.177
+  },
+  {
+   "w": "hace",
+   "start": 8.218,
+   "end": 8.349
+  },
+  {
+   "w": "el",
+   "start": 8.37,
+   "end": 8.41
+  },
+  {
+   "w": "trabajo",
+   "start": 8.45,
+   "end": 8.783
+  },
+  {
+   "w": "de",
+   "start": 8.823,
+   "end": 8.884
+  },
+  {
+   "w": "golpearlo,",
+   "start": 8.924,
+   "end": 9.52
+  },
+  {
+   "w": "como",
+   "start": 9.662,
+   "end": 9.843
+  },
+  {
+   "w": "se",
+   "start": 9.894,
+   "end": 9.964
+  },
+  {
+   "w": "hacía",
+   "start": 9.995,
+   "end": 10.237
+  },
+  {
+   "w": "antes.",
+   "start": 10.257,
+   "end": 10.783
+  }
+ ],
+ "chars": 235,
+ "vo": "El secreto: el pulpo tiene que haber estado congelado. Si lo compras fresco, congélalo al menos un día entero. El hielo rompe sus fibras y hace el trabajo de golpearlo, como se hacía antes.",
+ "tempo": 1.15,
+ "recortada": "Si ya viene congelado, eso que llevas ganado."
+}

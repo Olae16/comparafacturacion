@@ -1,0 +1,514 @@
+{
+  "slug": "extra13_pulpo_gallega",
+  "name": "Pulpo a la gallega tierno (extra, formato largo)",
+  "theme": "PG",
+  "voice": {
+    "id": "XJPGNjKfwXiN0kGtutbV",
+    "name": "Gonzalo Varela - Vivid & Natural",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.35,
+      "speed": 1.08
+    }
+  },
+  "music": {
+    "bpm": 92,
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Recetas de Navidad",
+      "title": "Pulpo a la gallega<br>*tierno, en casa*",
+      "titleSize": 108,
+      "sub": "el secreto es el congelador",
+      "subTop": 590,
+      "illus": {
+        "type": "plato",
+        "instant": true,
+        "top": 730,
+        "r": 325
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0.05,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Pulpo a la gallega tierno, en casa. El secreto no está en la olla: está en el congelador."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 6 personas",
+      "title": "Ingredientes",
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 7,
+      "groups": [
+        {
+          "name": "El pulpo",
+          "items": [
+            [
+              "🐙",
+              "<b>1</b> pulpo de unos <b>2 kg</b>, congelado"
+            ],
+            [
+              "❄️",
+              "si es fresco: <b>24 h</b> de congelador, mínimo"
+            ]
+          ]
+        },
+        {
+          "name": "Los cachelos",
+          "items": [
+            [
+              "🥔",
+              "<b>1 kg</b> de patatas"
+            ]
+          ]
+        },
+        {
+          "name": "El aliño",
+          "items": [
+            [
+              "🧂",
+              "Sal gorda"
+            ],
+            [
+              "🌶️",
+              "Pimentón dulce, picante o mezcla"
+            ],
+            [
+              "🫒",
+              "Aceite de oliva virgen extra"
+            ]
+          ]
+        },
+        {
+          "name": "Y además",
+          "items": [
+            [
+              "💧",
+              "Agua abundante, <b>sin sal</b>"
+            ],
+            [
+              "✂️",
+              "Tijeras y una brocheta"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para seis personas. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El secreto",
+      "title": "Primero, *al congelador*",
+      "titleSize": 92,
+      "chips": [
+        [
+          "❄️",
+          "fresco: <b>24 h</b> como mínimo"
+        ],
+        [
+          "✅",
+          "¿ya viene congelado? Eso que ganas"
+        ]
+      ],
+      "illus": {
+        "type": "congela",
+        "top": 770
+      },
+      "sfx": [
+        {
+          "type": "ice",
+          "at": 0.12,
+          "gain": 0.7
+        },
+        {
+          "type": "ice",
+          "at": 0.5,
+          "gain": 0.6
+        },
+        {
+          "type": "crunch",
+          "at": 0.56,
+          "gain": 0.4
+        }
+      ],
+      "vo": "El secreto: el pulpo tiene que haber estado congelado. Si lo compras fresco, congélalo al menos un día entero. El hielo rompe sus fibras y hace el trabajo de golpearlo, como se hacía antes."
+    },
+    {
+      "type": "step",
+      "title": "Descongela *despacio*",
+      "chips": [
+        [
+          "🧊",
+          "en la nevera"
+        ],
+        [
+          "🌙",
+          "de un día para otro"
+        ],
+        [
+          "🚿",
+          "acláralo bajo el grifo"
+        ]
+      ],
+      "illus": {
+        "type": "nevera",
+        "top": 770
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.7
+        }
+      ],
+      "vo": "Descongélalo despacio, en la nevera, de un día para otro, y acláralo bajo el grifo."
+    },
+    {
+      "type": "step",
+      "title": "Agua hirviendo, *sin sal*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "💧",
+          "olla grande, mucha agua"
+        ],
+        [
+          "🧂",
+          "la sal, al final"
+        ]
+      ],
+      "illus": {
+        "type": "olla",
+        "mode": "hervir",
+        "top": 762
+      },
+      "sfx": [
+        {
+          "type": "boil",
+          "at": 0.1,
+          "durFrac": 0.85,
+          "gain": 0.7
+        }
+      ],
+      "vo": "Pon a hervir una olla grande con mucha agua. Sin sal: la costumbre es salarlo al final, ya en el plato."
+    },
+    {
+      "type": "step",
+      "title": "Asústalo *tres veces*",
+      "chips": [
+        [
+          "🐙",
+          "meter y sacar"
+        ],
+        [
+          "📜",
+          "es tradición, no ciencia"
+        ]
+      ],
+      "illus": {
+        "type": "olla",
+        "mode": "asusta",
+        "top": 775,
+        "dips": [
+          0.22,
+          0.33,
+          0.44
+        ]
+      },
+      "sfx": [
+        {
+          "type": "boil",
+          "at": 0,
+          "durFrac": 1,
+          "gain": 0.5
+        },
+        {
+          "type": "splash",
+          "at": 0.24,
+          "gain": 0.7
+        },
+        {
+          "type": "splash",
+          "at": 0.35,
+          "gain": 0.7
+        },
+        {
+          "type": "splash",
+          "at": 0.46,
+          "gain": 0.7
+        }
+      ],
+      "vo": "Ahora, asústalo: cógelo por la cabeza, y mételo y sácalo del agua hirviendo tres veces. Es tradición: las patas se rizan y dicen que la piel aguanta mejor. Que quede más tierno por eso, no está demostrado."
+    },
+    {
+      "type": "step",
+      "title": "Hervor *suave*",
+      "chips": [
+        [
+          "⏱️",
+          "<b>18–20 min</b> por kilo"
+        ],
+        [
+          "♨️",
+          "desde que vuelve a hervir"
+        ]
+      ],
+      "illus": {
+        "type": "olla",
+        "mode": "cuece",
+        "top": 762
+      },
+      "sfx": [
+        {
+          "type": "splash",
+          "at": 0.05,
+          "gain": 0.6
+        },
+        {
+          "type": "boil",
+          "at": 0.1,
+          "durFrac": 0.88,
+          "gain": 0.45
+        }
+      ],
+      "vo": "Déjalo dentro y cuécelo a hervor suave. Desde que vuelve a hervir, cuenta de dieciocho a veinte minutos por kilo."
+    },
+    {
+      "type": "step",
+      "title": "Manda *la brocheta*",
+      "chips": [
+        [
+          "📍",
+          "pincha lo más grueso de una pata"
+        ],
+        [
+          "🥔",
+          "como en patata cocida"
+        ],
+        [
+          "⏱️",
+          "¿se resiste? <b>+5 min</b>"
+        ]
+      ],
+      "illus": {
+        "type": "olla",
+        "mode": "brocheta",
+        "top": 790
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.3
+        },
+        {
+          "type": "pop",
+          "at": 0.5
+        },
+        {
+          "type": "ding",
+          "at": 0.7,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Pero manda la brocheta, no el reloj. Pincha la parte más gruesa de una pata: tiene que entrar como en una patata cocida. ¿Se resiste? Cinco minutos más, y vuelve a pinchar."
+    },
+    {
+      "type": "step",
+      "title": "Reposo *en su agua*",
+      "chips": [
+        [
+          "🔥",
+          "fuego apagado"
+        ],
+        [
+          "⏱️",
+          "<b>15 min</b>"
+        ]
+      ],
+      "illus": {
+        "type": "olla",
+        "mode": "reposo",
+        "top": 762
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.08,
+          "gain": 0.4
+        },
+        {
+          "type": "ding",
+          "at": 0.85,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Apaga el fuego y déjalo reposar en su agua unos quince minutos. Así la piel se asienta y no se cae al cortarlo."
+    },
+    {
+      "type": "step",
+      "title": "Cachelos *en esa agua*",
+      "chips": [
+        [
+          "🥔",
+          "peladas, en trozos grandes"
+        ],
+        [
+          "⏱️",
+          "<b>15–20 min</b>"
+        ]
+      ],
+      "illus": {
+        "type": "olla",
+        "mode": "cachelos",
+        "top": 762
+      },
+      "sfx": [
+        {
+          "type": "splash",
+          "at": 0.16,
+          "gain": 0.6
+        },
+        {
+          "type": "splash",
+          "at": 0.3,
+          "gain": 0.5
+        },
+        {
+          "type": "splash",
+          "at": 0.44,
+          "gain": 0.5
+        },
+        {
+          "type": "boil",
+          "at": 0.1,
+          "durFrac": 0.88,
+          "gain": 0.55
+        }
+      ],
+      "vo": "Sácalo, y en esa misma agua cuece las patatas, peladas y en trozos grandes, de quince a veinte minutos. Cogen el color y el sabor del pulpo."
+    },
+    {
+      "type": "step",
+      "title": "Tijeras y *aliño, en orden*",
+      "titleSize": 88,
+      "chips": [
+        [
+          "✂️",
+          "rodajas de <b>1 cm</b>"
+        ],
+        [
+          "🧂",
+          "<b>1.º</b> sal gorda"
+        ],
+        [
+          "🌶️",
+          "<b>2.º</b> pimentón"
+        ],
+        [
+          "🫒",
+          "<b>3.º</b> aceite"
+        ]
+      ],
+      "illus": {
+        "type": "monta",
+        "top": 785,
+        "at": {
+          "cut0": 0.03,
+          "cut1": 0.28,
+          "sal": 0.48,
+          "pim": 0.52,
+          "oil": 0.66
+        }
+      },
+      "sfx": [
+        {
+          "type": "knife",
+          "at": 0.06,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.13,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.2,
+          "gain": 0.6
+        },
+        {
+          "type": "pour",
+          "at": 0.67,
+          "dur": 2.2,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Corta el pulpo con tijeras, en rodajas de un centímetro, sobre las patatas. Y por este orden, como manda la tradición: sal gorda, pimentón, dulce o picante, y un buen chorro de aceite de oliva virgen extra. En plato de madera, si lo tienes."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 7,
+      "items": [
+        [
+          "24 h",
+          "<b>Congelador</b>, si lo compras fresco"
+        ],
+        [
+          "Nevera",
+          "Descongelar de un día para otro"
+        ],
+        [
+          "Sin sal",
+          "Agua abundante, hirviendo"
+        ],
+        [
+          "3 veces",
+          "Asustarlo: meter y sacar"
+        ],
+        [
+          "18–20 min",
+          "Por kilo, a hervor suave"
+        ],
+        [
+          "Brocheta",
+          "Entra como en patata cocida"
+        ],
+        [
+          "15 min",
+          "Reposo en su agua, fuego apagado"
+        ],
+        [
+          "15–20 min",
+          "Patatas, en esa misma agua"
+        ],
+        [
+          "Final",
+          "Tijeras, sal gorda, pimentón y aceite"
+        ]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Nochebuena."
+    },
+    {
+      "type": "outro",
+      "title": "¡Que *aproveche*!",
+      "titleSize": 130,
+      "emoji": "🐙",
+      "emojiTop": 900,
+      "sub": "Mándaselo a quien dice que el pulpo en casa siempre queda duro",
+      "subTop": 1110,
+      "vo": "Mándaselo a quien dice que el pulpo en casa siempre queda duro. Y esta noche, otra receta de Navidad."
+    }
+  ]
+}

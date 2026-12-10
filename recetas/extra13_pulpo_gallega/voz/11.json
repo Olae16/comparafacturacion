@@ -1,0 +1,228 @@
+{
+ "key": "ba31305d24adfbb06e5f1aa6d5c9897c484bc3c8",
+ "words": [
+  {
+   "w": "Corta",
+   "start": 0.0,
+   "end": 0.303
+  },
+  {
+   "w": "el",
+   "start": 0.333,
+   "end": 0.383
+  },
+  {
+   "w": "pulpo",
+   "start": 0.444,
+   "end": 0.717
+  },
+  {
+   "w": "con",
+   "start": 0.767,
+   "end": 0.878
+  },
+  {
+   "w": "tijeras,",
+   "start": 0.929,
+   "end": 1.484
+  },
+  {
+   "w": "en",
+   "start": 1.605,
+   "end": 1.717
+  },
+  {
+   "w": "rodajas",
+   "start": 1.787,
+   "end": 2.15
+  },
+  {
+   "w": "de",
+   "start": 2.201,
+   "end": 2.251
+  },
+  {
+   "w": "un",
+   "start": 2.322,
+   "end": 2.383
+  },
+  {
+   "w": "centímetro,",
+   "start": 2.413,
+   "end": 3.018
+  },
+  {
+   "w": "sobre",
+   "start": 3.21,
+   "end": 3.483
+  },
+  {
+   "w": "las",
+   "start": 3.523,
+   "end": 3.624
+  },
+  {
+   "w": "patatas.",
+   "start": 3.675,
+   "end": 4.27
+  },
+  {
+   "w": "Y",
+   "start": 4.533,
+   "end": 4.594
+  },
+  {
+   "w": "por",
+   "start": 4.654,
+   "end": 4.776
+  },
+  {
+   "w": "este",
+   "start": 4.816,
+   "end": 4.987
+  },
+  {
+   "w": "orden,",
+   "start": 5.048,
+   "end": 5.472
+  },
+  {
+   "w": "como",
+   "start": 5.825,
+   "end": 6.017
+  },
+  {
+   "w": "manda",
+   "start": 6.057,
+   "end": 6.259
+  },
+  {
+   "w": "la",
+   "start": 6.3,
+   "end": 6.36
+  },
+  {
+   "w": "tradición:",
+   "start": 6.401,
+   "end": 7.047
+  },
+  {
+   "w": "sal",
+   "start": 7.168,
+   "end": 7.339
+  },
+  {
+   "w": "gorda,",
+   "start": 7.39,
+   "end": 7.673
+  },
+  {
+   "w": "pimentón,",
+   "start": 7.693,
+   "end": 8.298
+  },
+  {
+   "w": "dulce",
+   "start": 8.47,
+   "end": 8.793
+  },
+  {
+   "w": "o",
+   "start": 8.854,
+   "end": 8.884
+  },
+  {
+   "w": "picante,",
+   "start": 8.924,
+   "end": 9.439
+  },
+  {
+   "w": "y",
+   "start": 9.702,
+   "end": 9.743
+  },
+  {
+   "w": "un",
+   "start": 9.813,
+   "end": 9.883
+  },
+  {
+   "w": "buen",
+   "start": 9.924,
+   "end": 10.096
+  },
+  {
+   "w": "chorro",
+   "start": 10.157,
+   "end": 10.398
+  },
+  {
+   "w": "de",
+   "start": 10.439,
+   "end": 10.499
+  },
+  {
+   "w": "aceite",
+   "start": 10.53,
+   "end": 10.843
+  },
+  {
+   "w": "de",
+   "start": 10.893,
+   "end": 10.943
+  },
+  {
+   "w": "oliva",
+   "start": 10.994,
+   "end": 11.246
+  },
+  {
+   "w": "virgen",
+   "start": 11.307,
+   "end": 11.62
+  },
+  {
+   "w": "extra.",
+   "start": 11.67,
+   "end": 12.135
+  },
+  {
+   "w": "En",
+   "start": 12.619,
+   "end": 12.75
+  },
+  {
+   "w": "plato",
+   "start": 12.791,
+   "end": 13.053
+  },
+  {
+   "w": "de",
+   "start": 13.094,
+   "end": 13.144
+  },
+  {
+   "w": "madera,",
+   "start": 13.184,
+   "end": 13.488
+  },
+  {
+   "w": "si",
+   "start": 13.508,
+   "end": 13.589
+  },
+  {
+   "w": "lo",
+   "start": 13.629,
+   "end": 13.7
+  },
+  {
+   "w": "tienes.",
+   "start": 13.74,
+   "end": 14.457
+  }
+ ],
+ "chars": 240,
+ "vo": "Corta el pulpo con tijeras, en rodajas de un centímetro, sobre las patatas. Y por este orden, como manda la tradición: sal gorda, pimentón, dulce o picante, y un buen chorro de aceite de oliva virgen extra. En plato de madera, si lo tienes.",
+ "tempo": 1.15
+}

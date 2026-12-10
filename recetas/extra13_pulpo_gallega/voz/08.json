@@ -1,0 +1,168 @@
+{
+ "key": "f10c03a66178cdd01db12b75c646441de896138b",
+ "words": [
+  {
+   "w": "Pero",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "manda",
+   "start": 0.272,
+   "end": 0.464
+  },
+  {
+   "w": "la",
+   "start": 0.495,
+   "end": 0.545
+  },
+  {
+   "w": "brocheta,",
+   "start": 0.576,
+   "end": 1.09
+  },
+  {
+   "w": "no",
+   "start": 1.282,
+   "end": 1.383
+  },
+  {
+   "w": "el",
+   "start": 1.413,
+   "end": 1.454
+  },
+  {
+   "w": "reloj.",
+   "start": 1.524,
+   "end": 2.039
+  },
+  {
+   "w": "Pincha",
+   "start": 2.604,
+   "end": 2.938
+  },
+  {
+   "w": "la",
+   "start": 2.978,
+   "end": 3.049
+  },
+  {
+   "w": "parte",
+   "start": 3.099,
+   "end": 3.331
+  },
+  {
+   "w": "más",
+   "start": 3.372,
+   "end": 3.473
+  },
+  {
+   "w": "gruesa",
+   "start": 3.523,
+   "end": 3.846
+  },
+  {
+   "w": "de",
+   "start": 3.907,
+   "end": 3.977
+  },
+  {
+   "w": "una",
+   "start": 4.038,
+   "end": 4.18
+  },
+  {
+   "w": "pata:",
+   "start": 4.22,
+   "end": 4.664
+  },
+  {
+   "w": "tiene",
+   "start": 4.805,
+   "end": 5.037
+  },
+  {
+   "w": "que",
+   "start": 5.078,
+   "end": 5.138
+  },
+  {
+   "w": "entrar",
+   "start": 5.159,
+   "end": 5.431
+  },
+  {
+   "w": "como",
+   "start": 5.492,
+   "end": 5.683
+  },
+  {
+   "w": "en",
+   "start": 5.704,
+   "end": 5.744
+  },
+  {
+   "w": "una",
+   "start": 5.805,
+   "end": 5.916
+  },
+  {
+   "w": "patata",
+   "start": 5.966,
+   "end": 6.25
+  },
+  {
+   "w": "cocida.",
+   "start": 6.29,
+   "end": 6.804
+  },
+  {
+   "w": "¿Se",
+   "start": 7.37,
+   "end": 7.673
+  },
+  {
+   "w": "resiste?",
+   "start": 7.733,
+   "end": 8.339
+  },
+  {
+   "w": "Cinco",
+   "start": 8.53,
+   "end": 8.793
+  },
+  {
+   "w": "minutos",
+   "start": 8.834,
+   "end": 9.177
+  },
+  {
+   "w": "más,",
+   "start": 9.237,
+   "end": 9.47
+  },
+  {
+   "w": "y",
+   "start": 9.52,
+   "end": 9.611
+  },
+  {
+   "w": "vuelve",
+   "start": 9.671,
+   "end": 9.934
+  },
+  {
+   "w": "a",
+   "start": 9.964,
+   "end": 9.984
+  },
+  {
+   "w": "pinchar.",
+   "start": 10.025,
+   "end": 10.943
+  }
+ ],
+ "chars": 172,
+ "vo": "Pero manda la brocheta, no el reloj. Pincha la parte más gruesa de una pata: tiene que entrar como en una patata cocida. ¿Se resiste? Cinco minutos más, y vuelve a pinchar.",
+ "tempo": 1.15
+}

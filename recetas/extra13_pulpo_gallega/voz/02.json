@@ -1,0 +1,63 @@
+{
+ "key": "bbf58f6cc8123fbde90b8972d4574b19d9f25a01",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.212
+  },
+  {
+   "w": "seis",
+   "start": 0.263,
+   "end": 0.454
+  },
+  {
+   "w": "personas.",
+   "start": 0.515,
+   "end": 1.121
+  },
+  {
+   "w": "Guarda",
+   "start": 1.474,
+   "end": 1.767
+  },
+  {
+   "w": "el",
+   "start": 1.787,
+   "end": 1.837
+  },
+  {
+   "w": "vídeo:",
+   "start": 1.888,
+   "end": 2.372
+  },
+  {
+   "w": "las",
+   "start": 2.635,
+   "end": 2.786
+  },
+  {
+   "w": "cantidades,",
+   "start": 2.837,
+   "end": 3.574
+  },
+  {
+   "w": "en",
+   "start": 3.766,
+   "end": 3.846
+  },
+  {
+   "w": "la",
+   "start": 3.907,
+   "end": 3.977
+  },
+  {
+   "w": "descripción.",
+   "start": 4.038,
+   "end": 5.573
+  }
+ ],
+ "chars": 71,
+ "vo": "Para seis personas. Guarda el vídeo: las cantidades, en la descripción.",
+ "tempo": 1.15
+}

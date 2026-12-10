@@ -1,0 +1,143 @@
+{
+ "key": "8ab00bb949a7a864a9b0acf37dfc28e7a9a953ed",
+ "words": [
+  {
+   "w": "Sácalo,",
+   "start": 0.0,
+   "end": 0.616
+  },
+  {
+   "w": "y",
+   "start": 0.737,
+   "end": 0.797
+  },
+  {
+   "w": "en",
+   "start": 0.848,
+   "end": 0.898
+  },
+  {
+   "w": "esa",
+   "start": 0.959,
+   "end": 1.09
+  },
+  {
+   "w": "misma",
+   "start": 1.13,
+   "end": 1.413
+  },
+  {
+   "w": "agua",
+   "start": 1.463,
+   "end": 1.717
+  },
+  {
+   "w": "cuece",
+   "start": 1.757,
+   "end": 2.019
+  },
+  {
+   "w": "las",
+   "start": 2.07,
+   "end": 2.17
+  },
+  {
+   "w": "patatas,",
+   "start": 2.221,
+   "end": 2.797
+  },
+  {
+   "w": "peladas",
+   "start": 2.938,
+   "end": 3.342
+  },
+  {
+   "w": "y",
+   "start": 3.403,
+   "end": 3.432
+  },
+  {
+   "w": "en",
+   "start": 3.473,
+   "end": 3.533
+  },
+  {
+   "w": "trozos",
+   "start": 3.574,
+   "end": 3.887
+  },
+  {
+   "w": "grandes,",
+   "start": 3.937,
+   "end": 4.463
+  },
+  {
+   "w": "de",
+   "start": 4.523,
+   "end": 4.623
+  },
+  {
+   "w": "quince",
+   "start": 4.684,
+   "end": 4.957
+  },
+  {
+   "w": "a",
+   "start": 5.098,
+   "end": 5.19
+  },
+  {
+   "w": "veinte",
+   "start": 5.25,
+   "end": 5.523
+  },
+  {
+   "w": "minutos.",
+   "start": 5.563,
+   "end": 6.239
+  },
+  {
+   "w": "Cogen",
+   "start": 6.804,
+   "end": 7.087
+  },
+  {
+   "w": "el",
+   "start": 7.137,
+   "end": 7.209
+  },
+  {
+   "w": "color",
+   "start": 7.269,
+   "end": 7.511
+  },
+  {
+   "w": "y",
+   "start": 7.582,
+   "end": 7.602
+  },
+  {
+   "w": "el",
+   "start": 7.643,
+   "end": 7.693
+  },
+  {
+   "w": "sabor",
+   "start": 7.753,
+   "end": 7.985
+  },
+  {
+   "w": "del",
+   "start": 8.046,
+   "end": 8.167
+  },
+  {
+   "w": "pulpo.",
+   "start": 8.228,
+   "end": 9.409
+  }
+ ],
+ "chars": 140,
+ "vo": "Sácalo, y en esa misma agua cuece las patatas, peladas y en trozos grandes, de quince a veinte minutos. Cogen el color y el sabor del pulpo.",
+ "tempo": 1.15
+}

@@ -1,0 +1,68 @@
+{
+ "key": "df2b9362c1153fa76ea65a820c70ff1b4548fd2f",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.212
+  },
+  {
+   "w": "lo",
+   "start": 0.243,
+   "end": 0.293
+  },
+  {
+   "w": "tienes",
+   "start": 0.333,
+   "end": 0.556
+  },
+  {
+   "w": "todo.",
+   "start": 0.596,
+   "end": 0.868
+  },
+  {
+   "w": "Guarda",
+   "start": 0.99,
+   "end": 1.282
+  },
+  {
+   "w": "el",
+   "start": 1.303,
+   "end": 1.353
+  },
+  {
+   "w": "vídeo",
+   "start": 1.413,
+   "end": 1.666
+  },
+  {
+   "w": "para",
+   "start": 1.706,
+   "end": 1.857
+  },
+  {
+   "w": "la",
+   "start": 1.898,
+   "end": 1.958
+  },
+  {
+   "w": "cena",
+   "start": 1.989,
+   "end": 2.201
+  },
+  {
+   "w": "de",
+   "start": 2.241,
+   "end": 2.302
+  },
+  {
+   "w": "Nochebuena.",
+   "start": 2.352,
+   "end": 3.11
+  }
+ ],
+ "chars": 64,
+ "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Nochebuena.",
+ "tempo": 1.15
+}

@@ -1,0 +1,83 @@
+{
+ "key": "fe90d53596886612ac1af0932a34d2f518276750",
+ "words": [
+  {
+   "w": "Descongélalo",
+   "start": 0.0,
+   "end": 0.757
+  },
+  {
+   "w": "despacio,",
+   "start": 0.808,
+   "end": 1.484
+  },
+  {
+   "w": "en",
+   "start": 1.656,
+   "end": 1.767
+  },
+  {
+   "w": "la",
+   "start": 1.827,
+   "end": 1.898
+  },
+  {
+   "w": "nevera,",
+   "start": 1.949,
+   "end": 2.544
+  },
+  {
+   "w": "de",
+   "start": 2.807,
+   "end": 2.877
+  },
+  {
+   "w": "un",
+   "start": 2.948,
+   "end": 3.009
+  },
+  {
+   "w": "día",
+   "start": 3.049,
+   "end": 3.2
+  },
+  {
+   "w": "para",
+   "start": 3.241,
+   "end": 3.382
+  },
+  {
+   "w": "otro,",
+   "start": 3.432,
+   "end": 3.867
+  },
+  {
+   "w": "y",
+   "start": 4.089,
+   "end": 4.139
+  },
+  {
+   "w": "acláralo",
+   "start": 4.21,
+   "end": 4.674
+  },
+  {
+   "w": "bajo",
+   "start": 4.735,
+   "end": 4.967
+  },
+  {
+   "w": "el",
+   "start": 4.987,
+   "end": 5.037
+  },
+  {
+   "w": "grifo.",
+   "start": 5.088,
+   "end": 6.743
+  }
+ ],
+ "chars": 83,
+ "vo": "Descongélalo despacio, en la nevera, de un día para otro, y acláralo bajo el grifo.",
+ "tempo": 1.15
+}

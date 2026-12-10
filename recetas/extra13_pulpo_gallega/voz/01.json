@@ -1,0 +1,98 @@
+{
+ "key": "b87ffe2c94e83162395474f7b26b031055db351e",
+ "words": [
+  {
+   "w": "Pulpo",
+   "start": 0.0,
+   "end": 0.353
+  },
+  {
+   "w": "a",
+   "start": 0.403,
+   "end": 0.434
+  },
+  {
+   "w": "la",
+   "start": 0.464,
+   "end": 0.525
+  },
+  {
+   "w": "gallega",
+   "start": 0.565,
+   "end": 0.868
+  },
+  {
+   "w": "tierno,",
+   "start": 0.909,
+   "end": 1.303
+  },
+  {
+   "w": "en",
+   "start": 1.443,
+   "end": 1.575
+  },
+  {
+   "w": "casa.",
+   "start": 1.616,
+   "end": 2.05
+  },
+  {
+   "w": "El",
+   "start": 2.534,
+   "end": 2.665
+  },
+  {
+   "w": "secreto",
+   "start": 2.726,
+   "end": 3.09
+  },
+  {
+   "w": "no",
+   "start": 3.16,
+   "end": 3.281
+  },
+  {
+   "w": "está",
+   "start": 3.331,
+   "end": 3.523
+  },
+  {
+   "w": "en",
+   "start": 3.584,
+   "end": 3.635
+  },
+  {
+   "w": "la",
+   "start": 3.685,
+   "end": 3.745
+  },
+  {
+   "w": "olla:",
+   "start": 3.806,
+   "end": 4.109
+  },
+  {
+   "w": "está",
+   "start": 4.23,
+   "end": 4.492
+  },
+  {
+   "w": "en",
+   "start": 4.634,
+   "end": 4.755
+  },
+  {
+   "w": "el",
+   "start": 4.816,
+   "end": 4.866
+  },
+  {
+   "w": "congelador.",
+   "start": 4.927,
+   "end": 5.775
+  }
+ ],
+ "chars": 89,
+ "vo": "Pulpo a la gallega tierno, en casa. El secreto no está en la olla: está en el congelador.",
+ "tempo": 1.15
+}

@@ -1,0 +1,108 @@
+{
+ "key": "720711ffcef2917176498c65f124876eb7fe36de",
+ "words": [
+  {
+   "w": "Déjalo",
+   "start": 0.0,
+   "end": 0.353
+  },
+  {
+   "w": "dentro",
+   "start": 0.394,
+   "end": 0.677
+  },
+  {
+   "w": "y",
+   "start": 0.707,
+   "end": 0.727
+  },
+  {
+   "w": "cuécelo",
+   "start": 0.777,
+   "end": 1.151
+  },
+  {
+   "w": "a",
+   "start": 1.181,
+   "end": 1.202
+  },
+  {
+   "w": "hervor",
+   "start": 1.222,
+   "end": 1.484
+  },
+  {
+   "w": "suave.",
+   "start": 1.544,
+   "end": 2.009
+  },
+  {
+   "w": "Desde",
+   "start": 3.221,
+   "end": 3.453
+  },
+  {
+   "w": "que",
+   "start": 3.503,
+   "end": 3.574
+  },
+  {
+   "w": "vuelve",
+   "start": 3.604,
+   "end": 3.897
+  },
+  {
+   "w": "a",
+   "start": 3.917,
+   "end": 3.937
+  },
+  {
+   "w": "hervir,",
+   "start": 3.968,
+   "end": 4.341
+  },
+  {
+   "w": "cuenta",
+   "start": 4.362,
+   "end": 4.674
+  },
+  {
+   "w": "de",
+   "start": 4.715,
+   "end": 4.785
+  },
+  {
+   "w": "dieciocho",
+   "start": 4.836,
+   "end": 5.341
+  },
+  {
+   "w": "a",
+   "start": 5.391,
+   "end": 5.422
+  },
+  {
+   "w": "veinte",
+   "start": 5.451,
+   "end": 5.724
+  },
+  {
+   "w": "minutos",
+   "start": 5.764,
+   "end": 6.158
+  },
+  {
+   "w": "por",
+   "start": 6.209,
+   "end": 6.33
+  },
+  {
+   "w": "kilo.",
+   "start": 6.39,
+   "end": 7.067
+  }
+ ],
+ "chars": 113,
+ "vo": "Déjalo dentro y cuécelo a hervor suave. Desde que vuelve a hervir, cuenta de dieciocho a veinte minutos por kilo.",
+ "tempo": 1.15
+}
