@@ -1,0 +1,68 @@
+{
+ "key": "006b19ae8f35f109acaa4f36c7dd915439adb370",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.283
+  },
+  {
+   "w": "lo",
+   "start": 0.323,
+   "end": 0.394
+  },
+  {
+   "w": "tienes",
+   "start": 0.424,
+   "end": 0.666
+  },
+  {
+   "w": "todo.",
+   "start": 0.717,
+   "end": 1.07
+  },
+  {
+   "w": "Guarda",
+   "start": 1.383,
+   "end": 1.656
+  },
+  {
+   "w": "el",
+   "start": 1.676,
+   "end": 1.737
+  },
+  {
+   "w": "vídeo",
+   "start": 1.787,
+   "end": 2.05
+  },
+  {
+   "w": "para",
+   "start": 2.09,
+   "end": 2.241
+  },
+  {
+   "w": "el",
+   "start": 2.262,
+   "end": 2.312
+  },
+  {
+   "w": "postre",
+   "start": 2.372,
+   "end": 2.705
+  },
+  {
+   "w": "de",
+   "start": 2.746,
+   "end": 2.817
+  },
+  {
+   "w": "Nochebuena.",
+   "start": 2.867,
+   "end": 3.756
+  }
+ ],
+ "chars": 66,
+ "vo": "Aquí lo tienes todo. Guarda el vídeo para el postre de Nochebuena.",
+ "tempo": 1.15
+}

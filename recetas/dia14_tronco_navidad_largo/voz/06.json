@@ -1,0 +1,138 @@
+{
+ "key": "46faaecd01390af305b7ddc9ba51015077d5f63a",
+ "words": [
+  {
+   "w": "Horno",
+   "start": 0.0,
+   "end": 0.353
+  },
+  {
+   "w": "a",
+   "start": 0.475,
+   "end": 0.616
+  },
+  {
+   "w": "ciento",
+   "start": 0.666,
+   "end": 0.959
+  },
+  {
+   "w": "ochenta",
+   "start": 0.999,
+   "end": 1.323
+  },
+  {
+   "w": "grados,",
+   "start": 1.363,
+   "end": 1.817
+  },
+  {
+   "w": "unos",
+   "start": 1.958,
+   "end": 2.19
+  },
+  {
+   "w": "diez",
+   "start": 2.241,
+   "end": 2.443
+  },
+  {
+   "w": "minutos.",
+   "start": 2.503,
+   "end": 3.14
+  },
+  {
+   "w": "Está",
+   "start": 3.331,
+   "end": 3.533
+  },
+  {
+   "w": "listo",
+   "start": 3.594,
+   "end": 3.826
+  },
+  {
+   "w": "cuando",
+   "start": 3.867,
+   "end": 4.058
+  },
+  {
+   "w": "recupera",
+   "start": 4.109,
+   "end": 4.472
+  },
+  {
+   "w": "la",
+   "start": 4.513,
+   "end": 4.563
+  },
+  {
+   "w": "forma",
+   "start": 4.614,
+   "end": 4.866
+  },
+  {
+   "w": "al",
+   "start": 4.906,
+   "end": 4.977
+  },
+  {
+   "w": "tocarlo.",
+   "start": 5.028,
+   "end": 5.573
+  },
+  {
+   "w": "Un",
+   "start": 6.138,
+   "end": 6.27
+  },
+  {
+   "w": "minuto",
+   "start": 6.3,
+   "end": 6.583
+  },
+  {
+   "w": "de",
+   "start": 6.633,
+   "end": 6.693
+  },
+  {
+   "w": "más",
+   "start": 6.743,
+   "end": 6.865
+  },
+  {
+   "w": "lo",
+   "start": 6.936,
+   "end": 7.027
+  },
+  {
+   "w": "seca,",
+   "start": 7.087,
+   "end": 7.491
+  },
+  {
+   "w": "y",
+   "start": 7.683,
+   "end": 7.743
+  },
+  {
+   "w": "seco",
+   "start": 7.834,
+   "end": 8.077
+  },
+  {
+   "w": "se",
+   "start": 8.127,
+   "end": 8.218
+  },
+  {
+   "w": "agrieta.",
+   "start": 8.238,
+   "end": 9.651
+  }
+ ],
+ "chars": 142,
+ "vo": "Horno a ciento ochenta grados, unos diez minutos. Está listo cuando recupera la forma al tocarlo. Un minuto de más lo seca, y seco se agrieta.",
+ "tempo": 1.15
+}

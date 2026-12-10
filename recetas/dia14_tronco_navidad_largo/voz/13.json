@@ -1,0 +1,93 @@
+{
+ "key": "daadf0f1abe82ba78b61c7e199e1a726f32650d7",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.495
+  },
+  {
+   "w": "a",
+   "start": 0.565,
+   "end": 0.585
+  },
+  {
+   "w": "quien",
+   "start": 0.646,
+   "end": 0.817
+  },
+  {
+   "w": "siempre",
+   "start": 0.878,
+   "end": 1.242
+  },
+  {
+   "w": "se",
+   "start": 1.282,
+   "end": 1.363
+  },
+  {
+   "w": "le",
+   "start": 1.403,
+   "end": 1.474
+  },
+  {
+   "w": "rompe",
+   "start": 1.524,
+   "end": 1.787
+  },
+  {
+   "w": "el",
+   "start": 1.807,
+   "end": 1.857
+  },
+  {
+   "w": "brazo",
+   "start": 1.908,
+   "end": 2.161
+  },
+  {
+   "w": "de",
+   "start": 2.211,
+   "end": 2.271
+  },
+  {
+   "w": "gitano.",
+   "start": 2.312,
+   "end": 2.837
+  },
+  {
+   "w": "Y",
+   "start": 3.029,
+   "end": 3.099
+  },
+  {
+   "w": "mañana,",
+   "start": 3.16,
+   "end": 3.604
+  },
+  {
+   "w": "otra",
+   "start": 3.796,
+   "end": 4.129
+  },
+  {
+   "w": "receta",
+   "start": 4.22,
+   "end": 4.573
+  },
+  {
+   "w": "de",
+   "start": 4.614,
+   "end": 4.674
+  },
+  {
+   "w": "Navidad.",
+   "start": 4.724,
+   "end": 5.33
+  }
+ ],
+ "chars": 91,
+ "vo": "Mándaselo a quien siempre se le rompe el brazo de gitano. Y mañana, otra receta de Navidad.",
+ "tempo": 1.15
+}

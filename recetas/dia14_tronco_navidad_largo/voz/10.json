@@ -1,0 +1,83 @@
+{
+ "key": "07fce23fa0ad1e0e51a5026d3956a26fe4861fc7",
+ "words": [
+  {
+   "w": "Ya",
+   "start": 0.0,
+   "end": 0.131
+  },
+  {
+   "w": "frío,",
+   "start": 0.192,
+   "end": 0.545
+  },
+  {
+   "w": "desenrolla",
+   "start": 0.596,
+   "end": 1.121
+  },
+  {
+   "w": "con",
+   "start": 1.171,
+   "end": 1.282
+  },
+  {
+   "w": "cuidado,",
+   "start": 1.333,
+   "end": 1.807
+  },
+  {
+   "w": "despega",
+   "start": 1.837,
+   "end": 2.181
+  },
+  {
+   "w": "el",
+   "start": 2.201,
+   "end": 2.241
+  },
+  {
+   "w": "papel,",
+   "start": 2.302,
+   "end": 2.676
+  },
+  {
+   "w": "extiende",
+   "start": 2.817,
+   "end": 3.291
+  },
+  {
+   "w": "la",
+   "start": 3.342,
+   "end": 3.403
+  },
+  {
+   "w": "nata",
+   "start": 3.453,
+   "end": 3.725
+  },
+  {
+   "w": "y",
+   "start": 3.776,
+   "end": 3.796
+  },
+  {
+   "w": "vuelve",
+   "start": 3.857,
+   "end": 4.2
+  },
+  {
+   "w": "a",
+   "start": 4.23,
+   "end": 4.25
+  },
+  {
+   "w": "enrollar.",
+   "start": 4.301,
+   "end": 5.694
+  }
+ ],
+ "chars": 88,
+ "vo": "Ya frío, desenrolla con cuidado, despega el papel, extiende la nata y vuelve a enrollar.",
+ "tempo": 1.15
+}

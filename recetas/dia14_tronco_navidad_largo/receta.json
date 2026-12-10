@@ -1,0 +1,164 @@
+{
+  "slug": "dia14_tronco_navidad_largo",
+  "day": 14,
+  "name": "Tronco de Navidad que no se rompe (versión larga)",
+  "theme": "TL",
+  "voice": {
+    "id": "XJPGNjKfwXiN0kGtutbV",
+    "name": "Gonzalo Varela - Vivid & Natural",
+    "settings": {"stability": 0.45, "style": 0.35, "speed": 1.08}
+  },
+  "music": {"bpm": 92, "volume": 0.28},
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Día 14 · 24 recetas de Navidad",
+      "title": "Tronco de Navidad<br>*que no se rompe*",
+      "titleSize": 108,
+      "sub": "el truco: enrollarlo en caliente",
+      "subTop": 590,
+      "illus": {"type": "tronco", "instant": true, "top": 760, "w": 1000, "left": 20, "slice": true, "sugar": true, "fallTop": -30},
+      "subs": false,
+      "sfx": [{"type": "whoosh", "t": 0.05, "gain": 0.6}],
+      "vo": "Tronco de Navidad que no se rompe al enrollar. El truco está en enrollarlo recién salido del horno, con su papel."
+    },
+    {
+      "type": "ingredients",
+      "badge": "8–10 raciones · bandeja de 30 × 40 cm",
+      "title": "Ingredientes",
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 7,
+      "groups": [
+        {"name": "Bizcocho", "items": [
+          ["🥚", "<b>4</b> huevos L, a temperatura ambiente"],
+          ["🥄", "<b>120 g</b> de azúcar"],
+          ["🌾", "<b>100 g</b> de harina de trigo floja"],
+          ["🍫", "<b>20 g</b> de cacao puro en polvo"],
+          ["🧂", "<b>1</b> pizca de sal"]
+        ]},
+        {"name": "Relleno", "items": [
+          ["🥛", "<b>300 ml</b> de nata para montar, muy fría"],
+          ["❄️", "<b>30 g</b> de azúcar glas"]
+        ]},
+        {"name": "Cobertura", "items": [
+          ["🍫", "<b>200 g</b> de chocolate negro"],
+          ["🥛", "<b>200 ml</b> de nata para montar"],
+          ["✨", "Azúcar glas para decorar"]
+        ]}
+      ],
+      "vo": "Para ocho o diez raciones, en una bandeja de treinta por cuarenta. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "title": "Bate hasta que *triplique*",
+      "chips": [["🥚", "<b>4</b> huevos L"], ["🥄", "<b>120 g</b> de azúcar"], ["⏱️", "<b>8–10 min</b>"]],
+      "illus": {"type": "bol", "top": 800, "mode": "whip", "dropFrom": -40},
+      "sfx": [{"type": "pop", "t": 0.3, "gain": 0.4}, {"type": "pop", "t": 0.5, "gain": 0.4}, {"type": "pop", "t": 0.7, "gain": 0.4}, {"type": "pop", "t": 0.9, "gain": 0.4}, {"type": "boil", "at": 0.25, "durFrac": 0.6, "gain": 0.3}],
+      "vo": "Bate cuatro huevos con ciento veinte gramos de azúcar, de ocho a diez minutos, hasta que tripliquen. No lleva levadura: ese aire es lo que lo hace esponjoso."
+    },
+    {
+      "type": "step",
+      "title": "Tamiza y *mezcla suave*",
+      "chips": [["🌾", "<b>100 g</b> de harina"], ["🍫", "<b>20 g</b> de cacao"], ["🥄", "de abajo arriba"]],
+      "illus": {"type": "bol", "top": 800, "mode": "fold"},
+      "sfx": [{"type": "pour", "at": 0.12, "durFrac": 0.4, "gain": 0.35}, {"type": "whoosh", "at": 0.6, "gain": 0.3}, {"type": "whoosh", "at": 0.8, "gain": 0.3}],
+      "vo": "Tamiza encima cien gramos de harina y veinte de cacao, en dos veces, y mezcla con espátula, de abajo arriba, para no bajar el batido."
+    },
+    {
+      "type": "step",
+      "title": "Extiende *en la bandeja*",
+      "chips": [["📄", "sobre papel de horno"]],
+      "illus": {"type": "bandeja", "top": 700},
+      "sfx": [{"type": "pour", "at": 0.1, "dur": 1.2, "gain": 0.4}, {"type": "whoosh", "at": 0.35, "gain": 0.3}, {"type": "whoosh", "at": 0.5, "gain": 0.3}, {"type": "pop", "at": 0.72, "gain": 0.45}],
+      "vo": "Extiende la masa en la bandeja, sobre papel de horno, con un centímetro de grosor."
+    },
+    {
+      "type": "step",
+      "title": "Horno: *lo justo*",
+      "chips": [["🌡️", "<b>180 °C</b>"], ["⏱️", "unos <b>10 min</b>"], ["👆", "listo si recupera la forma al tocarlo"]],
+      "illus": {"type": "horno", "top": 770, "temp": 180, "timer": 10},
+      "sfx": [{"type": "sizzle", "at": 0.1, "durFrac": 0.6, "gain": 0.3}, {"type": "ding", "at": 0.66, "gain": 0.55}],
+      "vo": "Horno a ciento ochenta grados, unos diez minutos. Está listo cuando recupera la forma al tocarlo. Un minuto de más lo seca, y seco se agrieta."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El truco",
+      "title": "Enróllalo *en caliente*",
+      "chips": [["📄", "con su papel, sin apretar"], ["⏱️", "enfriar <b>45 min</b>"]],
+      "illus": {"type": "seq", "top": 720, "parts": [
+        {"type": "rollo", "mode": "hot", "from": 0, "to": 0.48},
+        {"type": "rollo", "mode": "memory", "from": 0.48, "to": 0.76},
+        {"type": "rollo", "mode": "crack", "from": 0.76, "to": 1}
+      ]},
+      "sfx": [{"type": "ding", "t": 0.05, "gain": 0.5}, {"type": "whoosh", "at": 0.12, "gain": 0.35}, {"type": "pop", "at": 0.3, "gain": 0.45}, {"type": "crunch", "at": 0.88, "gain": 0.5}, {"type": "crunch", "at": 0.92, "gain": 0.4}],
+      "vo": "El truco: nada más salir, enróllalo con su papel, sin apretar, y déjalo enfriar así, unos cuarenta y cinco minutos. Caliente es flexible, y al enfriarse enrollado guarda la curva. Si se enfría plano, se agrieta al enrollarlo."
+    },
+    {
+      "type": "step",
+      "title": "Ganache: *nata y chocolate*",
+      "titleSize": 88,
+      "chips": [["🍫", "<b>200 g</b> de chocolate negro"], ["🥛", "<b>200 ml</b> de nata"], ["⏱️", "espera <b>2 min</b> y remueve"]],
+      "illus": {"type": "bol", "top": 810, "mode": "ganache"},
+      "sfx": [{"type": "clink", "at": 0.06, "gain": 0.4}, {"type": "pour", "at": 0.3, "durFrac": 0.22, "gain": 0.5}, {"type": "whoosh", "at": 0.72, "gain": 0.3}],
+      "vo": "Mientras, la ganache: calienta doscientos mililitros de nata hasta que empiece a hervir y viértela sobre doscientos gramos de chocolate negro troceado. Espera dos minutos, remueve y deja que espese."
+    },
+    {
+      "type": "step",
+      "title": "Monta *la nata*",
+      "chips": [["🥛", "<b>300 ml</b> muy fría"], ["❄️", "<b>30 g</b> de azúcar glas"]],
+      "illus": {"type": "bol", "top": 730, "mode": "nata"},
+      "sfx": [{"type": "pour", "at": 0.1, "dur": 1.0, "gain": 0.35}, {"type": "boil", "at": 0.3, "durFrac": 0.6, "gain": 0.3}],
+      "vo": "Monta trescientos mililitros de nata muy fría con treinta gramos de azúcar glas."
+    },
+    {
+      "type": "step",
+      "title": "Rellena y *enrolla*",
+      "chips": [["📄", "despega el papel con cuidado"]],
+      "illus": {"type": "rollo", "top": 700, "mode": "fill"},
+      "sfx": [{"type": "whoosh", "at": 0.08, "gain": 0.35}, {"type": "splash", "at": 0.38, "gain": 0.3}, {"type": "whoosh", "at": 0.6, "gain": 0.35}],
+      "vo": "Ya frío, desenrolla con cuidado, despega el papel, extiende la nata y vuelve a enrollar."
+    },
+    {
+      "type": "step",
+      "title": "Ganache y *tenedor*",
+      "chips": [["🍴", "raya la corteza"], ["✨", "azúcar glas"], ["🩹", "la ganache tapa las grietas"]],
+      "illus": {"type": "tronco", "top": 800, "mode": "cover", "sugar": true, "fallTop": -30},
+      "sfx": [{"type": "pour", "at": 0.1, "durFrac": 0.25, "gain": 0.4}, {"type": "knife", "at": 0.45, "gain": 0.3}, {"type": "pop", "at": 0.8, "gain": 0.5}],
+      "vo": "Cubre con la ganache, ráyala con un tenedor y espolvorea azúcar glas. ¿Una grieta pequeña? La ganache la tapa."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 7,
+      "items": [
+        ["8–10 min", "Batir 4 huevos + 120 g de azúcar"],
+        ["Tamizar", "100 g de harina + 20 g de cacao"],
+        ["1 cm", "Extender en bandeja de 30 × 40 cm"],
+        ["10 min", "Horno a 180 °C"],
+        ["45 min", "<b>Enrollar en caliente</b>, con su papel"],
+        ["Ganache", "200 g de chocolate + 200 ml de nata"],
+        ["Montar", "300 ml de nata + 30 g de azúcar glas"],
+        ["Rellenar", "Desenrollar, nata y enrollar"],
+        ["Final", "Ganache, tenedor y azúcar glas"]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo para el postre de Nochebuena."
+    },
+    {
+      "type": "outro",
+      "title": "¡Que *aproveche*!",
+      "titleSize": 130,
+      "emoji": "🎄",
+      "emojiTop": 900,
+      "sub": "Mándaselo a quien siempre se le rompe el brazo de gitano",
+      "subTop": 1110,
+      "sfx": [{"type": "ding", "at": 0.1, "gain": 0.5}],
+      "vo": "Mándaselo a quien siempre se le rompe el brazo de gitano. Y mañana, otra receta de Navidad."
+    }
+  ]
+}

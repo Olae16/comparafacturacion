@@ -1,0 +1,158 @@
+{
+ "key": "09f27dae78444df645284db5806007bbf8c06482",
+ "words": [
+  {
+   "w": "Mientras,",
+   "start": 0.0,
+   "end": 0.484
+  },
+  {
+   "w": "la",
+   "start": 0.576,
+   "end": 0.657
+  },
+  {
+   "w": "ganache:",
+   "start": 0.707,
+   "end": 1.292
+  },
+  {
+   "w": "calienta",
+   "start": 1.463,
+   "end": 1.868
+  },
+  {
+   "w": "doscientos",
+   "start": 1.908,
+   "end": 2.332
+  },
+  {
+   "w": "mililitros",
+   "start": 2.393,
+   "end": 2.887
+  },
+  {
+   "w": "de",
+   "start": 2.928,
+   "end": 2.978
+  },
+  {
+   "w": "nata",
+   "start": 3.018,
+   "end": 3.25
+  },
+  {
+   "w": "hasta",
+   "start": 3.281,
+   "end": 3.483
+  },
+  {
+   "w": "que",
+   "start": 3.523,
+   "end": 3.584
+  },
+  {
+   "w": "empiece",
+   "start": 3.604,
+   "end": 3.927
+  },
+  {
+   "w": "a",
+   "start": 3.968,
+   "end": 3.988
+  },
+  {
+   "w": "hervir",
+   "start": 4.018,
+   "end": 4.341
+  },
+  {
+   "w": "y",
+   "start": 4.603,
+   "end": 4.695
+  },
+  {
+   "w": "viértela",
+   "start": 4.755,
+   "end": 5.159
+  },
+  {
+   "w": "sobre",
+   "start": 5.21,
+   "end": 5.431
+  },
+  {
+   "w": "doscientos",
+   "start": 5.472,
+   "end": 5.926
+  },
+  {
+   "w": "gramos",
+   "start": 5.966,
+   "end": 6.279
+  },
+  {
+   "w": "de",
+   "start": 6.32,
+   "end": 6.381
+  },
+  {
+   "w": "chocolate",
+   "start": 6.421,
+   "end": 6.855
+  },
+  {
+   "w": "negro",
+   "start": 6.946,
+   "end": 7.188
+  },
+  {
+   "w": "troceado.",
+   "start": 7.229,
+   "end": 7.855
+  },
+  {
+   "w": "Espera",
+   "start": 8.117,
+   "end": 8.47
+  },
+  {
+   "w": "dos",
+   "start": 8.521,
+   "end": 8.642
+  },
+  {
+   "w": "minutos,",
+   "start": 8.692,
+   "end": 9.248
+  },
+  {
+   "w": "remueve",
+   "start": 9.561,
+   "end": 10.015
+  },
+  {
+   "w": "y",
+   "start": 10.136,
+   "end": 10.227
+  },
+  {
+   "w": "deja",
+   "start": 10.297,
+   "end": 10.52
+  },
+  {
+   "w": "que",
+   "start": 10.57,
+   "end": 10.641
+  },
+  {
+   "w": "espese.",
+   "start": 10.671,
+   "end": 11.59
+  }
+ ],
+ "chars": 198,
+ "vo": "Mientras, la ganache: calienta doscientos mililitros de nata hasta que empiece a hervir y viértela sobre doscientos gramos de chocolate negro troceado. Espera dos minutos, remueve y deja que espese.",
+ "tempo": 1.15
+}

@@ -1,0 +1,133 @@
+{
+ "key": "9ea396000b922744a0f8227f8a969a39132fbb73",
+ "words": [
+  {
+   "w": "Tamiza",
+   "start": 0.0,
+   "end": 0.333
+  },
+  {
+   "w": "encima",
+   "start": 0.363,
+   "end": 0.707
+  },
+  {
+   "w": "cien",
+   "start": 0.757,
+   "end": 0.939
+  },
+  {
+   "w": "gramos",
+   "start": 0.99,
+   "end": 1.282
+  },
+  {
+   "w": "de",
+   "start": 1.312,
+   "end": 1.353
+  },
+  {
+   "w": "harina",
+   "start": 1.383,
+   "end": 1.656
+  },
+  {
+   "w": "y",
+   "start": 1.717,
+   "end": 1.757
+  },
+  {
+   "w": "veinte",
+   "start": 1.817,
+   "end": 2.09
+  },
+  {
+   "w": "de",
+   "start": 2.14,
+   "end": 2.211
+  },
+  {
+   "w": "cacao,",
+   "start": 2.262,
+   "end": 2.766
+  },
+  {
+   "w": "en",
+   "start": 2.989,
+   "end": 3.11
+  },
+  {
+   "w": "dos",
+   "start": 3.16,
+   "end": 3.271
+  },
+  {
+   "w": "veces,",
+   "start": 3.322,
+   "end": 3.766
+  },
+  {
+   "w": "y",
+   "start": 3.907,
+   "end": 3.968
+  },
+  {
+   "w": "mezcla",
+   "start": 4.028,
+   "end": 4.31
+  },
+  {
+   "w": "con",
+   "start": 4.351,
+   "end": 4.483
+  },
+  {
+   "w": "espátula,",
+   "start": 4.533,
+   "end": 5.138
+  },
+  {
+   "w": "de",
+   "start": 5.28,
+   "end": 5.361
+  },
+  {
+   "w": "abajo",
+   "start": 5.401,
+   "end": 5.694
+  },
+  {
+   "w": "arriba,",
+   "start": 5.724,
+   "end": 6.229
+  },
+  {
+   "w": "para",
+   "start": 6.32,
+   "end": 6.532
+  },
+  {
+   "w": "no",
+   "start": 6.583,
+   "end": 6.653
+  },
+  {
+   "w": "bajar",
+   "start": 6.703,
+   "end": 6.946
+  },
+  {
+   "w": "el",
+   "start": 6.986,
+   "end": 7.037
+  },
+  {
+   "w": "batido.",
+   "start": 7.087,
+   "end": 8.157
+  }
+ ],
+ "chars": 133,
+ "vo": "Tamiza encima cien gramos de harina y veinte de cacao, en dos veces, y mezcla con espátula, de abajo arriba, para no bajar el batido.",
+ "tempo": 1.15
+}

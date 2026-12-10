@@ -1,0 +1,198 @@
+{
+ "key": "a171aebd001aaad23e54067dd37806b11b8c4d06",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "truco:",
+   "start": 0.202,
+   "end": 0.717
+  },
+  {
+   "w": "nada",
+   "start": 0.858,
+   "end": 1.04
+  },
+  {
+   "w": "más",
+   "start": 1.08,
+   "end": 1.202
+  },
+  {
+   "w": "salir,",
+   "start": 1.222,
+   "end": 1.595
+  },
+  {
+   "w": "enróllalo",
+   "start": 1.717,
+   "end": 2.251
+  },
+  {
+   "w": "con",
+   "start": 2.302,
+   "end": 2.413
+  },
+  {
+   "w": "su",
+   "start": 2.443,
+   "end": 2.523
+  },
+  {
+   "w": "papel,",
+   "start": 2.575,
+   "end": 2.989
+  },
+  {
+   "w": "sin",
+   "start": 3.039,
+   "end": 3.221
+  },
+  {
+   "w": "apretar,",
+   "start": 3.271,
+   "end": 3.745
+  },
+  {
+   "w": "y",
+   "start": 3.837,
+   "end": 3.897
+  },
+  {
+   "w": "déjalo",
+   "start": 3.957,
+   "end": 4.23
+  },
+  {
+   "w": "enfriar",
+   "start": 4.26,
+   "end": 4.654
+  },
+  {
+   "w": "así,",
+   "start": 4.715,
+   "end": 4.987
+  },
+  {
+   "w": "unos",
+   "start": 5.129,
+   "end": 5.32
+  },
+  {
+   "w": "cuarenta",
+   "start": 5.381,
+   "end": 5.663
+  },
+  {
+   "w": "y",
+   "start": 5.683,
+   "end": 5.714
+  },
+  {
+   "w": "cinco",
+   "start": 5.734,
+   "end": 5.966
+  },
+  {
+   "w": "minutos.",
+   "start": 6.017,
+   "end": 6.542
+  },
+  {
+   "w": "Caliente",
+   "start": 6.764,
+   "end": 7.168
+  },
+  {
+   "w": "es",
+   "start": 7.209,
+   "end": 7.269
+  },
+  {
+   "w": "flexible,",
+   "start": 7.31,
+   "end": 7.956
+  },
+  {
+   "w": "y",
+   "start": 8.147,
+   "end": 8.197
+  },
+  {
+   "w": "al",
+   "start": 8.238,
+   "end": 8.289
+  },
+  {
+   "w": "enfriarse",
+   "start": 8.339,
+   "end": 8.793
+  },
+  {
+   "w": "enrollado",
+   "start": 8.814,
+   "end": 9.248
+  },
+  {
+   "w": "guarda",
+   "start": 9.439,
+   "end": 9.763
+  },
+  {
+   "w": "la",
+   "start": 9.803,
+   "end": 9.853
+  },
+  {
+   "w": "curva.",
+   "start": 9.894,
+   "end": 10.348
+  },
+  {
+   "w": "Si",
+   "start": 10.57,
+   "end": 10.681
+  },
+  {
+   "w": "se",
+   "start": 10.731,
+   "end": 10.792
+  },
+  {
+   "w": "enfría",
+   "start": 10.812,
+   "end": 11.115
+  },
+  {
+   "w": "plano,",
+   "start": 11.165,
+   "end": 11.57
+  },
+  {
+   "w": "se",
+   "start": 11.71,
+   "end": 11.811
+  },
+  {
+   "w": "agrieta",
+   "start": 11.852,
+   "end": 12.236
+  },
+  {
+   "w": "al",
+   "start": 12.266,
+   "end": 12.347
+  },
+  {
+   "w": "enrollarlo.",
+   "start": 12.407,
+   "end": 13.285
+  }
+ ],
+ "chars": 225,
+ "vo": "El truco: nada más salir, enróllalo con su papel, sin apretar, y déjalo enfriar así, unos cuarenta y cinco minutos. Caliente es flexible, y al enfriarse enrollado guarda la curva. Si se enfría plano, se agrieta al enrollarlo.",
+ "tempo": 1.15
+}

@@ -1,0 +1,113 @@
+{
+ "key": "7dd519ba9982cfd096d9c8b0a37c142e2e80816f",
+ "words": [
+  {
+   "w": "Tronco",
+   "start": 0.0,
+   "end": 0.394
+  },
+  {
+   "w": "de",
+   "start": 0.434,
+   "end": 0.495
+  },
+  {
+   "w": "Navidad",
+   "start": 0.535,
+   "end": 0.889
+  },
+  {
+   "w": "que",
+   "start": 0.949,
+   "end": 1.02
+  },
+  {
+   "w": "no",
+   "start": 1.08,
+   "end": 1.161
+  },
+  {
+   "w": "se",
+   "start": 1.211,
+   "end": 1.282
+  },
+  {
+   "w": "rompe",
+   "start": 1.333,
+   "end": 1.595
+  },
+  {
+   "w": "al",
+   "start": 1.625,
+   "end": 1.676
+  },
+  {
+   "w": "enrollar.",
+   "start": 1.737,
+   "end": 2.352
+  },
+  {
+   "w": "El",
+   "start": 2.615,
+   "end": 2.746
+  },
+  {
+   "w": "truco",
+   "start": 2.807,
+   "end": 3.069
+  },
+  {
+   "w": "está",
+   "start": 3.099,
+   "end": 3.261
+  },
+  {
+   "w": "en",
+   "start": 3.322,
+   "end": 3.382
+  },
+  {
+   "w": "enrollarlo",
+   "start": 3.443,
+   "end": 3.968
+  },
+  {
+   "w": "recién",
+   "start": 4.028,
+   "end": 4.321
+  },
+  {
+   "w": "salido",
+   "start": 4.371,
+   "end": 4.674
+  },
+  {
+   "w": "del",
+   "start": 4.724,
+   "end": 4.836
+  },
+  {
+   "w": "horno,",
+   "start": 4.877,
+   "end": 5.29
+  },
+  {
+   "w": "con",
+   "start": 5.462,
+   "end": 5.613
+  },
+  {
+   "w": "su",
+   "start": 5.663,
+   "end": 5.744
+  },
+  {
+   "w": "papel.",
+   "start": 5.785,
+   "end": 6.461
+  }
+ ],
+ "chars": 113,
+ "vo": "Tronco de Navidad que no se rompe al enrollar. El truco está en enrollarlo recién salido del horno, con su papel.",
+ "tempo": 1.15
+}

@@ -1,0 +1,24 @@
+/* Día 14 (versión larga) · estilo "bosque de Navidad": verde abeto de noche, luces cálidas, chocolate y azúcar glas.
+   Sin nieve por delante: nada animado pasa por encima de los textos. */
+.TL{background:radial-gradient(120% 70% at 50% 58%,#1c5a43 0%,#0e3527 48%,#061a13 100%);color:#FFF6E6;--acc:#FFD27A}
+.TL #snow{display:none}
+.TL .badge{display:inline-block;background:#C8352B;color:#FFF6E6;font:800 28px Inter;letter-spacing:3px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.TL .title{font:400 104px/1.04 'DM Serif Display';color:#FFF6E6;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.TL .title em{font-style:normal;color:#FFD27A}
+.TL .sub{font:700 62px/1.12 Caveat;color:#FFE7B8}
+/* cifras siempre en Inter 800: números sólidos que se leen en pequeño */
+.TL .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(6,26,19,.72);border:2px solid rgba(255,210,122,.6);font:600 38px Inter;color:#FFF6E6;white-space:nowrap}
+.TL .chip b{font-weight:800;color:#FFD27A;margin-right:-4px}
+.TL .chip.cta{color:#0b2a1f!important}
+.TL .card{background:rgba(6,26,19,.78);border:3px solid rgba(255,210,122,.55);border-radius:36px;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.TL .row{color:#FFF6E6;font-size:38px}.TL .row b{font-weight:800;color:#FFD27A}.TL .grp{color:#FF8E86}
+.TL .tl{color:#FFF6E6;font-size:36px;gap:22px;padding:19px 0}
+.TL .tl .tt{font:800 36px Inter;color:#FFD27A;width:196px;letter-spacing:-.5px}
+.TL .tl .dot{background:#FFD27A;box-shadow:0 0 0 6px #0b2a1f,0 0 0 9px rgba(255,210,122,.5)}
+.TL .tl b{font-weight:800;color:#FFD27A}
+.TL .tlwrap:before{left:228px;background:#FFD27A}
+.TL #progress div{background:rgba(255,246,230,.18)}.TL #progress i{background:#FFD27A}
+.TL #subs span.box{background:rgba(6,26,19,.9);color:#FFF6E6}.TL #subs b.on{color:#FFD27A}
+.luz14{position:absolute;border-radius:50%;filter:blur(28px)}
+.tag14{position:absolute;font:800 38px Inter;white-space:nowrap;padding:10px 26px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.tag14 .emo{margin-right:10px}

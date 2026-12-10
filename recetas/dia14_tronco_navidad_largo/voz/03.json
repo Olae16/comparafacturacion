@@ -1,0 +1,148 @@
+{
+ "key": "14ffc909fbd03a32f73e9d3913004b6b77ce033e",
+ "words": [
+  {
+   "w": "Bate",
+   "start": 0.0,
+   "end": 0.293
+  },
+  {
+   "w": "cuatro",
+   "start": 0.343,
+   "end": 0.646
+  },
+  {
+   "w": "huevos",
+   "start": 0.666,
+   "end": 0.949
+  },
+  {
+   "w": "con",
+   "start": 1.01,
+   "end": 1.13
+  },
+  {
+   "w": "ciento",
+   "start": 1.171,
+   "end": 1.423
+  },
+  {
+   "w": "veinte",
+   "start": 1.463,
+   "end": 1.686
+  },
+  {
+   "w": "gramos",
+   "start": 1.717,
+   "end": 1.989
+  },
+  {
+   "w": "de",
+   "start": 2.019,
+   "end": 2.059
+  },
+  {
+   "w": "azúcar,",
+   "start": 2.11,
+   "end": 2.575
+  },
+  {
+   "w": "de",
+   "start": 2.604,
+   "end": 2.676
+  },
+  {
+   "w": "ocho",
+   "start": 2.746,
+   "end": 2.989
+  },
+  {
+   "w": "a",
+   "start": 3.049,
+   "end": 3.079
+  },
+  {
+   "w": "diez",
+   "start": 3.119,
+   "end": 3.301
+  },
+  {
+   "w": "minutos,",
+   "start": 3.352,
+   "end": 3.927
+  },
+  {
+   "w": "hasta",
+   "start": 4.049,
+   "end": 4.331
+  },
+  {
+   "w": "que",
+   "start": 4.371,
+   "end": 4.432
+  },
+  {
+   "w": "tripliquen.",
+   "start": 4.472,
+   "end": 5.179
+  },
+  {
+   "w": "No",
+   "start": 5.593,
+   "end": 5.714
+  },
+  {
+   "w": "lleva",
+   "start": 5.744,
+   "end": 5.946
+  },
+  {
+   "w": "levadura:",
+   "start": 5.987,
+   "end": 6.572
+  },
+  {
+   "w": "ese",
+   "start": 6.795,
+   "end": 7.027
+  },
+  {
+   "w": "aire",
+   "start": 7.067,
+   "end": 7.299
+  },
+  {
+   "w": "es",
+   "start": 7.47,
+   "end": 7.632
+  },
+  {
+   "w": "lo",
+   "start": 7.693,
+   "end": 7.774
+  },
+  {
+   "w": "que",
+   "start": 7.824,
+   "end": 7.895
+  },
+  {
+   "w": "lo",
+   "start": 7.935,
+   "end": 8.026
+  },
+  {
+   "w": "hace",
+   "start": 8.077,
+   "end": 8.289
+  },
+  {
+   "w": "esponjoso.",
+   "start": 8.319,
+   "end": 9.692
+  }
+ ],
+ "chars": 157,
+ "vo": "Bate cuatro huevos con ciento veinte gramos de azúcar, de ocho a diez minutos, hasta que tripliquen. No lleva levadura: ese aire es lo que lo hace esponjoso.",
+ "tempo": 1.15
+}

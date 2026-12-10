@@ -1,0 +1,103 @@
+{
+ "key": "25be85c905b95652954f04a4970ae9eeed12362d",
+ "words": [
+  {
+   "w": "Cubre",
+   "start": 0.0,
+   "end": 0.363
+  },
+  {
+   "w": "con",
+   "start": 0.414,
+   "end": 0.535
+  },
+  {
+   "w": "la",
+   "start": 0.565,
+   "end": 0.626
+  },
+  {
+   "w": "ganache,",
+   "start": 0.677,
+   "end": 1.252
+  },
+  {
+   "w": "ráyala",
+   "start": 1.514,
+   "end": 1.848
+  },
+  {
+   "w": "con",
+   "start": 1.908,
+   "end": 2.03
+  },
+  {
+   "w": "un",
+   "start": 2.09,
+   "end": 2.14
+  },
+  {
+   "w": "tenedor",
+   "start": 2.19,
+   "end": 2.575
+  },
+  {
+   "w": "y",
+   "start": 2.837,
+   "end": 2.897
+  },
+  {
+   "w": "espolvorea",
+   "start": 2.958,
+   "end": 3.624
+  },
+  {
+   "w": "azúcar",
+   "start": 3.766,
+   "end": 4.24
+  },
+  {
+   "w": "glas.",
+   "start": 4.301,
+   "end": 4.826
+  },
+  {
+   "w": "¿Una",
+   "start": 5.593,
+   "end": 5.896
+  },
+  {
+   "w": "grieta",
+   "start": 5.937,
+   "end": 6.209
+  },
+  {
+   "w": "pequeña?",
+   "start": 6.25,
+   "end": 6.865
+  },
+  {
+   "w": "La",
+   "start": 7.43,
+   "end": 7.551
+  },
+  {
+   "w": "ganache",
+   "start": 7.592,
+   "end": 7.976
+  },
+  {
+   "w": "la",
+   "start": 8.026,
+   "end": 8.107
+  },
+  {
+   "w": "tapa.",
+   "start": 8.157,
+   "end": 9.126
+  }
+ ],
+ "chars": 110,
+ "vo": "Cubre con la ganache, ráyala con un tenedor y espolvorea azúcar glas. ¿Una grieta pequeña? La ganache la tapa.",
+ "tempo": 1.15
+}

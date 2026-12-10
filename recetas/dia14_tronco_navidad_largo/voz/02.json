@@ -1,0 +1,108 @@
+{
+ "key": "f4ea95fbf69641bb978cdf8ce52ae0a40c593d65",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.202
+  },
+  {
+   "w": "ocho",
+   "start": 0.252,
+   "end": 0.454
+  },
+  {
+   "w": "o",
+   "start": 0.475,
+   "end": 0.495
+  },
+  {
+   "w": "diez",
+   "start": 0.545,
+   "end": 0.727
+  },
+  {
+   "w": "raciones,",
+   "start": 0.848,
+   "end": 1.434
+  },
+  {
+   "w": "en",
+   "start": 1.524,
+   "end": 1.616
+  },
+  {
+   "w": "una",
+   "start": 1.676,
+   "end": 1.787
+  },
+  {
+   "w": "bandeja",
+   "start": 1.817,
+   "end": 2.14
+  },
+  {
+   "w": "de",
+   "start": 2.19,
+   "end": 2.262
+  },
+  {
+   "w": "treinta",
+   "start": 2.302,
+   "end": 2.604
+  },
+  {
+   "w": "por",
+   "start": 2.645,
+   "end": 2.757
+  },
+  {
+   "w": "cuarenta.",
+   "start": 2.807,
+   "end": 3.382
+  },
+  {
+   "w": "Guarda",
+   "start": 3.604,
+   "end": 3.887
+  },
+  {
+   "w": "el",
+   "start": 3.907,
+   "end": 3.968
+  },
+  {
+   "w": "vídeo:",
+   "start": 4.018,
+   "end": 4.442
+  },
+  {
+   "w": "las",
+   "start": 4.634,
+   "end": 4.776
+  },
+  {
+   "w": "cantidades,",
+   "start": 4.816,
+   "end": 5.391
+  },
+  {
+   "w": "en",
+   "start": 5.512,
+   "end": 5.593
+  },
+  {
+   "w": "la",
+   "start": 5.654,
+   "end": 5.714
+  },
+  {
+   "w": "descripción.",
+   "start": 5.764,
+   "end": 6.986
+  }
+ ],
+ "chars": 118,
+ "vo": "Para ocho o diez raciones, en una bandeja de treinta por cuarenta. Guarda el vídeo: las cantidades, en la descripción.",
+ "tempo": 1.15
+}

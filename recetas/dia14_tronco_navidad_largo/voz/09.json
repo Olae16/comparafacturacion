@@ -1,0 +1,73 @@
+{
+ "key": "9858e409b75f663bdee4c35e974287960e0547cb",
+ "words": [
+  {
+   "w": "Monta",
+   "start": 0.0,
+   "end": 0.333
+  },
+  {
+   "w": "trescientos",
+   "start": 0.374,
+   "end": 0.929
+  },
+  {
+   "w": "mililitros",
+   "start": 0.99,
+   "end": 1.544
+  },
+  {
+   "w": "de",
+   "start": 1.595,
+   "end": 1.656
+  },
+  {
+   "w": "nata",
+   "start": 1.717,
+   "end": 1.938
+  },
+  {
+   "w": "muy",
+   "start": 1.979,
+   "end": 2.11
+  },
+  {
+   "w": "fría",
+   "start": 2.17,
+   "end": 2.433
+  },
+  {
+   "w": "con",
+   "start": 2.494,
+   "end": 2.635
+  },
+  {
+   "w": "treinta",
+   "start": 2.696,
+   "end": 3.018
+  },
+  {
+   "w": "gramos",
+   "start": 3.069,
+   "end": 3.392
+  },
+  {
+   "w": "de",
+   "start": 3.443,
+   "end": 3.503
+  },
+  {
+   "w": "azúcar",
+   "start": 3.543,
+   "end": 3.867
+  },
+  {
+   "w": "glas.",
+   "start": 3.927,
+   "end": 4.684
+  }
+ ],
+ "chars": 80,
+ "vo": "Monta trescientos mililitros de nata muy fría con treinta gramos de azúcar glas.",
+ "tempo": 1.15
+}
