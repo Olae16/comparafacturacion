@@ -51,6 +51,9 @@ El caramelo quema mucho más que el agua hirviendo y se pega a la piel. Ni tocar
   el punto (brillo, unos 20 min en total) y el aviso de quemaduras.
 - **Fuentes y contraste.** No se pudo abrir ninguna página (la red bloquea esos dominios): todo viene de los
   resúmenes del buscador, cruzados entre sí. No se nombra a ningún chef.
+  El 10 de diciembre se avisó de que la red ya dejaba abrir páginas y se reintentó con las cuatro primeras
+  fuentes de esta lista: la lectura web falló (los dominios no resolvían) y la descarga directa fue denegada. Por
+  tanto NINGUNA página original está cotejada; queda pendiente si se quiere confirmar el 200/150/100 en el original.
   - Directo al Paladar, «Cómo hacer almendras garrapiñadas caseras» (200 g almendra cruda con o sin piel, 150 g
     azúcar, 100 ml agua, vainilla y canela opcionales; los tres ingredientes a la sartén, fuego medio-alto sin parar
     de mover unos diez minutos): https://www.directoalpaladar.com/postres/como-hacer-almendras-garrapinadas-caseras-dulce-para-volver-a-infancia-ideal-para-regalar-navidad
@@ -89,7 +92,7 @@ El caramelo quema mucho más que el agua hirviendo y se pega a la piel. Ni tocar
     el primer corte cayera antes del segundo 3. Es un recorte local con ffmpeg, sin gasto.
   - Música: `marimba` a 118 bpm, `transpose` +5, `bells` 0.35, `pad` 0.6, volumen 0.26.
   - Escenas: 10 (gancho, 2 de truco, 4 pasos, «el punto», aviso y cierre), como los días 11, 13, 14, 15 y 17.
-  - Voz desde el segundo 0,0; primer corte en el segundo 2,92.
+  - Voz desde el segundo 0,0; primer corte en el segundo 2,92. Vídeo final: 46,1 s, 1080×1920, 30 fps, −14,6 LUFS.
 - **Diferencias respecto a los cortos de los días 11–17:**
   - Distintivo «Recetas de Navidad» en vez de «Día N».
   - Títulos en Anton, en mayúsculas (los demás van en Fraunces o DM Serif Display, en minúsculas). Cifras en
