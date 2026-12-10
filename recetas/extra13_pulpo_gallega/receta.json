@@ -56,7 +56,7 @@
             ],
             [
               "❄️",
-              "si es fresco: <b>24 h</b> de congelador, mínimo"
+              "si es fresco: <b>2–3 días</b> de congelador"
             ]
           ]
         },
@@ -111,7 +111,7 @@
       "chips": [
         [
           "❄️",
-          "fresco: <b>24 h</b> como mínimo"
+          "fresco: <b>2–3 días</b> de congelador"
         ],
         [
           "✅",
@@ -139,7 +139,7 @@
           "gain": 0.4
         }
       ],
-      "vo": "El secreto: el pulpo tiene que haber estado congelado. Si lo compras fresco, congélalo al menos un día entero. El hielo rompe sus fibras y hace el trabajo de golpearlo, como se hacía antes."
+      "vo": "El secreto: el pulpo tiene que haber estado congelado. Si lo compras fresco, congélalo dos o tres días. El hielo rompe sus fibras y hace el trabajo de golpearlo, como se hacía antes."
     },
     {
       "type": "step",
@@ -462,7 +462,7 @@
       "minDur": 7,
       "items": [
         [
-          "24 h",
+          "2–3 días",
           "<b>Congelador</b>, si lo compras fresco"
         ],
         [

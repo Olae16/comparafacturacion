@@ -6,7 +6,7 @@ Pulpo a la gallega tierno, en casa 🐙
 El secreto no está en la olla: está en el congelador.
 
 📝 INGREDIENTES (6 personas)
-• 1 pulpo de unos 2 kg, congelado (si es fresco, congélalo tú al menos 24 h; mejor 48)
+• 1 pulpo de unos 2 kg, congelado (si es fresco, congélalo tú 2 o 3 días)
 • 1 kg de patatas
 • Sal gorda
 • Pimentón dulce, picante o mezcla
@@ -31,7 +31,7 @@ El secreto no está en la olla: está en el congelador.
 
 📌 APUNTES
 • Cuánto: de 250 a 350 g de pulpo crudo por persona (orientativo): al cocer pierde mucha agua.
-• Los minutos por kilo cambian según a quién preguntes (de 15 a 25): empieza a pinchar pronto.
+• Los minutos por kilo cambian según a quién preguntes: con un pulpo de 2 kg, empieza a pinchar a los 25 min.
 • ¿Se ha enfriado? Unos segundos en el agua caliente antes de cortarlo.
 • ¿Pulpo ya cocido? Vale: caliéntalo igual, unos segundos en agua caliente, y alíñalo.
 
@@ -50,16 +50,17 @@ El secreto no está en la olla: está en el congelador.
 - **Publicación:** 13 de diciembre a las 13:30. Reel **extra** en **formato largo** (el de los días 7–10): no es un
   «Día N» y no va en `CALENDARIO.md`. El distintivo es «Recetas de Navidad», sin número. Esa noche se publica el día 13.
 - **Gancho:** «Pulpo a la gallega tierno, en casa» + «el secreto es el congelador». Se cumple en la escena «El secreto»
-  (haber estado congelado; 24 h como mínimo si es fresco; por qué: el hielo rompe las fibras) y en el paso 1 (descongelar
+  (haber estado congelado; 2–3 días si es fresco; por qué: el hielo rompe las fibras) y en el paso 1 (descongelar
   despacio, en la nevera).
 - **Estructura (13 escenas, como el día 9):** gancho → ingredientes → el secreto → 8 pasos numerados (descongelar, agua
   sin sal, asustar, hervor suave, brocheta, reposo, cachelos, tijeras y aliño) → resumen en una pantalla → cierre.
-- **Vídeo final:** `extra13_pulpo_gallega.mp4`, 1080×1920, 30 fps, 120,9 s, −14,9 LUFS. 313 palabras de voz.
+- **Vídeo final:** `extra13_pulpo_gallega.mp4`, 1080×1920, 30 fps, 121,2 s, −14,8 LUFS. 312 palabras de voz.
   Revisado en fotogramas cada 8–10 s (y el 0) reducidos a 300 px.
 - **Voz:** Gonzalo Varela (`XJPGNjKfwXiN0kGtutbV`), stability 0.45, style 0.35, speed 1.08 + `atempo` 1.15 en local
-  (`retempo.py`, copia del día 9): los mismos ajustes del día 9. ElevenLabs: **1.727 caracteres**, una sola pasada.
-  La última frase de la escena 3 («Si ya viene congelado, eso que llevas ganado.») se recortó del audio en local
-  (`recorta.py`, sin gastar caracteres) para acercar el guion a las 310 palabras; la idea sigue en pantalla, en un chip.
+  (`retempo.py`, copia del día 9): los mismos ajustes del día 9. ElevenLabs: **1.909 caracteres** (1.727 del guion en una pasada + 182 de regenerar la escena 3 tras cotejar las
+  páginas originales: «dos o tres días» en vez de «al menos un día entero»).
+  La escena 3 perdió además su última frase («Si ya viene congelado, eso que llevas ganado.») para acercar el guion a
+  las 310 palabras; la idea sigue en pantalla, en un chip.
 - **Música:** propia (`music.py`), del mismo tipo que la del día 9: bossa lenta de piano eléctrico, contrabajo y
   escobillas a **92 bpm**, `volume` 0.28, con otra progresión (Am9 · Dm9 · G13 · Cmaj9) y otra melodía.
 - **Estilo:** tema `PG` «feira»: fondo de lino claro, tinta azul atlántico y rojo pimentón; títulos en DM Serif
@@ -69,14 +70,41 @@ El secreto no está en la olla: está en el congelador.
 
 ### Fuentes y cómo se ha contrastado cada dato
 
-Desde la sesión no se pueden abrir páginas: todo está contrastado con los resúmenes y extractos del buscador, no con
-la lectura completa de los artículos. No se nombra a ningún chef ni restaurante.
+Primero se contrastó todo con los extractos del buscador (la red bloqueaba las páginas). Después se abrió la red y
+se cotejó con las dos páginas de partida, leídas enteras. No se nombra a ningún chef ni restaurante.
+
+**Consumer (Eroski), «El pulpo, el producto estrella del mar» (28-11-2025) — comprobado en la página:**
+- El congelado «quedará tierno sin necesidad de golpearlo»; en casa, «congelarlo durante un par de días»; el porqué: el
+  agua se hace hielo, ocupa más y rompe los tejidos. → Coincide. **Cambio:** el vídeo decía «al menos un día entero».
+- Asustarlo: «meterlo y sacarlo tres veces de la cazuela con agua hirviendo»; añade que «mejora su consistencia y
+  textura» (sin explicar por qué). → Las 3 veces coinciden; el vídeo se queda en «tradición» y «no está demostrado».
+- Cocción: «unos 30–50 minutos de hervor, dependiendo del tamaño». No da minutos por kilo. → Los 36–40 min que salen
+  de 18–20 min/kg para 2 kg caen dentro.
+- No habla de reposo, cachelos, sal, tapa ni orden del aliño (el reposo de 15 min tapado es de otra página de
+  Consumer, «Preparar el pulpo a la gallega», vista solo en extracto).
+
+**Directo al Paladar, «Cómo cocer pulpo en casa para que quede perfecto» — comprobado en la página:**
+- Golpearlo se ha sustituido por «una congelación de tres días». → Con Consumer, de ahí el «dos o tres días».
+- Descongelar «dentro de la nevera durante un día», en un recipiente porque suelta agua. → Coincide («de un día para otro»).
+- Limpiarlo bajo el agua antes de cocer. → Coincide («acláralo bajo el grifo»).
+- Agua abundante **sin sal**, hirviendo a borbotones; meter y sacar tres veces, «para que se encoja y rice sus
+  tentáculos»; así «mantendrá la piel pegada al cuerpo». → Coincide.
+- Cocción: 25–30 min según tamaño; para 1,5–2 kg lo comprueba a los 20–22 min. No da minutos por kilo. → Es MENOS que
+  18–20 min/kg (36–40 min para 2 kg). No he cambiado la cifra del vídeo porque Consumer da 30–50 min y el paso
+  siguiente es la brocheta, pero el pie dice ahora «empieza a pinchar a los 25 min».
+- Punto: palillo o brocheta en un tentáculo; «algo similar a cuando lo probamos con patatas cocidas». → Coincide.
+- Reposo: apagar y dejarlo dentro del agua, enfriándose despacio; «mantiene toda su piel». No da los 15 min. → Coincide
+  el método; la cifra viene de otras fuentes (abajo).
+- Ingredientes: pulpo de unos 2 kg **para 6 personas**. → Coincide con el vídeo.
+- No habla de cachelos, tijeras, tapa ni orden del aliño.
+
+**Resto de datos (solo extractos del buscador):**
 
 - **Congelar para ablandar (el hielo rompe las fibras; sustituye a golpearlo):** confirmado en varias fuentes (OCU,
   «Pulpo: nutrientes y beneficios»; Directo al Paladar, «Cómo cocer pulpo en casa» y «¿Pulpo fresco o congelado?»;
   El Español; Diario de Avisos). Es explicación gastronómica: el buscador no devolvió ningún estudio científico.
-- **Cuánto tiempo congelado:** la OCU dice al menos 24 h; otras fuentes, 48 h o más. En el vídeo va «al menos un día
-  entero» / «24 h como mínimo»; en el pie, «al menos 24 h; mejor 48».
+- **Cuánto tiempo congelado:** la OCU dice al menos 24 h (extracto); Consumer, un par de días; Directo al Paladar,
+  tres. El encargo decía «al menos 24 h»: va «dos o tres días», que es lo que dicen las dos páginas leídas.
 - **Descongelar en la nevera:** OCU (al menos 12 h) y Diario de Avisos (por completo, en el frigorífico). El encargo
   proponía «unas 24 h»: como las fuentes no dan esa cifra, se dice «de un día para otro», sin número.
 - **Asustarlo 3 veces:** confirmado como práctica (El Español; ficha escolar alojada en la web de la Xunta). Su efecto no está
@@ -87,7 +115,7 @@ la lectura completa de los artículos. No se nombra a ningún chef ni restaurant
   como orientación, y por eso el paso siguiente es «manda la brocheta, no el reloj»; el pie avisa del baile de cifras.
 - **Dónde pinchar:** las fuentes dicen «la parte más gruesa de una pata» o «la base de una pata» (OkDiario, Diet
   Doctor). El encargo decía «donde las patas se unen a la cabeza»: no lo he encontrado así y uso la fórmula de las
-  fuentes (es la misma zona). «Como en una patata cocida» es una comparación habitual, **no comprobada** en dos fuentes.
+  fuentes (es la misma zona). «Como en una patata cocida» está en Directo al Paladar.
 - **«Sin tapar»:** NO confirmado. Hay fuentes que cuecen destapado y otras tapado (y Consumer tapa en el reposo). Lo he
   quitado del vídeo y del pie.
 - **Hervor suave:** dos fuentes hablan de bajar el fuego a medio tras meter el pulpo (El Español, The Objective). No
@@ -96,7 +124,6 @@ la lectura completa de los artículos. No se nombra a ningún chef ni restaurant
   El Español (15 min) y otra guía (15–20 min).
 - **«+5 minutos y vuelve a pinchar»:** criterio práctico propio; las fuentes solo dicen «si ofrece resistencia,
   necesita más cocción».
-- **Aclararlo bajo el grifo:** práctica habitual, **no comprobada** en dos fuentes.
 - **Agua sin sal:** confirmado en varias fuentes, que salan al servir. Se presenta como costumbre.
 - **Cachelos en el agua del pulpo:** Directo al Paladar (peladas y cortadas por la mitad, 15 min) y otra receta (unos
   20 min, en rodajas gruesas). Va «de 15 a 20 minutos». Que «cogen el color y el sabor» es la razón que se suele dar.
@@ -109,7 +136,7 @@ la lectura completa de los artículos. No se nombra a ningún chef ni restaurant
   vídeo es de cobre por eso; el pie aclara que en casa vale cualquier olla grande.
 - **Cantidad por persona (250–350 g en crudo) y «pierde mucha agua»:** **no contrastado en dos fuentes** (una sola,
   poco fiable, da 4 raciones por kilo; la Xunta habla de pérdida de agua). Por eso va como orientativo. El «para 6
-  personas» con un pulpo de 2 kg sale de ahí.
+  personas» con un pulpo de 2 kg sí está en Directo al Paladar.
 - **Recalentar y pulpo ya cocido:** Directo al Paladar (si está frío, calentarlo un momento en el agua de las
   patatas) y El Español (el pulpo comprado cocido, unos segundos en agua caliente). Sin cifras exactas.
 
@@ -125,8 +152,8 @@ la lectura completa de los artículos. No se nombra a ningún chef ni restaurant
   gancho es de «truco inesperado» (el congelador), no de «como el del restaurante».
 - **Escenas:** 13, con el mismo reparto que el día 9 (gancho, ingredientes, 1 escena de secreto, 8 pasos numerados,
   resumen, cierre). El secreto va en la escena 3 (segundo 13), antes de los pasos; en el día 9, en la escena 4.
-- **Ritmo:** 120,9 s y 313 palabras (2,59 palabras/s). Día 9: 117,5 s y 283 (2,41); días 7, 8 y 10: 119,7 s / 296,
-  125,1 s / 307 y 115,3 s / 303; día 14 largo: 112,4 s / 279. Es el que más palabras lleva (3 por encima del margen
+- **Ritmo:** 121,2 s y 312 palabras (2,57 palabras/s). Día 9: 117,5 s y 283 (2,41); días 7, 8 y 10: 119,7 s / 296,
+  125,1 s / 307 y 115,3 s / 303; día 14 largo: 112,4 s / 279. Es el que más palabras lleva (2 por encima del margen
   de 270–310) y el más rápido hablando, aunque la duración queda dentro de lo habitual.
 - **Cierre:** el del día 9 («¡Que aproveche!» + compartir), pero la voz dice «Y esta noche, otra receta de Navidad» en
   vez de «Y mañana…», porque el día 13 sale esa misma noche.
