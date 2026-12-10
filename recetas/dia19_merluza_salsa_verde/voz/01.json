@@ -1,0 +1,113 @@
+{
+ "key": "2ccac92b3de7395457386e3a374605373bcc278a",
+ "words": [
+  {
+   "w": "Merluza",
+   "start": 0.0,
+   "end": 0.525
+  },
+  {
+   "w": "en",
+   "start": 0.576,
+   "end": 0.646
+  },
+  {
+   "w": "salsa",
+   "start": 0.707,
+   "end": 0.999
+  },
+  {
+   "w": "verde.",
+   "start": 1.04,
+   "end": 1.413
+  },
+  {
+   "w": "La",
+   "start": 1.827,
+   "end": 1.958
+  },
+  {
+   "w": "salsa",
+   "start": 1.989,
+   "end": 2.282
+  },
+  {
+   "w": "que",
+   "start": 2.332,
+   "end": 2.403
+  },
+  {
+   "w": "liga",
+   "start": 2.443,
+   "end": 2.625
+  },
+  {
+   "w": "sola,",
+   "start": 2.676,
+   "end": 3.018
+  },
+  {
+   "w": "sin",
+   "start": 3.09,
+   "end": 3.261
+  },
+  {
+   "w": "harina",
+   "start": 3.301,
+   "end": 3.543
+  },
+  {
+   "w": "de",
+   "start": 3.584,
+   "end": 3.644
+  },
+  {
+   "w": "más:",
+   "start": 3.685,
+   "end": 4.038
+  },
+  {
+   "w": "el",
+   "start": 4.391,
+   "end": 4.492
+  },
+  {
+   "w": "truco",
+   "start": 4.543,
+   "end": 4.796
+  },
+  {
+   "w": "está",
+   "start": 4.816,
+   "end": 4.997
+  },
+  {
+   "w": "en",
+   "start": 5.048,
+   "end": 5.109
+  },
+  {
+   "w": "cómo",
+   "start": 5.169,
+   "end": 5.371
+  },
+  {
+   "w": "mueves",
+   "start": 5.411,
+   "end": 5.674
+  },
+  {
+   "w": "la",
+   "start": 5.714,
+   "end": 5.785
+  },
+  {
+   "w": "cazuela.",
+   "start": 5.825,
+   "end": 7.269
+  }
+ ],
+ "chars": 107,
+ "vo": "Merluza en salsa verde. La salsa que liga sola, sin harina de más: el truco está en cómo mueves la cazuela.",
+ "tempo": 1.15
+}

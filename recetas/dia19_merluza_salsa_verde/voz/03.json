@@ -1,0 +1,138 @@
+{
+ "key": "b7b6a48d6cfe288fa686993395be4f577240f34b",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.444
+  },
+  {
+   "w": "el",
+   "start": 0.464,
+   "end": 0.525
+  },
+  {
+   "w": "truco.",
+   "start": 0.576,
+   "end": 1.06
+  },
+  {
+   "w": "La",
+   "start": 1.202,
+   "end": 1.292
+  },
+  {
+   "w": "merluza",
+   "start": 1.333,
+   "end": 1.737
+  },
+  {
+   "w": "suelta",
+   "start": 1.787,
+   "end": 2.1
+  },
+  {
+   "w": "gelatina;",
+   "start": 2.14,
+   "end": 2.786
+  },
+  {
+   "w": "si",
+   "start": 2.978,
+   "end": 3.09
+  },
+  {
+   "w": "mueves",
+   "start": 3.13,
+   "end": 3.382
+  },
+  {
+   "w": "la",
+   "start": 3.443,
+   "end": 3.493
+  },
+  {
+   "w": "cazuela",
+   "start": 3.533,
+   "end": 3.846
+  },
+  {
+   "w": "en",
+   "start": 3.867,
+   "end": 3.927
+  },
+  {
+   "w": "vaivén,",
+   "start": 3.977,
+   "end": 4.362
+  },
+  {
+   "w": "esa",
+   "start": 4.432,
+   "end": 4.623
+  },
+  {
+   "w": "gelatina",
+   "start": 4.664,
+   "end": 5.098
+  },
+  {
+   "w": "liga",
+   "start": 5.19,
+   "end": 5.431
+  },
+  {
+   "w": "la",
+   "start": 5.472,
+   "end": 5.543
+  },
+  {
+   "w": "salsa.",
+   "start": 5.593,
+   "end": 6.148
+  },
+  {
+   "w": "Por",
+   "start": 6.633,
+   "end": 6.784
+  },
+  {
+   "w": "eso",
+   "start": 6.835,
+   "end": 6.986
+  },
+  {
+   "w": "basta",
+   "start": 7.037,
+   "end": 7.279
+  },
+  {
+   "w": "con",
+   "start": 7.319,
+   "end": 7.42
+  },
+  {
+   "w": "una",
+   "start": 7.481,
+   "end": 7.582
+  },
+  {
+   "w": "cucharada",
+   "start": 7.623,
+   "end": 8.057
+  },
+  {
+   "w": "de",
+   "start": 8.107,
+   "end": 8.167
+  },
+  {
+   "w": "harina.",
+   "start": 8.208,
+   "end": 9.329
+  }
+ ],
+ "chars": 149,
+ "vo": "Primero, el truco. La merluza suelta gelatina; si mueves la cazuela en vaivén, esa gelatina liga la salsa. Por eso basta con una cucharada de harina.",
+ "tempo": 1.15
+}

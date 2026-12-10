@@ -1,0 +1,103 @@
+{
+ "key": "e3d2fb76fd725975a1e7e1be9da2396801a7a7c2",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.424
+  },
+  {
+   "w": "la",
+   "start": 0.454,
+   "end": 0.556
+  },
+  {
+   "w": "harina:",
+   "start": 0.585,
+   "end": 1.06
+  },
+  {
+   "w": "solo",
+   "start": 1.323,
+   "end": 1.585
+  },
+  {
+   "w": "diez",
+   "start": 1.636,
+   "end": 1.827
+  },
+  {
+   "w": "gramos,",
+   "start": 1.888,
+   "end": 2.312
+  },
+  {
+   "w": "una",
+   "start": 2.433,
+   "end": 2.604
+  },
+  {
+   "w": "cucharada.",
+   "start": 2.655,
+   "end": 3.352
+  },
+  {
+   "w": "Remueve",
+   "start": 3.917,
+   "end": 4.29
+  },
+  {
+   "w": "un",
+   "start": 4.351,
+   "end": 4.422
+  },
+  {
+   "w": "minuto",
+   "start": 4.452,
+   "end": 4.805
+  },
+  {
+   "w": "o",
+   "start": 4.856,
+   "end": 4.877
+  },
+  {
+   "w": "dos,",
+   "start": 4.927,
+   "end": 5.23
+  },
+  {
+   "w": "para",
+   "start": 5.35,
+   "end": 5.523
+  },
+  {
+   "w": "que",
+   "start": 5.563,
+   "end": 5.623
+  },
+  {
+   "w": "no",
+   "start": 5.674,
+   "end": 5.744
+  },
+  {
+   "w": "sepa",
+   "start": 5.785,
+   "end": 6.037
+  },
+  {
+   "w": "a",
+   "start": 6.057,
+   "end": 6.077
+  },
+  {
+   "w": "crudo.",
+   "start": 6.128,
+   "end": 6.865
+  }
+ ],
+ "chars": 101,
+ "vo": "Ahora, la harina: solo diez gramos, una cucharada. Remueve un minuto o dos, para que no sepa a crudo.",
+ "tempo": 1.15
+}

@@ -1,0 +1,83 @@
+{
+ "key": "1e36335ff1f55e4184d2ac8199553951286431f7",
+ "words": [
+  {
+   "w": "Añade",
+   "start": 0.0,
+   "end": 0.394
+  },
+  {
+   "w": "la",
+   "start": 0.444,
+   "end": 0.515
+  },
+  {
+   "w": "cebolleta",
+   "start": 0.545,
+   "end": 0.97
+  },
+  {
+   "w": "picada",
+   "start": 1.01,
+   "end": 1.343
+  },
+  {
+   "w": "y",
+   "start": 1.373,
+   "end": 1.393
+  },
+  {
+   "w": "póchala",
+   "start": 1.454,
+   "end": 1.848
+  },
+  {
+   "w": "a",
+   "start": 1.888,
+   "end": 1.908
+  },
+  {
+   "w": "fuego",
+   "start": 1.958,
+   "end": 2.231
+  },
+  {
+   "w": "suave,",
+   "start": 2.271,
+   "end": 2.676
+  },
+  {
+   "w": "hasta",
+   "start": 2.817,
+   "end": 3.059
+  },
+  {
+   "w": "que",
+   "start": 3.099,
+   "end": 3.17
+  },
+  {
+   "w": "esté",
+   "start": 3.19,
+   "end": 3.362
+  },
+  {
+   "w": "tierna",
+   "start": 3.423,
+   "end": 3.736
+  },
+  {
+   "w": "y",
+   "start": 3.766,
+   "end": 3.786
+  },
+  {
+   "w": "transparente.",
+   "start": 3.837,
+   "end": 4.805
+  }
+ ],
+ "chars": 88,
+ "vo": "Añade la cebolleta picada y póchala a fuego suave, hasta que esté tierna y transparente.",
+ "tempo": 1.15
+}

@@ -1,0 +1,133 @@
+{
+ "key": "75a59b6bae53b201f8d09a12aed7edb648442c83",
+ "words": [
+  {
+   "w": "Dale",
+   "start": 0.0,
+   "end": 0.243
+  },
+  {
+   "w": "la",
+   "start": 0.283,
+   "end": 0.343
+  },
+  {
+   "w": "vuelta",
+   "start": 0.383,
+   "end": 0.636
+  },
+  {
+   "w": "a",
+   "start": 0.657,
+   "end": 0.677
+  },
+  {
+   "w": "la",
+   "start": 0.707,
+   "end": 0.757
+  },
+  {
+   "w": "merluza",
+   "start": 0.797,
+   "end": 1.161
+  },
+  {
+   "w": "con",
+   "start": 1.202,
+   "end": 1.303
+  },
+  {
+   "w": "cuidado.",
+   "start": 1.343,
+   "end": 1.918
+  },
+  {
+   "w": "En",
+   "start": 2.483,
+   "end": 2.615
+  },
+  {
+   "w": "total,",
+   "start": 2.655,
+   "end": 3.039
+  },
+  {
+   "w": "unos",
+   "start": 3.23,
+   "end": 3.443
+  },
+  {
+   "w": "cinco",
+   "start": 3.463,
+   "end": 3.695
+  },
+  {
+   "w": "minutos,",
+   "start": 3.736,
+   "end": 4.27
+  },
+  {
+   "w": "según",
+   "start": 4.362,
+   "end": 4.644
+  },
+  {
+   "w": "el",
+   "start": 4.695,
+   "end": 4.745
+  },
+  {
+   "w": "grosor.",
+   "start": 4.785,
+   "end": 5.32
+  },
+  {
+   "w": "Si",
+   "start": 5.977,
+   "end": 6.097
+  },
+  {
+   "w": "pones",
+   "start": 6.138,
+   "end": 6.36
+  },
+  {
+   "w": "almejas,",
+   "start": 6.421,
+   "end": 6.875
+  },
+  {
+   "w": "ahora:",
+   "start": 6.966,
+   "end": 7.461
+  },
+  {
+   "w": "tapa",
+   "start": 7.723,
+   "end": 8.057
+  },
+  {
+   "w": "hasta",
+   "start": 8.117,
+   "end": 8.37
+  },
+  {
+   "w": "que",
+   "start": 8.41,
+   "end": 8.48
+  },
+  {
+   "w": "se",
+   "start": 8.521,
+   "end": 8.602
+  },
+  {
+   "w": "abran.",
+   "start": 8.652,
+   "end": 9.369
+  }
+ ],
+ "chars": 137,
+ "vo": "Dale la vuelta a la merluza con cuidado. En total, unos cinco minutos, según el grosor. Si pones almejas, ahora: tapa hasta que se abran.",
+ "tempo": 1.15
+}

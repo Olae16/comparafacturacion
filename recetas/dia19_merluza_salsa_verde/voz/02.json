@@ -1,0 +1,88 @@
+{
+ "key": "0f919edce03e0618e4cbb04c2120e18ef35a488e",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.222
+  },
+  {
+   "w": "cuatro",
+   "start": 0.263,
+   "end": 0.495
+  },
+  {
+   "w": "personas,",
+   "start": 0.535,
+   "end": 1.121
+  },
+  {
+   "w": "y",
+   "start": 1.242,
+   "end": 1.292
+  },
+  {
+   "w": "las",
+   "start": 1.353,
+   "end": 1.443
+  },
+  {
+   "w": "almejas",
+   "start": 1.504,
+   "end": 1.857
+  },
+  {
+   "w": "son",
+   "start": 1.877,
+   "end": 2.039
+  },
+  {
+   "w": "opcionales.",
+   "start": 2.08,
+   "end": 2.847
+  },
+  {
+   "w": "Guarda",
+   "start": 3.412,
+   "end": 3.715
+  },
+  {
+   "w": "el",
+   "start": 3.736,
+   "end": 3.796
+  },
+  {
+   "w": "vídeo:",
+   "start": 3.857,
+   "end": 4.341
+  },
+  {
+   "w": "las",
+   "start": 4.695,
+   "end": 4.826
+  },
+  {
+   "w": "cantidades,",
+   "start": 4.877,
+   "end": 5.593
+  },
+  {
+   "w": "en",
+   "start": 5.734,
+   "end": 5.836
+  },
+  {
+   "w": "la",
+   "start": 5.896,
+   "end": 5.946
+  },
+  {
+   "w": "descripción.",
+   "start": 5.987,
+   "end": 6.946
+  }
+ ],
+ "chars": 103,
+ "vo": "Para cuatro personas, y las almejas son opcionales. Guarda el vídeo: las cantidades, en la descripción.",
+ "tempo": 1.15
+}

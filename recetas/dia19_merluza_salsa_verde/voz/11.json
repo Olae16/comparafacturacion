@@ -1,0 +1,123 @@
+{
+ "key": "10047b9efb0a17b4e3950ea185723e1d3cf91111",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.142
+  },
+  {
+   "w": "final,",
+   "start": 0.182,
+   "end": 0.495
+  },
+  {
+   "w": "el",
+   "start": 0.545,
+   "end": 0.626
+  },
+  {
+   "w": "perejil",
+   "start": 0.686,
+   "end": 1.03
+  },
+  {
+   "w": "picado,",
+   "start": 1.09,
+   "end": 1.484
+  },
+  {
+   "w": "bien",
+   "start": 1.524,
+   "end": 1.737
+  },
+  {
+   "w": "abundante,",
+   "start": 1.787,
+   "end": 2.322
+  },
+  {
+   "w": "y",
+   "start": 2.363,
+   "end": 2.403
+  },
+  {
+   "w": "un",
+   "start": 2.453,
+   "end": 2.544
+  },
+  {
+   "w": "último",
+   "start": 2.615,
+   "end": 2.989
+  },
+  {
+   "w": "meneo.",
+   "start": 3.039,
+   "end": 3.563
+  },
+  {
+   "w": "Así",
+   "start": 4.129,
+   "end": 4.331
+  },
+  {
+   "w": "la",
+   "start": 4.422,
+   "end": 4.503
+  },
+  {
+   "w": "salsa",
+   "start": 4.563,
+   "end": 4.846
+  },
+  {
+   "w": "queda",
+   "start": 4.906,
+   "end": 5.118
+  },
+  {
+   "w": "verde",
+   "start": 5.159,
+   "end": 5.422
+  },
+  {
+   "w": "de",
+   "start": 5.472,
+   "end": 5.532
+  },
+  {
+   "w": "verdad.",
+   "start": 5.573,
+   "end": 6.148
+  },
+  {
+   "w": "Y",
+   "start": 6.41,
+   "end": 6.471
+  },
+  {
+   "w": "a",
+   "start": 6.532,
+   "end": 6.552
+  },
+  {
+   "w": "la",
+   "start": 6.583,
+   "end": 6.643
+  },
+  {
+   "w": "mesa,",
+   "start": 6.693,
+   "end": 7.117
+  },
+  {
+   "w": "enseguida.",
+   "start": 7.238,
+   "end": 8.319
+  }
+ ],
+ "chars": 123,
+ "vo": "Al final, el perejil picado, bien abundante, y un último meneo. Así la salsa queda verde de verdad. Y a la mesa, enseguida.",
+ "tempo": 1.15
+}

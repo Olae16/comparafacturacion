@@ -1,0 +1,143 @@
+{
+ "key": "975db5bce96cb9045adf90e5b59f3fb0ab79590e",
+ "words": [
+  {
+   "w": "Vierte",
+   "start": 0.0,
+   "end": 0.353
+  },
+  {
+   "w": "cien",
+   "start": 0.394,
+   "end": 0.596
+  },
+  {
+   "w": "mililitros",
+   "start": 0.646,
+   "end": 1.181
+  },
+  {
+   "w": "de",
+   "start": 1.211,
+   "end": 1.252
+  },
+  {
+   "w": "vino",
+   "start": 1.292,
+   "end": 1.454
+  },
+  {
+   "w": "blanco",
+   "start": 1.484,
+   "end": 1.777
+  },
+  {
+   "w": "y",
+   "start": 1.827,
+   "end": 1.857
+  },
+  {
+   "w": "deja",
+   "start": 1.918,
+   "end": 2.13
+  },
+  {
+   "w": "que",
+   "start": 2.181,
+   "end": 2.251
+  },
+  {
+   "w": "se",
+   "start": 2.302,
+   "end": 2.383
+  },
+  {
+   "w": "evapore",
+   "start": 2.403,
+   "end": 2.766
+  },
+  {
+   "w": "el",
+   "start": 2.807,
+   "end": 2.877
+  },
+  {
+   "w": "alcohol.",
+   "start": 2.938,
+   "end": 3.463
+  },
+  {
+   "w": "Luego,",
+   "start": 4.028,
+   "end": 4.553
+  },
+  {
+   "w": "doscientos",
+   "start": 4.724,
+   "end": 5.27
+  },
+  {
+   "w": "de",
+   "start": 5.32,
+   "end": 5.381
+  },
+  {
+   "w": "fumet,",
+   "start": 5.431,
+   "end": 5.886
+  },
+  {
+   "w": "poco",
+   "start": 6.027,
+   "end": 6.279
+  },
+  {
+   "w": "a",
+   "start": 6.31,
+   "end": 6.34
+  },
+  {
+   "w": "poco",
+   "start": 6.37,
+   "end": 6.592
+  },
+  {
+   "w": "y",
+   "start": 6.653,
+   "end": 6.673
+  },
+  {
+   "w": "removiendo,",
+   "start": 6.743,
+   "end": 7.4
+  },
+  {
+   "w": "para",
+   "start": 7.571,
+   "end": 7.743
+  },
+  {
+   "w": "que",
+   "start": 7.783,
+   "end": 7.855
+  },
+  {
+   "w": "no",
+   "start": 7.905,
+   "end": 7.985
+  },
+  {
+   "w": "haya",
+   "start": 8.016,
+   "end": 8.197
+  },
+  {
+   "w": "grumos.",
+   "start": 8.238,
+   "end": 9.45
+  }
+ ],
+ "chars": 150,
+ "vo": "Vierte cien mililitros de vino blanco y deja que se evapore el alcohol. Luego, doscientos de fumet, poco a poco y removiendo, para que no haya grumos.",
+ "tempo": 1.15
+}

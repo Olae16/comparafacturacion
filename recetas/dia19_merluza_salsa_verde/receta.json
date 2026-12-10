@@ -1,0 +1,460 @@
+{
+ "slug": "dia19_merluza_salsa_verde",
+ "name": "Día 19 · Merluza en salsa verde (formato largo)",
+ "theme": "MV",
+ "voice": {
+  "id": "XJPGNjKfwXiN0kGtutbV",
+  "name": "Gonzalo Varela - Vivid & Natural",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.35,
+   "speed": 1.08
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "volume": 0.28
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 19 · 24 recetas de Navidad",
+   "title": "Merluza<br>*en salsa verde*",
+   "titleSize": 112,
+   "sub": "la salsa que liga sola<br>(sin harina de más)",
+   "subTop": 570,
+   "illus": {
+    "type": "plato",
+    "instant": true,
+    "top": 760
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.6
+    }
+   ],
+   "vo": "Merluza en salsa verde. La salsa que liga sola, sin harina de más: el truco está en cómo mueves la cazuela."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 4 personas",
+   "title": "Ingredientes",
+   "cardTop": 430,
+   "subs": false,
+   "minDur": 7,
+   "groups": [
+    {
+     "name": "El pescado",
+     "items": [
+      [
+       "🐟",
+       "<b>4</b> rodajas de merluza (o lomos)"
+      ],
+      [
+       "🐚",
+       "<b>12</b> almejas (opcional)"
+      ]
+     ]
+    },
+    {
+     "name": "La salsa",
+     "items": [
+      [
+       "🧄",
+       "<b>2</b> dientes de ajo"
+      ],
+      [
+       "🧅",
+       "<b>1</b> cebolleta"
+      ],
+      [
+       "🌾",
+       "<b>10 g</b> de harina (<b>1</b> cucharada)"
+      ],
+      [
+       "🍷",
+       "<b>100 ml</b> de vino blanco"
+      ],
+      [
+       "🍲",
+       "<b>200 ml</b> de fumet (o agua)"
+      ],
+      [
+       "🌿",
+       "Perejil fresco, abundante"
+      ],
+      [
+       "🫒",
+       "Aceite de oliva virgen extra y sal"
+      ]
+     ]
+    }
+   ],
+   "vo": "Para cuatro personas, y las almejas son opcionales. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Primero, el truco",
+   "title": "Gelatina *+ vaivén*",
+   "chips": [
+    [
+     "🐟",
+     "la merluza suelta gelatina"
+    ],
+    [
+     "↔️",
+     "y la cazuela, en vaivén"
+    ]
+   ],
+   "illus": {
+    "type": "truco",
+    "top": 740
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.72,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Primero, el truco. La merluza suelta gelatina; si mueves la cazuela en vaivén, esa gelatina liga la salsa. Por eso basta con una cucharada de harina."
+  },
+  {
+   "type": "step",
+   "title": "Ajo, *sin quemar*",
+   "chips": [
+    [
+     "🧄",
+     "<span><b>2</b> dientes, picados</span>"
+    ],
+    [
+     "🔥",
+     "fuego suave"
+    ]
+   ],
+   "illus": {
+    "type": "ajo",
+    "top": 740
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.2,
+     "durFrac": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Pica dos dientes de ajo y dóralos a fuego suave, en una cazuela baja con aceite. Que no se quemen: amargarían la salsa."
+  },
+  {
+   "type": "step",
+   "title": "Cebolleta, *pochada*",
+   "chips": [
+    [
+     "🧅",
+     "tierna y transparente"
+    ],
+    [
+     "🔥",
+     "fuego suave"
+    ]
+   ],
+   "illus": {
+    "type": "cebolleta",
+    "top": 740
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.15,
+     "gain": 0.45
+    },
+    {
+     "type": "knife",
+     "at": 0.22,
+     "gain": 0.45
+    },
+    {
+     "type": "sizzle",
+     "at": 0.35,
+     "durFrac": 0.5,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Añade la cebolleta picada y póchala a fuego suave, hasta que esté tierna y transparente."
+  },
+  {
+   "type": "step",
+   "title": "Harina: *solo 10 g*",
+   "chips": [
+    [
+     "🥄",
+     "<span><b>1</b> cucharada</span>"
+    ],
+    [
+     "⏱️",
+     "<span><b>1–2 min</b> removiendo</span>"
+    ]
+   ],
+   "illus": {
+    "type": "harina",
+    "top": 740
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Ahora, la harina: solo diez gramos, una cucharada. Remueve un minuto o dos, para que no sepa a crudo."
+  },
+  {
+   "type": "step",
+   "title": "Vino *y fumet*",
+   "chips": [
+    [
+     "🍷",
+     "<span><b>100 ml</b>, sin alcohol</span>"
+    ],
+    [
+     "🍲",
+     "<span><b>200 ml</b>, poco a poco</span>"
+    ]
+   ],
+   "illus": {
+    "type": "liquidos",
+    "top": 740
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.12,
+     "dur": 1.4,
+     "gain": 0.45
+    },
+    {
+     "type": "sizzle",
+     "at": 0.2,
+     "durFrac": 0.15,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "at": 0.55,
+     "dur": 2.2,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Vierte cien mililitros de vino blanco y deja que se evapore el alcohol. Luego, doscientos de fumet, poco a poco y removiendo, para que no haya grumos."
+  },
+  {
+   "type": "step",
+   "title": "Entra *la merluza*",
+   "chips": [
+    [
+     "🧂",
+     "salada"
+    ],
+    [
+     "🦴",
+     "con espina: más gelatina"
+    ],
+    [
+     "🔥",
+     "fuego suave"
+    ]
+   ],
+   "illus": {
+    "type": "merluza",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "splash",
+     "at": 0.35,
+     "gain": 0.3
+    },
+    {
+     "type": "splash",
+     "at": 0.45,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Sala las rodajas de merluza; con su espina, dan más gelatina. Mételas en la salsa y, desde aquí, fuego suave, para que no se rompan."
+  },
+  {
+   "type": "step",
+   "title": "Ahora, *el vaivén*",
+   "chips": [
+    [
+     "🙌",
+     "mueve la cazuela"
+    ],
+    [
+     "🚫",
+     "sin meter cuchara"
+    ]
+   ],
+   "illus": {
+    "type": "vaiven",
+    "top": 740
+   },
+   "sfx": [
+    {
+     "type": "boil",
+     "at": 0.1,
+     "durFrac": 0.8,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Y ahora, el vaivén. Coge la cazuela y muévela suave pero sin parar, sin meter cuchara. Verás cómo la salsa se va ligando y se vuelve cremosa."
+  },
+  {
+   "type": "step",
+   "title": "Vuelta *y almejas*",
+   "chips": [
+    [
+     "⏱️",
+     "<span>unos <b>5 min</b> en total</span>"
+    ],
+    [
+     "🐚",
+     "tapa hasta que abran"
+    ]
+   ],
+   "illus": {
+    "type": "vuelta",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.15
+    },
+    {
+     "type": "clink",
+     "at": 0.5,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.58,
+     "gain": 0.35
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Dale la vuelta a la merluza con cuidado. En total, unos cinco minutos, según el grosor. Si pones almejas, ahora: tapa hasta que se abran."
+  },
+  {
+   "type": "step",
+   "title": "Perejil, *al final*",
+   "chips": [
+    [
+     "🌿",
+     "picado y abundante"
+    ],
+    [
+     "🍽️",
+     "a la mesa, enseguida"
+    ]
+   ],
+   "illus": {
+    "type": "perejil",
+    "top": 740
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.12,
+     "gain": 0.45
+    },
+    {
+     "type": "knife",
+     "at": 0.18,
+     "gain": 0.45
+    },
+    {
+     "type": "ding",
+     "at": 0.75,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Al final, el perejil picado, bien abundante, y un último meneo. Así la salsa queda verde de verdad. Y a la mesa, enseguida."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "Ajo",
+     "<b>2</b> dientes, sin quemar"
+    ],
+    [
+     "Cebolleta",
+     "Tierna, a fuego suave"
+    ],
+    [
+     "10 g",
+     "Harina, <b>1–2 min</b>"
+    ],
+    [
+     "100 ml",
+     "Vino blanco, sin alcohol"
+    ],
+    [
+     "200 ml",
+     "Fumet, poco a poco"
+    ],
+    [
+     "Merluza",
+     "Salada, a fuego suave"
+    ],
+    [
+     "Vaivén",
+     "Sin cuchara: liga sola"
+    ],
+    [
+     "5 min",
+     "Vuelta; almejas, tapadas"
+    ],
+    [
+     "Perejil",
+     "Al final, y a la mesa"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Navidad."
+  },
+  {
+   "type": "outro",
+   "title": "¡Que *aproveche*!",
+   "titleSize": 130,
+   "emoji": "🐟",
+   "emojiTop": 900,
+   "sub": "Mándaselo a quien siempre le echa harina de más",
+   "subTop": 1110,
+   "vo": "Mándaselo a quien siempre le echa harina de más a la salsa. Y mañana, otra receta de Navidad."
+  }
+ ]
+}

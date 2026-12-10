@@ -1,0 +1,143 @@
+{
+ "key": "f090910b7fc79b8f79e4ec7cff05c852ffc3f609",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "ahora,",
+   "start": 0.171,
+   "end": 0.576
+  },
+  {
+   "w": "el",
+   "start": 0.747,
+   "end": 0.909
+  },
+  {
+   "w": "vaivén.",
+   "start": 0.97,
+   "end": 1.585
+  },
+  {
+   "w": "Coge",
+   "start": 1.848,
+   "end": 2.11
+  },
+  {
+   "w": "la",
+   "start": 2.15,
+   "end": 2.211
+  },
+  {
+   "w": "cazuela",
+   "start": 2.251,
+   "end": 2.696
+  },
+  {
+   "w": "y",
+   "start": 3.049,
+   "end": 3.14
+  },
+  {
+   "w": "muévela",
+   "start": 3.21,
+   "end": 3.584
+  },
+  {
+   "w": "suave",
+   "start": 3.635,
+   "end": 3.957
+  },
+  {
+   "w": "pero",
+   "start": 4.018,
+   "end": 4.21
+  },
+  {
+   "w": "sin",
+   "start": 4.25,
+   "end": 4.382
+  },
+  {
+   "w": "parar,",
+   "start": 4.432,
+   "end": 4.745
+  },
+  {
+   "w": "sin",
+   "start": 4.866,
+   "end": 5.048
+  },
+  {
+   "w": "meter",
+   "start": 5.088,
+   "end": 5.33
+  },
+  {
+   "w": "cuchara.",
+   "start": 5.391,
+   "end": 5.987
+  },
+  {
+   "w": "Verás",
+   "start": 6.471,
+   "end": 6.743
+  },
+  {
+   "w": "cómo",
+   "start": 6.795,
+   "end": 6.946
+  },
+  {
+   "w": "la",
+   "start": 6.986,
+   "end": 7.047
+  },
+  {
+   "w": "salsa",
+   "start": 7.087,
+   "end": 7.37
+  },
+  {
+   "w": "se",
+   "start": 7.41,
+   "end": 7.491
+  },
+  {
+   "w": "va",
+   "start": 7.531,
+   "end": 7.602
+  },
+  {
+   "w": "ligando",
+   "start": 7.643,
+   "end": 8.046
+  },
+  {
+   "w": "y",
+   "start": 8.107,
+   "end": 8.137
+  },
+  {
+   "w": "se",
+   "start": 8.197,
+   "end": 8.298
+  },
+  {
+   "w": "vuelve",
+   "start": 8.339,
+   "end": 8.632
+  },
+  {
+   "w": "cremosa.",
+   "start": 8.662,
+   "end": 9.813
+  }
+ ],
+ "chars": 141,
+ "vo": "Y ahora, el vaivén. Coge la cazuela y muévela suave pero sin parar, sin meter cuchara. Verás cómo la salsa se va ligando y se vuelve cremosa.",
+ "tempo": 1.15
+}

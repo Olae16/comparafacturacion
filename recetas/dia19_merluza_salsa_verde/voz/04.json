@@ -1,0 +1,123 @@
+{
+ "key": "eebffdf0d130e06888bf604aeb94a51406f04129",
+ "words": [
+  {
+   "w": "Pica",
+   "start": 0.0,
+   "end": 0.323
+  },
+  {
+   "w": "dos",
+   "start": 0.363,
+   "end": 0.515
+  },
+  {
+   "w": "dientes",
+   "start": 0.556,
+   "end": 0.898
+  },
+  {
+   "w": "de",
+   "start": 0.939,
+   "end": 1.01
+  },
+  {
+   "w": "ajo",
+   "start": 1.07,
+   "end": 1.292
+  },
+  {
+   "w": "y",
+   "start": 1.353,
+   "end": 1.393
+  },
+  {
+   "w": "dóralos",
+   "start": 1.454,
+   "end": 1.848
+  },
+  {
+   "w": "a",
+   "start": 1.908,
+   "end": 1.929
+  },
+  {
+   "w": "fuego",
+   "start": 1.979,
+   "end": 2.221
+  },
+  {
+   "w": "suave,",
+   "start": 2.262,
+   "end": 2.746
+  },
+  {
+   "w": "en",
+   "start": 2.887,
+   "end": 2.978
+  },
+  {
+   "w": "una",
+   "start": 3.049,
+   "end": 3.16
+  },
+  {
+   "w": "cazuela",
+   "start": 3.2,
+   "end": 3.533
+  },
+  {
+   "w": "baja",
+   "start": 3.584,
+   "end": 3.837
+  },
+  {
+   "w": "con",
+   "start": 3.887,
+   "end": 4.018
+  },
+  {
+   "w": "aceite.",
+   "start": 4.069,
+   "end": 4.654
+  },
+  {
+   "w": "Que",
+   "start": 5.31,
+   "end": 5.422
+  },
+  {
+   "w": "no",
+   "start": 5.472,
+   "end": 5.543
+  },
+  {
+   "w": "se",
+   "start": 5.583,
+   "end": 5.663
+  },
+  {
+   "w": "quemen:",
+   "start": 5.704,
+   "end": 6.209
+  },
+  {
+   "w": "amargarían",
+   "start": 6.471,
+   "end": 7.067
+  },
+  {
+   "w": "la",
+   "start": 7.117,
+   "end": 7.178
+  },
+  {
+   "w": "salsa.",
+   "start": 7.218,
+   "end": 8.238
+  }
+ ],
+ "chars": 119,
+ "vo": "Pica dos dientes de ajo y dóralos a fuego suave, en una cazuela baja con aceite. Que no se quemen: amargarían la salsa.",
+ "tempo": 1.15
+}

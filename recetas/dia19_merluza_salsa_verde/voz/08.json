@@ -1,0 +1,133 @@
+{
+ "key": "4ce8991b12c42348a409fa9af5c0d1c27ca8aaf4",
+ "words": [
+  {
+   "w": "Sala",
+   "start": 0.0,
+   "end": 0.303
+  },
+  {
+   "w": "las",
+   "start": 0.353,
+   "end": 0.475
+  },
+  {
+   "w": "rodajas",
+   "start": 0.535,
+   "end": 0.898
+  },
+  {
+   "w": "de",
+   "start": 0.939,
+   "end": 0.99
+  },
+  {
+   "w": "merluza;",
+   "start": 1.03,
+   "end": 1.565
+  },
+  {
+   "w": "con",
+   "start": 1.757,
+   "end": 1.888
+  },
+  {
+   "w": "su",
+   "start": 1.929,
+   "end": 2.009
+  },
+  {
+   "w": "espina,",
+   "start": 2.05,
+   "end": 2.494
+  },
+  {
+   "w": "dan",
+   "start": 2.757,
+   "end": 2.938
+  },
+  {
+   "w": "más",
+   "start": 2.998,
+   "end": 3.2
+  },
+  {
+   "w": "gelatina.",
+   "start": 3.241,
+   "end": 4.008
+  },
+  {
+   "w": "Mételas",
+   "start": 4.776,
+   "end": 5.149
+  },
+  {
+   "w": "en",
+   "start": 5.21,
+   "end": 5.25
+  },
+  {
+   "w": "la",
+   "start": 5.29,
+   "end": 5.35
+  },
+  {
+   "w": "salsa",
+   "start": 5.391,
+   "end": 5.815
+  },
+  {
+   "w": "y,",
+   "start": 6.128,
+   "end": 6.259
+  },
+  {
+   "w": "desde",
+   "start": 6.279,
+   "end": 6.482
+  },
+  {
+   "w": "aquí,",
+   "start": 6.511,
+   "end": 6.956
+  },
+  {
+   "w": "fuego",
+   "start": 7.097,
+   "end": 7.39
+  },
+  {
+   "w": "suave,",
+   "start": 7.43,
+   "end": 7.945
+  },
+  {
+   "w": "para",
+   "start": 8.087,
+   "end": 8.269
+  },
+  {
+   "w": "que",
+   "start": 8.309,
+   "end": 8.37
+  },
+  {
+   "w": "no",
+   "start": 8.41,
+   "end": 8.47
+  },
+  {
+   "w": "se",
+   "start": 8.521,
+   "end": 8.591
+  },
+  {
+   "w": "rompan.",
+   "start": 8.642,
+   "end": 9.53
+  }
+ ],
+ "chars": 132,
+ "vo": "Sala las rodajas de merluza; con su espina, dan más gelatina. Mételas en la salsa y, desde aquí, fuego suave, para que no se rompan.",
+ "tempo": 1.15
+}

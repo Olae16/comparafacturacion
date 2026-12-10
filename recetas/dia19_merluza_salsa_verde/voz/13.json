@@ -1,0 +1,98 @@
+{
+ "key": "1c971d742c182ff33a79f6ac7bac594788b03a09",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.535
+  },
+  {
+   "w": "a",
+   "start": 0.596,
+   "end": 0.616
+  },
+  {
+   "w": "quien",
+   "start": 0.677,
+   "end": 0.858
+  },
+  {
+   "w": "siempre",
+   "start": 0.909,
+   "end": 1.242
+  },
+  {
+   "w": "le",
+   "start": 1.292,
+   "end": 1.403
+  },
+  {
+   "w": "echa",
+   "start": 1.434,
+   "end": 1.636
+  },
+  {
+   "w": "harina",
+   "start": 1.656,
+   "end": 1.918
+  },
+  {
+   "w": "de",
+   "start": 1.958,
+   "end": 2.019
+  },
+  {
+   "w": "más",
+   "start": 2.059,
+   "end": 2.201
+  },
+  {
+   "w": "a",
+   "start": 2.262,
+   "end": 2.282
+  },
+  {
+   "w": "la",
+   "start": 2.322,
+   "end": 2.393
+  },
+  {
+   "w": "salsa.",
+   "start": 2.443,
+   "end": 2.917
+  },
+  {
+   "w": "Y",
+   "start": 3.403,
+   "end": 3.493
+  },
+  {
+   "w": "mañana,",
+   "start": 3.563,
+   "end": 4.049
+  },
+  {
+   "w": "otra",
+   "start": 4.22,
+   "end": 4.472
+  },
+  {
+   "w": "receta",
+   "start": 4.543,
+   "end": 4.906
+  },
+  {
+   "w": "de",
+   "start": 4.947,
+   "end": 5.008
+  },
+  {
+   "w": "Navidad.",
+   "start": 5.058,
+   "end": 5.654
+  }
+ ],
+ "chars": 93,
+ "vo": "Mándaselo a quien siempre le echa harina de más a la salsa. Y mañana, otra receta de Navidad.",
+ "tempo": 1.15
+}
