@@ -65,6 +65,8 @@ Cobertura
   frío se agrieta), Mashed (uno o dos minutos de más lo secan) y OkDiario (180 °C). No se nombra a ningún chef. Los
   mismos matices: los 10 minutos son el valor habitual para una plancha de 1 cm (por eso se da la señal «recupera la
   forma al tocarlo»); batido de 8–10 min, 45 min de enfriado, ganache 1:1 y conservación son práctica común.
+- **Vídeo final:** `dia14_tronco_navidad_largo.mp4`, 1080×1920, 30 fps, 112,4 s, −14,8 LUFS. Revisado en fotogramas
+  cada 8–10 s reducidos a 300 px: portada completa, sin textos tapados y cifras legibles.
 - **Voz:** Gonzalo Varela (`XJPGNjKfwXiN0kGtutbV`), stability 0.45, style 0.35, speed 1.08 + `atempo` 1.15 en local
   (`retempo.py`, copia del día 9). ElevenLabs: 1.716 caracteres en total (1.603 del guion, una sola pasada, + 113 de
   una primera petición del gancho que se perdió porque aún no existía la carpeta `voz/`).
