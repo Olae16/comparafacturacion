@@ -1,0 +1,97 @@
+{
+ "key": "09764e745552719d8087ae3aba2b3ccdeb44870f",
+ "words": [
+  {
+   "w": "Calienta",
+   "start": 0.0,
+   "end": 0.506
+  },
+  {
+   "w": "bien",
+   "start": 0.538,
+   "end": 0.696
+  },
+  {
+   "w": "una",
+   "start": 0.77,
+   "end": 0.907
+  },
+  {
+   "w": "sartén",
+   "start": 0.96,
+   "end": 1.287
+  },
+  {
+   "w": "antiadherente,",
+   "start": 1.351,
+   "end": 2.311
+  },
+  {
+   "w": "de",
+   "start": 2.459,
+   "end": 2.544
+  },
+  {
+   "w": "unos",
+   "start": 2.617,
+   "end": 2.828
+  },
+  {
+   "w": "veinte",
+   "start": 2.881,
+   "end": 3.176
+  },
+  {
+   "w": "centímetros,",
+   "start": 3.219,
+   "end": 4.0
+  },
+  {
+   "w": "con",
+   "start": 4.032,
+   "end": 4.179
+  },
+  {
+   "w": "una",
+   "start": 4.232,
+   "end": 4.359
+  },
+  {
+   "w": "cucharada",
+   "start": 4.401,
+   "end": 4.907
+  },
+  {
+   "w": "de",
+   "start": 4.96,
+   "end": 5.024
+  },
+  {
+   "w": "aceite,",
+   "start": 5.076,
+   "end": 5.635
+  },
+  {
+   "w": "a",
+   "start": 5.71,
+   "end": 5.763
+  },
+  {
+   "w": "fuego",
+   "start": 5.836,
+   "end": 6.195
+  },
+  {
+   "w": "medio-alto.",
+   "start": 6.248,
+   "end": 7.445
+  }
+ ],
+ "chars": 116,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 8.359,
+  "new_dur": 7.445
+ }
+}

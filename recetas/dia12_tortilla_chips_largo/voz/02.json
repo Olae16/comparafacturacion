@@ -1,0 +1,127 @@
+{
+ "key": "651764c2af151ec8fb669918735c0b3546eff7c7",
+ "words": [
+  {
+   "w": "Solo",
+   "start": 0.0,
+   "end": 0.338
+  },
+  {
+   "w": "tres",
+   "start": 0.391,
+   "end": 0.612
+  },
+  {
+   "w": "ingredientes:",
+   "start": 0.686,
+   "end": 1.667
+  },
+  {
+   "w": "seis",
+   "start": 1.942,
+   "end": 2.248
+  },
+  {
+   "w": "huevos,",
+   "start": 2.28,
+   "end": 2.935
+  },
+  {
+   "w": "ochenta",
+   "start": 3.166,
+   "end": 3.62
+  },
+  {
+   "w": "gramos",
+   "start": 3.673,
+   "end": 4.0
+  },
+  {
+   "w": "de",
+   "start": 4.043,
+   "end": 4.095
+  },
+  {
+   "w": "patatas",
+   "start": 4.148,
+   "end": 4.591
+  },
+  {
+   "w": "chips",
+   "start": 4.665,
+   "end": 5.035
+  },
+  {
+   "w": "y",
+   "start": 5.362,
+   "end": 5.415
+  },
+  {
+   "w": "una",
+   "start": 5.509,
+   "end": 5.657
+  },
+  {
+   "w": "cucharada",
+   "start": 5.699,
+   "end": 6.248
+  },
+  {
+   "w": "de",
+   "start": 6.301,
+   "end": 6.365
+  },
+  {
+   "w": "aceite.",
+   "start": 6.406,
+   "end": 7.061
+  },
+  {
+   "w": "Guarda",
+   "start": 7.388,
+   "end": 7.736
+  },
+  {
+   "w": "el",
+   "start": 7.757,
+   "end": 7.821
+  },
+  {
+   "w": "vídeo:",
+   "start": 7.874,
+   "end": 8.433
+  },
+  {
+   "w": "las",
+   "start": 8.613,
+   "end": 8.782
+  },
+  {
+   "w": "cantidades,",
+   "start": 8.855,
+   "end": 9.625
+  },
+  {
+   "w": "en",
+   "start": 9.678,
+   "end": 9.784
+  },
+  {
+   "w": "la",
+   "start": 9.836,
+   "end": 9.911
+  },
+  {
+   "w": "descripción.",
+   "start": 9.974,
+   "end": 11.155
+  }
+ ],
+ "chars": 147,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 12.307,
+  "new_dur": 11.155
+ }
+}

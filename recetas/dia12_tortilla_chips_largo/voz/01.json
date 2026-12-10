@@ -1,0 +1,157 @@
+{
+ "key": "8f698521c9e38cb7e56a650bb0ccd791ee6bdd33",
+ "words": [
+  {
+   "w": "Tortilla",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "w": "de",
+   "start": 0.493,
+   "end": 0.556
+  },
+  {
+   "w": "patatas",
+   "start": 0.619,
+   "end": 1.095
+  },
+  {
+   "w": "sin",
+   "start": 1.115,
+   "end": 1.295
+  },
+  {
+   "w": "pelar",
+   "start": 1.348,
+   "end": 1.749
+  },
+  {
+   "w": "ni",
+   "start": 1.823,
+   "end": 1.949
+  },
+  {
+   "w": "freír",
+   "start": 2.002,
+   "end": 2.329
+  },
+  {
+   "w": "una",
+   "start": 2.425,
+   "end": 2.646
+  },
+  {
+   "w": "sola",
+   "start": 2.72,
+   "end": 2.973
+  },
+  {
+   "w": "patata:",
+   "start": 3.026,
+   "end": 3.67
+  },
+  {
+   "w": "la",
+   "start": 3.806,
+   "end": 3.912
+  },
+  {
+   "w": "que",
+   "start": 3.985,
+   "end": 4.102
+  },
+  {
+   "w": "hizo",
+   "start": 4.134,
+   "end": 4.355
+  },
+  {
+   "w": "famosa",
+   "start": 4.418,
+   "end": 4.999
+  },
+  {
+   "w": "Ferran",
+   "start": 5.094,
+   "end": 5.568
+  },
+  {
+   "w": "Adrià.",
+   "start": 5.664,
+   "end": 6.295
+  },
+  {
+   "w": "El",
+   "start": 6.325,
+   "end": 6.504
+  },
+  {
+   "w": "truco:",
+   "start": 6.599,
+   "end": 7.201
+  },
+  {
+   "w": "las",
+   "start": 7.433,
+   "end": 7.612
+  },
+  {
+   "w": "patatas",
+   "start": 7.686,
+   "end": 8.172
+  },
+  {
+   "w": "son",
+   "start": 8.193,
+   "end": 8.383
+  },
+  {
+   "w": "de",
+   "start": 8.435,
+   "end": 8.509
+  },
+  {
+   "w": "bolsa.",
+   "start": 8.552,
+   "end": 9.143
+  },
+  {
+   "w": "Y",
+   "start": 9.29,
+   "end": 9.353
+  },
+  {
+   "w": "está",
+   "start": 9.427,
+   "end": 9.627
+  },
+  {
+   "w": "lista",
+   "start": 9.702,
+   "end": 9.997
+  },
+  {
+   "w": "en",
+   "start": 10.028,
+   "end": 10.092
+  },
+  {
+   "w": "cinco",
+   "start": 10.145,
+   "end": 10.451
+  },
+  {
+   "w": "minutos.",
+   "start": 10.515,
+   "end": 11.243
+  }
+ ],
+ "chars": 155,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 13.607,
+  "new_dur": 11.243
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "key": "21c127fb07c75a6ff67c6698058f78c8ae067c6b",
+ "words": [
+  {
+   "w": "Así",
+   "start": 0.0,
+   "end": 0.259
+  },
+  {
+   "w": "queda",
+   "start": 0.323,
+   "end": 0.545
+  },
+  {
+   "w": "jugosa,",
+   "start": 0.597,
+   "end": 1.259
+  },
+  {
+   "w": "con",
+   "start": 1.295,
+   "end": 1.454
+  },
+  {
+   "w": "el",
+   "start": 1.527,
+   "end": 1.612
+  },
+  {
+   "w": "centro",
+   "start": 1.675,
+   "end": 2.024
+  },
+  {
+   "w": "poco",
+   "start": 2.076,
+   "end": 2.351
+  },
+  {
+   "w": "cuajado.",
+   "start": 2.404,
+   "end": 3.086
+  },
+  {
+   "w": "¿Te",
+   "start": 3.086,
+   "end": 3.238
+  },
+  {
+   "w": "gusta",
+   "start": 3.281,
+   "end": 3.555
+  },
+  {
+   "w": "más",
+   "start": 3.608,
+   "end": 3.745
+  },
+  {
+   "w": "hecha?",
+   "start": 3.798,
+   "end": 4.305
+  },
+  {
+   "w": "Fuego",
+   "start": 4.397,
+   "end": 4.735
+  },
+  {
+   "w": "medio",
+   "start": 4.798,
+   "end": 5.168
+  },
+  {
+   "w": "y",
+   "start": 5.242,
+   "end": 5.295
+  },
+  {
+   "w": "dos",
+   "start": 5.39,
+   "end": 5.516
+  },
+  {
+   "w": "minutos",
+   "start": 5.58,
+   "end": 5.96
+  },
+  {
+   "w": "por",
+   "start": 6.023,
+   "end": 6.16
+  },
+  {
+   "w": "lado.",
+   "start": 6.234,
+   "end": 6.559
+  },
+  {
+   "w": "Y",
+   "start": 6.597,
+   "end": 6.671
+  },
+  {
+   "w": "para",
+   "start": 6.765,
+   "end": 6.924
+  },
+  {
+   "w": "embarazadas,",
+   "start": 6.945,
+   "end": 7.85
+  },
+  {
+   "w": "niños",
+   "start": 7.939,
+   "end": 8.245
+  },
+  {
+   "w": "pequeños",
+   "start": 8.309,
+   "end": 8.847
+  },
+  {
+   "w": "o",
+   "start": 8.942,
+   "end": 8.985
+  },
+  {
+   "w": "personas",
+   "start": 9.047,
+   "end": 9.491
+  },
+  {
+   "w": "mayores,",
+   "start": 9.565,
+   "end": 10.177
+  },
+  {
+   "w": "cuájala",
+   "start": 10.211,
+   "end": 10.759
+  },
+  {
+   "w": "del",
+   "start": 10.812,
+   "end": 10.939
+  },
+  {
+   "w": "todo.",
+   "start": 11.034,
+   "end": 11.545
+  }
+ ],
+ "chars": 175,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 14.675,
+  "new_dur": 11.545
+ }
+}

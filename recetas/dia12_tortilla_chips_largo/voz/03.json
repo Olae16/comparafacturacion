@@ -1,0 +1,167 @@
+{
+ "key": "0b1438d74036a6cf8d1688cd8fe835513cda7f39",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "w": "truco:",
+   "start": 0.204,
+   "end": 0.763
+  },
+  {
+   "w": "las",
+   "start": 0.865,
+   "end": 1.044
+  },
+  {
+   "w": "patatas",
+   "start": 1.107,
+   "end": 1.54
+  },
+  {
+   "w": "chips",
+   "start": 1.604,
+   "end": 1.931
+  },
+  {
+   "w": "ya",
+   "start": 2.057,
+   "end": 2.184
+  },
+  {
+   "w": "están",
+   "start": 2.215,
+   "end": 2.501
+  },
+  {
+   "w": "fritas",
+   "start": 2.575,
+   "end": 2.944
+  },
+  {
+   "w": "y",
+   "start": 3.007,
+   "end": 3.039
+  },
+  {
+   "w": "saladas,",
+   "start": 3.092,
+   "end": 3.788
+  },
+  {
+   "w": "así",
+   "start": 4.063,
+   "end": 4.326
+  },
+  {
+   "w": "que",
+   "start": 4.39,
+   "end": 4.475
+  },
+  {
+   "w": "te",
+   "start": 4.537,
+   "end": 4.622
+  },
+  {
+   "w": "ahorras",
+   "start": 4.665,
+   "end": 4.96
+  },
+  {
+   "w": "pelar,",
+   "start": 5.023,
+   "end": 5.435
+  },
+  {
+   "w": "cortar",
+   "start": 5.466,
+   "end": 5.888
+  },
+  {
+   "w": "y",
+   "start": 5.941,
+   "end": 5.963
+  },
+  {
+   "w": "freír.",
+   "start": 6.025,
+   "end": 6.414
+  },
+  {
+   "w": "Que",
+   "start": 6.464,
+   "end": 6.59
+  },
+  {
+   "w": "sean",
+   "start": 6.654,
+   "end": 6.907
+  },
+  {
+   "w": "lisas",
+   "start": 6.981,
+   "end": 7.318
+  },
+  {
+   "w": "y",
+   "start": 7.382,
+   "end": 7.403
+  },
+  {
+   "w": "finas,",
+   "start": 7.477,
+   "end": 8.046
+  },
+  {
+   "w": "sin",
+   "start": 8.121,
+   "end": 8.3
+  },
+  {
+   "w": "sabores:",
+   "start": 8.353,
+   "end": 9.005
+  },
+  {
+   "w": "las",
+   "start": 9.108,
+   "end": 9.288
+  },
+  {
+   "w": "onduladas",
+   "start": 9.362,
+   "end": 9.995
+  },
+  {
+   "w": "no",
+   "start": 10.101,
+   "end": 10.238
+  },
+  {
+   "w": "se",
+   "start": 10.291,
+   "end": 10.365
+  },
+  {
+   "w": "empapan",
+   "start": 10.385,
+   "end": 10.84
+  },
+  {
+   "w": "igual.",
+   "start": 10.882,
+   "end": 11.464
+  }
+ ],
+ "chars": 168,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 13.978,
+  "new_dur": 11.464
+ }
+}

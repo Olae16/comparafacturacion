@@ -1,0 +1,72 @@
+{
+ "key": "829fe24aaed0fd2fb86d45f40bb48e40e5972ab1",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "lo",
+   "start": 0.355,
+   "end": 0.449
+  },
+  {
+   "w": "tienes",
+   "start": 0.502,
+   "end": 0.829
+  },
+  {
+   "w": "todo.",
+   "start": 0.903,
+   "end": 1.368
+  },
+  {
+   "w": "Guarda",
+   "start": 1.453,
+   "end": 1.79
+  },
+  {
+   "w": "el",
+   "start": 1.811,
+   "end": 1.875
+  },
+  {
+   "w": "vídeo",
+   "start": 1.927,
+   "end": 2.191
+  },
+  {
+   "w": "para",
+   "start": 2.244,
+   "end": 2.413
+  },
+  {
+   "w": "el",
+   "start": 2.434,
+   "end": 2.497
+  },
+  {
+   "w": "aperitivo",
+   "start": 2.571,
+   "end": 3.109
+  },
+  {
+   "w": "de",
+   "start": 3.162,
+   "end": 3.225
+  },
+  {
+   "w": "Nochebuena.",
+   "start": 3.268,
+   "end": 4.136
+  }
+ ],
+ "chars": 69,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 5.108,
+  "new_dur": 4.136
+ }
+}

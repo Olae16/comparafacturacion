@@ -1,0 +1,102 @@
+{
+ "key": "301d76c75eb4138b98c2489f28ee16f26cb99930",
+ "words": [
+  {
+   "w": "Vierte",
+   "start": 0.0,
+   "end": 0.369
+  },
+  {
+   "w": "la",
+   "start": 0.422,
+   "end": 0.506
+  },
+  {
+   "w": "mezcla,",
+   "start": 0.57,
+   "end": 1.214
+  },
+  {
+   "w": "remueve",
+   "start": 1.425,
+   "end": 1.795
+  },
+  {
+   "w": "unos",
+   "start": 1.836,
+   "end": 2.037
+  },
+  {
+   "w": "segundos",
+   "start": 2.058,
+   "end": 2.523
+  },
+  {
+   "w": "por",
+   "start": 2.585,
+   "end": 2.713
+  },
+  {
+   "w": "el",
+   "start": 2.765,
+   "end": 2.828
+  },
+  {
+   "w": "centro",
+   "start": 2.903,
+   "end": 3.377
+  },
+  {
+   "w": "y",
+   "start": 3.757,
+   "end": 3.853
+  },
+  {
+   "w": "deja",
+   "start": 3.926,
+   "end": 4.18
+  },
+  {
+   "w": "que",
+   "start": 4.233,
+   "end": 4.327
+  },
+  {
+   "w": "cuaje",
+   "start": 4.391,
+   "end": 4.728
+  },
+  {
+   "w": "más",
+   "start": 4.792,
+   "end": 4.993
+  },
+  {
+   "w": "o",
+   "start": 5.087,
+   "end": 5.108
+  },
+  {
+   "w": "menos",
+   "start": 5.172,
+   "end": 5.456
+  },
+  {
+   "w": "un",
+   "start": 5.552,
+   "end": 5.605
+  },
+  {
+   "w": "minuto.",
+   "start": 5.657,
+   "end": 6.273
+  }
+ ],
+ "chars": 93,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 7.338,
+  "new_dur": 6.273
+ }
+}

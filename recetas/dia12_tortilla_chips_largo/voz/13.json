@@ -1,0 +1,117 @@
+{
+ "key": "64e67c69a6bd94c46e675c1f1faffde220f052d5",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.635
+  },
+  {
+   "w": "a",
+   "start": 0.708,
+   "end": 0.772
+  },
+  {
+   "w": "quien",
+   "start": 0.845,
+   "end": 1.015
+  },
+  {
+   "w": "nunca",
+   "start": 1.057,
+   "end": 1.342
+  },
+  {
+   "w": "quiere",
+   "start": 1.405,
+   "end": 1.637
+  },
+  {
+   "w": "pelar",
+   "start": 1.701,
+   "end": 1.985
+  },
+  {
+   "w": "patatas.",
+   "start": 2.06,
+   "end": 2.766
+  },
+  {
+   "w": "Y",
+   "start": 2.851,
+   "end": 2.925
+  },
+  {
+   "w": "cuéntame",
+   "start": 3.019,
+   "end": 3.474
+  },
+  {
+   "w": "en",
+   "start": 3.495,
+   "end": 3.536
+  },
+  {
+   "w": "comentarios:",
+   "start": 3.6,
+   "end": 4.486
+  },
+  {
+   "w": "¿con",
+   "start": 4.635,
+   "end": 4.898
+  },
+  {
+   "w": "cebolla",
+   "start": 4.951,
+   "end": 5.468
+  },
+  {
+   "w": "o",
+   "start": 5.563,
+   "end": 5.626
+  },
+  {
+   "w": "sin",
+   "start": 5.69,
+   "end": 5.869
+  },
+  {
+   "w": "cebolla?",
+   "start": 5.922,
+   "end": 6.486
+  },
+  {
+   "w": "Mañana,",
+   "start": 6.54,
+   "end": 7.109
+  },
+  {
+   "w": "otra",
+   "start": 7.173,
+   "end": 7.511
+  },
+  {
+   "w": "receta",
+   "start": 7.585,
+   "end": 7.996
+  },
+  {
+   "w": "de",
+   "start": 8.038,
+   "end": 8.102
+  },
+  {
+   "w": "Navidad.",
+   "start": 8.165,
+   "end": 8.8
+  }
+ ],
+ "chars": 132,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 10.449,
+  "new_dur": 8.8
+ }
+}

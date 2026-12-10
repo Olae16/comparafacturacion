@@ -1,0 +1,82 @@
+{
+ "key": "35c1512e209a58aa91e162fcfd035d46884f2968",
+ "words": [
+  {
+   "w": "Echa",
+   "start": 0.0,
+   "end": 0.323
+  },
+  {
+   "w": "los",
+   "start": 0.365,
+   "end": 0.502
+  },
+  {
+   "w": "ochenta",
+   "start": 0.565,
+   "end": 0.925
+  },
+  {
+   "w": "gramos",
+   "start": 0.966,
+   "end": 1.283
+  },
+  {
+   "w": "de",
+   "start": 1.325,
+   "end": 1.378
+  },
+  {
+   "w": "patatas,",
+   "start": 1.431,
+   "end": 2.138
+  },
+  {
+   "w": "rómpelas",
+   "start": 2.413,
+   "end": 2.876
+  },
+  {
+   "w": "un",
+   "start": 2.951,
+   "end": 3.004
+  },
+  {
+   "w": "poco",
+   "start": 3.066,
+   "end": 3.288
+  },
+  {
+   "w": "con",
+   "start": 3.341,
+   "end": 3.457
+  },
+  {
+   "w": "la",
+   "start": 3.521,
+   "end": 3.605
+  },
+  {
+   "w": "mano",
+   "start": 3.668,
+   "end": 3.954
+  },
+  {
+   "w": "y",
+   "start": 4.027,
+   "end": 4.101
+  },
+  {
+   "w": "mezcla.",
+   "start": 4.175,
+   "end": 4.727
+  }
+ ],
+ "chars": 74,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 5.851,
+  "new_dur": 4.727
+ }
+}

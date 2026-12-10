@@ -1,0 +1,112 @@
+{
+ "key": "5cc50e8a144c4ac085226bc6fe9fbac6cf56654b",
+ "words": [
+  {
+   "w": "Déjalas",
+   "start": 0.0,
+   "end": 0.485
+  },
+  {
+   "w": "un",
+   "start": 0.581,
+   "end": 0.634
+  },
+  {
+   "w": "minuto:",
+   "start": 0.675,
+   "end": 1.34
+  },
+  {
+   "w": "se",
+   "start": 1.496,
+   "end": 1.624
+  },
+  {
+   "w": "empapan",
+   "start": 1.645,
+   "end": 2.045
+  },
+  {
+   "w": "de",
+   "start": 2.098,
+   "end": 2.183
+  },
+  {
+   "w": "huevo,",
+   "start": 2.204,
+   "end": 2.71
+  },
+  {
+   "w": "se",
+   "start": 2.805,
+   "end": 2.943
+  },
+  {
+   "w": "ablandan",
+   "start": 3.006,
+   "end": 3.513
+  },
+  {
+   "w": "y",
+   "start": 3.586,
+   "end": 3.66
+  },
+  {
+   "w": "dejan",
+   "start": 3.755,
+   "end": 4.03
+  },
+  {
+   "w": "de",
+   "start": 4.072,
+   "end": 4.135
+  },
+  {
+   "w": "crujir.",
+   "start": 4.188,
+   "end": 4.641
+  },
+  {
+   "w": "Si",
+   "start": 4.72,
+   "end": 4.857
+  },
+  {
+   "w": "las",
+   "start": 4.91,
+   "end": 5.037
+  },
+  {
+   "w": "dejas",
+   "start": 5.079,
+   "end": 5.343
+  },
+  {
+   "w": "mucho",
+   "start": 5.385,
+   "end": 5.67
+  },
+  {
+   "w": "más,",
+   "start": 5.723,
+   "end": 6.114
+  },
+  {
+   "w": "se",
+   "start": 6.235,
+   "end": 6.373
+  },
+  {
+   "w": "deshacen.",
+   "start": 6.435,
+   "end": 7.145
+  }
+ ],
+ "chars": 107,
+ "tempo": {
+  "atempo": 1.1,
+  "max_pause": 0.26,
+  "orig_dur": 9.288,
+  "new_dur": 7.145
+ }
+}

@@ -1,0 +1,523 @@
+{
+ "slug": "dia12_tortilla_chips_largo",
+ "day": 12,
+ "name": "Tortilla de patatas chips (versión larga)",
+ "theme": "TL",
+ "voice": {
+  "id": "HIboPuuVSCxtUQGPBv0v",
+  "name": "Gloria - Warm, Charismatic & Engaging",
+  "settings": {
+   "stability": 0.5,
+   "style": 0.3,
+   "speed": 1.07
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "transpose": 3,
+  "volume": 0.26
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 12 · 24 recetas de Navidad",
+   "title": "Tortilla de patatas<br>*sin pelar ni freír*",
+   "titleSize": 100,
+   "sub": "con patatas de bolsa · en 5 minutos",
+   "subTop": 560,
+   "illus": {
+    "type": "tortilla",
+    "instant": true,
+    "top": 740,
+    "w": 1000,
+    "cut": "pull",
+    "steam": 1
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Tortilla de patatas sin pelar ni freír una sola patata: la que hizo famosa Ferran Adrià. El truco: las patatas son de bolsa. Y está lista en cinco minutos."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Aperitivo para 4",
+   "title": "Ingredientes",
+   "cardTop": 460,
+   "subs": false,
+   "minDur": 7,
+   "groups": [
+    {
+     "name": "Solo tres ingredientes",
+     "items": [
+      [
+       "🥚",
+       "<b>6</b> huevos medianos, a temperatura ambiente"
+      ],
+      [
+       "🥔",
+       "<b>80 g</b> de patatas chips lisas y finas"
+      ],
+      [
+       "🫒",
+       "<b>1 cucharada</b> de aceite de oliva"
+      ],
+      [
+       "🧂",
+       "Sal: <b>no hace falta</b>, las chips ya la llevan"
+      ]
+     ]
+    },
+    {
+     "name": "Además",
+     "items": [
+      [
+       "🍳",
+       "Sartén antiadherente de <b>20 cm</b>"
+      ],
+      [
+       "🍽️",
+       "Un plato para darle la vuelta"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Solo tres ingredientes: seis huevos, ochenta gramos de patatas chips y una cucharada de aceite. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Patatas *de bolsa*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "✅",
+     "ya fritas y saladas"
+    ],
+    [
+     "🥔",
+     "lisas y finas"
+    ]
+   ],
+   "illus": {
+    "type": "bolsa",
+    "top": 690,
+    "hk": 0.8
+   },
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.12,
+     "gain": 0.6
+    },
+    {
+     "type": "crunch",
+     "at": 0.25,
+     "gain": 0.45
+    },
+    {
+     "type": "crunch",
+     "at": 0.4,
+     "gain": 0.4
+    }
+   ],
+   "vo": "El truco: las patatas chips ya están fritas y saladas, así que te ahorras pelar, cortar y freír. Que sean lisas y finas, sin sabores: las onduladas no se empapan igual."
+  },
+  {
+   "type": "step",
+   "title": "Casca *<span class='n'>6</span> huevos*",
+   "chips": [
+    [
+     "🥣",
+     "en un bol"
+    ],
+    [
+     "🧂",
+     "sin sal"
+    ]
+   ],
+   "illus": {
+    "type": "bol",
+    "top": 800,
+    "mode": "eggs",
+    "solo": true
+   },
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.1,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.16,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.28,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Casca seis huevos en un bol. Sin sal: las patatas ya la llevan."
+  },
+  {
+   "type": "step",
+   "title": "Bate *en horizontal*",
+   "chips": [
+    [
+     "↔️",
+     "de lado a lado"
+    ],
+    [
+     "🍴",
+     "sin levantar el tenedor"
+    ]
+   ],
+   "illus": {
+    "type": "bol",
+    "top": 800,
+    "mode": "beat"
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.15,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.3,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.45,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.6,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.75,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Bátelos con un tenedor en horizontal, de lado a lado y sin levantarlo. Es la técnica de Adrià: así se mezclan sin coger aire."
+  },
+  {
+   "type": "step",
+   "title": "*<span class='n'>80 g</span>* de chips, al bol",
+   "chips": [
+    [
+     "👊",
+     "rómpelas un poco"
+    ],
+    [
+     "🥄",
+     "y mezcla"
+    ]
+   ],
+   "illus": {
+    "type": "bol",
+    "top": 800,
+    "mode": "soak",
+    "grams": true
+   },
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.12,
+     "gain": 0.55
+    },
+    {
+     "type": "crunch",
+     "at": 0.3,
+     "gain": 0.45
+    },
+    {
+     "type": "crunch",
+     "at": 0.5,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Echa los ochenta gramos de patatas, rómpelas un poco con la mano y mezcla."
+  },
+  {
+   "type": "step",
+   "title": "*<span class='n'>1 min</span>* de reposo",
+   "chips": [
+    [
+     "🥚",
+     "se empapan de huevo"
+    ],
+    [
+     "⚠️",
+     "más tiempo: se deshacen"
+    ]
+   ],
+   "illus": {
+    "type": "bol",
+    "top": 830,
+    "mode": "soak",
+    "pre": true
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.88,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Déjalas un minuto: se empapan de huevo, se ablandan y dejan de crujir. Si las dejas mucho más, se deshacen."
+  },
+  {
+   "type": "step",
+   "title": "Sartén *bien caliente*",
+   "chips": [
+    [
+     "🍳",
+     "antiadherente · 20 cm"
+    ],
+    [
+     "🫒",
+     "1 cucharada de aceite"
+    ],
+    [
+     "🔥",
+     "fuego medio-alto"
+    ]
+   ],
+   "illus": {
+    "type": "sarten",
+    "top": 830,
+    "mode": "heat"
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.08,
+     "gain": 0.4
+    },
+    {
+     "type": "pour",
+     "at": 0.4,
+     "dur": 0.9,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.5,
+     "durFrac": 0.5,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Calienta bien una sartén antiadherente, de unos veinte centímetros, con una cucharada de aceite, a fuego medio-alto."
+  },
+  {
+   "type": "step",
+   "title": "Cuaja *<span class='n'>1 min</span>*",
+   "chips": [
+    [
+     "🥄",
+     "remueve unos segundos por el centro"
+    ]
+   ],
+   "illus": {
+    "type": "sarten",
+    "top": 790,
+    "mode": "one"
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.05,
+     "dur": 1.0,
+     "gain": 0.5
+    },
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "durFrac": 0.88,
+     "gain": 0.6
+    }
+   ],
+   "vo": "Vierte la mezcla, remueve unos segundos por el centro y deja que cuaje más o menos un minuto."
+  },
+  {
+   "type": "step",
+   "title": "Vuelta y *<span class='n'>1 min</span>* más",
+   "chips": [
+    [
+     "🍽️",
+     "con un plato"
+    ],
+    [
+     "⏱️",
+     "menos de 2 min en total"
+    ]
+   ],
+   "illus": {
+    "type": "sarten",
+    "top": 790,
+    "mode": "flip"
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.02,
+     "durFrac": 0.95,
+     "gain": 0.55
+    },
+    {
+     "type": "whoosh",
+     "at": 0.18,
+     "gain": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.92,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Dale la vuelta con un plato y cuájala un minuto más. Menos de dos minutos de fuego en total."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El punto",
+   "title": "Jugosa *por dentro*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🔥",
+     "¿más hecha? fuego medio"
+    ],
+    [
+     "⏱️",
+     "2 min por lado"
+    ]
+   ],
+   "illus": {
+    "type": "tortilla",
+    "top": 690,
+    "w": 880,
+    "cut": "pull",
+    "steam": 0.8,
+    "ooze": true
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.12,
+     "gain": 0.45
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Así queda jugosa, con el centro poco cuajado. ¿Te gusta más hecha? Fuego medio y dos minutos por lado. Y para embarazadas, niños pequeños o personas mayores, cuájala del todo."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "cardTop": 460,
+   "subs": false,
+   "minDur": 7,
+   "items": [
+    [
+     "6",
+     "Huevos en un bol, <b>sin sal</b>"
+    ],
+    [
+     "Batir",
+     "En <b>horizontal</b>, sin meter aire"
+    ],
+    [
+     "80 g",
+     "Chips lisas, un poco rotas"
+    ],
+    [
+     "1 min",
+     "Reposo: se empapan de huevo"
+    ],
+    [
+     "Sartén",
+     "Bien caliente, 1 cucharada de aceite"
+    ],
+    [
+     "1 min",
+     "Cuajar, removiendo al principio"
+    ],
+    [
+     "1 min",
+     "Vuelta con un plato y cuajar"
+    ],
+    [
+     "Listo",
+     "<b>Jugosa</b> por dentro"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo para el aperitivo de Nochebuena."
+  },
+  {
+   "type": "outro",
+   "title": "¿Con cebolla<br>o *sin cebolla*?",
+   "titleSize": 112,
+   "sub": "Cuéntamelo en comentarios 💬",
+   "subTop": 980,
+   "chips": [
+    [
+     "📲",
+     "Mándaselo a quien no quiere pelar patatas"
+    ]
+   ],
+   "chipsTop": 1110,
+   "illus": {
+    "type": "tortilla",
+    "top": 250,
+    "w": 500,
+    "cut": "out",
+    "steam": 0.8,
+    "ooze": true
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.1,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Mándaselo a quien nunca quiere pelar patatas. Y cuéntame en comentarios: ¿con cebolla o sin cebolla? Mañana, otra receta de Navidad."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+/* Día 12 (versión larga) · estilo "barra de tapas": azulejo verde azulado, tortilla dorada, bolsa roja */
+.TL{background:radial-gradient(120% 70% at 50% 58%,#1d6076 0%,#0c3644 52%,#061f28 100%);color:#FFF7E0;--acc:#E63946}
+.TL #snow{display:none}
+.TL .badge{display:inline-block;background:#E63946;color:#fff;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:12px;text-transform:uppercase;transform:rotate(-2deg);box-shadow:0 6px 0 rgba(0,0,0,.25)}
+.TL .title{font:800 100px/1.03 Fraunces;letter-spacing:-1px;color:#FFF7E0;text-shadow:0 6px 0 rgba(0,0,0,.22),0 10px 30px rgba(0,0,0,.4)}
+.TL .title em{font-style:normal;color:#FFD23F}
+.TL .sub{font:700 62px/1.12 Caveat;color:#FFE9A6}
+.TL .chip{display:inline-flex;gap:12px;align-items:center;padding:14px 24px;border-radius:18px;background:#FFF7E0;border:3px solid #06202a;box-shadow:5px 6px 0 rgba(0,0,0,.35);font:700 35px Inter;color:#06202a;white-space:nowrap}
+.TL .chip.cta{color:#06202a!important;border-color:#06202a!important}
+.TL #progress div{background:rgba(255,247,224,.2)}.TL #progress i{background:#FFD23F}
+.TL #subs span.box{background:rgba(4,22,29,.92);color:#FFF7E0}.TL #subs b.on{color:#FFD23F}
+/* tarjetas (ingredientes y resumen): crema opaca, cifras en Inter 800 */
+.TL .card{background:#FFF7E0;border:4px solid #06202a;border-radius:30px;box-shadow:10px 12px 0 rgba(0,0,0,.4)}
+.TL .row{color:#06202a}.TL .row b{font-weight:800;color:#C81D2B}
+.TL .grp{color:#0f5368}
+.TL .tl{color:#06202a}.TL .tl b{font-weight:800;color:#C81D2B}
+.TL .tl .tt{font:800 44px Inter;letter-spacing:-1px;color:#C81D2B}
+.TL .tl .dot{background:#E63946;box-shadow:0 0 0 6px #FFF7E0,0 0 0 9px #06202a}
+/* cifras de los títulos en Inter 800 (números sólidos, se leen en pequeño) */
+.TL .title .n{font-family:Inter;font-weight:800;font-size:.92em;letter-spacing:-2px}
+.chipbg{position:absolute;width:120px;height:90px;opacity:.16}
