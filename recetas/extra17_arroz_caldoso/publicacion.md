@@ -46,7 +46,7 @@ No tires las cabezas de los langostinos: tostadas y bien aplastadas, son el secr
   `CALENDARIO.md`. Esa noche sale el día 17 de la serie.
 - **Experimento:** repite a propósito el truco del día 9 (crema de marisco, el mejor reel de la cuenta): las cabezas
   crudas, tostadas y aplastadas. Todo lo que no es el plato se ha copiado del día 9 salvo lo que se indica abajo.
-- **Vídeo:** `extra17_arroz_caldoso.mp4`, 1080×1920, 30 fps (duración y LUFS medidos en el vídeo final: ver el commit).
+- **Vídeo:** `extra17_arroz_caldoso.mp4`, 1080×1920, 30 fps, **118,5 s**, **−14,1 LUFS** (mezcla a −14,8 y +0,75 dB de ganancia en el audio; pico −0,5 dBFS).
   13 escenas, **297 palabras** de voz.
 - **Voz:** Gonzalo Varela (`XJPGNjKfwXiN0kGtutbV`), stability 0.45, style 0.35, speed 1.08 (los de
   `dia09_crema_marisco/receta.json`) + `atempo` 1.15 en local con `retempo.py` (copia del del día 9).
@@ -58,7 +58,7 @@ No tires las cabezas de los langostinos: tostadas y bien aplastadas, son el secr
   olla de caldo y colar; dibujos nuevos: plato de arroz caldoso, cazuela de barro, sofrito con pimiento, arroz que cae
   y cazo de caldo, fuego fuerte → medio con cuchara de probar, colas grises → rosadas, plato servido.
 - **Resumen:** 7 s (`minDur` 7, igual que el día 9); queda limpio unos 4 s antes del cierre (comprobado en fotogramas).
-- **Control de calidad:** fotograma 0 (portada completa) y fotogramas cada 2–4 s revisados; cifras comprobadas a 300 px.
+- **Control de calidad:** fotograma 0 (portada completa) y fotogramas cada 2–4 s (vista previa) y cada 8 s del vídeo final revisados; cifras comprobadas a 300 px; subtítulos y rótulos sincronizados con la voz (el rótulo «fuego fuerte → luego medio» se ajustó a la palabra).
 
 ### Fuentes (páginas abiertas con curl y leídas)
 
@@ -119,10 +119,11 @@ No tires las cabezas de los langostinos: tostadas y bien aplastadas, son el secr
 - Distintivo: «Recetas de Navidad» sin número (obligado).
 - Plato y receta: arroz caldoso; para 4 (día 9: 6). Sin brandy ni triturar.
 - Pasos numerados: **8** (día 9: 9), por la receta.
-- Palabras: **297** (día 9: 283). Duración: ver arriba (día 9: 117,5 s).
+- Palabras: **297** (día 9: 283). Duración: **118,5 s** (día 9: 117,5 s).
 - Cifras en **Inter 800** (chips, tarjeta, resumen, relojes y «Paso N de 8»); el día 9 las ponía en Fraunces/Caveat.
 - Fondo: el mismo papel con un toque más azafrán; la espiral empieza más abajo y las gotas solo van por los bordes,
   para que ninguna animación pase por detrás de un texto.
 - Gancho de voz: empieza igual, pero añade «No tires las cabezas de los langostinos» (el gancho propuesto).
 - Cierre: «Y esta noche, otra receta de Navidad» (día 9: «Y mañana…»), porque esa noche sale el día 17.
+- Sonoridad: se subió +0,75 dB tras la mezcla para llegar a −14,1 LUFS (el día 9 salió directo de `build.py`).
 - Pie de foto: 5 hashtags y «Primer comentario» (el día 9 llevaba 10 hashtags y no tenía primer comentario).
