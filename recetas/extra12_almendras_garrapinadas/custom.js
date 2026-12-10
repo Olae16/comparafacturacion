@@ -86,7 +86,7 @@ function dialG(parent, x, y) {
   const arc = mk('circle', { r: 104, fill: 'none', stroke: '#FFB547', 'stroke-width': 14, 'stroke-linecap': 'round', transform: 'rotate(-90)', 'stroke-dasharray': 654, 'stroke-dashoffset': 654 }, g);
   const tx = mk('text', { y: 18, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 92, 'letter-spacing': -3, fill: '#FFF1DC' }, g); tx.textContent = '0';
   const u = mk('text', { y: 62, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 34, fill: '#FFB547' }, g); u.textContent = 'min';
-  return (lt, D, to) => { const k0 = eBack(p(lt, .2, .4)), k = eInOut(p(lt, .35, D * .55)); g.setAttribute('opacity', clamp(p(lt, .2, .2))); g.setAttribute('transform', `translate(${x},${y}) scale(${lerp(.5, 1, k0)})`); arc.setAttribute('stroke-dashoffset', 654 * (1 - k)); tx.textContent = Math.round(k * to); };
+  return (lt, D, to, label) => { const k0 = eBack(p(lt, .2, .4)), k = eInOut(p(lt, .35, D * .55)); g.setAttribute('opacity', clamp(p(lt, .2, .2))); g.setAttribute('transform', `translate(${x},${y}) scale(${lerp(.5, 1, k0)})`); arc.setAttribute('stroke-dashoffset', 654 * (1 - k)); if (label) { tx.textContent = label; tx.setAttribute('font-size', 60); tx.setAttribute('y', 10); tx.setAttribute('letter-spacing', -2); } else tx.textContent = Math.round(k * to); };
 }
 
 // ---- SARTÉN vista desde arriba: almendras + almíbar que hierve → arena → caramelo ----
@@ -158,7 +158,7 @@ ILL.sarten = (box, o) => {
     bubs.forEach(bu => { const ph = (t * bu.sp + bu.ph) % 1; bu.c.setAttribute('cx', bu.x); bu.c.setAttribute('cy', bu.y); bu.c.setAttribute('r', (6 + bb * 40 * bu.k) * Math.sin(ph * 1.7) ** .7); bu.c.setAttribute('opacity', ph > .88 ? 0 : 1 - ph * .5); });
     animGlints(gl, t, W[3]);
     if (spoon) { const hx = Math.cos(th) * 150, hy = Math.sin(th) * 140, px = 640, py = -250; spoon.L.setAttribute('x1', hx); spoon.L.setAttribute('y1', hy); spoon.L.setAttribute('x2', px); spoon.L.setAttribute('y2', py); spoon.H.setAttribute('transform', `translate(${hx},${hy}) rotate(${Math.atan2(py - hy, px - hx) * 57.3})`); }
-    if (dial) dial(lt, D, o.dial.to);
+    if (dial) dial(lt, D, o.dial.to, o.dial.label);
   };
 };
 
@@ -221,15 +221,21 @@ ILL.monton = (box, o) => {
   const rows = [[1, -205], [3, -140], [4, -62], [5, 22], [6, 104]];
   const heap = []; const gH = mk('g', {}, G);
   rows.forEach(([n, y], ri) => { for (let i = 0; i < n; i++) { const nn = nut(gH); setNut(nn, 'car', 'car', 1); heap.push(Object.assign(nn, { x: (i - (n - 1) / 2) * 128 + (rnd() - .5) * 26 + 40 - ri * 8, y: y + (rnd() - .5) * 22, rot: rnd() * 360, ph: rnd() * 6.28 })); } });
-  // las que caen del cucurucho al montón, en bucle
-  const fall = [...Array(6)].map((_, i) => { const n = nut(G); setNut(n, 'car', 'car', 1); return Object.assign(n, { ph: i / 6, tx: 70 + ((i * 97) % 290), ty: -150 + ((i * 53) % 110), spin: (i % 2 ? 1 : -1) * (260 + i * 40) }); });
+  // las que caen del cucurucho, golpean el montón y rebotan hacia la derecha, en bucle
+  const fall = [...Array(9)].map((_, i) => { const n = nut(G); setNut(n, 'car', 'car', 1); return Object.assign(n, { ph: i / 9, tx: -60 + ((i * 97) % 250), ty: -235 + ((i * 53) % 70), bx: 300 + ((i * 71) % 170), spin: (i % 2 ? 1 : -1) * (300 + i * 40) }); });
   const gl = glints(G, [[-210, 60, 46], [-40, -150, 40], [170, -60, 50], [300, 90, 42], [20, 60, 36], [-120, -40, 34], [230, 20, 30]]);
   return (lt, D, t) => {
     const ent = o.instant ? 1 : eBack(p(lt, 0, .5));
-    G.setAttribute('transform', `translate(${cx},${cy + (1 - ent) * 70}) scale(${sc * lerp(.9, 1.04, eOut(p(lt, 0, 2.8)))})`);
-    cone.setAttribute('transform', `rotate(${Math.sin(t * 9) * 2.2 + Math.sin(t * 2.1) * 2} -243 -234) translate(0,${Math.sin(t * 9) * 5})`);
-    heap.forEach(n => n.g.setAttribute('transform', `translate(${n.x},${n.y + Math.sin(t * 5 + n.ph) * 2.5}) rotate(${n.rot + Math.sin(t * 2.4 + n.ph) * 5}) scale(1.72)`));
-    fall.forEach(n => { const k = (t * .9 + n.ph) % 1, x = lerp(-225, n.tx, k), y = lerp(-215, n.ty, k * k) - Math.sin(k * Math.PI) * 170; n.g.setAttribute('opacity', k > .94 ? (1 - k) * 16 : Math.min(1, k * 14)); n.g.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${(n.spin * k).toFixed(1)}) scale(${lerp(1.3, 1.7, k)})`); });
+    G.setAttribute('transform', `translate(${cx},${cy + (1 - ent) * 70}) scale(${sc * lerp(.86, 1.05, eOut(p(lt, 0, 2.8)))})`);
+    cone.setAttribute('transform', `rotate(${Math.sin(t * 9) * 3 + Math.sin(t * 2.1) * 3} -243 -234) translate(0,${Math.sin(t * 9) * 7})`);
+    heap.forEach(n => n.g.setAttribute('transform', `translate(${n.x + Math.sin(t * 6 + n.ph) * 5},${n.y - Math.abs(Math.sin(t * 5.5 + n.ph)) * 12}) rotate(${n.rot + Math.sin(t * 4 + n.ph) * 14}) scale(1.72)`));
+    fall.forEach(n => {
+      const k = (t * .8 + n.ph) % 1; let x, y;
+      if (k < .55) { const u = k / .55; x = lerp(-225, n.tx, u); y = lerp(-215, n.ty, u * u) - Math.sin(u * Math.PI) * 150; }
+      else { const u = (k - .55) / .45; x = lerp(n.tx, n.bx, u); y = lerp(n.ty, 110, u * u) - Math.sin(u * Math.PI) * 190; }
+      n.g.setAttribute('opacity', k > .95 ? (1 - k) * 20 : Math.min(1, k * 14));
+      n.g.setAttribute('transform', `translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${(n.spin * k).toFixed(1)}) scale(1.6)`);
+    });
     animGlints(gl, t, 1);
   };
 };

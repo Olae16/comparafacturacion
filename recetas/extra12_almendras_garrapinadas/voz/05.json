@@ -1,76 +1,71 @@
 {
- "key": "67919901dc8de3382dfd86b8b1820f29443fdcef",
+ "key": "bbff6767d13c3bccd01f8c02e547f2b0831155d8",
  "words": [
   {
    "w": "Fuego",
    "start": 0.0,
-   "end": 0.279
+   "end": 0.313
   },
   {
-   "w": "medio",
-   "start": 0.313,
-   "end": 0.511
-  },
-  {
-   "w": "alto,",
-   "start": 0.546,
-   "end": 0.836
+   "w": "medio,",
+   "start": 0.36,
+   "end": 0.697
   },
   {
    "w": "sin",
-   "start": 0.929,
-   "end": 1.103
+   "start": 0.755,
+   "end": 0.917
   },
   {
    "w": "dejar",
-   "start": 1.138,
-   "end": 1.37
+   "start": 0.952,
+   "end": 1.184
   },
   {
    "w": "de",
-   "start": 1.428,
-   "end": 1.474
+   "start": 1.231,
+   "end": 1.277
   },
   {
    "w": "remover.",
-   "start": 1.521,
-   "end": 1.985
+   "start": 1.312,
+   "end": 1.788
   },
   {
    "w": "Hierve",
-   "start": 2.485,
-   "end": 2.81
+   "start": 2.368,
+   "end": 2.682
   },
   {
    "w": "con",
-   "start": 2.844,
-   "end": 2.937
+   "start": 2.717,
+   "end": 2.798
   },
   {
    "w": "burbujas",
-   "start": 2.972,
-   "end": 3.39
+   "start": 2.821,
+   "end": 3.228
   },
   {
    "w": "cada",
-   "start": 3.448,
-   "end": 3.611
+   "start": 3.274,
+   "end": 3.437
   },
   {
    "w": "vez",
-   "start": 3.646,
-   "end": 3.75
+   "start": 3.471,
+   "end": 3.576
   },
   {
    "w": "más",
-   "start": 3.808,
-   "end": 3.913
+   "start": 3.622,
+   "end": 3.704
   },
   {
    "w": "grandes.",
-   "start": 3.936,
-   "end": 5.016
+   "start": 3.727,
+   "end": 4.69
   }
  ],
- "chars": 81
+ "chars": 76
 }

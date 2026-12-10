@@ -1,45 +1,45 @@
 {
- "key": "9266da6a06d36069bad2d49193e3c0918801a728",
+ "key": "b658bd4a506a6233fde7e086417db2b7a3db4ad9",
  "words": [
   {
    "w": "Vuélcalas",
    "start": 0.0,
-   "end": 0.522
+   "end": 0.441
   },
   {
    "w": "sobre",
-   "start": 0.546,
-   "end": 0.72
+   "start": 0.464,
+   "end": 0.639
   },
   {
    "w": "papel",
-   "start": 0.755,
-   "end": 0.952
+   "start": 0.673,
+   "end": 0.882
   },
   {
    "w": "de",
-   "start": 0.998,
-   "end": 1.057
+   "start": 0.929,
+   "end": 0.987
   },
   {
    "w": "horno",
-   "start": 1.08,
-   "end": 1.37
+   "start": 1.01,
+   "end": 1.312
   },
   {
    "w": "y",
-   "start": 1.463,
-   "end": 1.533
+   "start": 1.521,
+   "end": 1.602
   },
   {
    "w": "sepáralas",
-   "start": 1.614,
-   "end": 2.043
+   "start": 1.66,
+   "end": 2.067
   },
   {
    "w": "con",
-   "start": 2.101,
-   "end": 2.206
+   "start": 2.113,
+   "end": 2.218
   },
   {
    "w": "dos",
@@ -48,8 +48,8 @@
   },
   {
    "w": "cucharas.",
-   "start": 2.415,
-   "end": 3.39
+   "start": 2.426,
+   "end": 3.622
   }
  ],
  "chars": 60

@@ -1,95 +1,95 @@
 {
- "key": "2d4c23cdf6367b336ddcfeb4d35066c544463bf5",
+ "key": "62d8f5963ae72b052ed630b9e8a29c308beae2c1",
  "words": [
   {
    "w": "Doscientos",
    "start": 0.0,
-   "end": 0.557
+   "end": 0.627
   },
   {
    "w": "gramos",
-   "start": 0.604,
-   "end": 0.882
+   "start": 0.662,
+   "end": 0.94
   },
   {
    "w": "de",
-   "start": 0.906,
-   "end": 0.952
+   "start": 0.964,
+   "end": 1.01
   },
   {
    "w": "almendra",
-   "start": 0.975,
-   "end": 1.3
+   "start": 1.033,
+   "end": 1.347
   },
   {
    "w": "cruda,",
-   "start": 1.324,
-   "end": 1.776
+   "start": 1.382,
+   "end": 1.788
   },
   {
    "w": "ciento",
-   "start": 2.043,
-   "end": 2.345
+   "start": 2.055,
+   "end": 2.461
   },
   {
    "w": "cincuenta",
-   "start": 2.38,
-   "end": 2.798
+   "start": 2.496,
+   "end": 2.984
   },
   {
    "w": "de",
-   "start": 2.833,
-   "end": 2.879
+   "start": 3.007,
+   "end": 3.053
   },
   {
    "w": "azúcar",
-   "start": 2.902,
-   "end": 3.262
+   "start": 3.077,
+   "end": 3.483
   },
   {
    "w": "y",
-   "start": 3.355,
-   "end": 3.448
+   "start": 3.855,
+   "end": 3.947
   },
   {
    "w": "cien",
-   "start": 3.506,
-   "end": 3.68
+   "start": 4.005,
+   "end": 4.238
   },
   {
    "w": "mililitros",
-   "start": 3.727,
-   "end": 4.226
-  },
-  {
-   "w": "de",
-   "start": 4.261,
-   "end": 4.307
-  },
-  {
-   "w": "agua:",
-   "start": 4.365,
+   "start": 4.284,
    "end": 4.76
   },
   {
-   "w": "todo",
+   "w": "de",
+   "start": 4.795,
+   "end": 4.841
+  },
+  {
+   "w": "agua:",
    "start": 4.899,
-   "end": 5.12
+   "end": 5.271
+  },
+  {
+   "w": "todo",
+   "start": 5.329,
+   "end": 5.596
   },
   {
    "w": "a",
-   "start": 5.143,
-   "end": 5.166
+   "start": 5.642,
+   "end": 5.666
   },
   {
    "w": "la",
-   "start": 5.19,
-   "end": 5.236
+   "start": 5.689,
+   "end": 5.735
   },
   {
    "w": "sartén.",
-   "start": 5.283,
-   "end": 6.362
+   "start": 5.77,
+   "end": 6.92
   }
  ],
  "chars": 108
