@@ -1,0 +1,108 @@
+{
+ "key": "4b1244b02f93d4cd6a816804a5c4bcb623d7ce2d",
+ "words": [
+  {
+   "w": "Pero",
+   "start": 0.0,
+   "end": 0.212
+  },
+  {
+   "w": "manda",
+   "start": 0.252,
+   "end": 0.484
+  },
+  {
+   "w": "el",
+   "start": 0.504,
+   "end": 0.556
+  },
+  {
+   "w": "termómetro:",
+   "start": 0.616,
+   "end": 1.303
+  },
+  {
+   "w": "sesenta",
+   "start": 1.524,
+   "end": 1.877
+  },
+  {
+   "w": "y",
+   "start": 1.908,
+   "end": 1.929
+  },
+  {
+   "w": "tres",
+   "start": 1.979,
+   "end": 2.15
+  },
+  {
+   "w": "grados",
+   "start": 2.201,
+   "end": 2.494
+  },
+  {
+   "w": "en",
+   "start": 2.544,
+   "end": 2.615
+  },
+  {
+   "w": "el",
+   "start": 2.665,
+   "end": 2.726
+  },
+  {
+   "w": "centro.",
+   "start": 2.757,
+   "end": 3.23
+  },
+  {
+   "w": "Si",
+   "start": 3.403,
+   "end": 3.523
+  },
+  {
+   "w": "no",
+   "start": 3.563,
+   "end": 3.644
+  },
+  {
+   "w": "llega,",
+   "start": 3.664,
+   "end": 4.089
+  },
+  {
+   "w": "unos",
+   "start": 4.31,
+   "end": 4.513
+  },
+  {
+   "w": "minutos",
+   "start": 4.563,
+   "end": 4.906
+  },
+  {
+   "w": "más",
+   "start": 4.967,
+   "end": 5.179
+  },
+  {
+   "w": "en",
+   "start": 5.23,
+   "end": 5.28
+  },
+  {
+   "w": "el",
+   "start": 5.341,
+   "end": 5.411
+  },
+  {
+   "w": "aceite.",
+   "start": 5.472,
+   "end": 6.3
+  }
+ ],
+ "chars": 105,
+ "vo": "Pero manda el termómetro: sesenta y tres grados en el centro. Si no llega, unos minutos más en el aceite.",
+ "tempo": 1.15
+}

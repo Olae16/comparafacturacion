@@ -1,0 +1,128 @@
+{
+ "key": "8757a13d3f6c59a0d4a9e2c957ddbd86c602657d",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.162
+  },
+  {
+   "w": "una",
+   "start": 0.212,
+   "end": 0.333
+  },
+  {
+   "w": "cazuela",
+   "start": 0.374,
+   "end": 0.747
+  },
+  {
+   "w": "que",
+   "start": 0.808,
+   "end": 0.889
+  },
+  {
+   "w": "pueda",
+   "start": 0.929,
+   "end": 1.171
+  },
+  {
+   "w": "ir",
+   "start": 1.211,
+   "end": 1.312
+  },
+  {
+   "w": "al",
+   "start": 1.353,
+   "end": 1.413
+  },
+  {
+   "w": "horno,",
+   "start": 1.463,
+   "end": 1.868
+  },
+  {
+   "w": "calienta",
+   "start": 2.039,
+   "end": 2.453
+  },
+  {
+   "w": "el",
+   "start": 2.473,
+   "end": 2.514
+  },
+  {
+   "w": "aceite",
+   "start": 2.575,
+   "end": 2.908
+  },
+  {
+   "w": "hasta",
+   "start": 2.958,
+   "end": 3.18
+  },
+  {
+   "w": "ochenta",
+   "start": 3.21,
+   "end": 3.584
+  },
+  {
+   "w": "grados,",
+   "start": 3.624,
+   "end": 4.028
+  },
+  {
+   "w": "sin",
+   "start": 4.15,
+   "end": 4.321
+  },
+  {
+   "w": "que",
+   "start": 4.371,
+   "end": 4.442
+  },
+  {
+   "w": "llegue",
+   "start": 4.463,
+   "end": 4.735
+  },
+  {
+   "w": "a",
+   "start": 4.785,
+   "end": 4.805
+  },
+  {
+   "w": "hervir.",
+   "start": 4.826,
+   "end": 5.29
+  },
+  {
+   "w": "Tiene",
+   "start": 5.704,
+   "end": 5.987
+  },
+  {
+   "w": "que",
+   "start": 6.027,
+   "end": 6.108
+  },
+  {
+   "w": "confitar,",
+   "start": 6.148,
+   "end": 6.693
+  },
+  {
+   "w": "no",
+   "start": 6.885,
+   "end": 7.037
+  },
+  {
+   "w": "freír.",
+   "start": 7.097,
+   "end": 8.077
+  }
+ ],
+ "chars": 133,
+ "vo": "En una cazuela que pueda ir al horno, calienta el aceite hasta ochenta grados, sin que llegue a hervir. Tiene que confitar, no freír.",
+ "tempo": 1.15
+}

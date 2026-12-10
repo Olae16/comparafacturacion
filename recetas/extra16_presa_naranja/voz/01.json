@@ -1,0 +1,118 @@
+{
+ "key": "54c6d7e01554ac484c4e088f3372414a5e337b55",
+ "words": [
+  {
+   "w": "Presa",
+   "start": 0.0,
+   "end": 0.323
+  },
+  {
+   "w": "ibérica",
+   "start": 0.363,
+   "end": 0.767
+  },
+  {
+   "w": "a",
+   "start": 0.788,
+   "end": 0.808
+  },
+  {
+   "w": "la",
+   "start": 0.858,
+   "end": 0.929
+  },
+  {
+   "w": "naranja:",
+   "start": 0.979,
+   "end": 1.524
+  },
+  {
+   "w": "la",
+   "start": 1.787,
+   "end": 1.848
+  },
+  {
+   "w": "receta",
+   "start": 1.908,
+   "end": 2.221
+  },
+  {
+   "w": "de",
+   "start": 2.262,
+   "end": 2.312
+  },
+  {
+   "w": "los",
+   "start": 2.352,
+   "end": 2.453
+  },
+  {
+   "w": "Hermanos",
+   "start": 2.503,
+   "end": 2.867
+  },
+  {
+   "w": "Torres.",
+   "start": 2.928,
+   "end": 3.453
+  },
+  {
+   "w": "Jugosísima,",
+   "start": 3.715,
+   "end": 4.543
+  },
+  {
+   "w": "y",
+   "start": 4.715,
+   "end": 4.805
+  },
+  {
+   "w": "con",
+   "start": 4.866,
+   "end": 4.977
+  },
+  {
+   "w": "un",
+   "start": 5.037,
+   "end": 5.078
+  },
+  {
+   "w": "truco:",
+   "start": 5.138,
+   "end": 5.683
+  },
+  {
+   "w": "la",
+   "start": 6.169,
+   "end": 6.259
+  },
+  {
+   "w": "salsa",
+   "start": 6.31,
+   "end": 6.552
+  },
+  {
+   "w": "empieza",
+   "start": 6.572,
+   "end": 6.916
+  },
+  {
+   "w": "por",
+   "start": 6.956,
+   "end": 7.047
+  },
+  {
+   "w": "un",
+   "start": 7.087,
+   "end": 7.128
+  },
+  {
+   "w": "caramelo.",
+   "start": 7.168,
+   "end": 8.117
+  }
+ ],
+ "chars": 123,
+ "vo": "Presa ibérica a la naranja: la receta de los Hermanos Torres. Jugosísima, y con un truco: la salsa empieza por un caramelo.",
+ "tempo": 1.15
+}

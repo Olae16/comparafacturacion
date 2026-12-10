@@ -1,0 +1,118 @@
+{
+ "key": "60e583671bd0aab1c46961d283e185516cd41589",
+ "words": [
+  {
+   "w": "Saca",
+   "start": 0.0,
+   "end": 0.263
+  },
+  {
+   "w": "la",
+   "start": 0.303,
+   "end": 0.363
+  },
+  {
+   "w": "presa,",
+   "start": 0.414,
+   "end": 0.939
+  },
+  {
+   "w": "sécala",
+   "start": 1.11,
+   "end": 1.454
+  },
+  {
+   "w": "bien",
+   "start": 1.484,
+   "end": 1.645
+  },
+  {
+   "w": "con",
+   "start": 1.696,
+   "end": 1.817
+  },
+  {
+   "w": "papel",
+   "start": 1.868,
+   "end": 2.11
+  },
+  {
+   "w": "de",
+   "start": 2.161,
+   "end": 2.211
+  },
+  {
+   "w": "cocina",
+   "start": 2.251,
+   "end": 2.625
+  },
+  {
+   "w": "y",
+   "start": 2.665,
+   "end": 2.696
+  },
+  {
+   "w": "márcala",
+   "start": 2.757,
+   "end": 3.13
+  },
+  {
+   "w": "a",
+   "start": 3.17,
+   "end": 3.19
+  },
+  {
+   "w": "la",
+   "start": 3.241,
+   "end": 3.311
+  },
+  {
+   "w": "plancha",
+   "start": 3.352,
+   "end": 3.705
+  },
+  {
+   "w": "por",
+   "start": 3.745,
+   "end": 3.877
+  },
+  {
+   "w": "las",
+   "start": 3.937,
+   "end": 4.049
+  },
+  {
+   "w": "dos",
+   "start": 4.099,
+   "end": 4.21
+  },
+  {
+   "w": "caras,",
+   "start": 4.27,
+   "end": 4.765
+  },
+  {
+   "w": "hasta",
+   "start": 4.886,
+   "end": 5.149
+  },
+  {
+   "w": "que",
+   "start": 5.199,
+   "end": 5.28
+  },
+  {
+   "w": "se",
+   "start": 5.32,
+   "end": 5.411
+  },
+  {
+   "w": "dore.",
+   "start": 5.451,
+   "end": 6.219
+  }
+ ],
+ "chars": 107,
+ "vo": "Saca la presa, sécala bien con papel de cocina y márcala a la plancha por las dos caras, hasta que se dore.",
+ "tempo": 1.15
+}

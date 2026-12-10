@@ -1,0 +1,143 @@
+{
+ "key": "6e50d33633a72f1face43d2e1af95c45cc1f49d6",
+ "words": [
+  {
+   "w": "Pon",
+   "start": 0.0,
+   "end": 0.212
+  },
+  {
+   "w": "el",
+   "start": 0.272,
+   "end": 0.343
+  },
+  {
+   "w": "caldo",
+   "start": 0.414,
+   "end": 0.646
+  },
+  {
+   "w": "de",
+   "start": 0.697,
+   "end": 0.757
+  },
+  {
+   "w": "pollo",
+   "start": 0.808,
+   "end": 1.09
+  },
+  {
+   "w": "en",
+   "start": 1.151,
+   "end": 1.211
+  },
+  {
+   "w": "un",
+   "start": 1.282,
+   "end": 1.343
+  },
+  {
+   "w": "cazo,",
+   "start": 1.403,
+   "end": 1.989
+  },
+  {
+   "w": "a",
+   "start": 2.13,
+   "end": 2.181
+  },
+  {
+   "w": "fuego",
+   "start": 2.231,
+   "end": 2.463
+  },
+  {
+   "w": "suave,",
+   "start": 2.503,
+   "end": 2.989
+  },
+  {
+   "w": "hasta",
+   "start": 3.16,
+   "end": 3.423
+  },
+  {
+   "w": "que",
+   "start": 3.473,
+   "end": 3.533
+  },
+  {
+   "w": "reduzca",
+   "start": 3.584,
+   "end": 3.937
+  },
+  {
+   "w": "por",
+   "start": 3.988,
+   "end": 4.119
+  },
+  {
+   "w": "lo",
+   "start": 4.18,
+   "end": 4.24
+  },
+  {
+   "w": "menos",
+   "start": 4.281,
+   "end": 4.513
+  },
+  {
+   "w": "a",
+   "start": 4.563,
+   "end": 4.583
+  },
+  {
+   "w": "la",
+   "start": 4.614,
+   "end": 4.654
+  },
+  {
+   "w": "mitad.",
+   "start": 4.695,
+   "end": 5.098
+  },
+  {
+   "w": "Y",
+   "start": 5.451,
+   "end": 5.543
+  },
+  {
+   "w": "enciende",
+   "start": 5.603,
+   "end": 5.966
+  },
+  {
+   "w": "el",
+   "start": 5.987,
+   "end": 6.047
+  },
+  {
+   "w": "horno",
+   "start": 6.097,
+   "end": 6.35
+  },
+  {
+   "w": "a",
+   "start": 6.39,
+   "end": 6.41
+  },
+  {
+   "w": "ochenta",
+   "start": 6.461,
+   "end": 6.835
+  },
+  {
+   "w": "grados.",
+   "start": 6.875,
+   "end": 7.996
+  }
+ ],
+ "chars": 129,
+ "vo": "Pon el caldo de pollo en un cazo, a fuego suave, hasta que reduzca por lo menos a la mitad. Y enciende el horno a ochenta grados.",
+ "tempo": 1.15
+}

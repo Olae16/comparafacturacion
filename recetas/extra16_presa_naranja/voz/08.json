@@ -1,0 +1,113 @@
+{
+ "key": "7e45d7fc4f27554b1f67671a158a99a4dafac98a",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.414
+  },
+  {
+   "w": "el",
+   "start": 0.727,
+   "end": 0.817
+  },
+  {
+   "w": "truco",
+   "start": 0.878,
+   "end": 1.121
+  },
+  {
+   "w": "Torres.",
+   "start": 1.161,
+   "end": 1.807
+  },
+  {
+   "w": "Pon",
+   "start": 2.372,
+   "end": 2.554
+  },
+  {
+   "w": "el",
+   "start": 2.604,
+   "end": 2.665
+  },
+  {
+   "w": "azúcar",
+   "start": 2.716,
+   "end": 3.009
+  },
+  {
+   "w": "moreno",
+   "start": 3.059,
+   "end": 3.362
+  },
+  {
+   "w": "en",
+   "start": 3.382,
+   "end": 3.423
+  },
+  {
+   "w": "un",
+   "start": 3.493,
+   "end": 3.554
+  },
+  {
+   "w": "cazo",
+   "start": 3.604,
+   "end": 3.917
+  },
+  {
+   "w": "y",
+   "start": 4.109,
+   "end": 4.18
+  },
+  {
+   "w": "caliéntalo",
+   "start": 4.24,
+   "end": 4.695
+  },
+  {
+   "w": "sin",
+   "start": 4.735,
+   "end": 4.856
+  },
+  {
+   "w": "tocarlo,",
+   "start": 4.906,
+   "end": 5.411
+  },
+  {
+   "w": "hasta",
+   "start": 5.502,
+   "end": 5.704
+  },
+  {
+   "w": "que",
+   "start": 5.755,
+   "end": 5.815
+  },
+  {
+   "w": "sea",
+   "start": 5.865,
+   "end": 6.037
+  },
+  {
+   "w": "un",
+   "start": 6.077,
+   "end": 6.128
+  },
+  {
+   "w": "caramelo",
+   "start": 6.189,
+   "end": 6.572
+  },
+  {
+   "w": "dorado.",
+   "start": 6.613,
+   "end": 7.834
+  }
+ ],
+ "chars": 115,
+ "vo": "Ahora, el truco Torres. Pon el azúcar moreno en un cazo y caliéntalo sin tocarlo, hasta que sea un caramelo dorado.",
+ "tempo": 1.15
+}

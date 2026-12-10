@@ -1,0 +1,464 @@
+{
+  "slug": "extra16_presa_naranja",
+  "name": "Presa ibérica a la naranja (extra, formato largo)",
+  "theme": "PN",
+  "voice": {
+    "id": "XJPGNjKfwXiN0kGtutbV",
+    "name": "Gonzalo Varela - Vivid & Natural",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.35,
+      "speed": 1.08
+    }
+  },
+  "music": {
+    "bpm": 92,
+    "volume": 0.28
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Recetas de Navidad",
+      "title": "Presa a la naranja<br>*de los Hermanos Torres*",
+      "titleSize": 92,
+      "sub": "la salsa empieza por un caramelo",
+      "subTop": 540,
+      "illus": {
+        "type": "plato",
+        "instant": true,
+        "top": 640
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0.05,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Presa ibérica a la naranja: la receta de los Hermanos Torres. Jugosísima, y con un truco: la salsa empieza por un caramelo."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 4 personas",
+      "title": "Ingredientes",
+      "cardTop": 440,
+      "subs": false,
+      "minDur": 7,
+      "groups": [
+        {
+          "name": "La carne",
+          "items": [
+            [
+              "🥩",
+              "<b>1</b> presa ibérica (unos <b>800 g</b>)"
+            ],
+            [
+              "🍊",
+              "<b>3</b> naranjas"
+            ],
+            [
+              "🫒",
+              "<b>1 l</b> de aceite de oliva suave"
+            ],
+            [
+              "🌿",
+              "<b>1</b> rama de tomillo"
+            ],
+            [
+              "🧂",
+              "Sal y pimienta negra"
+            ]
+          ]
+        },
+        {
+          "name": "La salsa",
+          "items": [
+            [
+              "🟤",
+              "<b>60 g</b> de azúcar moreno"
+            ],
+            [
+              "🥃",
+              "<b>10 ml</b> de coñac"
+            ],
+            [
+              "🍲",
+              "<b>400 ml</b> de caldo de pollo"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para cuatro personas. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Primero, la pieza",
+      "title": "Presa, *no lomo*",
+      "chips": [
+        [
+          "🥩",
+          "grasa metida en la carne"
+        ],
+        [
+          "💧",
+          "mucho más jugosa"
+        ]
+      ],
+      "illus": {
+        "type": "pieza",
+        "top": 760
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.25
+        },
+        {
+          "type": "ding",
+          "at": 0.6,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Primero, la pieza: presa, no lomo. Está junto a la paleta y tiene la grasa metida en la carne. Por eso queda mucho más jugosa."
+    },
+    {
+      "type": "step",
+      "title": "Reduce *el caldo*",
+      "chips": [
+        [
+          "🍲",
+          "<b>400 ml</b> → la mitad"
+        ],
+        [
+          "🔥",
+          "horno a <b>80 °C</b>"
+        ]
+      ],
+      "illus": {
+        "type": "caldo",
+        "top": 780
+      },
+      "sfx": [
+        {
+          "type": "boil",
+          "at": 0.1,
+          "durFrac": 0.8,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Pon el caldo de pollo en un cazo, a fuego suave, hasta que reduzca por lo menos a la mitad. Y enciende el horno a ochenta grados."
+    },
+    {
+      "type": "step",
+      "title": "Aceite a *80 °C*",
+      "chips": [
+        [
+          "🌡️",
+          "sin que llegue a hervir"
+        ],
+        [
+          "🫒",
+          "confitar, no freír"
+        ]
+      ],
+      "illus": {
+        "type": "aceite",
+        "top": 790
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.1,
+          "dur": 1.4,
+          "gain": 0.4
+        },
+        {
+          "type": "ding",
+          "at": 0.62,
+          "gain": 0.5
+        }
+      ],
+      "vo": "En una cazuela que pueda ir al horno, calienta el aceite hasta ochenta grados, sin que llegue a hervir. Tiene que confitar, no freír."
+    },
+    {
+      "type": "step",
+      "title": "Confítala *30 minutos*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "🍊",
+          "piel de <b>1</b> naranja"
+        ],
+        [
+          "🌿",
+          "tomillo"
+        ],
+        [
+          "🔥",
+          "horno a <b>80 °C</b>"
+        ]
+      ],
+      "illus": {
+        "type": "horno",
+        "top": 830,
+        "temp": "80",
+        "time": "30",
+        "timeUnit": "min"
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.15
+        },
+        {
+          "type": "pop",
+          "at": 0.25
+        },
+        {
+          "type": "sizzle",
+          "at": 0.35,
+          "durFrac": 0.55,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Salpimienta la presa y métela en el aceite, con la piel de una naranja y una rama de tomillo. Al horno, treinta minutos: se confita despacio y coge todo el aroma."
+    },
+    {
+      "type": "step",
+      "title": "Manda *el termómetro*",
+      "chips": [
+        [
+          "🌡️",
+          "<b>63 °C</b> en el centro"
+        ],
+        [
+          "⏱️",
+          "¿no llega? unos minutos más"
+        ]
+      ],
+      "illus": {
+        "type": "termo",
+        "top": 820,
+        "to": 63
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.15
+        },
+        {
+          "type": "ding",
+          "at": 0.7,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Pero manda el termómetro: sesenta y tres grados en el centro. Si no llega, unos minutos más en el aceite."
+    },
+    {
+      "type": "step",
+      "title": "El truco: *un caramelo*",
+      "titleSize": 90,
+      "chips": [
+        [
+          "🟤",
+          "<b>60 g</b> de azúcar moreno"
+        ],
+        [
+          "🚫",
+          "sin remover"
+        ]
+      ],
+      "illus": {
+        "type": "caramelo",
+        "top": 800
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.1,
+          "dur": 0.8,
+          "gain": 0.35
+        },
+        {
+          "type": "sizzle",
+          "at": 0.4,
+          "durFrac": 0.5,
+          "gain": 0.25
+        }
+      ],
+      "vo": "Ahora, el truco Torres. Pon el azúcar moreno en un cazo y caliéntalo sin tocarlo, hasta que sea un caramelo dorado."
+    },
+    {
+      "type": "step",
+      "title": "Coñac, zumo *y caldo*",
+      "chips": [
+        [
+          "🥃",
+          "coñac, que se evapore"
+        ],
+        [
+          "🍊",
+          "zumo de <b>2</b> naranjas"
+        ],
+        [
+          "🍲",
+          "el caldo reducido"
+        ]
+      ],
+      "illus": {
+        "type": "salsa",
+        "top": 860
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.08,
+          "durFrac": 0.2,
+          "gain": 0.45
+        },
+        {
+          "type": "pour",
+          "at": 0.45,
+          "dur": 1.4,
+          "gain": 0.5
+        },
+        {
+          "type": "pour",
+          "at": 0.65,
+          "dur": 1.2,
+          "gain": 0.45
+        }
+      ],
+      "vo": "Añade el coñac, con cuidado, y deja que se evapore el alcohol. Luego, el zumo de dos naranjas y el caldo reducido. Unos minutos a fuego suave."
+    },
+    {
+      "type": "step",
+      "title": "Sécala y *márcala*",
+      "chips": [
+        [
+          "🧻",
+          "papel de cocina"
+        ],
+        [
+          "🔥",
+          "plancha, por las dos caras"
+        ]
+      ],
+      "illus": {
+        "type": "plancha",
+        "top": 800
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.35,
+          "durFrac": 0.55,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Saca la presa, sécala bien con papel de cocina y márcala a la plancha por las dos caras, hasta que se dore."
+    },
+    {
+      "type": "step",
+      "title": "Rodajas *y gajos*",
+      "chips": [
+        [
+          "⏱️",
+          "reposo <b>3 min</b>"
+        ],
+        [
+          "🔪",
+          "rodajas no muy gruesas"
+        ],
+        [
+          "🍊",
+          "gajos y salsa por encima"
+        ]
+      ],
+      "illus": {
+        "type": "emplata",
+        "top": 880
+      },
+      "sfx": [
+        {
+          "type": "knife",
+          "at": 0.2,
+          "gain": 0.5
+        },
+        {
+          "type": "knife",
+          "at": 0.3,
+          "gain": 0.5
+        },
+        {
+          "type": "knife",
+          "at": 0.4,
+          "gain": 0.5
+        },
+        {
+          "type": "pour",
+          "at": 0.68,
+          "dur": 1.6,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Déjala reposar tres minutos. Córtala en rodajas no muy gruesas, intercálalas con los gajos pelados de la última naranja, y cúbrelo todo con la salsa."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 8,
+      "items": [
+        [
+          "Caldo",
+          "<b>400 ml</b>, reducido a la mitad"
+        ],
+        [
+          "80 °C",
+          "Horno y aceite, sin hervir"
+        ],
+        [
+          "30 min",
+          "Presa, piel de naranja y tomillo"
+        ],
+        [
+          "63 °C",
+          "En el centro de la presa"
+        ],
+        [
+          "Caramelo",
+          "<b>60 g</b> de azúcar, sin remover"
+        ],
+        [
+          "Salsa",
+          "Coñac, zumo de <b>2</b> naranjas, caldo"
+        ],
+        [
+          "Plancha",
+          "Seca, por las dos caras"
+        ],
+        [
+          "3 min",
+          "Reposo; rodajas, gajos y salsa"
+        ]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Navidad."
+    },
+    {
+      "type": "outro",
+      "title": "¡Que *aproveche*!",
+      "titleSize": 130,
+      "emoji": "🍊",
+      "emojiTop": 900,
+      "sub": "Mándaselo a quien todavía hace el cerdo a la naranja con lomo",
+      "subTop": 1110,
+      "vo": "Mándaselo a quien todavía hace el cerdo a la naranja con lomo. Y mañana, otra receta de Navidad."
+    }
+  ]
+}

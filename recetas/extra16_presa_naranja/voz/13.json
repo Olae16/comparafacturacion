@@ -1,0 +1,98 @@
+{
+ "key": "b8278efd4dc009950a0b378427faef1ee74bbb85",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.495
+  },
+  {
+   "w": "a",
+   "start": 0.556,
+   "end": 0.576
+  },
+  {
+   "w": "quien",
+   "start": 0.626,
+   "end": 0.788
+  },
+  {
+   "w": "todavía",
+   "start": 0.838,
+   "end": 1.211
+  },
+  {
+   "w": "hace",
+   "start": 1.231,
+   "end": 1.403
+  },
+  {
+   "w": "el",
+   "start": 1.434,
+   "end": 1.504
+  },
+  {
+   "w": "cerdo",
+   "start": 1.565,
+   "end": 1.848
+  },
+  {
+   "w": "a",
+   "start": 1.888,
+   "end": 1.908
+  },
+  {
+   "w": "la",
+   "start": 1.938,
+   "end": 1.999
+  },
+  {
+   "w": "naranja",
+   "start": 2.05,
+   "end": 2.403
+  },
+  {
+   "w": "con",
+   "start": 2.443,
+   "end": 2.564
+  },
+  {
+   "w": "lomo.",
+   "start": 2.625,
+   "end": 2.978
+  },
+  {
+   "w": "Y",
+   "start": 3.15,
+   "end": 3.221
+  },
+  {
+   "w": "mañana,",
+   "start": 3.281,
+   "end": 3.766
+  },
+  {
+   "w": "otra",
+   "start": 3.887,
+   "end": 4.17
+  },
+  {
+   "w": "receta",
+   "start": 4.23,
+   "end": 4.594
+  },
+  {
+   "w": "de",
+   "start": 4.644,
+   "end": 4.704
+  },
+  {
+   "w": "Navidad.",
+   "start": 4.745,
+   "end": 5.411
+  }
+ ],
+ "chars": 96,
+ "vo": "Mándaselo a quien todavía hace el cerdo a la naranja con lomo. Y mañana, otra receta de Navidad.",
+ "tempo": 1.15
+}

@@ -1,0 +1,163 @@
+{
+ "key": "d5bd2f7ea07b94cda4dcda5446eef62aa3f4d5e0",
+ "words": [
+  {
+   "w": "Salpimienta",
+   "start": 0.0,
+   "end": 0.576
+  },
+  {
+   "w": "la",
+   "start": 0.616,
+   "end": 0.666
+  },
+  {
+   "w": "presa",
+   "start": 0.707,
+   "end": 0.979
+  },
+  {
+   "w": "y",
+   "start": 1.02,
+   "end": 1.05
+  },
+  {
+   "w": "métela",
+   "start": 1.11,
+   "end": 1.403
+  },
+  {
+   "w": "en",
+   "start": 1.454,
+   "end": 1.514
+  },
+  {
+   "w": "el",
+   "start": 1.565,
+   "end": 1.625
+  },
+  {
+   "w": "aceite,",
+   "start": 1.666,
+   "end": 1.979
+  },
+  {
+   "w": "con",
+   "start": 1.999,
+   "end": 2.1
+  },
+  {
+   "w": "la",
+   "start": 2.14,
+   "end": 2.19
+  },
+  {
+   "w": "piel",
+   "start": 2.231,
+   "end": 2.403
+  },
+  {
+   "w": "de",
+   "start": 2.453,
+   "end": 2.503
+  },
+  {
+   "w": "una",
+   "start": 2.554,
+   "end": 2.665
+  },
+  {
+   "w": "naranja",
+   "start": 2.705,
+   "end": 3.079
+  },
+  {
+   "w": "y",
+   "start": 3.17,
+   "end": 3.19
+  },
+  {
+   "w": "una",
+   "start": 3.25,
+   "end": 3.372
+  },
+  {
+   "w": "rama",
+   "start": 3.423,
+   "end": 3.614
+  },
+  {
+   "w": "de",
+   "start": 3.655,
+   "end": 3.715
+  },
+  {
+   "w": "tomillo.",
+   "start": 3.766,
+   "end": 4.341
+  },
+  {
+   "w": "Al",
+   "start": 4.603,
+   "end": 4.745
+  },
+  {
+   "w": "horno,",
+   "start": 4.785,
+   "end": 5.058
+  },
+  {
+   "w": "treinta",
+   "start": 5.098,
+   "end": 5.431
+  },
+  {
+   "w": "minutos:",
+   "start": 5.472,
+   "end": 5.987
+  },
+  {
+   "w": "se",
+   "start": 6.158,
+   "end": 6.259
+  },
+  {
+   "w": "confita",
+   "start": 6.31,
+   "end": 6.663
+  },
+  {
+   "w": "despacio",
+   "start": 6.714,
+   "end": 7.259
+  },
+  {
+   "w": "y",
+   "start": 7.35,
+   "end": 7.4
+  },
+  {
+   "w": "coge",
+   "start": 7.491,
+   "end": 7.723
+  },
+  {
+   "w": "todo",
+   "start": 7.783,
+   "end": 8.006
+  },
+  {
+   "w": "el",
+   "start": 8.026,
+   "end": 8.077
+  },
+  {
+   "w": "aroma.",
+   "start": 8.137,
+   "end": 8.803
+  }
+ ],
+ "chars": 162,
+ "vo": "Salpimienta la presa y métela en el aceite, con la piel de una naranja y una rama de tomillo. Al horno, treinta minutos: se confita despacio y coge todo el aroma.",
+ "tempo": 1.15
+}

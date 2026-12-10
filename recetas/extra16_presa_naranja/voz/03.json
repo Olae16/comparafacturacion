@@ -1,0 +1,133 @@
+{
+ "key": "ec1c4feb2eba0ea28daf68d71bca797c67eba23f",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.545
+  },
+  {
+   "w": "la",
+   "start": 0.767,
+   "end": 0.868
+  },
+  {
+   "w": "pieza:",
+   "start": 0.919,
+   "end": 1.373
+  },
+  {
+   "w": "presa,",
+   "start": 1.544,
+   "end": 2.059
+  },
+  {
+   "w": "no",
+   "start": 2.251,
+   "end": 2.393
+  },
+  {
+   "w": "lomo.",
+   "start": 2.453,
+   "end": 2.857
+  },
+  {
+   "w": "Está",
+   "start": 3.119,
+   "end": 3.352
+  },
+  {
+   "w": "junto",
+   "start": 3.412,
+   "end": 3.644
+  },
+  {
+   "w": "a",
+   "start": 3.664,
+   "end": 3.685
+  },
+  {
+   "w": "la",
+   "start": 3.705,
+   "end": 3.766
+  },
+  {
+   "w": "paleta",
+   "start": 3.806,
+   "end": 4.15
+  },
+  {
+   "w": "y",
+   "start": 4.21,
+   "end": 4.24
+  },
+  {
+   "w": "tiene",
+   "start": 4.31,
+   "end": 4.533
+  },
+  {
+   "w": "la",
+   "start": 4.573,
+   "end": 4.623
+  },
+  {
+   "w": "grasa",
+   "start": 4.654,
+   "end": 4.886
+  },
+  {
+   "w": "metida",
+   "start": 4.927,
+   "end": 5.23
+  },
+  {
+   "w": "en",
+   "start": 5.25,
+   "end": 5.29
+  },
+  {
+   "w": "la",
+   "start": 5.341,
+   "end": 5.401
+  },
+  {
+   "w": "carne.",
+   "start": 5.442,
+   "end": 5.865
+  },
+  {
+   "w": "Por",
+   "start": 6.088,
+   "end": 6.25
+  },
+  {
+   "w": "eso",
+   "start": 6.3,
+   "end": 6.451
+  },
+  {
+   "w": "queda",
+   "start": 6.502,
+   "end": 6.683
+  },
+  {
+   "w": "mucho",
+   "start": 6.723,
+   "end": 6.946
+  },
+  {
+   "w": "más",
+   "start": 6.986,
+   "end": 7.128
+  },
+  {
+   "w": "jugosa.",
+   "start": 7.157,
+   "end": 7.875
+  }
+ ],
+ "chars": 126,
+ "vo": "Primero, la pieza: presa, no lomo. Está junto a la paleta y tiene la grasa metida en la carne. Por eso queda mucho más jugosa.",
+ "tempo": 1.15
+}

@@ -1,0 +1,143 @@
+{
+ "key": "e99582e122a25e360671bbbad66bdfc51bfd93a0",
+ "words": [
+  {
+   "w": "Añade",
+   "start": 0.0,
+   "end": 0.353
+  },
+  {
+   "w": "el",
+   "start": 0.394,
+   "end": 0.495
+  },
+  {
+   "w": "coñac,",
+   "start": 0.556,
+   "end": 0.929
+  },
+  {
+   "w": "con",
+   "start": 0.979,
+   "end": 1.121
+  },
+  {
+   "w": "cuidado,",
+   "start": 1.161,
+   "end": 1.565
+  },
+  {
+   "w": "y",
+   "start": 1.585,
+   "end": 1.625
+  },
+  {
+   "w": "deja",
+   "start": 1.676,
+   "end": 1.868
+  },
+  {
+   "w": "que",
+   "start": 1.918,
+   "end": 1.989
+  },
+  {
+   "w": "se",
+   "start": 2.039,
+   "end": 2.12
+  },
+  {
+   "w": "evapore",
+   "start": 2.14,
+   "end": 2.523
+  },
+  {
+   "w": "el",
+   "start": 2.554,
+   "end": 2.625
+  },
+  {
+   "w": "alcohol.",
+   "start": 2.685,
+   "end": 3.059
+  },
+  {
+   "w": "Luego,",
+   "start": 3.2,
+   "end": 3.543
+  },
+  {
+   "w": "el",
+   "start": 3.563,
+   "end": 3.644
+  },
+  {
+   "w": "zumo",
+   "start": 3.705,
+   "end": 3.937
+  },
+  {
+   "w": "de",
+   "start": 3.988,
+   "end": 4.049
+  },
+  {
+   "w": "dos",
+   "start": 4.099,
+   "end": 4.22
+  },
+  {
+   "w": "naranjas",
+   "start": 4.281,
+   "end": 4.674
+  },
+  {
+   "w": "y",
+   "start": 4.735,
+   "end": 4.765
+  },
+  {
+   "w": "el",
+   "start": 4.796,
+   "end": 4.866
+  },
+  {
+   "w": "caldo",
+   "start": 4.927,
+   "end": 5.169
+  },
+  {
+   "w": "reducido.",
+   "start": 5.23,
+   "end": 5.825
+  },
+  {
+   "w": "Unos",
+   "start": 6.088,
+   "end": 6.32
+  },
+  {
+   "w": "minutos",
+   "start": 6.381,
+   "end": 6.734
+  },
+  {
+   "w": "a",
+   "start": 6.795,
+   "end": 6.815
+  },
+  {
+   "w": "fuego",
+   "start": 6.855,
+   "end": 7.107
+  },
+  {
+   "w": "suave.",
+   "start": 7.148,
+   "end": 7.794
+  }
+ ],
+ "chars": 142,
+ "vo": "Añade el coñac, con cuidado, y deja que se evapore el alcohol. Luego, el zumo de dos naranjas y el caldo reducido. Unos minutos a fuego suave.",
+ "tempo": 1.15
+}

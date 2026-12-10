@@ -1,0 +1,133 @@
+{
+ "key": "cfc19f4fa86cb4770e85ee6ff580ef7337ee66b2",
+ "words": [
+  {
+   "w": "Déjala",
+   "start": 0.0,
+   "end": 0.363
+  },
+  {
+   "w": "reposar",
+   "start": 0.424,
+   "end": 0.767
+  },
+  {
+   "w": "tres",
+   "start": 0.828,
+   "end": 1.01
+  },
+  {
+   "w": "minutos.",
+   "start": 1.05,
+   "end": 1.595
+  },
+  {
+   "w": "Córtala",
+   "start": 1.767,
+   "end": 2.11
+  },
+  {
+   "w": "en",
+   "start": 2.15,
+   "end": 2.211
+  },
+  {
+   "w": "rodajas",
+   "start": 2.271,
+   "end": 2.645
+  },
+  {
+   "w": "no",
+   "start": 2.705,
+   "end": 2.807
+  },
+  {
+   "w": "muy",
+   "start": 2.867,
+   "end": 2.989
+  },
+  {
+   "w": "gruesas,",
+   "start": 3.039,
+   "end": 3.574
+  },
+  {
+   "w": "intercálalas",
+   "start": 3.715,
+   "end": 4.331
+  },
+  {
+   "w": "con",
+   "start": 4.391,
+   "end": 4.513
+  },
+  {
+   "w": "los",
+   "start": 4.543,
+   "end": 4.634
+  },
+  {
+   "w": "gajos",
+   "start": 4.674,
+   "end": 4.927
+  },
+  {
+   "w": "pelados",
+   "start": 4.977,
+   "end": 5.31
+  },
+  {
+   "w": "de",
+   "start": 5.361,
+   "end": 5.411
+  },
+  {
+   "w": "la",
+   "start": 5.451,
+   "end": 5.512
+  },
+  {
+   "w": "última",
+   "start": 5.573,
+   "end": 5.845
+  },
+  {
+   "w": "naranja,",
+   "start": 5.886,
+   "end": 6.37
+  },
+  {
+   "w": "y",
+   "start": 6.542,
+   "end": 6.613
+  },
+  {
+   "w": "cúbrelo",
+   "start": 6.703,
+   "end": 7.057
+  },
+  {
+   "w": "todo",
+   "start": 7.117,
+   "end": 7.339
+  },
+  {
+   "w": "con",
+   "start": 7.39,
+   "end": 7.501
+  },
+  {
+   "w": "la",
+   "start": 7.531,
+   "end": 7.592
+  },
+  {
+   "w": "salsa.",
+   "start": 7.643,
+   "end": 8.48
+  }
+ ],
+ "chars": 149,
+ "vo": "Déjala reposar tres minutos. Córtala en rodajas no muy gruesas, intercálalas con los gajos pelados de la última naranja, y cúbrelo todo con la salsa.",
+ "tempo": 1.15
+}

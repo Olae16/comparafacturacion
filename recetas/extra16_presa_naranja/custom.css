@@ -1,0 +1,24 @@
+/* Extra 16 · Presa ibérica a la naranja · estilo "naranjo de invierno": fondo verde botella oscuro, naranja y crema.
+   Cifras siempre en Inter 800. Ninguna animación pasa por encima de un texto: todo vive en la caja de la ilustración. */
+.PN{background:radial-gradient(120% 75% at 50% 42%,#1f4a3a 0%,#123326 50%,#081a13 100%);color:#FFF6E6;--acc:#FF9F2E}
+.PN #snow{display:none}
+.PN .badge{display:inline-block;background:#FF9F2E;color:#1b1206;font:800 28px Inter;letter-spacing:3px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.PN .title{font:400 100px/1.04 'DM Serif Display';color:#FFF6E6;text-shadow:0 6px 28px rgba(0,0,0,.4)}
+.PN .title em{font-style:italic;color:#FFB24D}
+.PN .sub{font:700 66px/1.1 Caveat;color:#FFD9A8}
+.PN .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 26px;border-radius:999px;background:rgba(255,246,230,.1);border:3px solid rgba(255,159,46,.75);font:600 37px Inter;color:#FFF6E6;white-space:nowrap}
+.PN .chip b{font-weight:800;color:#FFB24D}
+.PN .chip.cta{color:#1b1206!important}
+.PN .card{background:rgba(255,246,230,.07);border:3px solid rgba(255,159,46,.55);border-radius:36px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.PN .row{color:#FFF6E6;font-size:39px}.PN .row b{font-weight:800;color:#FFB24D}.PN .grp{color:#FFD9A8}
+.PN .tl{color:#FFF6E6;font-size:36px;gap:22px;padding:15px 0}
+.PN .tl .tt{font:800 36px Inter;color:#FFB24D;width:210px;letter-spacing:-.5px}
+.PN .tl .dot{background:#FF9F2E;box-shadow:0 0 0 6px #123326,0 0 0 9px rgba(255,159,46,.6)}
+.PN .tl b{font-weight:800;color:#FFB24D}
+.PN .tlwrap:before{left:242px;background:#FF9F2E}
+.PN #progress div{background:rgba(255,246,230,.16)}.PN #progress i{background:#FF9F2E}
+.PN #subs span.box{background:rgba(5,16,11,.84);color:#FFF6E6}.PN #subs b.on{color:#FFB24D}
+.lucePN{position:absolute;border-radius:50%;filter:blur(50px)}
+.tagpn{position:absolute;font:800 38px Inter;white-space:nowrap;padding:10px 26px;border-radius:999px;background:#FF9F2E;color:#1b1206}
+.tagpn .emo{margin-right:10px}
+.tagpn.off{background:rgba(255,246,230,.16);color:#FFF6E6}
