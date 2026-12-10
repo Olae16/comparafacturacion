@@ -1,0 +1,76 @@
+{
+ "key": "67919901dc8de3382dfd86b8b1820f29443fdcef",
+ "words": [
+  {
+   "w": "Fuego",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "w": "medio",
+   "start": 0.313,
+   "end": 0.511
+  },
+  {
+   "w": "alto,",
+   "start": 0.546,
+   "end": 0.836
+  },
+  {
+   "w": "sin",
+   "start": 0.929,
+   "end": 1.103
+  },
+  {
+   "w": "dejar",
+   "start": 1.138,
+   "end": 1.37
+  },
+  {
+   "w": "de",
+   "start": 1.428,
+   "end": 1.474
+  },
+  {
+   "w": "remover.",
+   "start": 1.521,
+   "end": 1.985
+  },
+  {
+   "w": "Hierve",
+   "start": 2.485,
+   "end": 2.81
+  },
+  {
+   "w": "con",
+   "start": 2.844,
+   "end": 2.937
+  },
+  {
+   "w": "burbujas",
+   "start": 2.972,
+   "end": 3.39
+  },
+  {
+   "w": "cada",
+   "start": 3.448,
+   "end": 3.611
+  },
+  {
+   "w": "vez",
+   "start": 3.646,
+   "end": 3.75
+  },
+  {
+   "w": "más",
+   "start": 3.808,
+   "end": 3.913
+  },
+  {
+   "w": "grandes.",
+   "start": 3.936,
+   "end": 5.016
+  }
+ ],
+ "chars": 81
+}

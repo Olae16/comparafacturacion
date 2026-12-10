@@ -1,0 +1,25 @@
+/* Extra · Almendras garrapiñadas — estilo "puesto de feria": granate, crema, caramelo y bombillas */
+.G{background:radial-gradient(120% 70% at 50% 58%,#6e1b27 0%,#3b0d17 52%,#19060b 100%);color:#FFF1DC;--acc:#FFB547}
+.G #snow{display:none}
+.G .badge{display:inline-block;background:#FFF1DC;color:#8f1d2c;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.G .title{font:400 104px/1.08 Anton;text-transform:uppercase;letter-spacing:1px;color:#FFF1DC;text-shadow:0 6px 0 rgba(0,0,0,.28)}
+.G .title em{font-style:normal;color:#FFB547}
+.G .sub{font:700 58px/1.12 Caveat;color:#FFD9A0}
+.G .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 30px;border-radius:999px;background:rgba(255,181,71,.13);border:2px solid rgba(255,181,71,.55);font:700 40px Inter;color:#FFF1DC;white-space:nowrap}
+.G .chip.cta{color:#3b0d17!important}
+.G #progress div{background:rgba(255,241,220,.18)}.G #progress i{background:#FFB547}
+.G #subs span.box{background:rgba(25,6,11,.88);color:#FFF1DC}.G #subs b.on{color:#FFB547}
+/* gancho: distintivo «Recetas de Navidad» pequeño en la esquina (sin número) y título grande */
+.G .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#8f1d2c;background:rgba(255,241,220,.96);padding:9px 18px;border-radius:999px}
+.G .title.hk{font-size:138px;line-height:1.06}
+.G .sub.hk{font:800 40px Inter;letter-spacing:1px;color:#3b0d17}
+.G .sub.hk span{display:inline-block;background:#FFB547;padding:12px 30px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
+/* cifras en Inter 800: números sólidos que se leen en pequeño */
+.G .n{font-family:Inter;font-weight:800;letter-spacing:-2px;text-transform:none}
+.G .title .n{font-size:.92em}
+.G .chip .n{color:#FFB547;letter-spacing:-1px}
+/* paso de cantidades: tres tarjetas con la cifra grande */
+.G .qty{position:absolute;top:318px;width:312px;height:214px;border-radius:34px;background:#FFF1DC;color:#3b0d17;text-align:center;box-shadow:0 12px 34px rgba(0,0,0,.4)}
+.G .qty b{display:block;font:800 88px/1 Inter;letter-spacing:-3px;margin-top:34px;color:#8f1d2c}
+.G .qty span{display:block;font:700 36px/1 Inter;margin-top:16px}
+.bomb12{position:absolute;border-radius:50%}

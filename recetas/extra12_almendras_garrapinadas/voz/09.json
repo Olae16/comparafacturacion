@@ -1,0 +1,86 @@
+{
+ "key": "6b7f1e61c88c429051b5ef7053a8e0314abc16cd",
+ "words": [
+  {
+   "w": "Ojo:",
+   "start": 0.0,
+   "end": 0.511
+  },
+  {
+   "w": "el",
+   "start": 0.639,
+   "end": 0.743
+  },
+  {
+   "w": "caramelo",
+   "start": 0.801,
+   "end": 1.161
+  },
+  {
+   "w": "quema",
+   "start": 1.207,
+   "end": 1.382
+  },
+  {
+   "w": "mucho",
+   "start": 1.405,
+   "end": 1.625
+  },
+  {
+   "w": "más",
+   "start": 1.672,
+   "end": 1.834
+  },
+  {
+   "w": "que",
+   "start": 1.881,
+   "end": 1.95
+  },
+  {
+   "w": "el",
+   "start": 1.974,
+   "end": 2.02
+  },
+  {
+   "w": "agua",
+   "start": 2.078,
+   "end": 2.194
+  },
+  {
+   "w": "hirviendo.",
+   "start": 2.218,
+   "end": 2.752
+  },
+  {
+   "w": "No",
+   "start": 3.123,
+   "end": 3.239
+  },
+  {
+   "w": "las",
+   "start": 3.274,
+   "end": 3.367
+  },
+  {
+   "w": "toques",
+   "start": 3.402,
+   "end": 3.622
+  },
+  {
+   "w": "hasta",
+   "start": 3.657,
+   "end": 3.808
+  },
+  {
+   "w": "que",
+   "start": 3.843,
+   "end": 3.913
+  },
+  {
+   "w": "enfríen.",
+   "start": 3.936,
+   "end": 4.83
+  }
+ ],
+ "chars": 88
+}

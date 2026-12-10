@@ -1,0 +1,71 @@
+{
+ "key": "ea4aa5891fa6043062d8f9ed28bd891344034ffa",
+ "words": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "media",
+   "start": 0.139,
+   "end": 0.313
+  },
+  {
+   "w": "cocción,",
+   "start": 0.348,
+   "end": 0.72
+  },
+  {
+   "w": "el",
+   "start": 0.755,
+   "end": 0.836
+  },
+  {
+   "w": "azúcar",
+   "start": 0.894,
+   "end": 1.173
+  },
+  {
+   "w": "se",
+   "start": 1.207,
+   "end": 1.289
+  },
+  {
+   "w": "seca",
+   "start": 1.335,
+   "end": 1.556
+  },
+  {
+   "w": "y",
+   "start": 1.649,
+   "end": 1.718
+  },
+  {
+   "w": "queda",
+   "start": 1.811,
+   "end": 1.985
+  },
+  {
+   "w": "como",
+   "start": 2.032,
+   "end": 2.194
+  },
+  {
+   "w": "arena.",
+   "start": 2.218,
+   "end": 2.554
+  },
+  {
+   "w": "Parece",
+   "start": 2.821,
+   "end": 3.123
+  },
+  {
+   "w": "estropeado.",
+   "start": 3.146,
+   "end": 3.994
+  }
+ ],
+ "chars": 73
+}
