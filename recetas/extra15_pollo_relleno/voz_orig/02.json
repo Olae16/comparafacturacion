@@ -1,0 +1,71 @@
+{
+ "key": "822cb789aa081429390b3f41bb5f9c0ada431094",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "w": "ocho",
+   "start": 0.36,
+   "end": 0.662
+  },
+  {
+   "w": "o",
+   "start": 0.697,
+   "end": 0.743
+  },
+  {
+   "w": "diez",
+   "start": 0.789,
+   "end": 0.998
+  },
+  {
+   "w": "personas.",
+   "start": 1.08,
+   "end": 1.985
+  },
+  {
+   "w": "Guarda",
+   "start": 2.287,
+   "end": 2.682
+  },
+  {
+   "w": "el",
+   "start": 2.705,
+   "end": 2.763
+  },
+  {
+   "w": "vídeo:",
+   "start": 2.833,
+   "end": 3.425
+  },
+  {
+   "w": "las",
+   "start": 3.727,
+   "end": 3.924
+  },
+  {
+   "w": "cantidades,",
+   "start": 3.994,
+   "end": 4.946
+  },
+  {
+   "w": "en",
+   "start": 4.992,
+   "end": 5.132
+  },
+  {
+   "w": "la",
+   "start": 5.19,
+   "end": 5.271
+  },
+  {
+   "w": "descripción.",
+   "start": 5.329,
+   "end": 6.827
+  }
+ ],
+ "chars": 78
+}

@@ -1,0 +1,117 @@
+{
+ "key": "cb2fac38f9f6995f82d039b1c1f36dd57299d2b6",
+ "words": [
+  {
+   "w": "Pollo",
+   "start": 0.0,
+   "end": 0.25
+  },
+  {
+   "w": "relleno",
+   "start": 0.322,
+   "end": 0.695
+  },
+  {
+   "w": "que",
+   "start": 0.736,
+   "end": 0.806
+  },
+  {
+   "w": "se",
+   "start": 0.846,
+   "end": 0.947
+  },
+  {
+   "w": "corta",
+   "start": 0.997,
+   "end": 1.25
+  },
+  {
+   "w": "en",
+   "start": 1.27,
+   "end": 1.31
+  },
+  {
+   "w": "rodajas",
+   "start": 1.361,
+   "end": 1.745
+  },
+  {
+   "w": "perfectas.",
+   "start": 1.816,
+   "end": 2.578
+  },
+  {
+   "w": "Más",
+   "start": 2.66,
+   "end": 2.862
+  },
+  {
+   "w": "barato",
+   "start": 2.932,
+   "end": 3.296
+  },
+  {
+   "w": "que",
+   "start": 3.346,
+   "end": 3.427
+  },
+  {
+   "w": "una",
+   "start": 3.477,
+   "end": 3.629
+  },
+  {
+   "w": "pularda",
+   "start": 3.679,
+   "end": 4.174
+  },
+  {
+   "w": "o",
+   "start": 4.296,
+   "end": 4.336
+  },
+  {
+   "w": "un",
+   "start": 4.397,
+   "end": 4.477
+  },
+  {
+   "w": "capón.",
+   "start": 4.548,
+   "end": 5.103
+  },
+  {
+   "w": "El",
+   "start": 5.223,
+   "end": 5.384
+  },
+  {
+   "w": "truco:",
+   "start": 5.476,
+   "end": 5.99
+  },
+  {
+   "w": "asarlo",
+   "start": 6.061,
+   "end": 6.505
+  },
+  {
+   "w": "la",
+   "start": 6.556,
+   "end": 6.626
+  },
+  {
+   "w": "víspera.",
+   "start": 6.677,
+   "end": 7.382
+  }
+ ],
+ "chars": 116,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 9.149,
+  "new_dur": 7.381
+ }
+}

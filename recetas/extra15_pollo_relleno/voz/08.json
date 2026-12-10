@@ -1,0 +1,147 @@
+{
+ "key": "d61b8fe16d9d43676e3e64fb4d26c77c3d909c08",
+ "words": [
+  {
+   "w": "Pero",
+   "start": 0.0,
+   "end": 0.189
+  },
+  {
+   "w": "manda",
+   "start": 0.239,
+   "end": 0.482
+  },
+  {
+   "w": "el",
+   "start": 0.502,
+   "end": 0.542
+  },
+  {
+   "w": "termómetro,",
+   "start": 0.613,
+   "end": 1.37
+  },
+  {
+   "w": "no",
+   "start": 1.441,
+   "end": 1.572
+  },
+  {
+   "w": "el",
+   "start": 1.623,
+   "end": 1.683
+  },
+  {
+   "w": "reloj:",
+   "start": 1.754,
+   "end": 2.222
+  },
+  {
+   "w": "en",
+   "start": 2.26,
+   "end": 2.381
+  },
+  {
+   "w": "el",
+   "start": 2.452,
+   "end": 2.532
+  },
+  {
+   "w": "centro",
+   "start": 2.603,
+   "end": 2.987
+  },
+  {
+   "w": "del",
+   "start": 3.037,
+   "end": 3.149
+  },
+  {
+   "w": "relleno",
+   "start": 3.219,
+   "end": 3.723
+  },
+  {
+   "w": "tiene",
+   "start": 3.774,
+   "end": 4.047
+  },
+  {
+   "w": "que",
+   "start": 4.097,
+   "end": 4.188
+  },
+  {
+   "w": "llegar",
+   "start": 4.209,
+   "end": 4.511
+  },
+  {
+   "w": "a",
+   "start": 4.562,
+   "end": 4.582
+  },
+  {
+   "w": "setenta",
+   "start": 4.643,
+   "end": 5.037
+  },
+  {
+   "w": "y",
+   "start": 5.067,
+   "end": 5.087
+  },
+  {
+   "w": "cuatro",
+   "start": 5.147,
+   "end": 5.46
+  },
+  {
+   "w": "grados.",
+   "start": 5.501,
+   "end": 6.065
+  },
+  {
+   "w": "Si",
+   "start": 6.155,
+   "end": 6.317
+  },
+  {
+   "w": "no",
+   "start": 6.377,
+   "end": 6.477
+  },
+  {
+   "w": "llega,",
+   "start": 6.518,
+   "end": 7.023
+  },
+  {
+   "w": "déjalo",
+   "start": 7.224,
+   "end": 7.578
+  },
+  {
+   "w": "un",
+   "start": 7.609,
+   "end": 7.649
+  },
+  {
+   "w": "poco",
+   "start": 7.699,
+   "end": 7.942
+  },
+  {
+   "w": "más.",
+   "start": 7.992,
+   "end": 8.4
+  }
+ ],
+ "chars": 140,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 10.449,
+  "new_dur": 8.4
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "key": "ef547bfa6cee9d230e9f6e13f058390c8b36acc4",
+ "words": [
+  {
+   "w": "Luego,",
+   "start": 0.0,
+   "end": 0.576
+  },
+  {
+   "w": "brídalo",
+   "start": 0.777,
+   "end": 1.202
+  },
+  {
+   "w": "con",
+   "start": 1.252,
+   "end": 1.403
+  },
+  {
+   "w": "cuerda",
+   "start": 1.454,
+   "end": 1.757
+  },
+  {
+   "w": "de",
+   "start": 1.807,
+   "end": 1.868
+  },
+  {
+   "w": "cocina,",
+   "start": 1.918,
+   "end": 2.5
+  },
+  {
+   "w": "vuelta",
+   "start": 2.581,
+   "end": 2.964
+  },
+  {
+   "w": "a",
+   "start": 2.984,
+   "end": 3.005
+  },
+  {
+   "w": "vuelta,",
+   "start": 3.056,
+   "end": 3.63
+  },
+  {
+   "w": "para",
+   "start": 3.752,
+   "end": 3.963
+  },
+  {
+   "w": "que",
+   "start": 4.024,
+   "end": 4.116
+  },
+  {
+   "w": "no",
+   "start": 4.166,
+   "end": 4.247
+  },
+  {
+   "w": "se",
+   "start": 4.297,
+   "end": 4.368
+  },
+  {
+   "w": "deforme",
+   "start": 4.408,
+   "end": 4.791
+  },
+  {
+   "w": "en",
+   "start": 4.812,
+   "end": 4.863
+  },
+  {
+   "w": "el",
+   "start": 4.923,
+   "end": 5.003
+  },
+  {
+   "w": "horno.",
+   "start": 5.064,
+   "end": 5.592
+  }
+ ],
+ "chars": 89,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 6.827,
+  "new_dur": 5.591
+ }
+}

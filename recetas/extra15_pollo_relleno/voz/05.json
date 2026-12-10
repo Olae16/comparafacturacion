@@ -1,0 +1,157 @@
+{
+ "key": "9259710e70f99fdb7df37bfaec8f3e3fafe5ae17",
+ "words": [
+  {
+   "w": "Salpimienta",
+   "start": 0.0,
+   "end": 0.657
+  },
+  {
+   "w": "el",
+   "start": 0.677,
+   "end": 0.727
+  },
+  {
+   "w": "pollo",
+   "start": 0.797,
+   "end": 1.05
+  },
+  {
+   "w": "por",
+   "start": 1.1,
+   "end": 1.242
+  },
+  {
+   "w": "dentro",
+   "start": 1.303,
+   "end": 1.666
+  },
+  {
+   "w": "y",
+   "start": 1.737,
+   "end": 1.787
+  },
+  {
+   "w": "rellénalo",
+   "start": 1.908,
+   "end": 2.473
+  },
+  {
+   "w": "sin",
+   "start": 2.523,
+   "end": 2.676
+  },
+  {
+   "w": "apretar,",
+   "start": 2.726,
+   "end": 3.392
+  },
+  {
+   "w": "también",
+   "start": 3.45,
+   "end": 3.824
+  },
+  {
+   "w": "patas",
+   "start": 3.885,
+   "end": 4.228
+  },
+  {
+   "w": "y",
+   "start": 4.319,
+   "end": 4.35
+  },
+  {
+   "w": "alas,",
+   "start": 4.42,
+   "end": 4.787
+  },
+  {
+   "w": "justo",
+   "start": 4.841,
+   "end": 5.215
+  },
+  {
+   "w": "antes",
+   "start": 5.275,
+   "end": 5.557
+  },
+  {
+   "w": "de",
+   "start": 5.588,
+   "end": 5.629
+  },
+  {
+   "w": "hornearlo:",
+   "start": 5.649,
+   "end": 6.376
+  },
+  {
+   "w": "nunca",
+   "start": 6.557,
+   "end": 6.9
+  },
+  {
+   "w": "la",
+   "start": 6.95,
+   "end": 7.021
+  },
+  {
+   "w": "víspera",
+   "start": 7.071,
+   "end": 7.465
+  },
+  {
+   "w": "en",
+   "start": 7.485,
+   "end": 7.536
+  },
+  {
+   "w": "crudo.",
+   "start": 7.606,
+   "end": 8.126
+  },
+  {
+   "w": "Cóselo",
+   "start": 8.157,
+   "end": 8.591
+  },
+  {
+   "w": "con",
+   "start": 8.632,
+   "end": 8.753
+  },
+  {
+   "w": "aguja",
+   "start": 8.823,
+   "end": 9.237
+  },
+  {
+   "w": "e",
+   "start": 9.329,
+   "end": 9.399
+  },
+  {
+   "w": "hilo",
+   "start": 9.419,
+   "end": 9.621
+  },
+  {
+   "w": "de",
+   "start": 9.671,
+   "end": 9.732
+  },
+  {
+   "w": "cocina.",
+   "start": 9.783,
+   "end": 10.391
+  }
+ ],
+ "chars": 166,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 13.746,
+  "new_dur": 10.391
+ }
+}

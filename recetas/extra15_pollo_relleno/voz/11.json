@@ -1,0 +1,177 @@
+{
+ "key": "4d9cf318ae89c28d34eddd468f9b318058819401",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.183
+  },
+  {
+   "w": "la",
+   "start": 0.243,
+   "end": 0.324
+  },
+  {
+   "w": "salsa,",
+   "start": 0.395,
+   "end": 1.021
+  },
+  {
+   "w": "cuela",
+   "start": 1.162,
+   "end": 1.424
+  },
+  {
+   "w": "los",
+   "start": 1.475,
+   "end": 1.617
+  },
+  {
+   "w": "jugos",
+   "start": 1.667,
+   "end": 1.96
+  },
+  {
+   "w": "de",
+   "start": 2.0,
+   "end": 2.05
+  },
+  {
+   "w": "la",
+   "start": 2.101,
+   "end": 2.162
+  },
+  {
+   "w": "bandeja",
+   "start": 2.212,
+   "end": 2.727
+  },
+  {
+   "w": "y",
+   "start": 2.99,
+   "end": 3.06
+  },
+  {
+   "w": "espésalos",
+   "start": 3.13,
+   "end": 3.797
+  },
+  {
+   "w": "a",
+   "start": 3.888,
+   "end": 3.929
+  },
+  {
+   "w": "fuego",
+   "start": 3.999,
+   "end": 4.262
+  },
+  {
+   "w": "suave.",
+   "start": 4.312,
+   "end": 4.827
+  },
+  {
+   "w": "Rodajas",
+   "start": 5.015,
+   "end": 5.469
+  },
+  {
+   "w": "en",
+   "start": 5.54,
+   "end": 5.59
+  },
+  {
+   "w": "una",
+   "start": 5.661,
+   "end": 5.802
+  },
+  {
+   "w": "fuente,",
+   "start": 5.863,
+   "end": 6.519
+  },
+  {
+   "w": "la",
+   "start": 6.69,
+   "end": 6.791
+  },
+  {
+   "w": "salsa",
+   "start": 6.862,
+   "end": 7.155
+  },
+  {
+   "w": "por",
+   "start": 7.205,
+   "end": 7.327
+  },
+  {
+   "w": "encima,",
+   "start": 7.377,
+   "end": 7.963
+  },
+  {
+   "w": "tapadas,",
+   "start": 8.033,
+   "end": 8.77
+  },
+  {
+   "w": "y",
+   "start": 8.848,
+   "end": 8.898
+  },
+  {
+   "w": "al",
+   "start": 8.97,
+   "end": 9.06
+  },
+  {
+   "w": "horno",
+   "start": 9.11,
+   "end": 9.363
+  },
+  {
+   "w": "hasta",
+   "start": 9.413,
+   "end": 9.636
+  },
+  {
+   "w": "que",
+   "start": 9.686,
+   "end": 9.757
+  },
+  {
+   "w": "estén",
+   "start": 9.777,
+   "end": 9.999
+  },
+  {
+   "w": "bien",
+   "start": 10.06,
+   "end": 10.271
+  },
+  {
+   "w": "calientes",
+   "start": 10.322,
+   "end": 10.786
+  },
+  {
+   "w": "por",
+   "start": 10.847,
+   "end": 10.978
+  },
+  {
+   "w": "dentro.",
+   "start": 11.039,
+   "end": 11.583
+  }
+ ],
+ "chars": 178,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 14.443,
+  "new_dur": 11.583
+ }
+}

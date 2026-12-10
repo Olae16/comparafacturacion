@@ -1,0 +1,519 @@
+{
+  "slug": "extra15_pollo_relleno",
+  "name": "Pollo relleno de Navidad (extra, formato largo)",
+  "theme": "PR",
+  "voice": {
+    "id": "HIboPuuVSCxtUQGPBv0v",
+    "name": "Gloria - Warm, Charismatic & Engaging",
+    "settings": {
+      "stability": 0.5,
+      "style": 0.3,
+      "speed": 1.07
+    }
+  },
+  "music": {
+    "bpm": 92,
+    "volume": 0.26
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "badge": "Recetas de Navidad",
+      "title": "Pollo relleno<br>*en rodajas perfectas*",
+      "titleSize": 100,
+      "sub": "el truco: ásalo la víspera",
+      "subTop": 560,
+      "illus": {
+        "type": "mesa",
+        "instant": true,
+        "top": 660
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0.05,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Pollo relleno que se corta en rodajas perfectas. Más barato que una pularda o un capón. El truco: asarlo la víspera."
+    },
+    {
+      "type": "ingredients",
+      "badge": "Para 8–10 personas",
+      "title": "Ingredientes",
+      "cardTop": 440,
+      "subs": false,
+      "minDur": 7,
+      "groups": [
+        {
+          "name": "El pollo",
+          "items": [
+            [
+              "🐔",
+              "<b>1</b> pollo grande, <b>deshuesado entero</b>"
+            ],
+            [
+              "🧂",
+              "Sal y pimienta"
+            ]
+          ]
+        },
+        {
+          "name": "El relleno",
+          "items": [
+            [
+              "🥩",
+              "<b>400 g</b> de cerdo y <b>400 g</b> de ternera, picados"
+            ],
+            [
+              "🥓",
+              "<b>150 g</b> de panceta picada"
+            ],
+            [
+              "🟤",
+              "<b>6</b> ciruelas pasas"
+            ],
+            [
+              "🍑",
+              "<b>50 g</b> de orejones"
+            ],
+            [
+              "🌰",
+              "<b>50 g</b> de piñones"
+            ],
+            [
+              "🥚",
+              "<b>1</b> huevo"
+            ],
+            [
+              "🍷",
+              "Un chorrito de Pedro Ximénez o coñac"
+            ]
+          ]
+        },
+        {
+          "name": "Para el horno",
+          "items": [
+            [
+              "🥂",
+              "<b>1</b> copa de cava o jerez"
+            ],
+            [
+              "🧵",
+              "Aguja, hilo y cuerda de cocina"
+            ]
+          ]
+        }
+      ],
+      "vo": "Para ocho o diez personas. Guarda el vídeo: las cantidades, en la descripción."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El truco del carnicero",
+      "title": "Pídelo *deshuesado*",
+      "chips": [
+        [
+          "🔪",
+          "entero, con patas y alas"
+        ],
+        [
+          "🐔",
+          "sin romper la piel"
+        ]
+      ],
+      "illus": {
+        "type": "deshuesa",
+        "top": 760
+      },
+      "sfx": [
+        {
+          "type": "knife",
+          "at": 0.3,
+          "gain": 0.5
+        },
+        {
+          "type": "pop",
+          "at": 0.45
+        },
+        {
+          "type": "ding",
+          "at": 0.64,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Primero, pídele al carnicero que lo deshuese entero, con patas y alas, sin romper la piel. Te lo da en una pieza, listo para rellenar."
+    },
+    {
+      "type": "step",
+      "title": "Mezcla *el relleno*",
+      "chips": [
+        [
+          "🥩",
+          "cerdo, ternera y panceta"
+        ],
+        [
+          "🍑",
+          "ciruelas, orejones y piñones"
+        ],
+        [
+          "🥚",
+          "huevo y un chorrito de PX"
+        ]
+      ],
+      "illus": {
+        "type": "bol",
+        "top": 850
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.12
+        },
+        {
+          "type": "pour",
+          "at": 0.18,
+          "dur": 1.0,
+          "gain": 0.4
+        },
+        {
+          "type": "pop",
+          "at": 0.32
+        },
+        {
+          "type": "pop",
+          "at": 0.46
+        },
+        {
+          "type": "pop",
+          "at": 0.56
+        },
+        {
+          "type": "pop",
+          "at": 0.65
+        }
+      ],
+      "vo": "Mezcla el relleno: carne picada de cerdo y de ternera, panceta, ciruelas y orejones troceados, piñones, un huevo y un chorrito de Pedro Ximénez o coñac. Sal y pimienta."
+    },
+    {
+      "type": "step",
+      "title": "Rellénalo y *cóselo*",
+      "chips": [
+        [
+          "🤏",
+          "sin apretar, también patas y alas"
+        ],
+        [
+          "⏰",
+          "justo antes de hornearlo"
+        ]
+      ],
+      "illus": {
+        "type": "cierra",
+        "top": 790
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.4,
+          "gain": 0.4
+        },
+        {
+          "type": "pop",
+          "at": 0.6
+        },
+        {
+          "type": "pop",
+          "at": 0.72
+        },
+        {
+          "type": "pop",
+          "at": 0.84
+        }
+      ],
+      "vo": "Salpimienta el pollo por dentro y rellénalo sin apretar, también patas y alas, justo antes de hornearlo: nunca la víspera en crudo. Cóselo con aguja e hilo de cocina."
+    },
+    {
+      "type": "step",
+      "title": "Brídalo con *cuerda*",
+      "chips": [
+        [
+          "🧵",
+          "vuelta a vuelta"
+        ],
+        [
+          "🎯",
+          "para que no se deforme"
+        ]
+      ],
+      "illus": {
+        "type": "brida",
+        "top": 800
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "at": 0.2,
+          "gain": 0.35
+        },
+        {
+          "type": "whoosh",
+          "at": 0.4,
+          "gain": 0.35
+        },
+        {
+          "type": "whoosh",
+          "at": 0.6,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Luego, brídalo con cuerda de cocina, vuelta a vuelta, para que no se deforme en el horno."
+    },
+    {
+      "type": "step",
+      "title": "Al horno, *unas 2 horas*",
+      "titleSize": 92,
+      "chips": [
+        [
+          "🔥",
+          "<b>200 °C</b>"
+        ],
+        [
+          "🧻",
+          "la <b>1.ª</b> hora, con aluminio"
+        ],
+        [
+          "🥂",
+          "luego, cava o jerez y a regar"
+        ]
+      ],
+      "illus": {
+        "type": "horno",
+        "top": 850,
+        "temp": "200",
+        "time": "2",
+        "timeUnit": "horas"
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.1,
+          "durFrac": 0.85,
+          "gain": 0.35
+        },
+        {
+          "type": "pour",
+          "at": 0.62,
+          "dur": 1.6,
+          "gain": 0.5
+        }
+      ],
+      "vo": "Al horno, a doscientos grados, unas dos horas: la primera, tapado con papel de aluminio. Luego, destápalo, riégalo con cava o jerez y con sus jugos, y que se dore."
+    },
+    {
+      "type": "step",
+      "title": "Manda *el termómetro*",
+      "chips": [
+        [
+          "🌡️",
+          "<b>74 °C</b> en el centro"
+        ],
+        [
+          "⏱️",
+          "¿no llega? un poco más"
+        ]
+      ],
+      "illus": {
+        "type": "termo",
+        "top": 890,
+        "to": 74
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.15
+        },
+        {
+          "type": "ding",
+          "at": 0.67,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Pero manda el termómetro, no el reloj: en el centro del relleno tiene que llegar a setenta y cuatro grados. Si no llega, déjalo un poco más."
+    },
+    {
+      "type": "step",
+      "title": "La víspera, *a la nevera*",
+      "titleSize": 92,
+      "chips": [
+        [
+          "⏱️",
+          "máx. <b>2 h</b> fuera"
+        ],
+        [
+          "❄️",
+          "bien tapado, hasta mañana"
+        ]
+      ],
+      "illus": {
+        "type": "nevera",
+        "top": 770
+      },
+      "sfx": [
+        {
+          "type": "ice",
+          "at": 0.25,
+          "gain": 0.5
+        },
+        {
+          "type": "pop",
+          "at": 0.75
+        }
+      ],
+      "vo": "Y aquí está el truco: déjalo templar, nunca más de dos horas fuera, y a la nevera, bien tapado, hasta el día siguiente. En frío, el relleno se asienta."
+    },
+    {
+      "type": "step",
+      "title": "Córtalo *en frío*",
+      "chips": [
+        [
+          "✂️",
+          "fuera la cuerda"
+        ],
+        [
+          "🔪",
+          "cuchillo bien afilado"
+        ]
+      ],
+      "illus": {
+        "type": "corta",
+        "top": 830
+      },
+      "sfx": [
+        {
+          "type": "knife",
+          "at": 0.18,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.3,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.43,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.55,
+          "gain": 0.6
+        },
+        {
+          "type": "knife",
+          "at": 0.67,
+          "gain": 0.6
+        }
+      ],
+      "vo": "Al día siguiente, quítale la cuerda y córtalo en frío, con un cuchillo bien afilado. Las rodajas salen limpias y el relleno no se desmorona."
+    },
+    {
+      "type": "step",
+      "title": "Recaliéntalo *en su salsa*",
+      "titleSize": 88,
+      "chips": [
+        [
+          "🥄",
+          "jugos colados y espesados"
+        ],
+        [
+          "🔥",
+          "tapado, al horno"
+        ],
+        [
+          "🌡️",
+          "bien caliente: <b>74 °C</b> dentro"
+        ]
+      ],
+      "illus": {
+        "type": "salsa",
+        "top": 900
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.2,
+          "dur": 2.0,
+          "gain": 0.6
+        },
+        {
+          "type": "sizzle",
+          "at": 0.6,
+          "durFrac": 0.35,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Para la salsa, cuela los jugos de la bandeja y espésalos a fuego suave. Rodajas en una fuente, la salsa por encima, tapadas, y al horno hasta que estén bien calientes por dentro."
+    },
+    {
+      "type": "timeline",
+      "badge": "Resumen · guarda el vídeo",
+      "title": "Todo en *una pantalla*",
+      "titleSize": 86,
+      "cardTop": 450,
+      "subs": false,
+      "minDur": 8,
+      "items": [
+        [
+          "Carnicero",
+          "Deshuesado entero, <b>piel intacta</b>"
+        ],
+        [
+          "Relleno",
+          "Carnes, panceta, fruta seca, piñones, huevo"
+        ],
+        [
+          "Justo antes",
+          "Rellenar, coser y bridar"
+        ],
+        [
+          "200 °C",
+          "Unas 2 h; la 1.ª, con aluminio"
+        ],
+        [
+          "74 °C",
+          "En el centro del relleno"
+        ],
+        [
+          "Máx. 2 h",
+          "A templar; luego, a la nevera"
+        ],
+        [
+          "1 noche",
+          "En la nevera, bien tapado"
+        ],
+        [
+          "En frío",
+          "Sin cuerda, en rodajas"
+        ],
+        [
+          "En su salsa",
+          "Tapado, al horno, hasta 74 °C"
+        ]
+      ],
+      "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Navidad."
+    },
+    {
+      "type": "outro",
+      "title": "¡Que *aproveche*!",
+      "titleSize": 130,
+      "emoji": "🍗",
+      "emojiTop": 900,
+      "sub": "Mándaselo a quien cree que un buen relleno es solo cosa de pularda",
+      "subTop": 1110,
+      "vo": "Mándaselo a quien cree que un buen relleno es solo cosa de pularda. Y esta noche, otra receta de Navidad."
+    }
+  ]
+}

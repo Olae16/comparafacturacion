@@ -1,0 +1,137 @@
+{
+ "key": "020d7e7c0bfb7c211792b1a2b77400490053e7bb",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.153
+  },
+  {
+   "w": "día",
+   "start": 0.203,
+   "end": 0.375
+  },
+  {
+   "w": "siguiente,",
+   "start": 0.425,
+   "end": 1.074
+  },
+  {
+   "w": "quítale",
+   "start": 1.108,
+   "end": 1.512
+  },
+  {
+   "w": "la",
+   "start": 1.552,
+   "end": 1.633
+  },
+  {
+   "w": "cuerda",
+   "start": 1.683,
+   "end": 2.027
+  },
+  {
+   "w": "y",
+   "start": 2.097,
+   "end": 2.169
+  },
+  {
+   "w": "córtalo",
+   "start": 2.259,
+   "end": 2.623
+  },
+  {
+   "w": "en",
+   "start": 2.653,
+   "end": 2.693
+  },
+  {
+   "w": "frío,",
+   "start": 2.764,
+   "end": 3.213
+  },
+  {
+   "w": "con",
+   "start": 3.254,
+   "end": 3.405
+  },
+  {
+   "w": "un",
+   "start": 3.496,
+   "end": 3.546
+  },
+  {
+   "w": "cuchillo",
+   "start": 3.587,
+   "end": 4.091
+  },
+  {
+   "w": "bien",
+   "start": 4.152,
+   "end": 4.343
+  },
+  {
+   "w": "afilado.",
+   "start": 4.415,
+   "end": 5.074
+  },
+  {
+   "w": "Las",
+   "start": 5.133,
+   "end": 5.305
+  },
+  {
+   "w": "rodajas",
+   "start": 5.356,
+   "end": 5.79
+  },
+  {
+   "w": "salen",
+   "start": 5.81,
+   "end": 6.083
+  },
+  {
+   "w": "limpias",
+   "start": 6.153,
+   "end": 6.597
+  },
+  {
+   "w": "y",
+   "start": 6.799,
+   "end": 6.84
+  },
+  {
+   "w": "el",
+   "start": 6.9,
+   "end": 6.961
+  },
+  {
+   "w": "relleno",
+   "start": 7.031,
+   "end": 7.436
+  },
+  {
+   "w": "no",
+   "start": 7.486,
+   "end": 7.577
+  },
+  {
+   "w": "se",
+   "start": 7.627,
+   "end": 7.718
+  },
+  {
+   "w": "desmorona.",
+   "start": 7.769,
+   "end": 8.718
+  }
+ ],
+ "chars": 140,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 11.146,
+  "new_dur": 8.718
+ }
+}

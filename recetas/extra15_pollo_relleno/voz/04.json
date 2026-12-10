@@ -1,0 +1,157 @@
+{
+ "key": "1520fd6faba126a175ec7ab0ea95241543b606d7",
+ "words": [
+  {
+   "w": "Mezcla",
+   "start": 0.0,
+   "end": 0.424
+  },
+  {
+   "w": "el",
+   "start": 0.444,
+   "end": 0.504
+  },
+  {
+   "w": "relleno:",
+   "start": 0.576,
+   "end": 1.252
+  },
+  {
+   "w": "carne",
+   "start": 1.514,
+   "end": 1.848
+  },
+  {
+   "w": "picada",
+   "start": 1.898,
+   "end": 2.282
+  },
+  {
+   "w": "de",
+   "start": 2.343,
+   "end": 2.423
+  },
+  {
+   "w": "cerdo",
+   "start": 2.473,
+   "end": 2.786
+  },
+  {
+   "w": "y",
+   "start": 2.817,
+   "end": 2.847
+  },
+  {
+   "w": "de",
+   "start": 2.887,
+   "end": 2.968
+  },
+  {
+   "w": "ternera,",
+   "start": 3.029,
+   "end": 3.685
+  },
+  {
+   "w": "panceta,",
+   "start": 3.743,
+   "end": 4.47
+  },
+  {
+   "w": "ciruelas",
+   "start": 4.49,
+   "end": 5.046
+  },
+  {
+   "w": "y",
+   "start": 5.147,
+   "end": 5.197
+  },
+  {
+   "w": "orejones",
+   "start": 5.248,
+   "end": 5.712
+  },
+  {
+   "w": "troceados,",
+   "start": 5.763,
+   "end": 6.58
+  },
+  {
+   "w": "piñones,",
+   "start": 6.721,
+   "end": 7.489
+  },
+  {
+   "w": "un",
+   "start": 7.59,
+   "end": 7.73
+  },
+  {
+   "w": "huevo",
+   "start": 7.771,
+   "end": 8.124
+  },
+  {
+   "w": "y",
+   "start": 8.437,
+   "end": 8.498
+  },
+  {
+   "w": "un",
+   "start": 8.589,
+   "end": 8.659
+  },
+  {
+   "w": "chorrito",
+   "start": 8.71,
+   "end": 9.114
+  },
+  {
+   "w": "de",
+   "start": 9.164,
+   "end": 9.225
+  },
+  {
+   "w": "Pedro",
+   "start": 9.276,
+   "end": 9.548
+  },
+  {
+   "w": "Ximénez",
+   "start": 9.598,
+   "end": 10.083
+  },
+  {
+   "w": "o",
+   "start": 10.224,
+   "end": 10.295
+  },
+  {
+   "w": "coñac.",
+   "start": 10.356,
+   "end": 10.891
+  },
+  {
+   "w": "Sal",
+   "start": 10.985,
+   "end": 11.258
+  },
+  {
+   "w": "y",
+   "start": 11.309,
+   "end": 11.329
+  },
+  {
+   "w": "pimienta.",
+   "start": 11.379,
+   "end": 12.183
+  }
+ ],
+ "chars": 168,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 14.768,
+  "new_dur": 12.183
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "key": "2a4e550b8cc4a1bbbe03f9dd0c0f4153efc2f542",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.668
+  },
+  {
+   "w": "a",
+   "start": 0.718,
+   "end": 0.758
+  },
+  {
+   "w": "quien",
+   "start": 0.83,
+   "end": 1.001
+  },
+  {
+   "w": "cree",
+   "start": 1.071,
+   "end": 1.263
+  },
+  {
+   "w": "que",
+   "start": 1.314,
+   "end": 1.384
+  },
+  {
+   "w": "un",
+   "start": 1.435,
+   "end": 1.476
+  },
+  {
+   "w": "buen",
+   "start": 1.516,
+   "end": 1.687
+  },
+  {
+   "w": "relleno",
+   "start": 1.758,
+   "end": 2.172
+  },
+  {
+   "w": "es",
+   "start": 2.192,
+   "end": 2.253
+  },
+  {
+   "w": "solo",
+   "start": 2.283,
+   "end": 2.525
+  },
+  {
+   "w": "cosa",
+   "start": 2.576,
+   "end": 2.828
+  },
+  {
+   "w": "de",
+   "start": 2.869,
+   "end": 2.93
+  },
+  {
+   "w": "pularda.",
+   "start": 2.98,
+   "end": 3.576
+  },
+  {
+   "w": "Y",
+   "start": 3.837,
+   "end": 3.929
+  },
+  {
+   "w": "esta",
+   "start": 3.999,
+   "end": 4.211
+  },
+  {
+   "w": "noche,",
+   "start": 4.272,
+   "end": 4.746
+  },
+  {
+   "w": "otra",
+   "start": 4.817,
+   "end": 5.15
+  },
+  {
+   "w": "receta",
+   "start": 5.221,
+   "end": 5.615
+  },
+  {
+   "w": "de",
+   "start": 5.655,
+   "end": 5.725
+  },
+  {
+   "w": "Navidad.",
+   "start": 5.777,
+   "end": 6.487
+  }
+ ],
+ "chars": 105,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 7.477,
+  "new_dur": 6.487
+ }
+}
