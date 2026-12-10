@@ -57,7 +57,7 @@ Para la salsa:
 - **Estructura (13 escenas, como el pulpo, el pollo y el día 9):** gancho → ingredientes → la pieza (presa, no lomo) →
   8 pasos numerados (reducir el caldo, aceite a 80 °C, confitar 30 min, termómetro 63 °C, caramelo, coñac + zumo + caldo,
   secar y marcar, reposo + rodajas + gajos + salsa) → resumen «Todo en una pantalla» → cierre.
-- **Vídeo final:** `extra16_presa_naranja.mp4`, 1080×1920, 30 fps, DURACION s, LUFS LUFS. **285 palabras** de voz.
+- **Vídeo final:** `extra16_presa_naranja.mp4`, 1080×1920, 30 fps, 107,1 s, −14,8 LUFS (como el pulpo). **285 palabras** de voz.
   Revisado en fotogramas cada 8–10 s (y el 0) reducidos a 300 px.
 - **Voz:** Gonzalo Varela (`XJPGNjKfwXiN0kGtutbV`), stability 0.45, style 0.35, speed 1.08 + `atempo` 1.15 en local
   (`retempo.py`, copia del pulpo y del día 9): los ajustes de `dia09_crema_marisco/receta.json`. ElevenLabs:
@@ -72,7 +72,7 @@ Para la salsa:
   que sube a 80, horno con la cazuela (presa, piel de naranja y tomillo), sonda que sube a 63, cazo visto desde arriba
   (azúcar → caramelo), coñac, media naranja y caldo entrando por turnos, papel de cocina y plancha con vuelta, y fuente
   final con rodajas, gajos y la salsa.
-- **Resumen:** `minDur` 8, como el pollo; las filas terminan de entrar a los ~3,2 s y queda limpio unos 4,5 s antes del
+- **Resumen:** `minDur` 8, como el pollo; las filas terminan de entrar a los ~3,2 s y queda limpio unos 4,8 s (de ~95,0 a 99,8 s) antes del
   fundido con el cierre.
 
 ### Fuentes y qué se ha comprobado en cada una (páginas abiertas y leídas)
@@ -152,7 +152,7 @@ publicada por ellos mismos. La página del USDA-FSIS devolvió 403.
   numerados, resumen, cierre). El truco del gancho (caramelo) es el paso 5 numerado, no la escena 3.
 - **Gancho con nombre de chef:** el día 8 nombraba a La Viña solo en la voz («la de La Viña»); aquí el nombre de los
   Torres va también en el título de la portada, con la fórmula de `PROCESO.md`.
-- **Ritmo:** DURACION s y 285 palabras. Pulpo: 121,2 s / 312; pollo: 124,1 s / 310; día 9: 117,5 s / 283; días 7, 8 y
+- **Ritmo:** 107,1 s y 285 palabras (2,66 palabras/s). Pulpo: 121,2 s / 312; pollo: 124,1 s / 310; día 9: 117,5 s / 283; días 7, 8 y
   10: 119,7 / 296, 125,1 / 307 y 115,3 / 303. Es de los más cortos, dentro del margen de 100–125 s.
 - **Resumen:** `minDur` 8, como el pollo (los días 7–10 y el pulpo, 7).
 - **Fondo:** oscuro (como el 10, el 14 largo y el pollo). Plato salado, como 7, 9 y 10.
