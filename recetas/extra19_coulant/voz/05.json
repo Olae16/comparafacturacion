@@ -1,0 +1,71 @@
+{
+ "key": "bd3c5e86ec3161a689067e56d441e6c411d68926",
+ "words": [
+  {
+   "w": "Bate",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "tres",
+   "start": 0.279,
+   "end": 0.453
+  },
+  {
+   "w": "huevos",
+   "start": 0.476,
+   "end": 0.743
+  },
+  {
+   "w": "con",
+   "start": 0.801,
+   "end": 0.906
+  },
+  {
+   "w": "setenta",
+   "start": 0.952,
+   "end": 1.242
+  },
+  {
+   "w": "y",
+   "start": 1.265,
+   "end": 1.3
+  },
+  {
+   "w": "cinco",
+   "start": 1.324,
+   "end": 1.567
+  },
+  {
+   "w": "gramos",
+   "start": 1.602,
+   "end": 1.869
+  },
+  {
+   "w": "de",
+   "start": 1.904,
+   "end": 1.95
+  },
+  {
+   "w": "azúcar",
+   "start": 1.974,
+   "end": 2.322
+  },
+  {
+   "w": "hasta",
+   "start": 2.415,
+   "end": 2.694
+  },
+  {
+   "w": "que",
+   "start": 2.728,
+   "end": 2.798
+  },
+  {
+   "w": "blanquee.",
+   "start": 2.821,
+   "end": 3.808
+  }
+ ],
+ "chars": 73
+}

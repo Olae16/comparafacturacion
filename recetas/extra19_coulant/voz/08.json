@@ -1,0 +1,71 @@
+{
+ "key": "05bcaf4606b795e9ee5ddee5053b89b368bff194",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "horno",
+   "start": 0.209,
+   "end": 0.395
+  },
+  {
+   "w": "ya",
+   "start": 0.441,
+   "end": 0.499
+  },
+  {
+   "w": "caliente,",
+   "start": 0.534,
+   "end": 1.115
+  },
+  {
+   "w": "a",
+   "start": 1.254,
+   "end": 1.347
+  },
+  {
+   "w": "ciento",
+   "start": 1.393,
+   "end": 1.683
+  },
+  {
+   "w": "noventa",
+   "start": 1.718,
+   "end": 1.997
+  },
+  {
+   "w": "grados,",
+   "start": 2.032,
+   "end": 2.403
+  },
+  {
+   "w": "de",
+   "start": 2.531,
+   "end": 2.612
+  },
+  {
+   "w": "ocho",
+   "start": 2.694,
+   "end": 2.949
+  },
+  {
+   "w": "a",
+   "start": 3.042,
+   "end": 3.123
+  },
+  {
+   "w": "diez",
+   "start": 3.17,
+   "end": 3.309
+  },
+  {
+   "w": "minutos.",
+   "start": 3.355,
+   "end": 4.365
+  }
+ ],
+ "chars": 70
+}

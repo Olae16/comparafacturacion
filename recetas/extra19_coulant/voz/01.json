@@ -1,0 +1,52 @@
+{
+ "key": "191be88efd576714dbc6fee6a4d11509432bc808",
+ "words": [
+  {
+   "w": "Coulant",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "w": "que",
+   "start": 0.406,
+   "end": 0.476
+  },
+  {
+   "w": "se",
+   "start": 0.511,
+   "end": 0.569
+  },
+  {
+   "w": "derrama",
+   "start": 0.604,
+   "end": 0.906
+  },
+  {
+   "w": "al",
+   "start": 0.929,
+   "end": 0.975
+  },
+  {
+   "w": "cortar:",
+   "start": 1.033,
+   "end": 1.509
+  },
+  {
+   "w": "cuestión",
+   "start": 1.531,
+   "end": 1.833
+  },
+  {
+   "w": "de",
+   "start": 1.868,
+   "end": 1.914
+  },
+  {
+   "w": "minutos.",
+   "start": 1.949,
+   "end": 2.45
+  }
+ ],
+ "chars": 54,
+ "trim": "recortada en local: pausa 1,50–1,85 s y silencio final desde 2,80 s"
+}

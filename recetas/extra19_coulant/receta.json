@@ -1,0 +1,107 @@
+{
+  "slug": "extra19_coulant",
+  "extra": true,
+  "name": "Coulant de chocolate",
+  "theme": "CO",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.3},
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {"stability": 0.42, "style": 0.3, "speed": 1.2}
+  },
+  "music": {"transpose": 3, "bpm": 112, "timbre": "epiano", "bells": 0.25, "pad": 0.55, "volume": 0.25},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "Que se derrame<br>*al cortar*",
+      "sub": "coulant de chocolate",
+      "illus": {"type": "coulant", "mode": "hook", "cy": 1320, "sc": 1.34},
+      "subs": false,
+      "sfx": [{"type": "knife", "t": 0.0, "gain": 0.4}, {"type": "pour", "t": 0.05, "dur": 2.4, "gain": 0.3}, {"type": "clink", "t": 1.25, "gain": 0.3}],
+      "vo": "Coulant que se derrama al cortar: cuestión de minutos."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El error",
+      "title": "Pasarte de horno:<br>*bizcocho*",
+      "titleSize": 100, "chipsTop": 566,
+      "chips": [["⏱️", "el centro se cuaja"]],
+      "illus": {"type": "coulant", "mode": "set", "cy": 1255, "sc": 1.12},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.5}, {"type": "knife", "at": 0.2, "gain": 0.45}, {"type": "crunch", "at": 0.5, "gain": 0.35}],
+      "vo": "El error: pasarte de horno. El centro se cuaja y se queda en un bizcocho."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El truco",
+      "title": "Prueba primero<br>*con uno solo*",
+      "titleSize": 100, "chipsTop": 566,
+      "chips": [["📝", "apunta los minutos de tu horno"]],
+      "illus": {"type": "horno", "mode": "prueba", "to": 190},
+      "sfx": [{"type": "ding", "t": 0.05, "gain": 0.45}, {"type": "whoosh", "at": 0.15, "gain": 0.35}, {"type": "ding", "at": 0.72, "gain": 0.4}],
+      "vo": "El truco: hornea primero uno solo y apunta los minutos de tu horno para los demás."
+    },
+    {
+      "type": "cantidades", "step": true,
+      "items": [["120 g", "chocolate negro", "chocolate"], ["115 g", "mantequilla", "quince"]],
+      "chip": ["🌡️", "microondas, potencia media"],
+      "chipWord": "microondas",
+      "illus": {"type": "bol", "mode": "funde"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pop", "at": 0.15, "gain": 0.4}, {"type": "pop", "at": 0.45, "gain": 0.4}, {"type": "pour", "at": 0.6, "durFrac": 0.35, "gain": 0.2}],
+      "vo": "Derrite ciento veinte gramos de chocolate negro con ciento quince de mantequilla, en el microondas a potencia media."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>3</span> huevos y <span class='n'>75 g</span><br>*de azúcar*",
+      "titleSize": 100, "chipsTop": 566,
+      "chips": [["🥚", "bate hasta que blanquee"]],
+      "illus": {"type": "bol", "mode": "bate"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pour", "at": 0.1, "durFrac": 0.3, "gain": 0.25}, {"type": "clink", "at": 0.45, "gain": 0.3}, {"type": "clink", "at": 0.65, "gain": 0.25}],
+      "vo": "Bate tres huevos con setenta y cinco gramos de azúcar hasta que blanquee."
+    },
+    {
+      "type": "step",
+      "title": "Solo <span class='n'>60 g</span><br>*de harina*",
+      "titleSize": 108, "chipsTop": 566,
+      "chips": [["🥄", "tamizada, al final"]],
+      "illus": {"type": "bol", "mode": "harina"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pour", "at": 0.45, "durFrac": 0.35, "gain": 0.2}],
+      "vo": "Mézclalo con el chocolate y añade solo sesenta gramos de harina, tamizada."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>6</span> flaneras<br>*engrasadas*",
+      "titleSize": 108, "chipsTop": 566,
+      "chips": [["🧈", "y la masa, repartida"]],
+      "illus": {"type": "moldes"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pour", "at": 0.3, "durFrac": 0.6, "gain": 0.25}],
+      "vo": "Reparte la masa en seis flaneras engrasadas."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>190 °C</span>,<br>*de <span class='n'>8</span> a <span class='n'>10</span> min*",
+      "titleSize": 100, "chipsTop": 566,
+      "chips": [["🔥", "con el horno ya caliente"]],
+      "illus": {"type": "horno", "mode": "fresco", "to": 190},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "ding", "at": 0.45, "gain": 0.45}, {"type": "ding", "at": 0.9, "gain": 0.35}],
+      "vo": "Al horno ya caliente, a ciento noventa grados, de ocho a diez minutos."
+    },
+    {
+      "type": "step", "trick": true, "badge": "Para Nochebuena",
+      "title": "¿Congelados?<br>*<span class='n'>11–14</span> min*",
+      "titleSize": 104, "chipsTop": 566,
+      "chips": [["❄️", "directos del congelador"]],
+      "illus": {"type": "horno", "mode": "congelado", "to": 190},
+      "sfx": [{"type": "ice", "t": 0.05, "gain": 0.4}, {"type": "whoosh", "at": 0.2, "gain": 0.35}, {"type": "ding", "at": 0.85, "gain": 0.4}],
+      "vo": "Para Nochebuena, déjalos hechos y congelados: directos al horno, de once a catorce minutos."
+    },
+    {
+      "type": "cierre",
+      "title": "Desmolda<br>*y sirve ya*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Mándaselo a quien trae el postre",
+      "illus": {"type": "coulant", "mode": "done", "cy": 1255, "sc": 1.12},
+      "subs": false,
+      "sfx": [{"type": "knife", "t": 0.2, "gain": 0.4}, {"type": "pour", "t": 0.6, "dur": 2.2, "gain": 0.25}, {"type": "ding", "at": 0.8, "gain": 0.35}],
+      "vo": "Desmolda con un cuchillo y sírvelo al momento. Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

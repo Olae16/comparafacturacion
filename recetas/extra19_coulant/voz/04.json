@@ -1,0 +1,96 @@
+{
+ "key": "2a65f6c86482def81bf0c555f3adcca234f774bd",
+ "words": [
+  {
+   "w": "Derrite",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "ciento",
+   "start": 0.476,
+   "end": 0.848
+  },
+  {
+   "w": "veinte",
+   "start": 0.882,
+   "end": 1.115
+  },
+  {
+   "w": "gramos",
+   "start": 1.149,
+   "end": 1.416
+  },
+  {
+   "w": "de",
+   "start": 1.451,
+   "end": 1.498
+  },
+  {
+   "w": "chocolate",
+   "start": 1.533,
+   "end": 1.939
+  },
+  {
+   "w": "negro",
+   "start": 1.974,
+   "end": 2.252
+  },
+  {
+   "w": "con",
+   "start": 2.485,
+   "end": 2.647
+  },
+  {
+   "w": "ciento",
+   "start": 2.694,
+   "end": 2.984
+  },
+  {
+   "w": "quince",
+   "start": 3.03,
+   "end": 3.297
+  },
+  {
+   "w": "de",
+   "start": 3.332,
+   "end": 3.379
+  },
+  {
+   "w": "mantequilla,",
+   "start": 3.413,
+   "end": 4.063
+  },
+  {
+   "w": "en",
+   "start": 4.389,
+   "end": 4.481
+  },
+  {
+   "w": "el",
+   "start": 4.528,
+   "end": 4.574
+  },
+  {
+   "w": "microondas",
+   "start": 4.621,
+   "end": 5.108
+  },
+  {
+   "w": "a",
+   "start": 5.166,
+   "end": 5.19
+  },
+  {
+   "w": "potencia",
+   "start": 5.224,
+   "end": 5.642
+  },
+  {
+   "w": "media.",
+   "start": 5.677,
+   "end": 6.409
+  }
+ ],
+ "chars": 116
+}

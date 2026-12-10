@@ -1,0 +1,66 @@
+{
+ "key": "2bbf58662793869ba50c9ef5339621c7d5f52e3d",
+ "words": [
+  {
+   "w": "Mézclalo",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "con",
+   "start": 0.418,
+   "end": 0.499
+  },
+  {
+   "w": "el",
+   "start": 0.546,
+   "end": 0.592
+  },
+  {
+   "w": "chocolate",
+   "start": 0.627,
+   "end": 1.08
+  },
+  {
+   "w": "y",
+   "start": 1.173,
+   "end": 1.242
+  },
+  {
+   "w": "añade",
+   "start": 1.289,
+   "end": 1.521
+  },
+  {
+   "w": "solo",
+   "start": 1.556,
+   "end": 1.8
+  },
+  {
+   "w": "sesenta",
+   "start": 1.846,
+   "end": 2.229
+  },
+  {
+   "w": "gramos",
+   "start": 2.252,
+   "end": 2.519
+  },
+  {
+   "w": "de",
+   "start": 2.543,
+   "end": 2.589
+  },
+  {
+   "w": "harina,",
+   "start": 2.612,
+   "end": 2.995
+  },
+  {
+   "w": "tamizada.",
+   "start": 3.17,
+   "end": 4.319
+  }
+ ],
+ "chars": 74
+}

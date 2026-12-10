@@ -1,0 +1,76 @@
+{
+ "key": "d0535a5ad7a4cc2c04c135fdec583be2f76bd091",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "w": "Nochebuena,",
+   "start": 0.255,
+   "end": 0.813
+  },
+  {
+   "w": "déjalos",
+   "start": 0.952,
+   "end": 1.312
+  },
+  {
+   "w": "hechos",
+   "start": 1.347,
+   "end": 1.556
+  },
+  {
+   "w": "y",
+   "start": 1.602,
+   "end": 1.625
+  },
+  {
+   "w": "congelados:",
+   "start": 1.672,
+   "end": 2.299
+  },
+  {
+   "w": "directos",
+   "start": 2.566,
+   "end": 2.972
+  },
+  {
+   "w": "al",
+   "start": 3.042,
+   "end": 3.1
+  },
+  {
+   "w": "horno,",
+   "start": 3.135,
+   "end": 3.448
+  },
+  {
+   "w": "de",
+   "start": 3.541,
+   "end": 3.634
+  },
+  {
+   "w": "once",
+   "start": 3.692,
+   "end": 3.889
+  },
+  {
+   "w": "a",
+   "start": 3.947,
+   "end": 3.971
+  },
+  {
+   "w": "catorce",
+   "start": 3.994,
+   "end": 4.296
+  },
+  {
+   "w": "minutos.",
+   "start": 4.342,
+   "end": 5.155
+  }
+ ],
+ "chars": 91
+}

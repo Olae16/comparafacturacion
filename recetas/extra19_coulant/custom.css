@@ -1,0 +1,26 @@
+/* Extra 19 · Coulant de chocolate — estilo "postre de restaurante": fondo claro de porcelana y crema, cacao
+   oscuro y frambuesa. Títulos en DM Serif Display (cursiva frambuesa), cifras en Inter 800.
+   Franjas fijas de chocolate que gotea arriba y abajo (no se mueven ni pasan por encima de ningún texto). */
+.CO{background:radial-gradient(115% 70% at 50% 60%,#fffaf4 0%,#f7ebdf 55%,#ecd9c6 100%);color:#2a160c;--acc:#b3214a}
+.CO #snow{display:none}
+.CO .badge{display:inline-block;background:#2a160c;color:#fff6ee;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 18px rgba(42,22,12,.25)}
+.CO .title{font:400 104px/1.04 'DM Serif Display';color:#2a160c;letter-spacing:-.5px}
+.CO .title em{font-style:italic;color:#b3214a}
+.CO .sub{font:700 56px/1.12 Caveat;color:#7a3e22}
+.CO .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 30px;border-radius:999px;background:#fffdf9;border:3px solid #d9b8a0;font:700 40px Inter;color:#2a160c;white-space:nowrap;box-shadow:0 6px 18px rgba(60,30,10,.12)}
+.CO .chip.cta{color:#fff6ee!important}
+.CO #progress div{background:rgba(42,22,12,.12)}.CO #progress i{background:#b3214a}
+.CO #subs span.box{background:#2a160c;color:#fff6ee}.CO #subs b.on{color:#ff9db5}
+/* gancho: distintivo pequeño en la esquina (sin número) */
+.CO .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#fff6ee;background:#b3214a;padding:9px 18px;border-radius:999px}
+.CO .title.hk{font-size:136px;line-height:1.0}
+.CO .sub.hk{font:800 40px Inter;letter-spacing:1px;color:#fff6ee}
+.CO .sub.hk span{display:inline-block;background:#2a160c;padding:12px 30px;border-radius:999px;box-shadow:0 8px 22px rgba(42,22,12,.25)}
+/* cifras: Inter 800, números sólidos que se leen en pequeño */
+.CO .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.CO .title .n{font-size:.88em}
+.CO .chip .n{color:#b3214a;letter-spacing:-1px}
+/* paso de cantidades: dos tarjetas con la cifra grande */
+.CO .qty{position:absolute;top:318px;width:452px;height:214px;border-radius:34px;background:#fffdf9;border:4px solid #d9b8a0;color:#2a160c;text-align:center;box-shadow:0 12px 30px rgba(60,30,10,.16)}
+.CO .qty b{display:block;font:800 100px/1 Inter;letter-spacing:-4px;margin-top:30px;color:#b3214a}
+.CO .qty span{display:block;font:700 40px/1 Inter;margin-top:14px}
