@@ -1,0 +1,51 @@
+{
+ "key": "699d463bd0178adee58ed6ef04f891cb8b846417",
+ "words": [
+  {
+   "w": "Patatas",
+   "start": 0.0,
+   "end": 0.627
+  },
+  {
+   "w": "Hasselback.",
+   "start": 0.848,
+   "end": 1.672
+  },
+  {
+   "w": "El",
+   "start": 1.834,
+   "end": 1.985
+  },
+  {
+   "w": "truco:",
+   "start": 2.043,
+   "end": 2.508
+  },
+  {
+   "w": "cortar",
+   "start": 2.763,
+   "end": 3.111
+  },
+  {
+   "w": "sin",
+   "start": 3.158,
+   "end": 3.309
+  },
+  {
+   "w": "llegar",
+   "start": 3.332,
+   "end": 3.599
+  },
+  {
+   "w": "al",
+   "start": 3.657,
+   "end": 3.715
+  },
+  {
+   "w": "fondo.",
+   "start": 3.773,
+   "end": 4.737
+  }
+ ],
+ "chars": 57
+}

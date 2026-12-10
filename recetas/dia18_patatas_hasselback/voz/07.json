@@ -1,0 +1,31 @@
+{
+ "key": "5d7353cc06975bc7a434e9e035e668be49e08f33",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "horno,",
+   "start": 0.244,
+   "end": 0.662
+  },
+  {
+   "w": "a",
+   "start": 0.743,
+   "end": 0.813
+  },
+  {
+   "w": "doscientos",
+   "start": 0.859,
+   "end": 1.324
+  },
+  {
+   "w": "grados.",
+   "start": 1.37,
+   "end": 2.183
+  }
+ ],
+ "chars": 30
+}

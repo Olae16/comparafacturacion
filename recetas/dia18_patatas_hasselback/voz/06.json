@@ -1,0 +1,56 @@
+{
+ "key": "70ca1100b692c20ab7d526ef12ce207ead179256",
+ "words": [
+  {
+   "w": "Píntalas",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "con",
+   "start": 0.488,
+   "end": 0.592
+  },
+  {
+   "w": "mantequilla",
+   "start": 0.639,
+   "end": 1.161
+  },
+  {
+   "w": "y",
+   "start": 1.219,
+   "end": 1.242
+  },
+  {
+   "w": "aceite,",
+   "start": 1.289,
+   "end": 1.788
+  },
+  {
+   "w": "que",
+   "start": 1.95,
+   "end": 2.067
+  },
+  {
+   "w": "entre",
+   "start": 2.113,
+   "end": 2.334
+  },
+  {
+   "w": "en",
+   "start": 2.357,
+   "end": 2.403
+  },
+  {
+   "w": "los",
+   "start": 2.45,
+   "end": 2.577
+  },
+  {
+   "w": "cortes.",
+   "start": 2.635,
+   "end": 3.483
+  }
+ ],
+ "chars": 59
+}

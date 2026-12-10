@@ -1,0 +1,21 @@
+/* Día 18 · estilo "mesa sueca": azul noche nórdico, mantequilla y oro tostado; escamas de sal y vapor */
+.H{background:radial-gradient(120% 70% at 50% 60%,#2b4a5e 0%,#15283a 55%,#0a1520 100%);color:#FFF6E3;--acc:#F5C94F}
+.H #snow{display:none}
+.H .badge{display:inline-block;background:#F5C94F;color:#15283a;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.H .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E3;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.H .title em{font-style:normal;color:#F5C94F}
+.H .sub{font:700 58px/1.12 Caveat;color:#FFE3A0}
+.H .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,246,227,.1);border:2px solid rgba(245,201,79,.55);font:600 38px Inter;color:#FFF6E3;white-space:nowrap}
+.H .chip.cta{color:#15283a!important}
+.H #progress div{background:rgba(255,246,227,.18)}.H #progress i{background:#F5C94F}
+.H #subs span.box{background:rgba(10,21,32,.88);color:#FFF6E3}.H #subs b.on{color:#F5C94F}
+/* gancho: distintivo pequeño en la esquina, título grande */
+.H .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#15283a;background:rgba(245,201,79,.95);padding:9px 18px;border-radius:999px}
+.H .title.hk{font-size:100px;line-height:1.03}
+.H .sub.hk{font:800 44px Inter;letter-spacing:1px;color:#15283a}
+.H .sub.hk span{display:inline-block;background:#FFF6E3;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras en Inter 800: números sólidos que se leen en pequeño */
+.H .title .n,.H .chip .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-2px}
+.H .title .n{font-size:.92em}
+.sal{position:absolute;background:#ffffff;border-radius:2px}
+.luz{position:absolute;border-radius:50%;filter:blur(34px);background:#F5C94F;mix-blend-mode:screen}

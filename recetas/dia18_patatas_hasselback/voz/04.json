@@ -1,0 +1,51 @@
+{
+ "key": "8e242b3d33fc93e583f5ac44fc81ea3180c067e1",
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "cortas",
+   "start": 0.209,
+   "end": 0.511
+  },
+  {
+   "w": "hasta",
+   "start": 0.557,
+   "end": 0.731
+  },
+  {
+   "w": "abajo,",
+   "start": 0.755,
+   "end": 1.207
+  },
+  {
+   "w": "se",
+   "start": 1.265,
+   "end": 1.37
+  },
+  {
+   "w": "te",
+   "start": 1.416,
+   "end": 1.498
+  },
+  {
+   "w": "desarma",
+   "start": 1.544,
+   "end": 1.892
+  },
+  {
+   "w": "en",
+   "start": 1.916,
+   "end": 1.962
+  },
+  {
+   "w": "rodajas.",
+   "start": 2.02,
+   "end": 3.019
+  }
+ ],
+ "chars": 48
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "dia18_patatas_hasselback",
+  "day": 18,
+  "name": "Patatas Hasselback",
+  "theme": "H",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.4},
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {"stability": 0.45, "style": 0.3, "speed": 1.1}
+  },
+  "music": {"transpose": 5, "bpm": 104, "timbre": "marimba", "bells": 0.35, "pad": 0.7, "volume": 0.26},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Día 18 · 24 recetas de Navidad",
+      "title": "La guarnición que roba<br>*el protagonismo*",
+      "sub": "Patatas Hasselback",
+      "illus": {"type": "fuente", "instant": true, "top": 580},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0, "dur": 2.6, "gain": 0.35}, {"type": "pour", "t": 0.25, "dur": 1.2, "gain": 0.3}, {"type": "ding", "t": 0.05, "gain": 0.3}],
+      "vo": "La guarnición que roba el protagonismo."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El truco",
+      "title": "Corta sin llegar<br>*al fondo*",
+      "illus": {"type": "corte", "top": 700},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.45}, {"type": "knife", "at": 0.3, "gain": 0.45}, {"type": "knife", "at": 0.5, "gain": 0.45}, {"type": "knife", "at": 0.7, "gain": 0.45}],
+      "vo": "Patatas Hasselback. El truco: cortar sin llegar al fondo."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El tope",
+      "title": "*<span class='n'>2</span>* palillos<br>a los lados",
+      "chips": [["🥄", "o 2 cucharas de madera"]],
+      "chipsTop": 560,
+      "illus": {"type": "seccion", "top": 720},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "knife", "at": 0.45, "gain": 0.45}, {"type": "clink", "at": 0.5, "gain": 0.4}],
+      "vo": "Ponla entre dos palillos o dos cucharas de madera: hacen de tope y el cuchillo no baja más."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El error",
+      "title": "Hasta abajo:<br>*se desarma*",
+      "illus": {"type": "corte", "top": 700, "bad": true},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "knife", "at": 0.2, "gain": 0.45}, {"type": "crunch", "at": 0.5, "gain": 0.45}],
+      "vo": "Si cortas hasta abajo, se te desarma en rodajas."
+    },
+    {
+      "type": "step",
+      "title": "Láminas finas,<br>*con piel*",
+      "chips": [["🥔", "la piel las mantiene unidas"]],
+      "chipsTop": 560,
+      "illus": {"type": "bisagra", "top": 720},
+      "sfx": [{"type": "knife", "at": 0.15, "gain": 0.35}, {"type": "knife", "at": 0.3, "gain": 0.35}, {"type": "pop", "at": 0.6, "gain": 0.4}],
+      "vo": "Láminas finas y sin pelar: la piel las mantiene unidas."
+    },
+    {
+      "type": "step",
+      "title": "Mantequilla<br>*y aceite*",
+      "chips": [["🖌️", "que entre en los cortes"]],
+      "chipsTop": 560,
+      "illus": {"type": "pincel", "top": 720},
+      "sfx": [{"type": "pour", "at": 0.1, "dur": 1.0, "gain": 0.35}, {"type": "sizzle", "at": 0.45, "durFrac": 0.5, "gain": 0.2}],
+      "vo": "Píntalas con mantequilla y aceite, que entre en los cortes."
+    },
+    {
+      "type": "step",
+      "title": "Horno a<br>*<span class='n'>200 °C</span>*",
+      "titleSize": 112,
+      "illus": {"type": "horno", "top": 680},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "sizzle", "at": 0.3, "durFrac": 0.7, "gain": 0.3}],
+      "vo": "Al horno, a doscientos grados."
+    },
+    {
+      "type": "step",
+      "title": "A mitad:<br>*otra pasada*",
+      "chips": [["✨", "y separa un poco las láminas"]],
+      "chipsTop": 560,
+      "illus": {"type": "pincel", "top": 720, "second": true},
+      "sfx": [{"type": "sizzle", "at": 0.05, "durFrac": 0.9, "gain": 0.3}, {"type": "pour", "at": 0.2, "dur": 0.9, "gain": 0.3}, {"type": "crunch", "at": 0.75, "gain": 0.35}],
+      "vo": "A mitad de horno, píntalas otra vez y separa un poco las láminas: se abren y se tuestan los bordes."
+    },
+    {
+      "type": "step", "trick": true, "badge": "¿Listas?",
+      "title": "*<span class='n'>45–60 min</span>*<br>en total",
+      "titleSize": 104,
+      "chips": [["🔪", "el cuchillo entra sin esfuerzo"]],
+      "chipsTop": 560,
+      "illus": {"type": "listas", "top": 720},
+      "sfx": [{"type": "ding", "at": 0.45, "gain": 0.45}, {"type": "crunch", "at": 0.7, "gain": 0.4}],
+      "vo": "En total, de cuarenta y cinco minutos a una hora: bordes crujientes, y el cuchillo entra sin esfuerzo."
+    },
+    {
+      "type": "cierre",
+      "title": "Guárdala para<br>*Nochebuena*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Síguenos: mañana, el día 19",
+      "illus": {"type": "fuente", "top": 830, "w": 900},
+      "subs": false,
+      "sfx": [{"type": "ding", "t": 0.3, "gain": 0.4}],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}
