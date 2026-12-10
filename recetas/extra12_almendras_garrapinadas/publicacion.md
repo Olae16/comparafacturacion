@@ -96,7 +96,7 @@ El caramelo quema mucho más que el agua hirviendo y se pega a la piel. Ni tocar
     el primer corte cayera antes del segundo 3. Es un recorte local con ffmpeg, sin gasto.
   - Música: `marimba` a 118 bpm, `transpose` +5, `bells` 0.35, `pad` 0.6, volumen 0.26.
   - Escenas: 10 (gancho, 2 de truco, 4 pasos, «el punto», aviso y cierre), como los días 11, 13, 14, 15 y 17.
-  - Voz desde el segundo 0,0; primer corte en el segundo 2,92. Vídeo final: 47,4 s, 1080×1920, 30 fps, −14,6 LUFS.
+  - Voz desde el segundo 0,0; primer corte en el segundo 2,92. Vídeo final: 48,4 s, 1080×1920, 30 fps, −14,8 LUFS.
 - **Diferencias respecto a los cortos de los días 11–17:**
   - Distintivo «Recetas de Navidad» en vez de «Día N».
   - Títulos en Anton, en mayúsculas (los demás van en Fraunces o DM Serif Display, en minúsculas). Cifras en
