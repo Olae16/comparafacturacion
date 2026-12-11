@@ -1,0 +1,46 @@
+{
+ "key": "a0e4ba8a4e831bb3c20d6bbf573c1f951d354f0b",
+ "words": [
+  {
+   "w": "Pélalas",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "aún",
+   "start": 0.476,
+   "end": 0.604
+  },
+  {
+   "w": "calientes",
+   "start": 0.662,
+   "end": 1.161
+  },
+  {
+   "w": "y",
+   "start": 1.324,
+   "end": 1.382
+  },
+  {
+   "w": "pásalas",
+   "start": 1.463,
+   "end": 1.823
+  },
+  {
+   "w": "por",
+   "start": 1.881,
+   "end": 1.997
+  },
+  {
+   "w": "el",
+   "start": 2.043,
+   "end": 2.09
+  },
+  {
+   "w": "pasapurés.",
+   "start": 2.125,
+   "end": 3.622
+  }
+ ],
+ "chars": 49
+}

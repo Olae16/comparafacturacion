@@ -1,0 +1,356 @@
+{
+  "slug": "extra20_pure_robuchon",
+  "extra": true,
+  "name": "Puré de patatas de Joël Robuchon",
+  "theme": "PR",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.15,
+    "hookLead": 0.0,
+    "endTail": 1.4
+  },
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.1
+    }
+  },
+  "music": {
+    "transpose": 2,
+    "bpm": 100,
+    "timbre": "pluck",
+    "bells": 0.3,
+    "pad": 0.6,
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "El puré del chef<br>con *más estrellas*<br>*Michelin*",
+      "sub": "Joël Robuchon",
+      "illus": {
+        "type": "plato",
+        "mode": "hook"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "pour",
+          "t": 0.0,
+          "dur": 2.2,
+          "gain": 0.28
+        },
+        {
+          "type": "clink",
+          "t": 0.9,
+          "gain": 0.3
+        }
+      ],
+      "vo": "El puré del chef con más estrellas Michelin de la historia."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El récord",
+      "title": "*<span class='n'>32</span>* estrellas:<br>récord",
+      "titleSize": 112,
+      "chips": [
+        [
+          "🇫🇷",
+          "<span>Joël Robuchon, en <span class='n'>2016</span></span>"
+        ]
+      ],
+      "chipsTop": 570,
+      "illus": {
+        "type": "bloque"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.45
+        },
+        {
+          "type": "ding",
+          "at": 0.15,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.55,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.7,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.85,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Joël Robuchon llegó a tener treinta y dos, todo un récord. Y su secreto es la mantequilla."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El error",
+      "title": "Batidora:<br>*puré chicle*",
+      "chips": [
+        [
+          "🚫",
+          "mejor, pasapurés"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "chicle"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.45
+        },
+        {
+          "type": "sizzle",
+          "at": 0.05,
+          "durFrac": 0.35,
+          "gain": 0.12
+        },
+        {
+          "type": "pop",
+          "at": 0.6,
+          "gain": 0.35
+        }
+      ],
+      "vo": "El error: la batidora. Deja el puré pegajoso, como chicle."
+    },
+    {
+      "type": "step",
+      "title": "*<span class='n'>1 kg</span>* de patatas,<br>*con piel*",
+      "chips": [
+        [
+          "⏱️",
+          "<span><span class='n'>25 min</span>, a fuego suave</span>"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cazo",
+        "mode": "cuece"
+      },
+      "sfx": [
+        {
+          "type": "splash",
+          "at": 0.1,
+          "gain": 0.35
+        },
+        {
+          "type": "boil",
+          "at": 0.2,
+          "durFrac": 0.75,
+          "gain": 0.25
+        }
+      ],
+      "vo": "Cuece un kilo de patatas iguales, con piel, unos veinticinco minutos: así no se encharcan."
+    },
+    {
+      "type": "step",
+      "title": "Pélalas y<br>*pasapurés*",
+      "chips": [
+        [
+          "🔥",
+          "aún calientes"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cazo",
+        "mode": "pasa"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "crunch",
+          "at": 0.3,
+          "gain": 0.25
+        },
+        {
+          "type": "crunch",
+          "at": 0.6,
+          "gain": 0.25
+        }
+      ],
+      "vo": "Pélalas aún calientes y pásalas por el pasapurés."
+    },
+    {
+      "type": "step",
+      "title": "Sécala<br>*en el cazo*",
+      "chips": [
+        [
+          "♨️",
+          "<span>unos <span class='n'>5 min</span>, removiendo</span>"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cazo",
+        "mode": "seca"
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.05,
+          "durFrac": 0.85,
+          "gain": 0.22
+        }
+      ],
+      "vo": "Sécala en el cazo unos cinco minutos, removiendo."
+    },
+    {
+      "type": "step",
+      "title": "*<span class='n'>250 g</span>* de<br>*mantequilla fría*",
+      "chips": [
+        [
+          "🧈",
+          "en dados, poco a poco"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cazo",
+        "mode": "mantequilla"
+      },
+      "sfx": [
+        {
+          "type": "pop",
+          "at": 0.3,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.45,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.6,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.75,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Ahora, lo bestia: doscientos cincuenta gramos de mantequilla muy fría, en dados, poco a poco."
+    },
+    {
+      "type": "step",
+      "title": "*<span class='n'>250 ml</span>* de<br>leche *caliente*",
+      "chips": [
+        [
+          "🥛",
+          "entera, batiendo fuerte"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cazo",
+        "mode": "leche"
+      },
+      "sfx": [
+        {
+          "type": "pour",
+          "at": 0.15,
+          "durFrac": 0.5,
+          "gain": 0.3
+        },
+        {
+          "type": "clink",
+          "at": 0.7,
+          "gain": 0.25
+        },
+        {
+          "type": "clink",
+          "at": 0.82,
+          "gain": 0.22
+        }
+      ],
+      "vo": "Luego, un cuarto de litro de leche entera caliente, batiendo con energía."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El acabado",
+      "title": "Pásalo por<br>*un colador fino*",
+      "chips": [
+        [
+          "✨",
+          "queda como seda"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "tamiz"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pour",
+          "at": 0.3,
+          "durFrac": 0.5,
+          "gain": 0.18
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Y el toque final: pásalo por un colador fino."
+    },
+    {
+      "type": "cierre",
+      "title": "Sírvelo<br>*recién hecho*",
+      "chip": [
+        "🔖",
+        "Cantidades en la descripción"
+      ],
+      "sub": "Mándaselo a quien hace el puré",
+      "illus": {
+        "type": "plato",
+        "mode": "done"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "clink",
+          "t": 0.3,
+          "gain": 0.35
+        },
+        {
+          "type": "ding",
+          "at": 0.75,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

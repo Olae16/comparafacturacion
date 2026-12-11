@@ -1,0 +1,46 @@
+{
+ "key": "94fe6bc5d46d27e5475ae3c5e4363aa6743de0ea",
+ "words": [
+  {
+   "w": "Sécala",
+   "start": 0.0,
+   "end": 0.406
+  },
+  {
+   "w": "en",
+   "start": 0.43,
+   "end": 0.476
+  },
+  {
+   "w": "el",
+   "start": 0.534,
+   "end": 0.604
+  },
+  {
+   "w": "cazo",
+   "start": 0.673,
+   "end": 0.964
+  },
+  {
+   "w": "unos",
+   "start": 1.033,
+   "end": 1.207
+  },
+  {
+   "w": "cinco",
+   "start": 1.242,
+   "end": 1.474
+  },
+  {
+   "w": "minutos,",
+   "start": 1.521,
+   "end": 2.055
+  },
+  {
+   "w": "removiendo.",
+   "start": 2.241,
+   "end": 3.669
+  }
+ ],
+ "chars": 49
+}
