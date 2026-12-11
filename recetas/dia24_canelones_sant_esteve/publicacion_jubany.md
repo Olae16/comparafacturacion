@@ -70,6 +70,30 @@ De las 24 recetas, ¿cuál ha sido tu favorita? 👇
   proporción por litro con sus cuatro cifras, 100 g · 50 g · 50 g · 1 l, sincronizadas con la voz; luego el cazo:
   mantequilla, cebolla morada en juliana que se poche, harina, leche y varillas) y resumen (filas 75 g / 40 + 40 g / ¾ l;
   `minDur` 7 en vez de 8). El resto, igual.
+- **Rediseño de los alimentos (petición del dueño: «no me gusta nada la imagen de los canelones. Debemos cuidar el diseño
+  de los alimentos, es importante»).** Criterio aplicado: alimento protagonista con volumen, en tres cuartos, con textura y
+  brillo y enseñando el interior. En `jubany/custom.js` (bloque «REDISEÑO DE LOS ALIMENTOS», que sustituye a las
+  ilustraciones de la versión base):
+  - **Portada y plano final:** fuente de barro en tres cuartos (borde, pared y sombra) con 6 canelones como rollos con
+    sombreado cilíndrico, colocados hacia la cámara para que se vea el relleno en cada extremo; bechamel que los cubre (se
+    leen los bultos y los surcos) y cae por delante sobre los extremos; gratinado dorado, borde tostado, ampollas, queso
+    fundido con brillos y burbujas. Delante, un canelón servido en plato, cortado, con el relleno de carne en hebras y un
+    hilo de bechamel que cae. Vapor que nace dentro de la fuente (no toca la firma). El cierre lleva el mismo bodegón en
+    pequeño en lugar del emoji del árbol.
+  - **Rellena y enrolla:** placa sobre la tabla con la línea de relleno (hebras), el borde que sube al enrollar, el rollo
+    con volumen y espiral de pasta, y su viaje a la fuente, donde los tubos van apareciendo con su relleno a la vista.
+  - **Bechamel de Jubany:** mantequilla en dado que se funde en grasa dorada con brillos; cebolla morada en juliana (tiras
+    con cuerpo y brillo) que suda y pasa a translúcida, con vapor; harina, roux y leche; la bechamel final con degradado,
+    brillos y los surcos de las varillas.
+  - **Al horno:** la bechamel cubre los rollos de atrás hacia delante (se intuyen los bultos), queso, horno encendido y el
+    gratinado que aparece poco a poco.
+  - **El relleno:** carne desmigada en hebras (trazos curvos en seis marrones con brillos de grasa) en el paso 1 (montón
+    sobre la tabla), el 3 (grumos de hebras en el sofrito), el 5 (picadora: de hebras gruesas a relleno fino con textura),
+    el 7 y los extremos de los canelones.
+  - **Prueba de miniatura:** fotograma 0 renderizado sin textos (sin distintivo, título, subtítulo ni firma) y reducido a
+    150 px de ancho: `jubany/miniatura_150.png`. Se leen la fuente de canelones gratinados y el canelón cortado con la
+    carne. Primer intento (fuente más pequeña y pálida, sin surcos entre rollos): no la pasaba; se agrandó el bodegón, se
+    marcó el volumen de cada rollo, se calentó el gratinado y se agrandó el canelón servido.
 - **Voz:** Gloria, mismos ajustes (stability 0.5, style 0.3, speed 1.07) y `tempo.py` con `atempo` 1.18.
   **ElevenLabs: 733 caracteres** en esta versión (gancho 117 + bechamel 214 = 331 eran los cambios; **402 se gastaron de
   más por un error mío**: las escenas 2, 6 y 8 se regeneraron porque la caché de `build.py` incluye el texto de las escenas

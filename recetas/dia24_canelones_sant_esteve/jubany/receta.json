@@ -464,7 +464,7 @@
    "type": "outro",
    "title": "¡Feliz *Navidad*!",
    "titleSize": 124,
-   "emoji": "🎄",
+   "emoji": "",
    "emojiTop": 900,
    "sub": "Gracias por cocinar<br>estas 24 recetas con nosotros",
    "subTop": 1110,
@@ -475,7 +475,11 @@
     ]
    ],
    "chipsTop": 1290,
-   "vo": "Gracias por cocinar estas veinticuatro recetas con nosotros. Síguenos para no perderte ninguna. ¡Feliz Navidad!"
+   "vo": "Gracias por cocinar estas veinticuatro recetas con nosotros. Síguenos para no perderte ninguna. ¡Feliz Navidad!",
+   "illus": {
+    "type": "final",
+    "top": 850
+   }
   }
  ]
 }
