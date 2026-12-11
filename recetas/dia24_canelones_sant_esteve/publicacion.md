@@ -69,8 +69,13 @@ De las 24 recetas, ¿cuál ha sido tu favorita? 👇
   antes; tope del encargo: 1.707 + 10 % ≈ 1.878).
 - **Música:** propia (`music.py`), del mismo tipo que la de los días 9, 19, 21 y 23: bossa lenta de piano eléctrico,
   contrabajo y escobillas a **92 bpm**, `volume` 0.27, con otra progresión (B♭maj9 · Gm9 · Cm9 · F13) y otra melodía.
-- **Masterizado (`master.py`, copia del día 19):** MASTER
-- **Vídeo final:** VIDEO
+- **Masterizado (`master.py`, copia del día 19):** `build.py` dejaba −14,3 LUFS y −1,4 dBTP; ganancia +0,3 dB y limitador (`alimiter` con sobremuestreo ×4, techo −2 dBFS) y remux sin recodificar el vídeo. Resultado tras el AAC: −14,1 LUFS, −1,9 dBTP.
+- **Vídeo final:** `dia24_canelones_sant_esteve.mp4`, 1080×1920, 30 fps, **122,9 s**, **−14,1 LUFS**, pico real **−1,9 dBTP**.
+  **300 palabras** de voz (2,44 palabras/s). Control: fotograma 0 con la portada completa (distintivo, título, gancho y la
+  fuente gratinada con vapor); un fotograma cada 9 s (0, 9… 117 s) reducido a 300 px: ningún texto tapado, cifras
+  legibles, voz y rótulos sincronizados; bordes: 246 fotogramas (uno cada 0,5 s) sin píxeles claros en los 40 px
+  exteriores. Resumen: `minDur` 8, 9 filas; terminan de entrar hacia 109,1 s y la pantalla queda limpia, sin nada
+  moviéndose encima, hasta 113,9 s (≈ 4,8 s).
 - **Estilo:** tema `SE` «Sobretaula de Sant Esteve»: verde abeto con luces cálidas desenfocadas (lejos de los bordes),
   bechamel crema, gratinado dorado y fuente de barro. Títulos en DM Serif Display, cifras en Inter 800 (chips, dial de
   500 g, ingredientes y resumen). Ilustraciones propias: fuente de barro con 7 canelones gratinados y vapor, olla del día 1
@@ -145,7 +150,7 @@ De las 24 recetas, ¿cuál ha sido tu favorita? 👇
   aquí 1.18); los días 7 y 8 no tenían ese tratamiento. Día 9: Gonzalo Varela; día 10: David Martin.
 - **Música:** mismo tipo y tempo (92 bpm) que el día 9; volumen 0.27 (día 9: 0.28); otra progresión y melodía. Día 10: 88 bpm.
 - **Escenas:** 13, mismo reparto que el día 9 (gancho, ingredientes, 1 escena de truco, 8 pasos, resumen, cierre).
-- **Ritmo:** RITMO
+- **Ritmo:** 122,9 s / 300 palabras. Días 7, 8, 9 y 10: 119,7 / 296, 125,1 / 307, 117,5 / 283 y 115,3 / 303.
 - **Volumen:** `master.py` del día 19 con limitador (los días 7–10, solo el `loudnorm` de `build.py`, ≈ −14,8 LUFS).
 - **Cierre:** agradecimiento de fin de serie + «Síguenos», sin «mañana, otra receta».
 - **Pie de foto:** 5 hashtags y «Primer comentario» (los días 7–10 llevan 10 o más hashtags y no tienen primer
