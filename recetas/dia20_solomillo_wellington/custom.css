@@ -1,0 +1,24 @@
+/* Día 20 · Solomillo Wellington · estilo "comedor de gala": verde botella muy oscuro, dorado de hojaldre, crema y rosa del corte.
+   Cifras siempre en Inter 800. Ninguna animación pasa por encima de un texto: todo vive en la caja de la ilustración. */
+.WL{background:radial-gradient(120% 75% at 50% 42%,#1f3a2c 0%,#112219 52%,#07110c 100%);color:#FBF3E2;--acc:#F0B84E}
+.WL #snow{display:none}
+.WL .badge{display:inline-block;background:#E9A93C;color:#22140a;font:800 28px Inter;letter-spacing:3px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.WL .title{font:400 100px/1.04 'DM Serif Display';color:#FBF3E2;text-shadow:0 6px 28px rgba(0,0,0,.45)}
+.WL .title em{font-style:italic;color:#F0B84E}
+.WL .sub{font:700 64px/1.08 Caveat;color:#F6D9A8}
+.WL .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 26px;border-radius:999px;background:rgba(251,243,226,.09);border:3px solid rgba(233,169,60,.75);font:600 37px Inter;color:#FBF3E2;white-space:nowrap}
+.WL .chip b{font-weight:800;color:#F0B84E}
+.WL .chip.cta{color:#22140a!important}
+.WL .card{background:rgba(251,243,226,.07);border:3px solid rgba(233,169,60,.55);border-radius:36px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.WL .row{color:#FBF3E2;font-size:36px}.WL .row b{font-weight:800;color:#F0B84E}.WL .grp{color:#F6D9A8}
+.WL .tl{color:#FBF3E2;font-size:35px;gap:22px;padding:12px 0}
+.WL .tl .tt{font:800 35px Inter;color:#F0B84E;width:210px;letter-spacing:-.5px}
+.WL .tl .dot{background:#E9A93C;box-shadow:0 0 0 6px #112219,0 0 0 9px rgba(233,169,60,.6)}
+.WL .tl b{font-weight:800;color:#F0B84E}
+.WL .tlwrap:before{left:242px;background:#E9A93C}
+.WL #progress div{background:rgba(251,243,226,.16)}.WL #progress i{background:#E9A93C}
+.WL #subs span.box{background:rgba(6,14,10,.86);color:#FBF3E2}.WL #subs b.on{color:#F0B84E}
+.luzWL{position:absolute;border-radius:50%;filter:blur(50px)}
+.tagwl{position:absolute;font:800 36px Inter;white-space:nowrap;padding:10px 24px;border-radius:999px;background:#E9A93C;color:#22140a}
+.tagwl .emo{margin-right:10px}
+.tagwl.off{background:rgba(251,243,226,.16);color:#FBF3E2}
