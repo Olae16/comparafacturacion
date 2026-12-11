@@ -230,6 +230,7 @@ ILL.papel = (box, o) => {
   // solapas del papel (envuelve)
   const flapT = mk('path', { fill: 'url(#gFoil)', stroke: K.foilDark, 'stroke-width': 4 }, root), flapB = mk('path', { fill: 'url(#gFoil)', stroke: K.foilDark, 'stroke-width': 4 }, root);
   const ends = G(root), sparks = G(root), spk = [0, 1].map(() => mk('path', { d: estrella, fill: '#ffffff' }, sparks));
+  if (!wrap) sparks.setAttribute('display', 'none');   // las estrellas solo se usan al envolver; en «rueda» quedaban en (0,0)
   return (lt, D, t) => {
     appear(root, lt, false);
     if (!wrap) {

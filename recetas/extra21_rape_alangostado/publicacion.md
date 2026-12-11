@@ -10,22 +10,16 @@ Rape alangostado, la receta de Karlos Arguiñano: «la langosta de los pobres»,
 • Pimentón dulce
 • Sal
 • Unas hojas de lechuga
-Salsa rosa:
-• 1 taza de mayonesa (Arguiñano usa lactonesa)
-• 3 cucharadas de tomate concentrado
-• 3 cucharadas de zumo de naranja
-• 1 cucharada de brandy
-• 1 cucharada de mostaza
-• Unas gotas de tabasco
 
 👩‍🍳 PASO A PASO
 1. Sala el lomo de rape.
 2. Extiende pimentón dulce sobre un trozo de papel de aluminio y pasa el lomo por encima, apretando un poco, hasta que quede cubierto entero.
 3. Envuélvelo en ese mismo papel, en un paquete bien cerrado.
 4. Mételo en una cazuela con agua hirviendo y un puñadito de sal: 6 minutos a fuego lento.
-5. Mezcla los ingredientes de la salsa rosa.
-6. Saca el paquete y deja que se enfríe antes de abrirlo. Desenvuélvelo y córtalo en rodajas de medio centímetro.
-7. Sirve frío, sobre la lechuga en juliana fina, con la salsa rosa aparte.
+5. Saca el paquete y deja que se enfríe antes de abrirlo. Desenvuélvelo y córtalo en rodajas de medio centímetro.
+6. Sirve frío, sobre la lechuga en juliana fina.
+
+🥣 Sírvelo con salsa rosa: mañana te enseñamos la nuestra, paso a paso.
 
 💡 POR QUÉ
 • El pimentón le da el color rojizo de la langosta: por eso tiene que cubrir todo el lomo.
@@ -33,7 +27,7 @@ Salsa rosa:
 • Dejarlo reposar antes de cortar hace que las rodajas no se deshagan.
 
 🗓️ PARA NOCHEBUENA
-Hazlo la víspera: en la nevera, en un recipiente hermético, aguanta hasta 2 días. La salsa rosa, mejor el mismo día (como mucho 24 horas en la nevera).
+Hazlo la víspera: en la nevera, en un recipiente hermético, aguanta hasta 2 días.
 
 🦞 ¿Quieres que parezca aún más una cola de langosta? Átalo con hilo de cocina antes de cocerlo: las vueltas marcan los anillos.
 
@@ -69,7 +63,7 @@ Hazlo la víspera: en la nevera, en un recipiente hermético, aguanta hasta 2 d�
     un paquete bien cerrado, cazuela con agua hirviendo y un puñadito de sal, 6 min a fuego lento; dejar que se enfríe un
     poco antes de desenvolver; rodajas de medio centímetro; sobre lechuga en juliana con la salsa aparte. Consejos: cocer
     demasiado endurece la carne; reposar antes de cortar para que las rodajas no se desmoronen; conservación en nevera,
-    en recipiente hermético, máximo 2 días; salsa rosa, 24 horas. Es la receta que sigue el vídeo.
+    en recipiente hermético, máximo 2 días (y la salsa rosa, 24 horas: no se usa en el pie). Es la receta que sigue el vídeo.
     https://www.hogarmania.com/cocina/recetas/pescados-mariscos/rape-alangostado-9426.html
   - Hogarmanía, «Rape alangostado con salsa rosa» de Karlos Arguiñano (12-05-2023): otra versión suya, con 2 rapes, los
     lomos untados de pimentón, envueltos en aluminio y cocidos 10 min; salsa rosa con mahonesa casera, kétchup, whisky y
@@ -86,12 +80,14 @@ Hazlo la víspera: en la nevera, en un recipiente hermético, aguanta hasta 2 d�
 - **Qué no pude confirmar (y cómo quedó):**
   - El tiempo: Arguiñano da 6 min para 1,5 kg de lomo en una receta y 10 min en la otra; DAP, 5–6 min según grosor;
     Consumer, 20–30 min para la cola entera. El vídeo sigue la receta de Arguiñano (6 min, a fuego lento) y no da rango.
-  - La conservación (2 días en nevera, recipiente hermético; salsa 24 h) solo la da Hogarmanía, en su apartado de
+  - La conservación (2 días en nevera, recipiente hermético) solo la da Hogarmanía, en su apartado de
     consejos; la misma página sugiere recalentarlo, lo que no encaja con un plato que se sirve frío: no lo recojo. Es una
     sola fuente; la cito porque es la página de la receta.
   - «Sírvelo frío»: DAP (frío) y Consumer (templado o frío); la página de Arguiñano solo dice dejarlo enfriar un poco.
   - Atarlo con hilo no está en la receta de Arguiñano: va solo en la descripción, como extra (DAP y Consumer).
-  - «Mayonesa» en vez de lactonesa es una sustitución mía (la lactonesa es una mayonesa hecha con leche); lo indico.
+  - La salsa rosa no se detalla en el pie (el día 22 es «Salsa rosa y cóctel de gambas»): solo se remite a mañana.
+    El vídeo nombra la salsa rosa (voz y título del cierre, «Frío, con salsa rosa»; cuenco rosa en la fuente), pero
+    no da su receta.
   - No la busqué en karlosarguinano.com: la página de Hogarmanía (web de Bainet, su productora) la firma él.
 - **Voz:** Laura López (`yiWEefwu5z3DQCM79clN`), `eleven_multilingual_v2`, `stability` 0.45, `style` 0.3, `speed` 1.1
   (copiada del día 18). 117 palabras. ElevenLabs: 913 caracteres en total (726 en la primera pasada, que dio 52,3 s;
