@@ -1,0 +1,481 @@
+{
+ "slug": "dia24_canelones_sant_esteve_jubany",
+ "name": "Día 24 · Canelones de Sant Esteve con la bechamel de Nandu Jubany (formato largo, versión alternativa)",
+ "theme": "SE",
+ "voice": {
+  "id": "HIboPuuVSCxtUQGPBv0v",
+  "name": "Gloria - Warm, Charismatic & Engaging",
+  "settings": {
+   "stability": 0.5,
+   "style": 0.3,
+   "speed": 1.07
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "volume": 0.27
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 24 · 24 recetas de Navidad",
+   "title": "Canelones<br>de *Sant Esteve*",
+   "titleSize": 112,
+   "sub": "con la bechamel<br>de Nandu Jubany",
+   "subTop": 590,
+   "illus": {
+    "type": "portada",
+    "instant": true,
+    "top": 830,
+    "firma": "Can Jubany, Calldetenes (<b style=\"font-weight:800;color:#F2C14E\">1</b> estrella Michelin)"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.6
+    },
+    {
+     "type": "boil",
+     "at": 0.3,
+     "durFrac": 0.6,
+     "gain": 0.12
+    }
+   ],
+   "vo": "Canelones de Sant Esteve con la carne de la sopa del día uno y la bechamel de Nandu Jubany: su secreto es la cebolla."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 4 personas",
+   "title": "Ingredientes",
+   "cardTop": 420,
+   "subs": false,
+   "minDur": 7,
+   "groups": [
+    {
+     "name": "El relleno",
+     "items": [
+      [
+       "🍖",
+       "<b>500 g</b> de carne del cocido"
+      ],
+      [
+       "🧅",
+       "<b>1</b> cebolla y <b>1</b> tomate"
+      ],
+      [
+       "🥃",
+       "Brandy (opcional)"
+      ]
+     ]
+    },
+    {
+     "name": "Pasta",
+     "items": [
+      [
+       "🍝",
+       "<b>12</b> placas de canelón"
+      ],
+      [
+       "🧀",
+       "Queso rallado"
+      ]
+     ]
+    },
+    {
+     "name": "Bechamel de Jubany",
+     "items": [
+      [
+       "🧅",
+       "<b>75 g</b> de cebolla de Figueres (o roja)"
+      ],
+      [
+       "🧈",
+       "<b>40 g</b> de mantequilla y <b>40 g</b> de harina"
+      ],
+      [
+       "🥛",
+       "<b>¾ l</b> de leche"
+      ]
+     ]
+    }
+   ],
+   "vo": "Para cuatro personas: doce placas, medio kilo de carne del cocido, cebolla, tomate, bechamel y queso. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Primero, el truco",
+   "title": "La carne *ya está hecha*",
+   "chips": [
+    [
+     "✅",
+     "ya cocida: sofrito y bechamel"
+    ]
+   ],
+   "illus": {
+    "type": "truco",
+    "top": 700
+   },
+   "sfx": [
+    {
+     "type": "boil",
+     "at": 0.1,
+     "durFrac": 0.4,
+     "gain": 0.18
+    },
+    {
+     "type": "pop",
+     "at": 0.5
+    },
+    {
+     "type": "pop",
+     "at": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 0.7
+    }
+   ],
+   "vo": "Primero, el truco: la carne ya está cocida. El jarrete, la gallina y la pilota del día uno solo necesitan sofrito y bechamel."
+  },
+  {
+   "type": "step",
+   "title": "Limpia *la carne*",
+   "chips": [
+    [
+     "⚖️",
+     "<span><b>500 g</b>, sin hueso</span>"
+    ],
+    [
+     "✂️",
+     "ni piel ni cartílago"
+    ]
+   ],
+   "illus": {
+    "type": "limpia",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "at": 0.45,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "at": 0.75,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Separa la carne del hueso y quita la piel y los cartílagos. Necesitas unos quinientos gramos, y vale todo: ternera, gallina y pilota."
+  },
+  {
+   "type": "step",
+   "title": "Sofrito *lento*",
+   "chips": [
+    [
+     "🧅",
+     "cebolla, a fuego lento"
+    ],
+    [
+     "🍅",
+     "tomate, hasta que se seque"
+    ]
+   ],
+   "illus": {
+    "type": "sofrito",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "durFrac": 0.8,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Pocha una cebolla picada a fuego lento, hasta que esté blanda y dorada. Luego, un tomate rallado, hasta que pierda el agua."
+  },
+  {
+   "type": "step",
+   "title": "Carne *y brandy*",
+   "chips": [
+    [
+     "🍖",
+     "la carne, desmenuzada"
+    ],
+    [
+     "🥃",
+     "que se evapore el alcohol"
+    ]
+   ],
+   "illus": {
+    "type": "brandy",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.35,
+     "dur": 1.2,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.45,
+     "durFrac": 0.45,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Añade la carne desmenuzada y, si quieres, un chorrito de brandy. Deja que se evapore el alcohol y cocina unos minutos, removiendo."
+  },
+  {
+   "type": "step",
+   "title": "La bechamel *de Jubany*",
+   "chips": [
+    [
+     "🧅",
+     "<span><b>75 g</b> de cebolla, en juliana</span>"
+    ],
+    [
+     "🧈",
+     "<span><b>40 g</b> + <b>40 g</b>, luego <b>¾ l</b></span>"
+    ]
+   ],
+   "illus": {
+    "type": "bechamelJ",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.08
+    },
+    {
+     "type": "pop",
+     "at": 0.16
+    },
+    {
+     "type": "pop",
+     "at": 0.24
+    },
+    {
+     "type": "sizzle",
+     "at": 0.4,
+     "durFrac": 0.3,
+     "gain": 0.18
+    },
+    {
+     "type": "pour",
+     "at": 0.74,
+     "dur": 2.0,
+     "gain": 0.35
+    }
+   ],
+   "vo": "La bechamel de Jubany, por cada litro de leche: cien gramos de cebolla, cincuenta de mantequilla y cincuenta de harina. Pocha en la mantequilla la cebolla en juliana fina; luego, la harina y, poco a poco, la leche.",
+   "titleSize": 90
+  },
+  {
+   "type": "step",
+   "title": "Relleno *fino*",
+   "chips": [
+    [
+     "🌀",
+     "carne + sofrito, triturados"
+    ],
+    [
+     "🥄",
+     "<span>+ <b>2</b> cdas. de bechamel</span>"
+    ]
+   ],
+   "illus": {
+    "type": "tritura",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.15,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.7
+    }
+   ],
+   "vo": "Tritura la carne con el sofrito hasta que quede fina, y mezcla dos cucharadas de bechamel: así el relleno queda tierno."
+  },
+  {
+   "type": "step",
+   "title": "Las *placas*",
+   "chips": [
+    [
+     "⏱️",
+     "<span><b>12–15 min</b>, según el paquete</span>"
+    ],
+    [
+     "🧺",
+     "sobre un paño limpio"
+    ]
+   ],
+   "illus": {
+    "type": "placas",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "boil",
+     "at": 0.05,
+     "durFrac": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "splash",
+     "at": 0.62,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cuece las placas en agua con sal, lo que diga el paquete: unos doce o quince minutos. Extiéndelas sobre un paño limpio para que no se peguen."
+  },
+  {
+   "type": "step",
+   "title": "Rellena *y enrolla*",
+   "chips": [
+    [
+     "🥄",
+     "<span><b>1</b> cucharada por placa</span>"
+    ],
+    [
+     "↔️",
+     "con un poco de espacio"
+    ]
+   ],
+   "illus": {
+    "type": "enrolla",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.75
+    }
+   ],
+   "vo": "Pon una cucharada de relleno en cada placa y enróllala. En la fuente, una capa fina de bechamel debajo, y los canelones con un poco de espacio."
+  },
+  {
+   "type": "step",
+   "title": "Al horno, *a gratinar*",
+   "chips": [
+    [
+     "🔥",
+     "<span><b>180–200 ºC</b></span>"
+    ],
+    [
+     "⏱️",
+     "<span><b>15–20 min</b>, que se dore</span>"
+    ]
+   ],
+   "illus": {
+    "type": "horno",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.08,
+     "dur": 1.4,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.45,
+     "gain": 0.4
+    },
+    {
+     "type": "sizzle",
+     "at": 0.6,
+     "durFrac": 0.35,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cubre con el resto de la bechamel y queso rallado. Horno a ciento ochenta o doscientos grados, quince o veinte minutos, hasta que se dore."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 7,
+   "items": [
+    [
+     "500 g",
+     "Carne del cocido, limpia"
+    ],
+    [
+     "Sofrito",
+     "Cebolla lenta; tomate"
+    ],
+    [
+     "Brandy",
+     "Que se evapore"
+    ],
+    [
+     "75 g",
+     "Cebolla, pochada en mantequilla"
+    ],
+    [
+     "40 + 40 g",
+     "Mantequilla y harina"
+    ],
+    [
+     "¾ l",
+     "Leche, poco a poco"
+    ],
+    [
+     "Tritura",
+     "+ <b>2</b> cdas. de bechamel"
+    ],
+    [
+     "12–15 min",
+     "Placas; sobre un paño"
+    ],
+    [
+     "180–200 ºC",
+     "<b>15–20 min</b>, que se dore"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo para el día de Sant Esteve."
+  },
+  {
+   "type": "outro",
+   "title": "¡Feliz *Navidad*!",
+   "titleSize": 124,
+   "emoji": "🎄",
+   "emojiTop": 900,
+   "sub": "Gracias por cocinar<br>estas 24 recetas con nosotros",
+   "subTop": 1110,
+   "chips": [
+    [
+     "➕",
+     "Síguenos"
+    ]
+   ],
+   "chipsTop": 1290,
+   "vo": "Gracias por cocinar estas veinticuatro recetas con nosotros. Síguenos para no perderte ninguna. ¡Feliz Navidad!"
+  }
+ ]
+}

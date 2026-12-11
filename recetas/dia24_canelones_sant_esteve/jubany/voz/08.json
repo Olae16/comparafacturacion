@@ -1,0 +1,117 @@
+{
+ "key": "67cb4c4cf12f350e8dbfcd394352965389f9a544",
+ "words": [
+  {
+   "w": "Tritura",
+   "start": 0.0,
+   "end": 0.391
+  },
+  {
+   "w": "la",
+   "start": 0.44,
+   "end": 0.519
+  },
+  {
+   "w": "carne",
+   "start": 0.577,
+   "end": 0.882
+  },
+  {
+   "w": "con",
+   "start": 0.931,
+   "end": 1.059
+  },
+  {
+   "w": "el",
+   "start": 1.108,
+   "end": 1.178
+  },
+  {
+   "w": "sofrito",
+   "start": 1.247,
+   "end": 1.719
+  },
+  {
+   "w": "hasta",
+   "start": 1.748,
+   "end": 1.936
+  },
+  {
+   "w": "que",
+   "start": 1.985,
+   "end": 2.064
+  },
+  {
+   "w": "quede",
+   "start": 2.122,
+   "end": 2.339
+  },
+  {
+   "w": "fina,",
+   "start": 2.408,
+   "end": 2.818
+  },
+  {
+   "w": "y",
+   "start": 2.853,
+   "end": 2.922
+  },
+  {
+   "w": "mezcla",
+   "start": 3.011,
+   "end": 3.414
+  },
+  {
+   "w": "dos",
+   "start": 3.474,
+   "end": 3.611
+  },
+  {
+   "w": "cucharadas",
+   "start": 3.66,
+   "end": 4.231
+  },
+  {
+   "w": "de",
+   "start": 4.26,
+   "end": 4.319
+  },
+  {
+   "w": "bechamel:",
+   "start": 4.369,
+   "end": 4.998
+  },
+  {
+   "w": "así",
+   "start": 5.149,
+   "end": 5.454
+  },
+  {
+   "w": "el",
+   "start": 5.514,
+   "end": 5.563
+  },
+  {
+   "w": "relleno",
+   "start": 5.631,
+   "end": 6.015
+  },
+  {
+   "w": "queda",
+   "start": 6.074,
+   "end": 6.291
+  },
+  {
+   "w": "tierno.",
+   "start": 6.359,
+   "end": 7.042
+  }
+ ],
+ "chars": 119,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 9.102,
+  "new_dur": 7.042
+ }
+}

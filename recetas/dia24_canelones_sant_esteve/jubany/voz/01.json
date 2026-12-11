@@ -1,0 +1,132 @@
+{
+ "key": "f4cb31e3245adc7fbf839eec9552e9a705f1e498",
+ "words": [
+  {
+   "w": "Canelones",
+   "start": 0.0,
+   "end": 0.508
+  },
+  {
+   "w": "de",
+   "start": 0.547,
+   "end": 0.615
+  },
+  {
+   "w": "Sant",
+   "start": 0.664,
+   "end": 0.871
+  },
+  {
+   "w": "Esteve",
+   "start": 0.931,
+   "end": 1.285
+  },
+  {
+   "w": "con",
+   "start": 1.324,
+   "end": 1.442
+  },
+  {
+   "w": "la",
+   "start": 1.481,
+   "end": 1.56
+  },
+  {
+   "w": "carne",
+   "start": 1.609,
+   "end": 1.875
+  },
+  {
+   "w": "de",
+   "start": 1.914,
+   "end": 1.973
+  },
+  {
+   "w": "la",
+   "start": 2.022,
+   "end": 2.092
+  },
+  {
+   "w": "sopa",
+   "start": 2.15,
+   "end": 2.406
+  },
+  {
+   "w": "del",
+   "start": 2.446,
+   "end": 2.564
+  },
+  {
+   "w": "día",
+   "start": 2.613,
+   "end": 2.79
+  },
+  {
+   "w": "uno",
+   "start": 2.879,
+   "end": 3.144
+  },
+  {
+   "w": "y",
+   "start": 3.363,
+   "end": 3.431
+  },
+  {
+   "w": "la",
+   "start": 3.52,
+   "end": 3.579
+  },
+  {
+   "w": "bechamel",
+   "start": 3.628,
+   "end": 4.091
+  },
+  {
+   "w": "de",
+   "start": 4.15,
+   "end": 4.199
+  },
+  {
+   "w": "Nandu",
+   "start": 4.258,
+   "end": 4.504
+  },
+  {
+   "w": "Jubany:",
+   "start": 4.553,
+   "end": 5.134
+  },
+  {
+   "w": "su",
+   "start": 5.271,
+   "end": 5.429
+  },
+  {
+   "w": "secreto",
+   "start": 5.488,
+   "end": 5.921
+  },
+  {
+   "w": "es",
+   "start": 5.941,
+   "end": 5.999
+  },
+  {
+   "w": "la",
+   "start": 6.069,
+   "end": 6.147
+  },
+  {
+   "w": "cebolla.",
+   "start": 6.197,
+   "end": 6.773
+  }
+ ],
+ "chars": 117,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 8.452,
+  "new_dur": 6.773
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "key": "6fd175d915f8d3df9bcaed6f92cf9d882a877372",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "cuatro",
+   "start": 0.256,
+   "end": 0.57
+  },
+  {
+   "w": "personas:",
+   "start": 0.609,
+   "end": 1.326
+  },
+  {
+   "w": "doce",
+   "start": 1.431,
+   "end": 1.726
+  },
+  {
+   "w": "placas,",
+   "start": 1.786,
+   "end": 2.377
+  },
+  {
+   "w": "medio",
+   "start": 2.542,
+   "end": 2.846
+  },
+  {
+   "w": "kilo",
+   "start": 2.886,
+   "end": 3.102
+  },
+  {
+   "w": "de",
+   "start": 3.151,
+   "end": 3.22
+  },
+  {
+   "w": "carne",
+   "start": 3.279,
+   "end": 3.554
+  },
+  {
+   "w": "del",
+   "start": 3.603,
+   "end": 3.712
+  },
+  {
+   "w": "cocido,",
+   "start": 3.781,
+   "end": 4.42
+  },
+  {
+   "w": "cebolla,",
+   "start": 4.558,
+   "end": 5.178
+  },
+  {
+   "w": "tomate,",
+   "start": 5.227,
+   "end": 5.788
+  },
+  {
+   "w": "bechamel",
+   "start": 5.827,
+   "end": 6.329
+  },
+  {
+   "w": "y",
+   "start": 6.418,
+   "end": 6.476
+  },
+  {
+   "w": "queso.",
+   "start": 6.575,
+   "end": 7.057
+  },
+  {
+   "w": "Guarda",
+   "start": 7.181,
+   "end": 7.505
+  },
+  {
+   "w": "el",
+   "start": 7.525,
+   "end": 7.574
+  },
+  {
+   "w": "vídeo:",
+   "start": 7.623,
+   "end": 8.066
+  },
+  {
+   "w": "las",
+   "start": 8.263,
+   "end": 8.43
+  },
+  {
+   "w": "cantidades,",
+   "start": 8.499,
+   "end": 9.335
+  },
+  {
+   "w": "en",
+   "start": 9.375,
+   "end": 9.463
+  },
+  {
+   "w": "la",
+   "start": 9.512,
+   "end": 9.581
+  },
+  {
+   "w": "descripción.",
+   "start": 9.631,
+   "end": 10.565
+  }
+ ],
+ "chars": 153,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 12.957,
+  "new_dur": 10.565
+ }
+}

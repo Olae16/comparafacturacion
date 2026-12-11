@@ -1,0 +1,147 @@
+{
+ "key": "227be0f8266edec0bd717f8449376670713165c1",
+ "words": [
+  {
+   "w": "Pon",
+   "start": 0.0,
+   "end": 0.169
+  },
+  {
+   "w": "una",
+   "start": 0.237,
+   "end": 0.375
+  },
+  {
+   "w": "cucharada",
+   "start": 0.424,
+   "end": 0.906
+  },
+  {
+   "w": "de",
+   "start": 0.965,
+   "end": 1.025
+  },
+  {
+   "w": "relleno",
+   "start": 1.083,
+   "end": 1.458
+  },
+  {
+   "w": "en",
+   "start": 1.486,
+   "end": 1.536
+  },
+  {
+   "w": "cada",
+   "start": 1.585,
+   "end": 1.802
+  },
+  {
+   "w": "placa",
+   "start": 1.861,
+   "end": 2.225
+  },
+  {
+   "w": "y",
+   "start": 2.53,
+   "end": 2.589
+  },
+  {
+   "w": "enróllala.",
+   "start": 2.677,
+   "end": 3.343
+  },
+  {
+   "w": "En",
+   "start": 3.616,
+   "end": 3.744
+  },
+  {
+   "w": "la",
+   "start": 3.803,
+   "end": 3.881
+  },
+  {
+   "w": "fuente,",
+   "start": 3.95,
+   "end": 4.481
+  },
+  {
+   "w": "una",
+   "start": 4.57,
+   "end": 4.747
+  },
+  {
+   "w": "capa",
+   "start": 4.806,
+   "end": 5.042
+  },
+  {
+   "w": "fina",
+   "start": 5.111,
+   "end": 5.358
+  },
+  {
+   "w": "de",
+   "start": 5.407,
+   "end": 5.465
+  },
+  {
+   "w": "bechamel",
+   "start": 5.514,
+   "end": 5.918
+  },
+  {
+   "w": "debajo,",
+   "start": 5.987,
+   "end": 6.597
+  },
+  {
+   "w": "y",
+   "start": 6.794,
+   "end": 6.853
+  },
+  {
+   "w": "los",
+   "start": 6.942,
+   "end": 7.079
+  },
+  {
+   "w": "canelones",
+   "start": 7.138,
+   "end": 7.65
+  },
+  {
+   "w": "con",
+   "start": 7.699,
+   "end": 7.807
+  },
+  {
+   "w": "un",
+   "start": 7.876,
+   "end": 7.915
+  },
+  {
+   "w": "poco",
+   "start": 7.964,
+   "end": 8.181
+  },
+  {
+   "w": "de",
+   "start": 8.231,
+   "end": 8.309
+  },
+  {
+   "w": "espacio.",
+   "start": 8.329,
+   "end": 9.348
+  }
+ ],
+ "chars": 143,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 11.471,
+  "new_dur": 9.347
+ }
+}

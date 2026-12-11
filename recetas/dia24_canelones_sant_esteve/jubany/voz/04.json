@@ -1,0 +1,127 @@
+{
+ "key": "238f6891989da71cd10e980e3e7a28c53462a7e8",
+ "words": [
+  {
+   "w": "Separa",
+   "start": 0.0,
+   "end": 0.433
+  },
+  {
+   "w": "la",
+   "start": 0.482,
+   "end": 0.551
+  },
+  {
+   "w": "carne",
+   "start": 0.61,
+   "end": 0.875
+  },
+  {
+   "w": "del",
+   "start": 0.915,
+   "end": 1.043
+  },
+  {
+   "w": "hueso",
+   "start": 1.072,
+   "end": 1.475
+  },
+  {
+   "w": "y",
+   "start": 1.731,
+   "end": 1.781
+  },
+  {
+   "w": "quita",
+   "start": 1.869,
+   "end": 2.106
+  },
+  {
+   "w": "la",
+   "start": 2.155,
+   "end": 2.233
+  },
+  {
+   "w": "piel",
+   "start": 2.292,
+   "end": 2.578
+  },
+  {
+   "w": "y",
+   "start": 2.647,
+   "end": 2.696
+  },
+  {
+   "w": "los",
+   "start": 2.764,
+   "end": 2.903
+  },
+  {
+   "w": "cartílagos.",
+   "start": 2.952,
+   "end": 3.716
+  },
+  {
+   "w": "Necesitas",
+   "start": 3.758,
+   "end": 4.348
+  },
+  {
+   "w": "unos",
+   "start": 4.417,
+   "end": 4.594
+  },
+  {
+   "w": "quinientos",
+   "start": 4.653,
+   "end": 5.106
+  },
+  {
+   "w": "gramos,",
+   "start": 5.155,
+   "end": 5.648
+  },
+  {
+   "w": "y",
+   "start": 5.689,
+   "end": 5.758
+  },
+  {
+   "w": "vale",
+   "start": 5.826,
+   "end": 6.033
+  },
+  {
+   "w": "todo:",
+   "start": 6.092,
+   "end": 6.554
+  },
+  {
+   "w": "ternera,",
+   "start": 6.673,
+   "end": 7.322
+  },
+  {
+   "w": "gallina",
+   "start": 7.41,
+   "end": 7.873
+  },
+  {
+   "w": "y",
+   "start": 7.962,
+   "end": 8.031
+  },
+  {
+   "w": "pilota.",
+   "start": 8.099,
+   "end": 8.686
+  }
+ ],
+ "chars": 133,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 11.331,
+  "new_dur": 8.686
+ }
+}

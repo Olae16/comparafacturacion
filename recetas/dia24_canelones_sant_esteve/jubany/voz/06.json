@@ -1,0 +1,122 @@
+{
+ "key": "b70ccb04490fc5a05c2b057147ca6a9b738b0f7a",
+ "words": [
+  {
+   "w": "Añade",
+   "start": 0.0,
+   "end": 0.35
+  },
+  {
+   "w": "la",
+   "start": 0.399,
+   "end": 0.458
+  },
+  {
+   "w": "carne",
+   "start": 0.508,
+   "end": 0.753
+  },
+  {
+   "w": "desmenuzada",
+   "start": 0.803,
+   "end": 1.56
+  },
+  {
+   "w": "y,",
+   "start": 1.643,
+   "end": 1.761
+  },
+  {
+   "w": "si",
+   "start": 1.791,
+   "end": 1.908
+  },
+  {
+   "w": "quieres,",
+   "start": 1.978,
+   "end": 2.459
+  },
+  {
+   "w": "un",
+   "start": 2.627,
+   "end": 2.764
+  },
+  {
+   "w": "chorrito",
+   "start": 2.814,
+   "end": 3.208
+  },
+  {
+   "w": "de",
+   "start": 3.257,
+   "end": 3.315
+  },
+  {
+   "w": "brandy.",
+   "start": 3.365,
+   "end": 3.857
+  },
+  {
+   "w": "Deja",
+   "start": 3.933,
+   "end": 4.189
+  },
+  {
+   "w": "que",
+   "start": 4.238,
+   "end": 4.317
+  },
+  {
+   "w": "se",
+   "start": 4.375,
+   "end": 4.474
+  },
+  {
+   "w": "evapore",
+   "start": 4.494,
+   "end": 4.877
+  },
+  {
+   "w": "el",
+   "start": 4.897,
+   "end": 4.956
+  },
+  {
+   "w": "alcohol",
+   "start": 5.025,
+   "end": 5.399
+  },
+  {
+   "w": "y",
+   "start": 5.704,
+   "end": 5.792
+  },
+  {
+   "w": "cocina",
+   "start": 5.881,
+   "end": 6.255
+  },
+  {
+   "w": "unos",
+   "start": 6.294,
+   "end": 6.452
+  },
+  {
+   "w": "minutos,",
+   "start": 6.52,
+   "end": 7.15
+  },
+  {
+   "w": "removiendo.",
+   "start": 7.239,
+   "end": 8.051
+  }
+ ],
+ "chars": 130,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 10.356,
+  "new_dur": 8.051
+ }
+}

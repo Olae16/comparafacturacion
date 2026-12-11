@@ -1,0 +1,202 @@
+{
+ "key": "9a90206b28e3159760c8db519eca2b2ed4e2545f",
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.118
+  },
+  {
+   "w": "bechamel",
+   "start": 0.167,
+   "end": 0.63
+  },
+  {
+   "w": "de",
+   "start": 0.689,
+   "end": 0.758
+  },
+  {
+   "w": "Jubany,",
+   "start": 0.817,
+   "end": 1.386
+  },
+  {
+   "w": "por",
+   "start": 1.402,
+   "end": 1.579
+  },
+  {
+   "w": "cada",
+   "start": 1.668,
+   "end": 1.894
+  },
+  {
+   "w": "litro",
+   "start": 1.943,
+   "end": 2.189
+  },
+  {
+   "w": "de",
+   "start": 2.238,
+   "end": 2.307
+  },
+  {
+   "w": "leche:",
+   "start": 2.356,
+   "end": 2.792
+  },
+  {
+   "w": "cien",
+   "start": 2.873,
+   "end": 3.119
+  },
+  {
+   "w": "gramos",
+   "start": 3.168,
+   "end": 3.473
+  },
+  {
+   "w": "de",
+   "start": 3.513,
+   "end": 3.571
+  },
+  {
+   "w": "cebolla,",
+   "start": 3.62,
+   "end": 4.174
+  },
+  {
+   "w": "cincuenta",
+   "start": 4.258,
+   "end": 4.78
+  },
+  {
+   "w": "de",
+   "start": 4.819,
+   "end": 4.878
+  },
+  {
+   "w": "mantequilla",
+   "start": 4.927,
+   "end": 5.567
+  },
+  {
+   "w": "y",
+   "start": 5.704,
+   "end": 5.793
+  },
+  {
+   "w": "cincuenta",
+   "start": 5.862,
+   "end": 6.344
+  },
+  {
+   "w": "de",
+   "start": 6.383,
+   "end": 6.442
+  },
+  {
+   "w": "harina.",
+   "start": 6.462,
+   "end": 6.914
+  },
+  {
+   "w": "Pocha",
+   "start": 7.065,
+   "end": 7.43
+  },
+  {
+   "w": "en",
+   "start": 7.449,
+   "end": 7.488
+  },
+  {
+   "w": "la",
+   "start": 7.537,
+   "end": 7.597
+  },
+  {
+   "w": "mantequilla",
+   "start": 7.646,
+   "end": 8.275
+  },
+  {
+   "w": "la",
+   "start": 8.531,
+   "end": 8.649
+  },
+  {
+   "w": "cebolla",
+   "start": 8.698,
+   "end": 9.063
+  },
+  {
+   "w": "en",
+   "start": 9.082,
+   "end": 9.122
+  },
+  {
+   "w": "juliana",
+   "start": 9.161,
+   "end": 9.564
+  },
+  {
+   "w": "fina;",
+   "start": 9.633,
+   "end": 10.056
+  },
+  {
+   "w": "luego,",
+   "start": 10.215,
+   "end": 10.688
+  },
+  {
+   "w": "la",
+   "start": 10.776,
+   "end": 10.895
+  },
+  {
+   "w": "harina",
+   "start": 10.914,
+   "end": 11.308
+  },
+  {
+   "w": "y,",
+   "start": 11.397,
+   "end": 11.505
+  },
+  {
+   "w": "poco",
+   "start": 11.574,
+   "end": 11.83
+  },
+  {
+   "w": "a",
+   "start": 11.859,
+   "end": 11.889
+  },
+  {
+   "w": "poco,",
+   "start": 11.928,
+   "end": 12.312
+  },
+  {
+   "w": "la",
+   "start": 12.4,
+   "end": 12.508
+  },
+  {
+   "w": "leche.",
+   "start": 12.568,
+   "end": 13.085
+  }
+ ],
+ "chars": 214,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 16.951,
+  "new_dur": 13.085
+ }
+}
