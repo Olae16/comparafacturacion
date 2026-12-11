@@ -1,0 +1,138 @@
+{
+ "key": "074da0e996710d84f56c38771a66f6f05f9c6d2f",
+ "words": [
+  {
+   "w": "Pasada",
+   "start": 0.0,
+   "end": 0.374
+  },
+  {
+   "w": "la",
+   "start": 0.414,
+   "end": 0.475
+  },
+  {
+   "w": "hora,",
+   "start": 0.504,
+   "end": 0.868
+  },
+  {
+   "w": "sácalo",
+   "start": 0.919,
+   "end": 1.343
+  },
+  {
+   "w": "y",
+   "start": 1.484,
+   "end": 1.555
+  },
+  {
+   "w": "dale",
+   "start": 1.645,
+   "end": 1.817
+  },
+  {
+   "w": "la",
+   "start": 1.857,
+   "end": 1.918
+  },
+  {
+   "w": "vuelta",
+   "start": 1.958,
+   "end": 2.221
+  },
+  {
+   "w": "con",
+   "start": 2.262,
+   "end": 2.372
+  },
+  {
+   "w": "cuidado:",
+   "start": 2.413,
+   "end": 2.928
+  },
+  {
+   "w": "ahora,",
+   "start": 3.281,
+   "end": 3.796
+  },
+  {
+   "w": "la",
+   "start": 3.897,
+   "end": 3.988
+  },
+  {
+   "w": "piel",
+   "start": 4.038,
+   "end": 4.21
+  },
+  {
+   "w": "hacia",
+   "start": 4.26,
+   "end": 4.452
+  },
+  {
+   "w": "arriba.",
+   "start": 4.472,
+   "end": 4.937
+  },
+  {
+   "w": "Si",
+   "start": 5.35,
+   "end": 5.451
+  },
+  {
+   "w": "la",
+   "start": 5.502,
+   "end": 5.552
+  },
+  {
+   "w": "fuente",
+   "start": 5.593,
+   "end": 5.865
+  },
+  {
+   "w": "se",
+   "start": 5.906,
+   "end": 5.987
+  },
+  {
+   "w": "ha",
+   "start": 6.037,
+   "end": 6.097
+  },
+  {
+   "w": "secado,",
+   "start": 6.148,
+   "end": 6.673
+  },
+  {
+   "w": "un",
+   "start": 6.795,
+   "end": 6.885
+  },
+  {
+   "w": "poco",
+   "start": 6.936,
+   "end": 7.117
+  },
+  {
+   "w": "más",
+   "start": 7.157,
+   "end": 7.289
+  },
+  {
+   "w": "de",
+   "start": 7.33,
+   "end": 7.39
+  },
+  {
+   "w": "agua.",
+   "start": 7.45,
+   "end": 8.44
+  }
+ ],
+ "chars": 129,
+ "vo": "Pasada la hora, sácalo y dale la vuelta con cuidado: ahora, la piel hacia arriba. Si la fuente se ha secado, un poco más de agua.",
+ "tempo": 1.15
+}

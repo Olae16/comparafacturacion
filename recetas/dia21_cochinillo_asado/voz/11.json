@@ -1,0 +1,168 @@
+{
+ "key": "4cbe46d42f54eb374d480404ce10a793a91c97b3",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.222
+  },
+  {
+   "w": "servir,",
+   "start": 0.263,
+   "end": 0.576
+  },
+  {
+   "w": "el",
+   "start": 0.596,
+   "end": 0.657
+  },
+  {
+   "w": "gesto",
+   "start": 0.707,
+   "end": 0.939
+  },
+  {
+   "w": "del",
+   "start": 0.99,
+   "end": 1.09
+  },
+  {
+   "w": "Mesón",
+   "start": 1.141,
+   "end": 1.383
+  },
+  {
+   "w": "de",
+   "start": 1.423,
+   "end": 1.474
+  },
+  {
+   "w": "Cándido,",
+   "start": 1.524,
+   "end": 1.918
+  },
+  {
+   "w": "en",
+   "start": 1.938,
+   "end": 1.999
+  },
+  {
+   "w": "Segovia:",
+   "start": 2.05,
+   "end": 2.665
+  },
+  {
+   "w": "con",
+   "start": 2.928,
+   "end": 3.049
+  },
+  {
+   "w": "la",
+   "start": 3.079,
+   "end": 3.13
+  },
+  {
+   "w": "piel",
+   "start": 3.17,
+   "end": 3.331
+  },
+  {
+   "w": "así",
+   "start": 3.382,
+   "end": 3.543
+  },
+  {
+   "w": "de",
+   "start": 3.594,
+   "end": 3.644
+  },
+  {
+   "w": "crujiente,",
+   "start": 3.685,
+   "end": 4.331
+  },
+  {
+   "w": "basta",
+   "start": 4.503,
+   "end": 4.715
+  },
+  {
+   "w": "el",
+   "start": 4.745,
+   "end": 4.785
+  },
+  {
+   "w": "borde",
+   "start": 4.836,
+   "end": 5.088
+  },
+  {
+   "w": "de",
+   "start": 5.129,
+   "end": 5.179
+  },
+  {
+   "w": "un",
+   "start": 5.24,
+   "end": 5.3
+  },
+  {
+   "w": "plato",
+   "start": 5.341,
+   "end": 5.583
+  },
+  {
+   "w": "para",
+   "start": 5.623,
+   "end": 5.785
+  },
+  {
+   "w": "trincharlo.",
+   "start": 5.825,
+   "end": 6.532
+  },
+  {
+   "w": "Y",
+   "start": 6.845,
+   "end": 6.905
+  },
+  {
+   "w": "de",
+   "start": 6.966,
+   "end": 7.027
+  },
+  {
+   "w": "salsa,",
+   "start": 7.077,
+   "end": 7.592
+  },
+  {
+   "w": "su",
+   "start": 7.683,
+   "end": 7.814
+  },
+  {
+   "w": "propio",
+   "start": 7.864,
+   "end": 8.137
+  },
+  {
+   "w": "jugo",
+   "start": 8.167,
+   "end": 8.41
+  },
+  {
+   "w": "con",
+   "start": 8.46,
+   "end": 8.581
+  },
+  {
+   "w": "sal.",
+   "start": 8.642,
+   "end": 9.409
+  }
+ ],
+ "chars": 165,
+ "vo": "Para servir, el gesto del Mesón de Cándido, en Segovia: con la piel así de crujiente, basta el borde de un plato para trincharlo. Y de salsa, su propio jugo con sal.",
+ "tempo": 1.15
+}

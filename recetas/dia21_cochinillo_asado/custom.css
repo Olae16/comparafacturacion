@@ -1,0 +1,24 @@
+/* Día 21 · Cochinillo asado · estilo "Horno de Segovia": brasa y ladrillo de horno de leña, piel dorada, crema y barro.
+   Cifras siempre en Inter 800. Ninguna animación pasa por encima de un texto: todo vive en la caja de la ilustración. */
+.CS{background:radial-gradient(120% 75% at 50% 44%,#5a2a14 0%,#341609 50%,#170904 100%);color:#FBF1E1;--acc:#F5B942}
+.CS #snow{display:none}
+.CS .badge{display:inline-block;background:#F0A833;color:#2a1205;font:800 28px Inter;letter-spacing:3px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.CS .title{font:400 100px/1.04 'DM Serif Display';color:#FBF1E1;text-shadow:0 6px 28px rgba(0,0,0,.5)}
+.CS .title em{font-style:italic;color:#F5B942}
+.CS .sub{font:700 64px/1.08 Caveat;color:#FFD9A0}
+.CS .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 26px;border-radius:999px;background:rgba(251,241,225,.09);border:3px solid rgba(240,168,51,.75);font:600 37px Inter;color:#FBF1E1;white-space:nowrap}
+.CS .chip b{font-weight:800;color:#F5B942}
+.CS .chip.cta{color:#2a1205!important}
+.CS .card{background:rgba(251,241,225,.07);border:3px solid rgba(240,168,51,.55);border-radius:36px;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.CS .row{color:#FBF1E1;font-size:37px}.CS .row b{font-weight:800;color:#F5B942}.CS .grp{color:#FFD9A0}
+.CS .tl{color:#FBF1E1;font-size:35px;gap:22px;padding:12px 0}
+.CS .tl .tt{font:800 35px Inter;color:#F5B942;width:210px;letter-spacing:-.5px}
+.CS .tl .dot{background:#F0A833;box-shadow:0 0 0 6px #341609,0 0 0 9px rgba(240,168,51,.6)}
+.CS .tl b{font-weight:800;color:#F5B942}
+.CS .tlwrap:before{left:242px;background:#F0A833}
+.CS #progress div{background:rgba(251,241,225,.16)}.CS #progress i{background:#F0A833}
+.CS #subs span.box{background:rgba(20,8,3,.86);color:#FBF1E1}.CS #subs b.on{color:#F5B942}
+.brasaCS{position:absolute;border-radius:50%;filter:blur(46px)}
+.tagcs{position:absolute;font:800 36px Inter;white-space:nowrap;padding:10px 24px;border-radius:999px;background:#F0A833;color:#2a1205}
+.tagcs .emo{margin-right:10px}
+.tagcs.off{background:rgba(251,241,225,.16);color:#FBF1E1}

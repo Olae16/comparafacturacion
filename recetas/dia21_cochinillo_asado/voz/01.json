@@ -1,0 +1,113 @@
+{
+ "key": "95edbaca893e0a4ad89c2e2344e2b05c5daba3ce",
+ "words": [
+  {
+   "w": "Cochinillo",
+   "start": 0.0,
+   "end": 0.585
+  },
+  {
+   "w": "asado",
+   "start": 0.646,
+   "end": 0.929
+  },
+  {
+   "w": "en",
+   "start": 0.959,
+   "end": 1.01
+  },
+  {
+   "w": "el",
+   "start": 1.07,
+   "end": 1.13
+  },
+  {
+   "w": "horno",
+   "start": 1.171,
+   "end": 1.393
+  },
+  {
+   "w": "de",
+   "start": 1.434,
+   "end": 1.494
+  },
+  {
+   "w": "casa.",
+   "start": 1.535,
+   "end": 1.999
+  },
+  {
+   "w": "Piel",
+   "start": 2.413,
+   "end": 2.604
+  },
+  {
+   "w": "de",
+   "start": 2.655,
+   "end": 2.705
+  },
+  {
+   "w": "cristal,",
+   "start": 2.746,
+   "end": 3.271
+  },
+  {
+   "w": "tan",
+   "start": 3.412,
+   "end": 3.563
+  },
+  {
+   "w": "crujiente",
+   "start": 3.614,
+   "end": 4.099
+  },
+  {
+   "w": "que",
+   "start": 4.139,
+   "end": 4.2
+  },
+  {
+   "w": "se",
+   "start": 4.24,
+   "end": 4.31
+  },
+  {
+   "w": "corta",
+   "start": 4.351,
+   "end": 4.594
+  },
+  {
+   "w": "con",
+   "start": 4.623,
+   "end": 4.715
+  },
+  {
+   "w": "el",
+   "start": 4.765,
+   "end": 4.816
+  },
+  {
+   "w": "borde",
+   "start": 4.866,
+   "end": 5.078
+  },
+  {
+   "w": "de",
+   "start": 5.129,
+   "end": 5.19
+  },
+  {
+   "w": "un",
+   "start": 5.25,
+   "end": 5.32
+  },
+  {
+   "w": "plato.",
+   "start": 5.361,
+   "end": 6.057
+  }
+ ],
+ "chars": 107,
+ "vo": "Cochinillo asado en el horno de casa. Piel de cristal, tan crujiente que se corta con el borde de un plato.",
+ "tempo": 1.15
+}

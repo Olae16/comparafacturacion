@@ -1,0 +1,148 @@
+{
+ "key": "fc06e23e5542c4466007b553a4fd4b31fb85ba7a",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.525
+  },
+  {
+   "w": "el",
+   "start": 0.838,
+   "end": 0.959
+  },
+  {
+   "w": "truco.",
+   "start": 1.02,
+   "end": 1.504
+  },
+  {
+   "w": "El",
+   "start": 1.726,
+   "end": 1.857
+  },
+  {
+   "w": "agua",
+   "start": 1.918,
+   "end": 2.08
+  },
+  {
+   "w": "de",
+   "start": 2.12,
+   "end": 2.17
+  },
+  {
+   "w": "la",
+   "start": 2.211,
+   "end": 2.262
+  },
+  {
+   "w": "fuente",
+   "start": 2.312,
+   "end": 2.575
+  },
+  {
+   "w": "da",
+   "start": 2.615,
+   "end": 2.685
+  },
+  {
+   "w": "vapor",
+   "start": 2.726,
+   "end": 3.029
+  },
+  {
+   "w": "y",
+   "start": 3.069,
+   "end": 3.09
+  },
+  {
+   "w": "la",
+   "start": 3.14,
+   "end": 3.2
+  },
+  {
+   "w": "carne",
+   "start": 3.241,
+   "end": 3.503
+  },
+  {
+   "w": "queda",
+   "start": 3.543,
+   "end": 3.736
+  },
+  {
+   "w": "jugosa.",
+   "start": 3.776,
+   "end": 4.412
+  },
+  {
+   "w": "La",
+   "start": 4.765,
+   "end": 4.877
+  },
+  {
+   "w": "piel,",
+   "start": 4.917,
+   "end": 5.129
+  },
+  {
+   "w": "en",
+   "start": 5.149,
+   "end": 5.199
+  },
+  {
+   "w": "cambio,",
+   "start": 5.25,
+   "end": 5.764
+  },
+  {
+   "w": "se",
+   "start": 5.906,
+   "end": 6.027
+  },
+  {
+   "w": "tuesta",
+   "start": 6.077,
+   "end": 6.39
+  },
+  {
+   "w": "al",
+   "start": 6.421,
+   "end": 6.491
+  },
+  {
+   "w": "final:",
+   "start": 6.552,
+   "end": 7.097
+  },
+  {
+   "w": "boca",
+   "start": 7.41,
+   "end": 7.673
+  },
+  {
+   "w": "arriba",
+   "start": 7.703,
+   "end": 8.016
+  },
+  {
+   "w": "y",
+   "start": 8.066,
+   "end": 8.107
+  },
+  {
+   "w": "bien",
+   "start": 8.157,
+   "end": 8.329
+  },
+  {
+   "w": "pinchada.",
+   "start": 8.379,
+   "end": 9.611
+  }
+ ],
+ "chars": 142,
+ "vo": "Primero, el truco. El agua de la fuente da vapor y la carne queda jugosa. La piel, en cambio, se tuesta al final: boca arriba y bien pinchada.",
+ "tempo": 1.15
+}

@@ -1,0 +1,108 @@
+{
+ "key": "a140f565e41a7e337144caa6107e642ab09f8b25",
+ "words": [
+  {
+   "w": "Colócalo",
+   "start": 0.0,
+   "end": 0.414
+  },
+  {
+   "w": "encima",
+   "start": 0.454,
+   "end": 0.767
+  },
+  {
+   "w": "con",
+   "start": 0.817,
+   "end": 0.919
+  },
+  {
+   "w": "la",
+   "start": 0.949,
+   "end": 1.01
+  },
+  {
+   "w": "piel",
+   "start": 1.05,
+   "end": 1.222
+  },
+  {
+   "w": "hacia",
+   "start": 1.262,
+   "end": 1.434
+  },
+  {
+   "w": "abajo,",
+   "start": 1.454,
+   "end": 1.888
+  },
+  {
+   "w": "y",
+   "start": 2.009,
+   "end": 2.059
+  },
+  {
+   "w": "al",
+   "start": 2.12,
+   "end": 2.211
+  },
+  {
+   "w": "horno:",
+   "start": 2.262,
+   "end": 2.665
+  },
+  {
+   "w": "una",
+   "start": 2.837,
+   "end": 3.009
+  },
+  {
+   "w": "hora.",
+   "start": 3.039,
+   "end": 3.453
+  },
+  {
+   "w": "Primero",
+   "start": 3.867,
+   "end": 4.2
+  },
+  {
+   "w": "se",
+   "start": 4.26,
+   "end": 4.331
+  },
+  {
+   "w": "hace",
+   "start": 4.362,
+   "end": 4.513
+  },
+  {
+   "w": "la",
+   "start": 4.553,
+   "end": 4.614
+  },
+  {
+   "w": "carne,",
+   "start": 4.654,
+   "end": 4.957
+  },
+  {
+   "w": "con",
+   "start": 4.987,
+   "end": 5.109
+  },
+  {
+   "w": "el",
+   "start": 5.159,
+   "end": 5.21
+  },
+  {
+   "w": "vapor.",
+   "start": 5.26,
+   "end": 6.057
+  }
+ ],
+ "chars": 102,
+ "vo": "Colócalo encima con la piel hacia abajo, y al horno: una hora. Primero se hace la carne, con el vapor.",
+ "tempo": 1.15
+}

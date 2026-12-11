@@ -1,0 +1,452 @@
+{
+ "slug": "dia21_cochinillo_asado",
+ "name": "Día 21 · Cochinillo asado (formato largo)",
+ "theme": "CS",
+ "voice": {
+  "id": "XJPGNjKfwXiN0kGtutbV",
+  "name": "Gonzalo Varela - Vivid & Natural",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.35,
+   "speed": 1.08
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "volume": 0.28
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 21 · 24 recetas de Navidad",
+   "title": "Cochinillo<br>*asado*",
+   "titleSize": 120,
+   "sub": "piel de cristal que<br>se corta con un plato",
+   "subTop": 590,
+   "illus": {
+    "type": "plato",
+    "instant": true,
+    "top": 800
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.6
+    },
+    {
+     "type": "crunch",
+     "at": 0.72,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Cochinillo asado en el horno de casa. Piel de cristal, tan crujiente que se corta con el borde de un plato."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 3 o 4 personas",
+   "title": "Ingredientes",
+   "cardTop": 430,
+   "subs": false,
+   "minDur": 7,
+   "groups": [
+    {
+     "name": "El cochinillo",
+     "items": [
+      [
+       "🐖",
+       "Medio cochinillo (unos <b>2 kg</b>)"
+      ],
+      [
+       "🧂",
+       "Sal gorda"
+      ]
+     ]
+    },
+    {
+     "name": "Para el horno",
+     "items": [
+      [
+       "💧",
+       "<b>1</b> dedo de agua en la fuente"
+      ],
+      [
+       "🌿",
+       "Palos de laurel (o una rejilla)"
+      ],
+      [
+       "🧈",
+       "Manteca de cerdo, blanda"
+      ]
+     ]
+    }
+   ],
+   "vo": "Medio cochinillo, unos dos kilos, da para tres o cuatro personas; si no cabe en el horno, pártelo en cuartos. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Primero, el truco",
+   "title": "Jugoso *y crujiente*",
+   "chips": [
+    [
+     "💧",
+     "el agua da vapor: carne jugosa"
+    ],
+    [
+     "🔥",
+     "la piel, arriba y al final"
+    ]
+   ],
+   "illus": {
+    "type": "truco",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "boil",
+     "at": 0.15,
+     "durFrac": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "at": 0.72,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Primero, el truco. El agua de la fuente da vapor y la carne queda jugosa. La piel, en cambio, se tuesta al final: boca arriba y bien pinchada."
+  },
+  {
+   "type": "step",
+   "title": "Horno *a 180 ºC*",
+   "chips": [
+    [
+     "🔥",
+     "<span><b>180 ºC</b>, precalentado</span>"
+    ],
+    [
+     "🧂",
+     "sal gorda, dentro y fuera"
+    ]
+   ],
+   "illus": {
+    "type": "sal",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.2,
+     "gain": 0.45
+    },
+    {
+     "type": "crunch",
+     "at": 0.55,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Enciende el horno a ciento ochenta grados. Sala el cochinillo con sal gorda, por dentro y por fuera, sin miedo."
+  },
+  {
+   "type": "step",
+   "title": "Un dedo *de agua*",
+   "chips": [
+    [
+     "💧",
+     "<span><b>1</b> dedo, en la fuente</span>"
+    ],
+    [
+     "🌿",
+     "laurel: que no toque el agua"
+    ]
+   ],
+   "illus": {
+    "type": "agua",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.12,
+     "dur": 2.0,
+     "gain": 0.45
+    },
+    {
+     "type": "knife",
+     "at": 0.62,
+     "gain": 0.3
+    }
+   ],
+   "vo": "En una fuente, mejor de barro, echa un dedo de agua y pon encima unos palos de laurel. Así el cochinillo no toca el agua."
+  },
+  {
+   "type": "step",
+   "title": "Piel *abajo*",
+   "chips": [
+    [
+     "⬇️",
+     "la piel, hacia abajo"
+    ],
+    [
+     "⏱️",
+     "<span><b>1 h</b> a <b>180 ºC</b></span>"
+    ]
+   ],
+   "illus": {
+    "type": "abajo",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.25,
+     "gain": 0.4
+    },
+    {
+     "type": "boil",
+     "at": 0.4,
+     "durFrac": 0.55,
+     "gain": 0.18
+    }
+   ],
+   "vo": "Colócalo encima con la piel hacia abajo, y al horno: una hora. Primero se hace la carne, con el vapor."
+  },
+  {
+   "type": "step",
+   "title": "La *vuelta*",
+   "chips": [
+    [
+     "🔄",
+     "ahora, la piel arriba"
+    ],
+    [
+     "💧",
+     "¿fuente seca? un poco de agua"
+    ]
+   ],
+   "illus": {
+    "type": "vuelta",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.18,
+     "gain": 0.45
+    },
+    {
+     "type": "pour",
+     "at": 0.66,
+     "dur": 1.2,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Pasada la hora, sácalo y dale la vuelta con cuidado: ahora, la piel hacia arriba. Si la fuente se ha secado, un poco más de agua."
+  },
+  {
+   "type": "step",
+   "title": "Pincha *y unta*",
+   "chips": [
+    [
+     "🍴",
+     "con tenedor: sin burbujas"
+    ],
+    [
+     "🧈",
+     "manteca, blanda"
+    ]
+   ],
+   "illus": {
+    "type": "pincha",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.12,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.2,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.28,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.62
+    }
+   ],
+   "vo": "Pincha la piel por muchos sitios con un tenedor, para que no se formen burbujas. Y úntala con manteca de cerdo, blanda."
+  },
+  {
+   "type": "step",
+   "title": "45 min *más*",
+   "chips": [
+    [
+     "⏱️",
+     "<span><b>45 min</b> a <b>180 ºC</b></span>"
+    ],
+    [
+     "✨",
+     "hasta que dore"
+    ]
+   ],
+   "illus": {
+    "type": "dora",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.15,
+     "durFrac": 0.7,
+     "gain": 0.22
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Otra vez al horno, a ciento ochenta grados, unos cuarenta y cinco minutos, hasta que la piel se dore."
+  },
+  {
+   "type": "step",
+   "title": "Sube *el horno*",
+   "chips": [
+    [
+     "🔥",
+     "<span><b>190–200 ºC</b></span>"
+    ],
+    [
+     "👀",
+     "<span><b>15–20 min</b>, vigilando</span>"
+    ]
+   ],
+   "illus": {
+    "type": "sube",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.2,
+     "gain": 0.4
+    },
+    {
+     "type": "sizzle",
+     "at": 0.35,
+     "durFrac": 0.55,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "at": 0.78,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Al final, sube a ciento noventa o doscientos grados, quince o veinte minutos. Ahí la piel se vuelve de cristal. No te alejes: que no se queme."
+  },
+  {
+   "type": "step",
+   "title": "Córtalo *con un plato*",
+   "chips": [
+    [
+     "🍽️",
+     "con el borde de un plato"
+    ],
+    [
+     "🥣",
+     "salsa: su jugo, con sal"
+    ]
+   ],
+   "illus": {
+    "type": "corte",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.3,
+     "gain": 0.6
+    },
+    {
+     "type": "crunch",
+     "at": 0.42,
+     "gain": 0.5
+    },
+    {
+     "type": "clink",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Para servir, el gesto del Mesón de Cándido, en Segovia: con la piel así de crujiente, basta el borde de un plato para trincharlo. Y de salsa, su propio jugo con sal."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "180 ºC",
+     "Horno; sal gorda"
+    ],
+    [
+     "1 dedo",
+     "De agua; laurel debajo"
+    ],
+    [
+     "1 h",
+     "Piel abajo"
+    ],
+    [
+     "Vuelta",
+     "Piel arriba; ¿seca? agua"
+    ],
+    [
+     "Pincha",
+     "Tenedor y manteca"
+    ],
+    [
+     "45 min",
+     "A <b>180 ºC</b>, que dore"
+    ],
+    [
+     "+ calor",
+     "<b>190–200 ºC</b>, 15–20 min"
+    ],
+    [
+     "Plato",
+     "Se corta con el borde"
+    ],
+    [
+     "Salsa",
+     "Su jugo, con sal"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Navidad."
+  },
+  {
+   "type": "outro",
+   "title": "¡Que *aproveche*!",
+   "titleSize": 130,
+   "emoji": "🍽️",
+   "emojiTop": 900,
+   "sub": "Sígueme: mañana, otra receta de Navidad",
+   "subTop": 1110,
+   "vo": "Sígueme para no perderte ninguna. Mañana, otra receta de Navidad."
+  }
+ ]
+}

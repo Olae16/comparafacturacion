@@ -1,0 +1,133 @@
+{
+ "key": "110d7a710d9a93cc76d2702a06cfbe383cf51d53",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.142
+  },
+  {
+   "w": "una",
+   "start": 0.202,
+   "end": 0.313
+  },
+  {
+   "w": "fuente,",
+   "start": 0.353,
+   "end": 0.788
+  },
+  {
+   "w": "mejor",
+   "start": 0.858,
+   "end": 1.08
+  },
+  {
+   "w": "de",
+   "start": 1.13,
+   "end": 1.171
+  },
+  {
+   "w": "barro,",
+   "start": 1.211,
+   "end": 1.575
+  },
+  {
+   "w": "echa",
+   "start": 1.747,
+   "end": 1.999
+  },
+  {
+   "w": "un",
+   "start": 2.039,
+   "end": 2.1
+  },
+  {
+   "w": "dedo",
+   "start": 2.161,
+   "end": 2.332
+  },
+  {
+   "w": "de",
+   "start": 2.383,
+   "end": 2.453
+  },
+  {
+   "w": "agua",
+   "start": 2.503,
+   "end": 2.766
+  },
+  {
+   "w": "y",
+   "start": 3.079,
+   "end": 3.14
+  },
+  {
+   "w": "pon",
+   "start": 3.21,
+   "end": 3.322
+  },
+  {
+   "w": "encima",
+   "start": 3.372,
+   "end": 3.655
+  },
+  {
+   "w": "unos",
+   "start": 3.695,
+   "end": 3.877
+  },
+  {
+   "w": "palos",
+   "start": 3.937,
+   "end": 4.21
+  },
+  {
+   "w": "de",
+   "start": 4.26,
+   "end": 4.31
+  },
+  {
+   "w": "laurel.",
+   "start": 4.362,
+   "end": 4.877
+  },
+  {
+   "w": "Así",
+   "start": 5.29,
+   "end": 5.532
+  },
+  {
+   "w": "el",
+   "start": 5.795,
+   "end": 5.916
+  },
+  {
+   "w": "cochinillo",
+   "start": 5.977,
+   "end": 6.441
+  },
+  {
+   "w": "no",
+   "start": 6.502,
+   "end": 6.562
+  },
+  {
+   "w": "toca",
+   "start": 6.613,
+   "end": 6.815
+  },
+  {
+   "w": "el",
+   "start": 6.845,
+   "end": 6.905
+  },
+  {
+   "w": "agua.",
+   "start": 6.966,
+   "end": 7.632
+  }
+ ],
+ "chars": 121,
+ "vo": "En una fuente, mejor de barro, echa un dedo de agua y pon encima unos palos de laurel. Así el cochinillo no toca el agua.",
+ "tempo": 1.15
+}

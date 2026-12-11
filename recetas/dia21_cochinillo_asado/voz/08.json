@@ -1,0 +1,118 @@
+{
+ "key": "71866252b6d96302bcb1a886678d2700c7b60943",
+ "words": [
+  {
+   "w": "Pincha",
+   "start": 0.0,
+   "end": 0.333
+  },
+  {
+   "w": "la",
+   "start": 0.374,
+   "end": 0.434
+  },
+  {
+   "w": "piel",
+   "start": 0.475,
+   "end": 0.666
+  },
+  {
+   "w": "por",
+   "start": 0.727,
+   "end": 0.838
+  },
+  {
+   "w": "muchos",
+   "start": 0.889,
+   "end": 1.161
+  },
+  {
+   "w": "sitios",
+   "start": 1.181,
+   "end": 1.494
+  },
+  {
+   "w": "con",
+   "start": 1.544,
+   "end": 1.645
+  },
+  {
+   "w": "un",
+   "start": 1.696,
+   "end": 1.747
+  },
+  {
+   "w": "tenedor,",
+   "start": 1.787,
+   "end": 2.282
+  },
+  {
+   "w": "para",
+   "start": 2.403,
+   "end": 2.584
+  },
+  {
+   "w": "que",
+   "start": 2.625,
+   "end": 2.685
+  },
+  {
+   "w": "no",
+   "start": 2.736,
+   "end": 2.797
+  },
+  {
+   "w": "se",
+   "start": 2.847,
+   "end": 2.928
+  },
+  {
+   "w": "formen",
+   "start": 2.978,
+   "end": 3.281
+  },
+  {
+   "w": "burbujas.",
+   "start": 3.322,
+   "end": 3.988
+  },
+  {
+   "w": "Y",
+   "start": 4.341,
+   "end": 4.432
+  },
+  {
+   "w": "úntala",
+   "start": 4.553,
+   "end": 4.856
+  },
+  {
+   "w": "con",
+   "start": 4.906,
+   "end": 5.017
+  },
+  {
+   "w": "manteca",
+   "start": 5.068,
+   "end": 5.492
+  },
+  {
+   "w": "de",
+   "start": 5.532,
+   "end": 5.613
+  },
+  {
+   "w": "cerdo,",
+   "start": 5.654,
+   "end": 6.077
+  },
+  {
+   "w": "blanda.",
+   "start": 6.25,
+   "end": 7.188
+  }
+ ],
+ "chars": 119,
+ "vo": "Pincha la piel por muchos sitios con un tenedor, para que no se formen burbujas. Y úntala con manteca de cerdo, blanda.",
+ "tempo": 1.15
+}

@@ -1,0 +1,143 @@
+{
+ "key": "aabb458d5441cacf3f266e53f7d2a088688a9bc8",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.162
+  },
+  {
+   "w": "final,",
+   "start": 0.202,
+   "end": 0.606
+  },
+  {
+   "w": "sube",
+   "start": 0.697,
+   "end": 0.949
+  },
+  {
+   "w": "a",
+   "start": 0.99,
+   "end": 1.02
+  },
+  {
+   "w": "ciento",
+   "start": 1.06,
+   "end": 1.413
+  },
+  {
+   "w": "noventa",
+   "start": 1.463,
+   "end": 1.877
+  },
+  {
+   "w": "o",
+   "start": 1.949,
+   "end": 1.969
+  },
+  {
+   "w": "doscientos",
+   "start": 2.009,
+   "end": 2.523
+  },
+  {
+   "w": "grados,",
+   "start": 2.564,
+   "end": 3.09
+  },
+  {
+   "w": "quince",
+   "start": 3.261,
+   "end": 3.614
+  },
+  {
+   "w": "o",
+   "start": 3.664,
+   "end": 3.695
+  },
+  {
+   "w": "veinte",
+   "start": 3.736,
+   "end": 3.968
+  },
+  {
+   "w": "minutos.",
+   "start": 4.008,
+   "end": 4.553
+  },
+  {
+   "w": "Ahí",
+   "start": 5.037,
+   "end": 5.19
+  },
+  {
+   "w": "la",
+   "start": 5.24,
+   "end": 5.31
+  },
+  {
+   "w": "piel",
+   "start": 5.35,
+   "end": 5.543
+  },
+  {
+   "w": "se",
+   "start": 5.603,
+   "end": 5.683
+  },
+  {
+   "w": "vuelve",
+   "start": 5.724,
+   "end": 5.957
+  },
+  {
+   "w": "de",
+   "start": 5.997,
+   "end": 6.057
+  },
+  {
+   "w": "cristal.",
+   "start": 6.088,
+   "end": 6.603
+  },
+  {
+   "w": "No",
+   "start": 6.824,
+   "end": 6.986
+  },
+  {
+   "w": "te",
+   "start": 7.047,
+   "end": 7.137
+  },
+  {
+   "w": "alejes:",
+   "start": 7.178,
+   "end": 7.673
+  },
+  {
+   "w": "que",
+   "start": 7.794,
+   "end": 7.895
+  },
+  {
+   "w": "no",
+   "start": 7.956,
+   "end": 8.037
+  },
+  {
+   "w": "se",
+   "start": 8.087,
+   "end": 8.177
+  },
+  {
+   "w": "queme.",
+   "start": 8.218,
+   "end": 9.086
+  }
+ ],
+ "chars": 142,
+ "vo": "Al final, sube a ciento noventa o doscientos grados, quince o veinte minutos. Ahí la piel se vuelve de cristal. No te alejes: que no se queme.",
+ "tempo": 1.15
+}

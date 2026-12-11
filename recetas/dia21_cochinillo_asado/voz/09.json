@@ -1,0 +1,103 @@
+{
+ "key": "49f2ce310747caec4cb24a8eaa8c2183749d2279",
+ "words": [
+  {
+   "w": "Otra",
+   "start": 0.0,
+   "end": 0.272
+  },
+  {
+   "w": "vez",
+   "start": 0.313,
+   "end": 0.444
+  },
+  {
+   "w": "al",
+   "start": 0.504,
+   "end": 0.565
+  },
+  {
+   "w": "horno,",
+   "start": 0.606,
+   "end": 0.939
+  },
+  {
+   "w": "a",
+   "start": 0.97,
+   "end": 0.999
+  },
+  {
+   "w": "ciento",
+   "start": 1.04,
+   "end": 1.303
+  },
+  {
+   "w": "ochenta",
+   "start": 1.333,
+   "end": 1.645
+  },
+  {
+   "w": "grados,",
+   "start": 1.686,
+   "end": 2.039
+  },
+  {
+   "w": "unos",
+   "start": 2.09,
+   "end": 2.271
+  },
+  {
+   "w": "cuarenta",
+   "start": 2.312,
+   "end": 2.615
+  },
+  {
+   "w": "y",
+   "start": 2.635,
+   "end": 2.655
+  },
+  {
+   "w": "cinco",
+   "start": 2.696,
+   "end": 2.928
+  },
+  {
+   "w": "minutos,",
+   "start": 2.968,
+   "end": 3.574
+  },
+  {
+   "w": "hasta",
+   "start": 3.745,
+   "end": 3.977
+  },
+  {
+   "w": "que",
+   "start": 4.018,
+   "end": 4.089
+  },
+  {
+   "w": "la",
+   "start": 4.129,
+   "end": 4.19
+  },
+  {
+   "w": "piel",
+   "start": 4.24,
+   "end": 4.432
+  },
+  {
+   "w": "se",
+   "start": 4.492,
+   "end": 4.594
+  },
+  {
+   "w": "dore.",
+   "start": 4.644,
+   "end": 5.411
+  }
+ ],
+ "chars": 101,
+ "vo": "Otra vez al horno, a ciento ochenta grados, unos cuarenta y cinco minutos, hasta que la piel se dore.",
+ "tempo": 1.15
+}

@@ -1,0 +1,108 @@
+{
+ "key": "cef997e0069a94b09352d2be646d5782bb2af968",
+ "words": [
+  {
+   "w": "Enciende",
+   "start": 0.0,
+   "end": 0.454
+  },
+  {
+   "w": "el",
+   "start": 0.484,
+   "end": 0.545
+  },
+  {
+   "w": "horno",
+   "start": 0.596,
+   "end": 0.828
+  },
+  {
+   "w": "a",
+   "start": 0.858,
+   "end": 0.878
+  },
+  {
+   "w": "ciento",
+   "start": 0.909,
+   "end": 1.202
+  },
+  {
+   "w": "ochenta",
+   "start": 1.242,
+   "end": 1.544
+  },
+  {
+   "w": "grados.",
+   "start": 1.585,
+   "end": 2.05
+  },
+  {
+   "w": "Sala",
+   "start": 2.463,
+   "end": 2.757
+  },
+  {
+   "w": "el",
+   "start": 2.797,
+   "end": 2.857
+  },
+  {
+   "w": "cochinillo",
+   "start": 2.917,
+   "end": 3.372
+  },
+  {
+   "w": "con",
+   "start": 3.423,
+   "end": 3.543
+  },
+  {
+   "w": "sal",
+   "start": 3.594,
+   "end": 3.725
+  },
+  {
+   "w": "gorda,",
+   "start": 3.766,
+   "end": 4.139
+  },
+  {
+   "w": "por",
+   "start": 4.26,
+   "end": 4.391
+  },
+  {
+   "w": "dentro",
+   "start": 4.452,
+   "end": 4.724
+  },
+  {
+   "w": "y",
+   "start": 4.745,
+   "end": 4.765
+  },
+  {
+   "w": "por",
+   "start": 4.816,
+   "end": 4.937
+  },
+  {
+   "w": "fuera,",
+   "start": 4.997,
+   "end": 5.35
+  },
+  {
+   "w": "sin",
+   "start": 5.451,
+   "end": 5.613
+  },
+  {
+   "w": "miedo.",
+   "start": 5.663,
+   "end": 6.583
+  }
+ ],
+ "chars": 111,
+ "vo": "Enciende el horno a ciento ochenta grados. Sala el cochinillo con sal gorda, por dentro y por fuera, sin miedo.",
+ "tempo": 1.15
+}

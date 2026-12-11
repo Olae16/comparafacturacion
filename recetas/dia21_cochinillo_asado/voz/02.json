@@ -1,0 +1,148 @@
+{
+ "key": "28ab26ef8b2b2739101d98098a15306b56efa25e",
+ "words": [
+  {
+   "w": "Medio",
+   "start": 0.0,
+   "end": 0.272
+  },
+  {
+   "w": "cochinillo,",
+   "start": 0.313,
+   "end": 0.909
+  },
+  {
+   "w": "unos",
+   "start": 0.97,
+   "end": 1.191
+  },
+  {
+   "w": "dos",
+   "start": 1.231,
+   "end": 1.343
+  },
+  {
+   "w": "kilos,",
+   "start": 1.403,
+   "end": 1.827
+  },
+  {
+   "w": "da",
+   "start": 1.929,
+   "end": 2.059
+  },
+  {
+   "w": "para",
+   "start": 2.11,
+   "end": 2.282
+  },
+  {
+   "w": "tres",
+   "start": 2.332,
+   "end": 2.523
+  },
+  {
+   "w": "o",
+   "start": 2.584,
+   "end": 2.604
+  },
+  {
+   "w": "cuatro",
+   "start": 2.645,
+   "end": 2.867
+  },
+  {
+   "w": "personas;",
+   "start": 2.897,
+   "end": 3.473
+  },
+  {
+   "w": "si",
+   "start": 3.664,
+   "end": 3.776
+  },
+  {
+   "w": "no",
+   "start": 3.826,
+   "end": 3.907
+  },
+  {
+   "w": "cabe",
+   "start": 3.957,
+   "end": 4.2
+  },
+  {
+   "w": "en",
+   "start": 4.23,
+   "end": 4.29
+  },
+  {
+   "w": "el",
+   "start": 4.351,
+   "end": 4.422
+  },
+  {
+   "w": "horno,",
+   "start": 4.463,
+   "end": 4.796
+  },
+  {
+   "w": "pártelo",
+   "start": 4.886,
+   "end": 5.25
+  },
+  {
+   "w": "en",
+   "start": 5.28,
+   "end": 5.32
+  },
+  {
+   "w": "cuartos.",
+   "start": 5.371,
+   "end": 5.916
+  },
+  {
+   "w": "Guarda",
+   "start": 6.401,
+   "end": 6.714
+  },
+  {
+   "w": "el",
+   "start": 6.743,
+   "end": 6.784
+  },
+  {
+   "w": "vídeo:",
+   "start": 6.835,
+   "end": 7.339
+  },
+  {
+   "w": "las",
+   "start": 7.562,
+   "end": 7.693
+  },
+  {
+   "w": "cantidades,",
+   "start": 7.743,
+   "end": 8.44
+  },
+  {
+   "w": "en",
+   "start": 8.753,
+   "end": 8.854
+  },
+  {
+   "w": "la",
+   "start": 8.874,
+   "end": 8.924
+  },
+  {
+   "w": "descripción.",
+   "start": 8.975,
+   "end": 10.217
+  }
+ ],
+ "chars": 161,
+ "vo": "Medio cochinillo, unos dos kilos, da para tres o cuatro personas; si no cabe en el horno, pártelo en cuartos. Guarda el vídeo: las cantidades, en la descripción.",
+ "tempo": 1.15
+}
