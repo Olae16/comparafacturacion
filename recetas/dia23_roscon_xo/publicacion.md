@@ -84,7 +84,7 @@ Toque XO:
   `dia21_cochinillo_asado/receta.json`) + `atempo` en local con `retempo.py` (copia del día 21). **Cambio:** `atempo`
   **1.20** en vez de 1.15: con 1.15 el vídeo salía de unos 133 s (palabras largas: «prefermento», «ralladuras»…). Sin voces
   nuevas. **ElevenLabs: 2.166 caracteres en total** (1.683 de la primera pasada de las 13 escenas + 483 al acortar el
-  gancho, los ingredientes y la chantilly para entrar en 100–125 s). Bajo el límite de 2.500. pero **por encima del «guion + 10 %»** del aviso de gasto que llegó durante la producción (guion final: 1.661 caracteres → tope recomendado ≈ 1.827; gasto real +30 %): el aviso llegó con la voz ya generada y no se ha regenerado nada después.
+  gancho, los ingredientes y la chantilly para entrar en 100–125 s). Bajo el límite de 2.500, pero **por encima del «guion + 10 %»** del aviso de gasto que llegó durante la producción (guion final: 1.661 caracteres → tope recomendado ≈ 1.827; gasto real +30 %): el aviso llegó con la voz ya generada y no se ha regenerado nada después.
 - **Música:** propia (`music.py`), del mismo tipo que la de los días 9, 19 y 21: bossa lenta de piano eléctrico, contrabajo
   y escobillas a **92 bpm**, `volume` 0.28, con otra progresión (Fmaj9 · Dm9 · Gm9 · C13) y otra melodía.
 - **Masterizado (`master.py`, copia del día 19):** `build.py` dejaba −15,3 LUFS y −1,3 dBTP; ganancia +2,2 dB y limitador (`alimiter` con sobremuestreo ×4, techo −2 dBFS) y remux sin recodificar el vídeo. Resultado tras el AAC: −14,1 LUFS, −1,8 dBTP.
