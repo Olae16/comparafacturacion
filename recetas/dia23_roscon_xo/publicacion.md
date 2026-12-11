@@ -76,18 +76,18 @@ Toque XO:
 - **Estructura (13 escenas):** gancho → ingredientes → «Primero, el truco» (empieza la víspera: 3 h + noche en la nevera;
   el día de Reyes, 4 h más) → 8 pasos numerados (prefermento, amasa, que doble y a la nevera, forma, que vuelva a
   doblar + huevo y jengibre, horno, chantilly de guayaba, rellena y ralla lima) → resumen «Todo en una pantalla» → cierre.
-- **Vídeo final:** `dia23_roscon_xo.mp4`, 1080×1920, 30 fps, **@DUR@ s**, **@LUFS@ LUFS**, pico real **@TP@ dBTP**.
-  **@WORDS@ palabras** de voz. @QC@
-- **Resumen:** `minDur` 8 (como los días 19 y 21); 9 filas. Las filas terminan de entrar hacia @TLIN@ s y la pantalla queda
-  limpia, sin nada moviéndose encima, hasta @TLOUT@ s (≈ @TLCLEAN@ s).
+- **Vídeo final:** `dia23_roscon_xo.mp4`, 1080×1920, 30 fps, **120,4 s**, **−14,1 LUFS**, pico real **−1,8 dBTP**.
+  **303 palabras** de voz (2,52 palabras/s). Control: fotograma 0 con la portada completa (distintivo, título, gancho, atribución con estrellas, roscón y «Guárdalo para Reyes»); un fotograma cada 9 s (0, 9… 117 s) reducido a 300 px: ningún texto tapado, cifras legibles, voz y rótulos sincronizados (las esferas del horno cambian a 180 ºC/15–20 min con «quince o veinte»); bordes: 241 fotogramas (uno cada 0,5 s) sin píxeles claros en los 40 px exteriores (en un primer render el cuchillo del paso 8 asomaba por la derecha a 99,5 s: corregido y vuelto a renderizar).
+- **Resumen:** `minDur` 8 (como los días 19 y 21); 9 filas. Las filas terminan de entrar hacia 109,6 s y la pantalla queda
+  limpia, sin nada moviéndose encima, hasta 114,7 s (≈ 5,1 s).
 - **Voz:** Gonzalo Varela (`XJPGNjKfwXiN0kGtutbV`), stability 0.45, style 0.35, speed 1.08 (los ajustes de
   `dia21_cochinillo_asado/receta.json`) + `atempo` en local con `retempo.py` (copia del día 21). **Cambio:** `atempo`
   **1.20** en vez de 1.15: con 1.15 el vídeo salía de unos 133 s (palabras largas: «prefermento», «ralladuras»…). Sin voces
   nuevas. **ElevenLabs: 2.166 caracteres en total** (1.683 de la primera pasada de las 13 escenas + 483 al acortar el
-  gancho, los ingredientes y la chantilly para entrar en 100–125 s). Bajo el límite de 2.500.
+  gancho, los ingredientes y la chantilly para entrar en 100–125 s). Bajo el límite de 2.500. pero **por encima del «guion + 10 %»** del aviso de gasto que llegó durante la producción (guion final: 1.661 caracteres → tope recomendado ≈ 1.827; gasto real +30 %): el aviso llegó con la voz ya generada y no se ha regenerado nada después.
 - **Música:** propia (`music.py`), del mismo tipo que la de los días 9, 19 y 21: bossa lenta de piano eléctrico, contrabajo
   y escobillas a **92 bpm**, `volume` 0.28, con otra progresión (Fmaj9 · Dm9 · Gm9 · C13) y otra melodía.
-- **Masterizado (`master.py`, copia del día 19):** @MASTER@
+- **Masterizado (`master.py`, copia del día 19):** `build.py` dejaba −15,3 LUFS y −1,3 dBTP; ganancia +2,2 dB y limitador (`alimiter` con sobremuestreo ×4, techo −2 dBFS) y remux sin recodificar el vídeo. Resultado tras el AAC: −14,1 LUFS, −1,8 dBTP.
 - **Estilo:** tema `RX` «Noche de Reyes XO»: ciruela de medianoche con luces desenfocadas y estrellas que titilan (lejos de
   los bordes), rosa guayaba, oro de brioche y verde lima. Títulos en DM Serif Display, cifras en Inter 800 (chips,
   esferas 40 ºC · 30 min · 10 min · 2–3 h · 1 h · 2 h · 200 ºC/10 min · 180 ºC/15–20 min, ingredientes y resumen).
@@ -180,7 +180,7 @@ Toque XO:
   David Martin.
 - **Música:** mismo tipo, tempo (92 bpm) y volumen (0.28) que el día 9; cambian progresión y melodía. Día 10: 88 bpm.
 - **Escenas:** 13, mismo reparto que el día 9 (gancho, ingredientes, 1 escena de truco, 8 pasos, resumen, cierre).
-- **Ritmo:** @DUR@ s / @WORDS@ palabras. Días 7, 8, 9 y 10: 119,7 / 296, 125,1 / 307, 117,5 / 283 y 115,3 / 303.
+- **Ritmo:** 120,4 s / 303 palabras. Días 7, 8, 9 y 10: 119,7 / 296, 125,1 / 307, 117,5 / 283 y 115,3 / 303.
 - **Volumen:** `master.py` del día 19 con limitador (los días 7–10, solo el `loudnorm` de `build.py`, ≈ −14,8 LUFS).
 - **Gancho con chef y estrellas:** primera vez en el formato largo de la serie (experimento del dueño); los días 7–10 no
   nombran estrellas. La atribución es «inspirado en», como pide el calendario cuando la receta no se puede verificar.
