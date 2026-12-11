@@ -56,8 +56,8 @@ Dora 200 g de recortes de carne en 2 cdas. de aceite. 4 chalotas en láminas, 12
 - **Estructura (13 escenas):** gancho → ingredientes → «Primero, el truco» → 8 pasos numerados (víspera en film, sellar,
   duxelles, hojaldre en frío, jamón y duxelles, enrollar y enfriar, hojaldre y yema, horno y reposo) → resumen «Todo en
   una pantalla» → cierre.
-- **Vídeo final:** `dia20_solomillo_wellington.mp4`, 1080×1920, 30 fps, **DUR s**, **LUFS LUFS**, pico real **TP dBTP**.
-  **307 palabras** de voz. Revisado en fotogramas cada 8–10 s (y el 0) reducidos a 300 px: portada completa en el
+- **Vídeo final:** `dia20_solomillo_wellington.mp4`, 1080×1920, 30 fps, **119,5 s**, **−14,1 LUFS**, pico real **−1,9 dBTP**.
+  **307 palabras** de voz. Revisado en fotogramas a 0, 1, 9, 18… 116 s (y los finales de escena) reducidos a 300 px: portada completa en el
   fotograma 0, ningún texto tapado, cifras legibles (chips, esferas 30–60 s · 10 min · 30 min · 200 °C · 15–20 min,
   resumen), voz y rótulos sincronizados.
 - **Resumen:** `minDur` 8, 9 filas; las filas terminan de entrar hacia 107,6 s y queda limpio unos 5 s, hasta 112,6 s.
@@ -69,7 +69,8 @@ Dora 200 g de recortes de carne en 2 cdas. de aceite. 4 chalotas en láminas, 12
   contrabajo y escobillas a **92 bpm**, `volume` 0.26 (el del pollo), con otra progresión (Ebmaj9 · Cm9 · Fm9 · Bb13) y
   otra melodía.
 - **Masterizado:** `master.py` copiado del día 19 (ganancia a −14 LUFS + limitador con sobremuestreo ×4, techo −2 dBFS,
-  remux sin recodificar el vídeo). MASTER
+  remux sin recodificar el vídeo). `build.py` dejaba −14,4 LUFS y −1,2 dBTP; tras el limitador y el AAC,
+  −14,1 LUFS y −1,9 dBTP.
 - **Estilo:** tema `WL` «comedor de gala»: verde botella muy oscuro con luces cálidas desenfocadas, dorado de hojaldre,
   crema y el rosa del corte. Títulos en DM Serif Display, cifras en Inter 800. Ilustraciones propias: Wellington dorado
   con greca sobre tabla y el corte en sección (hojaldre › jamón › duxelles › carne rosa), el corte que se monta capa a capa
@@ -134,7 +135,7 @@ https://www.yahoo.com/lifestyle/articles/dined-gordon-ramsays-hells-kitchen-1921
   `atempo` 1.15); los días 7 y 8 no tenían ese tratamiento. Día 9: Gonzalo Varela; día 10: David Martin.
 - **Música:** mismo tipo y tempo (92 bpm) que el día 9; volumen 0.26 (día 9: 0.28); otra progresión y melodía. Día 10: 88 bpm.
 - **Escenas:** 13, mismo reparto que el día 9 (gancho, ingredientes, 1 escena de truco, 8 pasos, resumen, cierre).
-- **Ritmo:** DUR s / 307 palabras. Días 7, 8, 9 y 10: 119,7 / 296, 125,1 / 307, 117,5 / 283 y 115,3 / 303.
+- **Ritmo:** 119,5 s / 307 palabras (2,57 palabras/s). Días 7, 8, 9 y 10: 119,7 / 296, 125,1 / 307, 117,5 / 283 y 115,3 / 303.
 - **Volumen:** `master.py` con limitador (del día 19); los días 7–10 usan solo el `loudnorm` de `build.py`.
 - **Gancho con nombre de chef** en el título de la portada (el día 8 nombraba a La Viña solo en la voz).
 - **Resumen:** `minDur` 8 (como los días 7, 8 y 10). **Fondo:** oscuro (como el 10). Plato salado, como 7, 9 y 10.
