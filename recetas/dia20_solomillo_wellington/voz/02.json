@@ -1,0 +1,77 @@
+{
+ "key": "dea4b1117d3bda67b64070fcc34227c496ed2f33",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.199
+  },
+  {
+   "w": "cuatro,",
+   "start": 0.27,
+   "end": 0.865
+  },
+  {
+   "w": "salen",
+   "start": 1.067,
+   "end": 1.41
+  },
+  {
+   "w": "dos",
+   "start": 1.461,
+   "end": 1.623
+  },
+  {
+   "w": "Wellington.",
+   "start": 1.693,
+   "end": 2.4
+  },
+  {
+   "w": "Guarda",
+   "start": 2.503,
+   "end": 2.857
+  },
+  {
+   "w": "el",
+   "start": 2.877,
+   "end": 2.927
+  },
+  {
+   "w": "vídeo:",
+   "start": 2.977,
+   "end": 3.503
+  },
+  {
+   "w": "las",
+   "start": 3.765,
+   "end": 3.937
+  },
+  {
+   "w": "cantidades,",
+   "start": 4.007,
+   "end": 4.865
+  },
+  {
+   "w": "en",
+   "start": 4.906,
+   "end": 5.017
+  },
+  {
+   "w": "la",
+   "start": 5.067,
+   "end": 5.138
+  },
+  {
+   "w": "descripción.",
+   "start": 5.189,
+   "end": 6.122
+  }
+ ],
+ "chars": 86,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 7.802,
+  "new_dur": 6.122
+ }
+}

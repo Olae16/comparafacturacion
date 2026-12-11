@@ -1,0 +1,157 @@
+{
+ "key": "e718988d97796357c1676f2085a495e8b4616bca",
+ "words": [
+  {
+   "w": "Pinta",
+   "start": 0.0,
+   "end": 0.343
+  },
+  {
+   "w": "el",
+   "start": 0.363,
+   "end": 0.414
+  },
+  {
+   "w": "hojaldre",
+   "start": 0.475,
+   "end": 0.889
+  },
+  {
+   "w": "con",
+   "start": 0.939,
+   "end": 1.07
+  },
+  {
+   "w": "dos",
+   "start": 1.121,
+   "end": 1.292
+  },
+  {
+   "w": "yemas,",
+   "start": 1.353,
+   "end": 1.935
+  },
+  {
+   "w": "una",
+   "start": 2.014,
+   "end": 2.196
+  },
+  {
+   "w": "cucharada",
+   "start": 2.247,
+   "end": 2.751
+  },
+  {
+   "w": "de",
+   "start": 2.812,
+   "end": 2.883
+  },
+  {
+   "w": "agua",
+   "start": 2.953,
+   "end": 3.286
+  },
+  {
+   "w": "y",
+   "start": 3.357,
+   "end": 3.428
+  },
+  {
+   "w": "sal.",
+   "start": 3.529,
+   "end": 3.973
+  },
+  {
+   "w": "Quita",
+   "start": 4.067,
+   "end": 4.35
+  },
+  {
+   "w": "el",
+   "start": 4.38,
+   "end": 4.44
+  },
+  {
+   "w": "film,",
+   "start": 4.511,
+   "end": 4.976
+  },
+  {
+   "w": "envuelve",
+   "start": 5.006,
+   "end": 5.42
+  },
+  {
+   "w": "la",
+   "start": 5.46,
+   "end": 5.55
+  },
+  {
+   "w": "carne,",
+   "start": 5.611,
+   "end": 6.146
+  },
+  {
+   "w": "recorta",
+   "start": 6.237,
+   "end": 6.702
+  },
+  {
+   "w": "y",
+   "start": 6.742,
+   "end": 6.763
+  },
+  {
+   "w": "vuelve",
+   "start": 6.803,
+   "end": 7.035
+  },
+  {
+   "w": "a",
+   "start": 7.065,
+   "end": 7.085
+  },
+  {
+   "w": "pintar.",
+   "start": 7.126,
+   "end": 7.701
+  },
+  {
+   "w": "Tapado,",
+   "start": 7.838,
+   "end": 8.505
+  },
+  {
+   "w": "treinta",
+   "start": 8.556,
+   "end": 8.909
+  },
+  {
+   "w": "minutos",
+   "start": 8.949,
+   "end": 9.323
+  },
+  {
+   "w": "más",
+   "start": 9.383,
+   "end": 9.524
+  },
+  {
+   "w": "de",
+   "start": 9.565,
+   "end": 9.625
+  },
+  {
+   "w": "nevera.",
+   "start": 9.676,
+   "end": 10.209
+  }
+ ],
+ "chars": 161,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 13.003,
+  "new_dur": 10.209
+ }
+}

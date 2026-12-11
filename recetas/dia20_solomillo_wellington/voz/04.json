@@ -1,0 +1,122 @@
+{
+ "key": "1200408312dad54b81602089e8bda36e2b0f2463",
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.142
+  },
+  {
+   "w": "víspera,",
+   "start": 0.192,
+   "end": 0.813
+  },
+  {
+   "w": "envuelve",
+   "start": 0.876,
+   "end": 1.38
+  },
+  {
+   "w": "cada",
+   "start": 1.43,
+   "end": 1.663
+  },
+  {
+   "w": "solomillo",
+   "start": 1.713,
+   "end": 2.309
+  },
+  {
+   "w": "en",
+   "start": 2.4,
+   "end": 2.511
+  },
+  {
+   "w": "tres",
+   "start": 2.582,
+   "end": 2.794
+  },
+  {
+   "w": "capas",
+   "start": 2.864,
+   "end": 3.157
+  },
+  {
+   "w": "de",
+   "start": 3.208,
+   "end": 3.278
+  },
+  {
+   "w": "film,",
+   "start": 3.349,
+   "end": 3.863
+  },
+  {
+   "w": "bien",
+   "start": 4.036,
+   "end": 4.257
+  },
+  {
+   "w": "apretado,",
+   "start": 4.318,
+   "end": 5.076
+  },
+  {
+   "w": "y",
+   "start": 5.247,
+   "end": 5.297
+  },
+  {
+   "w": "a",
+   "start": 5.368,
+   "end": 5.388
+  },
+  {
+   "w": "la",
+   "start": 5.438,
+   "end": 5.51
+  },
+  {
+   "w": "nevera",
+   "start": 5.56,
+   "end": 5.883
+  },
+  {
+   "w": "toda",
+   "start": 5.943,
+   "end": 6.165
+  },
+  {
+   "w": "la",
+   "start": 6.206,
+   "end": 6.277
+  },
+  {
+   "w": "noche:",
+   "start": 6.337,
+   "end": 6.892
+  },
+  {
+   "w": "así",
+   "start": 6.943,
+   "end": 7.196
+  },
+  {
+   "w": "coge",
+   "start": 7.256,
+   "end": 7.468
+  },
+  {
+   "w": "forma.",
+   "start": 7.529,
+   "end": 8.043
+  }
+ ],
+ "chars": 118,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 10.031,
+  "new_dur": 8.043
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "key": "5c88040b2da3fe746c2376d336a2e61692a9de3a",
+ "words": [
+  {
+   "w": "Quita",
+   "start": 0.0,
+   "end": 0.263
+  },
+  {
+   "w": "el",
+   "start": 0.292,
+   "end": 0.343
+  },
+  {
+   "w": "film",
+   "start": 0.434,
+   "end": 0.737
+  },
+  {
+   "w": "y",
+   "start": 0.857,
+   "end": 0.948
+  },
+  {
+   "w": "sella",
+   "start": 1.038,
+   "end": 1.29
+  },
+  {
+   "w": "la",
+   "start": 1.351,
+   "end": 1.432
+  },
+  {
+   "w": "carne",
+   "start": 1.483,
+   "end": 1.755
+  },
+  {
+   "w": "en",
+   "start": 1.776,
+   "end": 1.816
+  },
+  {
+   "w": "sartén",
+   "start": 1.866,
+   "end": 2.21
+  },
+  {
+   "w": "muy",
+   "start": 2.25,
+   "end": 2.381
+  },
+  {
+   "w": "caliente,",
+   "start": 2.431,
+   "end": 3.017
+  },
+  {
+   "w": "con",
+   "start": 3.048,
+   "end": 3.189
+  },
+  {
+   "w": "poco",
+   "start": 3.259,
+   "end": 3.491
+  },
+  {
+   "w": "aceite:",
+   "start": 3.542,
+   "end": 4.218
+  },
+  {
+   "w": "de",
+   "start": 4.338,
+   "end": 4.439
+  },
+  {
+   "w": "treinta",
+   "start": 4.51,
+   "end": 4.874
+  },
+  {
+   "w": "a",
+   "start": 4.894,
+   "end": 4.944
+  },
+  {
+   "w": "sesenta",
+   "start": 5.004,
+   "end": 5.449
+  },
+  {
+   "w": "segundos,",
+   "start": 5.51,
+   "end": 6.17
+  },
+  {
+   "w": "dorada",
+   "start": 6.271,
+   "end": 6.656
+  },
+  {
+   "w": "por",
+   "start": 6.696,
+   "end": 6.817
+  },
+  {
+   "w": "fuera",
+   "start": 6.888,
+   "end": 7.18
+  },
+  {
+   "w": "y",
+   "start": 7.271,
+   "end": 7.342
+  },
+  {
+   "w": "cruda",
+   "start": 7.433,
+   "end": 7.725
+  },
+  {
+   "w": "por",
+   "start": 7.776,
+   "end": 7.907
+  },
+  {
+   "w": "dentro.",
+   "start": 7.968,
+   "end": 8.463
+  },
+  {
+   "w": "Que",
+   "start": 8.567,
+   "end": 8.698
+  },
+  {
+   "w": "se",
+   "start": 8.769,
+   "end": 8.839
+  },
+  {
+   "w": "enfríe.",
+   "start": 8.859,
+   "end": 9.418
+  }
+ ],
+ "chars": 154,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 12.307,
+  "new_dur": 9.417
+ }
+}

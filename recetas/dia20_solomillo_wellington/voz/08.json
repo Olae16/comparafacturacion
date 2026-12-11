@@ -1,0 +1,102 @@
+{
+ "key": "f0fe7508c6af6821c574694199c64851347a6265",
+ "words": [
+  {
+   "w": "Sobre",
+   "start": 0.0,
+   "end": 0.403
+  },
+  {
+   "w": "film,",
+   "start": 0.495,
+   "end": 0.959
+  },
+  {
+   "w": "cuatro",
+   "start": 1.1,
+   "end": 1.484
+  },
+  {
+   "w": "lonchas",
+   "start": 1.535,
+   "end": 1.877
+  },
+  {
+   "w": "de",
+   "start": 1.929,
+   "end": 1.989
+  },
+  {
+   "w": "jamón",
+   "start": 2.039,
+   "end": 2.332
+  },
+  {
+   "w": "de",
+   "start": 2.393,
+   "end": 2.463
+  },
+  {
+   "w": "Parma,",
+   "start": 2.523,
+   "end": 3.009
+  },
+  {
+   "w": "un",
+   "start": 3.11,
+   "end": 3.21
+  },
+  {
+   "w": "poco",
+   "start": 3.281,
+   "end": 3.523
+  },
+  {
+   "w": "montadas,",
+   "start": 3.574,
+   "end": 4.291
+  },
+  {
+   "w": "y",
+   "start": 4.35,
+   "end": 4.41
+  },
+  {
+   "w": "encima,",
+   "start": 4.481,
+   "end": 5.117
+  },
+  {
+   "w": "la",
+   "start": 5.208,
+   "end": 5.309
+  },
+  {
+   "w": "mitad",
+   "start": 5.36,
+   "end": 5.632
+  },
+  {
+   "w": "de",
+   "start": 5.652,
+   "end": 5.713
+  },
+  {
+   "w": "la",
+   "start": 5.763,
+   "end": 5.834
+  },
+  {
+   "w": "duxelles.",
+   "start": 5.884,
+   "end": 6.476
+  }
+ ],
+ "chars": 98,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 8.127,
+  "new_dur": 6.476
+ }
+}

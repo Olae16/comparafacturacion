@@ -1,0 +1,202 @@
+{
+ "key": "93f4779beeb13f4d7a19455c646bf24c8ce476b5",
+ "words": [
+  {
+   "w": "Marca",
+   "start": 0.0,
+   "end": 0.343
+  },
+  {
+   "w": "el",
+   "start": 0.363,
+   "end": 0.414
+  },
+  {
+   "w": "hojaldre",
+   "start": 0.475,
+   "end": 0.939
+  },
+  {
+   "w": "sin",
+   "start": 0.99,
+   "end": 1.13
+  },
+  {
+   "w": "cortarlo,",
+   "start": 1.191,
+   "end": 1.827
+  },
+  {
+   "w": "pinta",
+   "start": 1.848,
+   "end": 2.15
+  },
+  {
+   "w": "otra",
+   "start": 2.181,
+   "end": 2.383
+  },
+  {
+   "w": "vez",
+   "start": 2.443,
+   "end": 2.696
+  },
+  {
+   "w": "y",
+   "start": 3.009,
+   "end": 3.069
+  },
+  {
+   "w": "al",
+   "start": 3.14,
+   "end": 3.25
+  },
+  {
+   "w": "horno",
+   "start": 3.301,
+   "end": 3.563
+  },
+  {
+   "w": "a",
+   "start": 3.655,
+   "end": 3.725
+  },
+  {
+   "w": "doscientos",
+   "start": 3.786,
+   "end": 4.341
+  },
+  {
+   "w": "grados,",
+   "start": 4.402,
+   "end": 4.909
+  },
+  {
+   "w": "de",
+   "start": 5.017,
+   "end": 5.128
+  },
+  {
+   "w": "quince",
+   "start": 5.198,
+   "end": 5.542
+  },
+  {
+   "w": "a",
+   "start": 5.592,
+   "end": 5.623
+  },
+  {
+   "w": "veinte",
+   "start": 5.663,
+   "end": 5.965
+  },
+  {
+   "w": "minutos,",
+   "start": 6.017,
+   "end": 6.683
+  },
+  {
+   "w": "hasta",
+   "start": 6.884,
+   "end": 7.187
+  },
+  {
+   "w": "que",
+   "start": 7.248,
+   "end": 7.338
+  },
+  {
+   "w": "se",
+   "start": 7.399,
+   "end": 7.52
+  },
+  {
+   "w": "dore.",
+   "start": 7.581,
+   "end": 7.995
+  },
+  {
+   "w": "Reposa",
+   "start": 8.176,
+   "end": 8.59
+  },
+  {
+   "w": "diez",
+   "start": 8.64,
+   "end": 8.811
+  },
+  {
+   "w": "minutos",
+   "start": 8.883,
+   "end": 9.286
+  },
+  {
+   "w": "antes",
+   "start": 9.347,
+   "end": 9.61
+  },
+  {
+   "w": "de",
+   "start": 9.63,
+   "end": 9.69
+  },
+  {
+   "w": "cortar.",
+   "start": 9.75,
+   "end": 10.286
+  },
+  {
+   "w": "Queda",
+   "start": 10.488,
+   "end": 10.76
+  },
+  {
+   "w": "poco",
+   "start": 10.821,
+   "end": 11.093
+  },
+  {
+   "w": "hecho:",
+   "start": 11.143,
+   "end": 11.658
+  },
+  {
+   "w": "un",
+   "start": 11.834,
+   "end": 11.945
+  },
+  {
+   "w": "termómetro",
+   "start": 12.006,
+   "end": 12.571
+  },
+  {
+   "w": "te",
+   "start": 12.622,
+   "end": 12.712
+  },
+  {
+   "w": "dice",
+   "start": 12.763,
+   "end": 13.005
+  },
+  {
+   "w": "cómo",
+   "start": 13.066,
+   "end": 13.288
+  },
+  {
+   "w": "va.",
+   "start": 13.338,
+   "end": 13.757
+  }
+ ],
+ "chars": 211,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 16.486,
+  "new_dur": 13.757
+ }
+}

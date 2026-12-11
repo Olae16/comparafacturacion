@@ -1,0 +1,439 @@
+{
+ "slug": "dia20_solomillo_wellington",
+ "name": "Día 20 · Solomillo Wellington (formato largo)",
+ "theme": "WL",
+ "voice": {
+  "id": "HIboPuuVSCxtUQGPBv0v",
+  "name": "Gloria - Warm, Charismatic & Engaging",
+  "settings": {
+   "stability": 0.5,
+   "style": 0.3,
+   "speed": 1.07
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "volume": 0.26
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 20 · 24 recetas de Navidad",
+   "title": "El Wellington<br>*de Gordon Ramsay*",
+   "titleSize": 104,
+   "sub": "el hojaldre que no se empapa",
+   "subTop": 570,
+   "illus": {
+    "type": "plato",
+    "instant": true,
+    "top": 700
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.6
+    }
+   ],
+   "vo": "El Wellington de Gordon Ramsay, con su receta, y un hojaldre que no se empapa: hay que quitar el agua antes de envolver."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 4 personas · salen 2",
+   "title": "Ingredientes",
+   "cardTop": 420,
+   "subs": false,
+   "minDur": 7,
+   "groups": [
+    {
+     "name": "El Wellington",
+     "items": [
+      [
+       "🥩",
+       "<b>2</b> solomillos de ternera de <b>400 g</b>"
+      ],
+      [
+       "🍄",
+       "<b>500 g</b> de setas variadas"
+      ],
+      [
+       "🌿",
+       "<b>1</b> ramita de tomillo (las hojas)"
+      ],
+      [
+       "🥓",
+       "<b>8</b> lonchas de jamón de Parma"
+      ],
+      [
+       "🥐",
+       "<b>500 g</b> de hojaldre"
+      ],
+      [
+       "🥚",
+       "<b>2</b> yemas + <b>1</b> cda. de agua"
+      ],
+      [
+       "🫒",
+       "Aceite de oliva, sal y pimienta"
+      ]
+     ]
+    }
+   ],
+   "vo": "Para cuatro, salen dos Wellington. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "title": "Fuera *el agua*",
+   "chips": [
+    [
+     "🍄",
+     "setas sin agua"
+    ],
+    [
+     "🥩",
+     "carne sellada y fría"
+    ],
+    [
+     "❄️",
+     "nevera entre capas"
+    ]
+   ],
+   "illus": {
+    "type": "truco",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.75,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Primero, el truco. Lo que empapa el hojaldre es el agua. Por eso: setas sin nada de agua, carne sellada y fría, y nevera entre capa y capa.",
+   "trick": true,
+   "badge": "Primero, el truco"
+  },
+  {
+   "type": "step",
+   "title": "La víspera, *en film*",
+   "chips": [
+    [
+     "🎞️",
+     "<span><b>3</b> capas, apretado</span>"
+    ],
+    [
+     "🌙",
+     "toda la noche"
+    ]
+   ],
+   "illus": {
+    "type": "film",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.7
+    }
+   ],
+   "vo": "La víspera, envuelve cada solomillo en tres capas de film, bien apretado, y a la nevera toda la noche: así coge forma."
+  },
+  {
+   "type": "step",
+   "title": "Sellar, *muy rápido*",
+   "chips": [
+    [
+     "🔥",
+     "sartén muy caliente"
+    ],
+    [
+     "⏱️",
+     "<span><b>30–60 s</b>, y a enfriar</span>"
+    ]
+   ],
+   "illus": {
+    "type": "sellar",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.12,
+     "durFrac": 0.6,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Quita el film y sella la carne en sartén muy caliente, con poco aceite: de treinta a sesenta segundos, dorada por fuera y cruda por dentro. Que se enfríe."
+  },
+  {
+   "type": "step",
+   "title": "Duxelles, *sin agua*",
+   "chips": [
+    [
+     "🍄",
+     "<span><b>500 g</b>, muy picadas</span>"
+    ],
+    [
+     "⏱️",
+     "<span><b>10 min</b>, fuego fuerte</span>"
+    ]
+   ],
+   "illus": {
+    "type": "duxelles",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.08,
+     "gain": 0.45
+    },
+    {
+     "type": "knife",
+     "at": 0.13,
+     "gain": 0.45
+    },
+    {
+     "type": "sizzle",
+     "at": 0.25,
+     "durFrac": 0.5,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Ahora, la duxelles: medio kilo de setas muy picadas, con aceite, tomillo, sal y pimienta. Cuando suelten el jugo, unos diez minutos a fuego fuerte, hasta que no quede agua. Y a enfriar."
+  },
+  {
+   "type": "step",
+   "title": "Hojaldre, *en frío*",
+   "chips": [
+    [
+     "✂️",
+     "en dos mitades"
+    ],
+    [
+     "❄️",
+     "estirado, a la nevera"
+    ]
+   ],
+   "illus": {
+    "type": "hojaldre",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.25,
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Corta el hojaldre en dos y estira cada mitad hasta que pueda envolver un solomillo. A la nevera."
+  },
+  {
+   "type": "step",
+   "title": "Jamón *y duxelles*",
+   "chips": [
+    [
+     "🥓",
+     "<span><b>4</b> lonchas, montadas</span>"
+    ],
+    [
+     "🍄",
+     "<span>la mitad de la duxelles</span>"
+    ]
+   ],
+   "illus": {
+    "type": "jamon",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.5
+    }
+   ],
+   "vo": "Sobre film, cuatro lonchas de jamón de Parma, un poco montadas, y encima, la mitad de la duxelles."
+  },
+  {
+   "type": "step",
+   "title": "Enrolla *y enfría*",
+   "chips": [
+    [
+     "🍬",
+     "cerrado como un caramelo"
+    ],
+    [
+     "❄️",
+     "<span><b>30 min</b> como mínimo</span>"
+    ]
+   ],
+   "illus": {
+    "type": "enrollar",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3,
+     "gain": 0.35
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Salpimienta la carne, ponla encima y enróllala con el film. Cierra los extremos como un caramelo y, a la nevera, al menos treinta minutos."
+  },
+  {
+   "type": "step",
+   "title": "Hojaldre *y yema*",
+   "chips": [
+    [
+     "🥚",
+     "<span><b>2</b> yemas + agua y sal</span>"
+    ],
+    [
+     "❄️",
+     "<span><b>30 min</b> más, tapado</span>"
+    ]
+   ],
+   "illus": {
+    "type": "envolver",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.55,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Pinta el hojaldre con dos yemas, una cucharada de agua y sal. Quita el film, envuelve la carne, recorta y vuelve a pintar. Tapado, treinta minutos más de nevera."
+  },
+  {
+   "type": "step",
+   "title": "Al horno, *a 200 °C*",
+   "chips": [
+    [
+     "⏱️",
+     "<span><b>15–20 min</b>, dorado</span>"
+    ],
+    [
+     "😴",
+     "<span><b>10 min</b> de reposo</span>"
+    ]
+   ],
+   "illus": {
+    "type": "horno",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.15,
+     "gain": 0.35
+    },
+    {
+     "type": "ding",
+     "at": 0.55,
+     "gain": 0.45
+    },
+    {
+     "type": "knife",
+     "at": 0.85,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Marca el hojaldre sin cortarlo, pinta otra vez y al horno a doscientos grados, de quince a veinte minutos, hasta que se dore. Reposa diez minutos antes de cortar. Queda poco hecho: un termómetro te dice cómo va."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "Víspera",
+     "Film, <b>3</b> capas, nevera"
+    ],
+    [
+     "30–60 s",
+     "Sellar y enfriar"
+    ],
+    [
+     "10 min",
+     "Setas sin agua"
+    ],
+    [
+     "Hojaldre",
+     "En dos, a la nevera"
+    ],
+    [
+     "4 lonchas",
+     "Jamón + duxelles"
+    ],
+    [
+     "30 min",
+     "Enrollado, en nevera"
+    ],
+    [
+     "30 min",
+     "Hojaldre y yema"
+    ],
+    [
+     "200 °C",
+     "<b>15–20 min</b>, dorado"
+    ],
+    [
+     "10 min",
+     "Reposo y a cortar"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo, y la salsa de vino tinto, en la descripción. Guarda el vídeo."
+  },
+  {
+   "type": "outro",
+   "title": "¡Que *aproveche*!",
+   "titleSize": 130,
+   "emoji": "🥩",
+   "emojiTop": 900,
+   "sub": "Mándaselo a quien dice que el Wellington es muy difícil",
+   "subTop": 1110,
+   "vo": "Mándaselo a quien dice que el Wellington es muy difícil. Y mañana, otra receta de Navidad."
+  }
+ ]
+}

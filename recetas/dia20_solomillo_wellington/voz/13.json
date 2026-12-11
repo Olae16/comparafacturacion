@@ -1,0 +1,92 @@
+{
+ "key": "0e1008d9ac112514930e21ffb960bad71ed49124",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.616
+  },
+  {
+   "w": "a",
+   "start": 0.657,
+   "end": 0.677
+  },
+  {
+   "w": "quien",
+   "start": 0.727,
+   "end": 0.889
+  },
+  {
+   "w": "dice",
+   "start": 0.949,
+   "end": 1.161
+  },
+  {
+   "w": "que",
+   "start": 1.211,
+   "end": 1.282
+  },
+  {
+   "w": "el",
+   "start": 1.303,
+   "end": 1.353
+  },
+  {
+   "w": "Wellington",
+   "start": 1.413,
+   "end": 1.827
+  },
+  {
+   "w": "es",
+   "start": 1.888,
+   "end": 1.958
+  },
+  {
+   "w": "muy",
+   "start": 2.019,
+   "end": 2.17
+  },
+  {
+   "w": "difícil.",
+   "start": 2.211,
+   "end": 2.83
+  },
+  {
+   "w": "Y",
+   "start": 2.856,
+   "end": 2.947
+  },
+  {
+   "w": "mañana,",
+   "start": 3.037,
+   "end": 3.573
+  },
+  {
+   "w": "otra",
+   "start": 3.633,
+   "end": 3.937
+  },
+  {
+   "w": "receta",
+   "start": 3.997,
+   "end": 4.36
+  },
+  {
+   "w": "de",
+   "start": 4.401,
+   "end": 4.471
+  },
+  {
+   "w": "Navidad.",
+   "start": 4.522,
+   "end": 5.035
+  }
+ ],
+ "chars": 90,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 6.316,
+  "new_dur": 5.035
+ }
+}

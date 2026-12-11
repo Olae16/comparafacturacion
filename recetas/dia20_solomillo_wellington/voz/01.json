@@ -1,0 +1,127 @@
+{
+ "key": "b7862a30ef00898a8249a0a85aeac60b19819297",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.143
+  },
+  {
+   "w": "Wellington",
+   "start": 0.213,
+   "end": 0.677
+  },
+  {
+   "w": "de",
+   "start": 0.729,
+   "end": 0.799
+  },
+  {
+   "w": "Gordon",
+   "start": 0.859,
+   "end": 1.183
+  },
+  {
+   "w": "Ramsay,",
+   "start": 1.273,
+   "end": 1.761
+  },
+  {
+   "w": "con",
+   "start": 1.812,
+   "end": 1.973
+  },
+  {
+   "w": "su",
+   "start": 2.034,
+   "end": 2.145
+  },
+  {
+   "w": "receta,",
+   "start": 2.216,
+   "end": 2.83
+  },
+  {
+   "w": "y",
+   "start": 2.901,
+   "end": 2.942
+  },
+  {
+   "w": "un",
+   "start": 3.032,
+   "end": 3.123
+  },
+  {
+   "w": "hojaldre",
+   "start": 3.163,
+   "end": 3.598
+  },
+  {
+   "w": "que",
+   "start": 3.649,
+   "end": 3.719
+  },
+  {
+   "w": "no",
+   "start": 3.77,
+   "end": 3.85
+  },
+  {
+   "w": "se",
+   "start": 3.91,
+   "end": 3.982
+  },
+  {
+   "w": "empapa:",
+   "start": 4.002,
+   "end": 4.567
+  },
+  {
+   "w": "hay",
+   "start": 4.743,
+   "end": 4.884
+  },
+  {
+   "w": "que",
+   "start": 4.944,
+   "end": 5.025
+  },
+  {
+   "w": "quitar",
+   "start": 5.096,
+   "end": 5.389
+  },
+  {
+   "w": "el",
+   "start": 5.439,
+   "end": 5.5
+  },
+  {
+   "w": "agua",
+   "start": 5.59,
+   "end": 5.803
+  },
+  {
+   "w": "antes",
+   "start": 5.823,
+   "end": 6.075
+  },
+  {
+   "w": "de",
+   "start": 6.105,
+   "end": 6.156
+  },
+  {
+   "w": "envolver.",
+   "start": 6.177,
+   "end": 6.969
+  }
+ ],
+ "chars": 120,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 8.824,
+  "new_dur": 6.968
+ }
+}

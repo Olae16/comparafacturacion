@@ -1,0 +1,132 @@
+{
+ "key": "fc0c9b8d730ccae5a522196f6243fa1c2b8f4e6f",
+ "words": [
+  {
+   "w": "Salpimienta",
+   "start": 0.0,
+   "end": 0.737
+  },
+  {
+   "w": "la",
+   "start": 0.788,
+   "end": 0.858
+  },
+  {
+   "w": "carne,",
+   "start": 0.919,
+   "end": 1.393
+  },
+  {
+   "w": "ponla",
+   "start": 1.435,
+   "end": 1.768
+  },
+  {
+   "w": "encima",
+   "start": 1.798,
+   "end": 2.303
+  },
+  {
+   "w": "y",
+   "start": 2.373,
+   "end": 2.423
+  },
+  {
+   "w": "enróllala",
+   "start": 2.495,
+   "end": 2.979
+  },
+  {
+   "w": "con",
+   "start": 3.03,
+   "end": 3.161
+  },
+  {
+   "w": "el",
+   "start": 3.222,
+   "end": 3.292
+  },
+  {
+   "w": "film.",
+   "start": 3.363,
+   "end": 3.778
+  },
+  {
+   "w": "Cierra",
+   "start": 3.851,
+   "end": 4.195
+  },
+  {
+   "w": "los",
+   "start": 4.236,
+   "end": 4.367
+  },
+  {
+   "w": "extremos",
+   "start": 4.427,
+   "end": 4.891
+  },
+  {
+   "w": "como",
+   "start": 4.952,
+   "end": 5.134
+  },
+  {
+   "w": "un",
+   "start": 5.164,
+   "end": 5.204
+  },
+  {
+   "w": "caramelo",
+   "start": 5.265,
+   "end": 5.83
+  },
+  {
+   "w": "y,",
+   "start": 6.036,
+   "end": 6.126
+  },
+  {
+   "w": "a",
+   "start": 6.147,
+   "end": 6.167
+  },
+  {
+   "w": "la",
+   "start": 6.217,
+   "end": 6.288
+  },
+  {
+   "w": "nevera,",
+   "start": 6.338,
+   "end": 6.914
+  },
+  {
+   "w": "al",
+   "start": 7.085,
+   "end": 7.217
+  },
+  {
+   "w": "menos",
+   "start": 7.288,
+   "end": 7.53
+  },
+  {
+   "w": "treinta",
+   "start": 7.59,
+   "end": 7.913
+  },
+  {
+   "w": "minutos.",
+   "start": 7.963,
+   "end": 8.6
+  }
+ ],
+ "chars": 138,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 11.006,
+  "new_dur": 8.6
+ }
+}

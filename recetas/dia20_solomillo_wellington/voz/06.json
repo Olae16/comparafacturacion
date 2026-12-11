@@ -1,0 +1,177 @@
+{
+ "key": "c1974f8cca37c4a43f926218609ae5a6e8b6ce40",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.616
+  },
+  {
+   "w": "la",
+   "start": 0.817,
+   "end": 0.919
+  },
+  {
+   "w": "duxelles:",
+   "start": 0.97,
+   "end": 1.565
+  },
+  {
+   "w": "medio",
+   "start": 1.877,
+   "end": 2.181
+  },
+  {
+   "w": "kilo",
+   "start": 2.231,
+   "end": 2.463
+  },
+  {
+   "w": "de",
+   "start": 2.514,
+   "end": 2.584
+  },
+  {
+   "w": "setas",
+   "start": 2.655,
+   "end": 2.958
+  },
+  {
+   "w": "muy",
+   "start": 3.018,
+   "end": 3.17
+  },
+  {
+   "w": "picadas,",
+   "start": 3.23,
+   "end": 3.865
+  },
+  {
+   "w": "con",
+   "start": 3.902,
+   "end": 4.063
+  },
+  {
+   "w": "aceite,",
+   "start": 4.134,
+   "end": 4.649
+  },
+  {
+   "w": "tomillo,",
+   "start": 4.699,
+   "end": 5.244
+  },
+  {
+   "w": "sal",
+   "start": 5.275,
+   "end": 5.517
+  },
+  {
+   "w": "y",
+   "start": 5.577,
+   "end": 5.629
+  },
+  {
+   "w": "pimienta.",
+   "start": 5.699,
+   "end": 6.396
+  },
+  {
+   "w": "Cuando",
+   "start": 6.622,
+   "end": 6.924
+  },
+  {
+   "w": "suelten",
+   "start": 6.975,
+   "end": 7.308
+  },
+  {
+   "w": "el",
+   "start": 7.369,
+   "end": 7.43
+  },
+  {
+   "w": "jugo,",
+   "start": 7.5,
+   "end": 7.987
+  },
+  {
+   "w": "unos",
+   "start": 8.069,
+   "end": 8.331
+  },
+  {
+   "w": "diez",
+   "start": 8.382,
+   "end": 8.533
+  },
+  {
+   "w": "minutos",
+   "start": 8.583,
+   "end": 8.947
+  },
+  {
+   "w": "a",
+   "start": 8.997,
+   "end": 9.017
+  },
+  {
+   "w": "fuego",
+   "start": 9.069,
+   "end": 9.301
+  },
+  {
+   "w": "fuerte,",
+   "start": 9.361,
+   "end": 9.876
+  },
+  {
+   "w": "hasta",
+   "start": 9.926,
+   "end": 10.199
+  },
+  {
+   "w": "que",
+   "start": 10.25,
+   "end": 10.32
+  },
+  {
+   "w": "no",
+   "start": 10.381,
+   "end": 10.471
+  },
+  {
+   "w": "quede",
+   "start": 10.532,
+   "end": 10.754
+  },
+  {
+   "w": "agua.",
+   "start": 10.815,
+   "end": 11.198
+  },
+  {
+   "w": "Y",
+   "start": 11.34,
+   "end": 11.41
+  },
+  {
+   "w": "a",
+   "start": 11.471,
+   "end": 11.491
+  },
+  {
+   "w": "enfriar.",
+   "start": 11.531,
+   "end": 12.13
+  }
+ ],
+ "chars": 185,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 14.721,
+  "new_dur": 12.13
+ }
+}

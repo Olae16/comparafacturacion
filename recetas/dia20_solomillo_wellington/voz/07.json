@@ -1,0 +1,102 @@
+{
+ "key": "e0b5c1770f24811234ced5e2b88e2a2783b7e278",
+ "words": [
+  {
+   "w": "Corta",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "el",
+   "start": 0.32,
+   "end": 0.381
+  },
+  {
+   "w": "hojaldre",
+   "start": 0.431,
+   "end": 0.876
+  },
+  {
+   "w": "en",
+   "start": 0.896,
+   "end": 0.956
+  },
+  {
+   "w": "dos",
+   "start": 1.017,
+   "end": 1.249
+  },
+  {
+   "w": "y",
+   "start": 1.562,
+   "end": 1.632
+  },
+  {
+   "w": "estira",
+   "start": 1.703,
+   "end": 2.026
+  },
+  {
+   "w": "cada",
+   "start": 2.087,
+   "end": 2.278
+  },
+  {
+   "w": "mitad",
+   "start": 2.329,
+   "end": 2.763
+  },
+  {
+   "w": "hasta",
+   "start": 2.814,
+   "end": 3.086
+  },
+  {
+   "w": "que",
+   "start": 3.137,
+   "end": 3.228
+  },
+  {
+   "w": "pueda",
+   "start": 3.278,
+   "end": 3.5
+  },
+  {
+   "w": "envolver",
+   "start": 3.52,
+   "end": 3.914
+  },
+  {
+   "w": "un",
+   "start": 3.975,
+   "end": 4.025
+  },
+  {
+   "w": "solomillo.",
+   "start": 4.076,
+   "end": 4.833
+  },
+  {
+   "w": "A",
+   "start": 5.033,
+   "end": 5.093
+  },
+  {
+   "w": "la",
+   "start": 5.184,
+   "end": 5.265
+  },
+  {
+   "w": "nevera.",
+   "start": 5.325,
+   "end": 5.94
+  }
+ ],
+ "chars": 96,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 7.338,
+  "new_dur": 5.939
+ }
+}
