@@ -1,0 +1,123 @@
+{
+ "key": "1f9710d55a1dec07b3afc64719f174a73200eb74",
+ "words": [
+  {
+   "w": "Cuécelo",
+   "start": 0.0,
+   "end": 0.414
+  },
+  {
+   "w": "en",
+   "start": 0.454,
+   "end": 0.515
+  },
+  {
+   "w": "agua",
+   "start": 0.576,
+   "end": 0.757
+  },
+  {
+   "w": "con",
+   "start": 0.808,
+   "end": 0.949
+  },
+  {
+   "w": "sal,",
+   "start": 1.01,
+   "end": 1.353
+  },
+  {
+   "w": "con",
+   "start": 1.524,
+   "end": 1.676
+  },
+  {
+   "w": "el",
+   "start": 1.726,
+   "end": 1.787
+  },
+  {
+   "w": "puerro",
+   "start": 1.857,
+   "end": 2.181
+  },
+  {
+   "w": "y",
+   "start": 2.201,
+   "end": 2.221
+  },
+  {
+   "w": "la",
+   "start": 2.282,
+   "end": 2.352
+  },
+  {
+   "w": "zanahoria,",
+   "start": 2.403,
+   "end": 3.069
+  },
+  {
+   "w": "unos",
+   "start": 3.14,
+   "end": 3.362
+  },
+  {
+   "w": "minutos,",
+   "start": 3.423,
+   "end": 4.078
+  },
+  {
+   "w": "hasta",
+   "start": 4.341,
+   "end": 4.603
+  },
+  {
+   "w": "que",
+   "start": 4.654,
+   "end": 4.735
+  },
+  {
+   "w": "la",
+   "start": 4.776,
+   "end": 4.846
+  },
+  {
+   "w": "carne",
+   "start": 4.897,
+   "end": 5.159
+  },
+  {
+   "w": "se",
+   "start": 5.21,
+   "end": 5.3
+  },
+  {
+   "w": "separe",
+   "start": 5.35,
+   "end": 5.704
+  },
+  {
+   "w": "sola",
+   "start": 5.764,
+   "end": 6.007
+  },
+  {
+   "w": "de",
+   "start": 6.057,
+   "end": 6.118
+  },
+  {
+   "w": "la",
+   "start": 6.158,
+   "end": 6.219
+  },
+  {
+   "w": "espina.",
+   "start": 6.239,
+   "end": 7.107
+  }
+ ],
+ "chars": 116,
+ "vo": "Cuécelo en agua con sal, con el puerro y la zanahoria, unos minutos, hasta que la carne se separe sola de la espina.",
+ "tempo": 1.15
+}

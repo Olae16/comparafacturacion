@@ -1,0 +1,93 @@
+{
+ "key": "57ed188d71857b62763ef63203b6c44cf115cb23",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.171
+  },
+  {
+   "w": "un",
+   "start": 0.243,
+   "end": 0.313
+  },
+  {
+   "w": "bol,",
+   "start": 0.363,
+   "end": 0.797
+  },
+  {
+   "w": "bate",
+   "start": 0.939,
+   "end": 1.191
+  },
+  {
+   "w": "los",
+   "start": 1.242,
+   "end": 1.363
+  },
+  {
+   "w": "ocho",
+   "start": 1.454,
+   "end": 1.686
+  },
+  {
+   "w": "huevos",
+   "start": 1.717,
+   "end": 2.039
+  },
+  {
+   "w": "como",
+   "start": 2.1,
+   "end": 2.312
+  },
+  {
+   "w": "para",
+   "start": 2.363,
+   "end": 2.534
+  },
+  {
+   "w": "una",
+   "start": 2.595,
+   "end": 2.757
+  },
+  {
+   "w": "tortilla:",
+   "start": 2.817,
+   "end": 3.453
+  },
+  {
+   "w": "son",
+   "start": 3.574,
+   "end": 3.756
+  },
+  {
+   "w": "los",
+   "start": 3.806,
+   "end": 3.897
+  },
+  {
+   "w": "que",
+   "start": 3.957,
+   "end": 4.028
+  },
+  {
+   "w": "cuajan",
+   "start": 4.089,
+   "end": 4.382
+  },
+  {
+   "w": "el",
+   "start": 4.442,
+   "end": 4.513
+  },
+  {
+   "w": "pastel.",
+   "start": 4.573,
+   "end": 5.492
+  }
+ ],
+ "chars": 85,
+ "vo": "En un bol, bate los ocho huevos como para una tortilla: son los que cuajan el pastel.",
+ "tempo": 1.15
+}

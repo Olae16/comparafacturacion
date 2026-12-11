@@ -1,0 +1,153 @@
+{
+ "key": "69ba42192e7ee9aa880cab06f5c1ca097f95dc28",
+ "words": [
+  {
+   "w": "Déjalo",
+   "start": 0.0,
+   "end": 0.403
+  },
+  {
+   "w": "enfriar",
+   "start": 0.424,
+   "end": 0.868
+  },
+  {
+   "w": "y,",
+   "start": 1.222,
+   "end": 1.333
+  },
+  {
+   "w": "luego,",
+   "start": 1.363,
+   "end": 1.737
+  },
+  {
+   "w": "al",
+   "start": 1.767,
+   "end": 1.898
+  },
+  {
+   "w": "menos",
+   "start": 1.949,
+   "end": 2.201
+  },
+  {
+   "w": "dos",
+   "start": 2.241,
+   "end": 2.363
+  },
+  {
+   "w": "horas",
+   "start": 2.423,
+   "end": 2.645
+  },
+  {
+   "w": "en",
+   "start": 2.705,
+   "end": 2.757
+  },
+  {
+   "w": "la",
+   "start": 2.797,
+   "end": 2.867
+  },
+  {
+   "w": "nevera.",
+   "start": 2.917,
+   "end": 3.463
+  },
+  {
+   "w": "Desmóldalo",
+   "start": 3.948,
+   "end": 4.573
+  },
+  {
+   "w": "en",
+   "start": 4.614,
+   "end": 4.664
+  },
+  {
+   "w": "frío,",
+   "start": 4.735,
+   "end": 5.26
+  },
+  {
+   "w": "córtalo",
+   "start": 5.431,
+   "end": 5.825
+  },
+  {
+   "w": "en",
+   "start": 5.865,
+   "end": 5.906
+  },
+  {
+   "w": "rebanadas",
+   "start": 5.966,
+   "end": 6.592
+  },
+  {
+   "w": "y",
+   "start": 7.006,
+   "end": 7.077
+  },
+  {
+   "w": "sírvelo",
+   "start": 7.168,
+   "end": 7.571
+  },
+  {
+   "w": "con",
+   "start": 7.612,
+   "end": 7.733
+  },
+  {
+   "w": "mayonesa",
+   "start": 7.783,
+   "end": 8.39
+  },
+  {
+   "w": "o",
+   "start": 8.561,
+   "end": 8.622
+  },
+  {
+   "w": "con",
+   "start": 8.672,
+   "end": 8.793
+  },
+  {
+   "w": "la",
+   "start": 8.843,
+   "end": 8.915
+  },
+  {
+   "w": "salsa",
+   "start": 8.975,
+   "end": 9.288
+  },
+  {
+   "w": "rosa",
+   "start": 9.349,
+   "end": 9.581
+  },
+  {
+   "w": "del",
+   "start": 9.631,
+   "end": 9.743
+  },
+  {
+   "w": "día",
+   "start": 9.783,
+   "end": 9.924
+  },
+  {
+   "w": "veintidós.",
+   "start": 9.964,
+   "end": 10.903
+  }
+ ],
+ "chars": 160,
+ "vo": "Déjalo enfriar y, luego, al menos dos horas en la nevera. Desmóldalo en frío, córtalo en rebanadas y sírvelo con mayonesa o con la salsa rosa del día veintidós.",
+ "tempo": 1.15
+}

@@ -1,0 +1,93 @@
+{
+ "key": "e6d5e51830c8242748dc5b8bde13bba6abc6aa51",
+ "words": [
+  {
+   "w": "Enciende",
+   "start": 0.0,
+   "end": 0.545
+  },
+  {
+   "w": "el",
+   "start": 0.565,
+   "end": 0.616
+  },
+  {
+   "w": "horno",
+   "start": 0.666,
+   "end": 0.868
+  },
+  {
+   "w": "a",
+   "start": 0.898,
+   "end": 0.919
+  },
+  {
+   "w": "doscientos",
+   "start": 0.959,
+   "end": 1.413
+  },
+  {
+   "w": "veinticinco",
+   "start": 1.463,
+   "end": 1.999
+  },
+  {
+   "w": "grados,",
+   "start": 2.039,
+   "end": 2.575
+  },
+  {
+   "w": "con",
+   "start": 2.766,
+   "end": 2.908
+  },
+  {
+   "w": "una",
+   "start": 2.998,
+   "end": 3.13
+  },
+  {
+   "w": "bandeja",
+   "start": 3.18,
+   "end": 3.563
+  },
+  {
+   "w": "con",
+   "start": 3.614,
+   "end": 3.745
+  },
+  {
+   "w": "agua",
+   "start": 3.806,
+   "end": 3.988
+  },
+  {
+   "w": "dentro:",
+   "start": 4.038,
+   "end": 4.623
+  },
+  {
+   "w": "será",
+   "start": 4.695,
+   "end": 4.937
+  },
+  {
+   "w": "el",
+   "start": 4.957,
+   "end": 5.008
+  },
+  {
+   "w": "baño",
+   "start": 5.068,
+   "end": 5.3
+  },
+  {
+   "w": "maría.",
+   "start": 5.341,
+   "end": 6.178
+  }
+ ],
+ "chars": 103,
+ "vo": "Enciende el horno a doscientos veinticinco grados, con una bandeja con agua dentro: será el baño maría.",
+ "tempo": 1.15
+}

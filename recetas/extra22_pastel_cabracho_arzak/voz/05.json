@@ -1,0 +1,103 @@
+{
+ "key": "2e51c3ac647d75620a1036bea6b2317aa986ebf9",
+ "words": [
+  {
+   "w": "Escúrrelo,",
+   "start": 0.0,
+   "end": 0.848
+  },
+  {
+   "w": "quítale",
+   "start": 1.07,
+   "end": 1.423
+  },
+  {
+   "w": "la",
+   "start": 1.474,
+   "end": 1.555
+  },
+  {
+   "w": "piel",
+   "start": 1.616,
+   "end": 1.929
+  },
+  {
+   "w": "y",
+   "start": 2.241,
+   "end": 2.332
+  },
+  {
+   "w": "desmígalo",
+   "start": 2.393,
+   "end": 2.928
+  },
+  {
+   "w": "con",
+   "start": 2.978,
+   "end": 3.09
+  },
+  {
+   "w": "los",
+   "start": 3.119,
+   "end": 3.23
+  },
+  {
+   "w": "dedos.",
+   "start": 3.281,
+   "end": 3.817
+  },
+  {
+   "w": "Así",
+   "start": 4.17,
+   "end": 4.442
+  },
+  {
+   "w": "notas",
+   "start": 4.533,
+   "end": 4.836
+  },
+  {
+   "w": "cada",
+   "start": 4.897,
+   "end": 5.109
+  },
+  {
+   "w": "espina,",
+   "start": 5.138,
+   "end": 5.694
+  },
+  {
+   "w": "y",
+   "start": 5.865,
+   "end": 5.926
+  },
+  {
+   "w": "no",
+   "start": 6.017,
+   "end": 6.118
+  },
+  {
+   "w": "puede",
+   "start": 6.158,
+   "end": 6.39
+  },
+  {
+   "w": "quedar",
+   "start": 6.451,
+   "end": 6.714
+  },
+  {
+   "w": "ni",
+   "start": 6.784,
+   "end": 6.885
+  },
+  {
+   "w": "una.",
+   "start": 6.976,
+   "end": 7.592
+  }
+ ],
+ "chars": 102,
+ "vo": "Escúrrelo, quítale la piel y desmígalo con los dedos. Así notas cada espina, y no puede quedar ni una.",
+ "tempo": 1.15
+}

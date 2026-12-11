@@ -1,0 +1,128 @@
+{
+ "key": "2a21d217180e96f9ee3d61e77c1bee257b06b1ae",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.596
+  },
+  {
+   "w": "el",
+   "start": 0.657,
+   "end": 0.757
+  },
+  {
+   "w": "pescado.",
+   "start": 0.817,
+   "end": 1.454
+  },
+  {
+   "w": "El",
+   "start": 1.717,
+   "end": 1.837
+  },
+  {
+   "w": "cabracho",
+   "start": 1.898,
+   "end": 2.372
+  },
+  {
+   "w": "es",
+   "start": 2.443,
+   "end": 2.575
+  },
+  {
+   "w": "de",
+   "start": 2.635,
+   "end": 2.726
+  },
+  {
+   "w": "roca,",
+   "start": 2.786,
+   "end": 3.271
+  },
+  {
+   "w": "con",
+   "start": 3.533,
+   "end": 3.685
+  },
+  {
+   "w": "un",
+   "start": 3.756,
+   "end": 3.806
+  },
+  {
+   "w": "sabor",
+   "start": 3.867,
+   "end": 4.159
+  },
+  {
+   "w": "que",
+   "start": 4.21,
+   "end": 4.281
+  },
+  {
+   "w": "recuerda",
+   "start": 4.341,
+   "end": 4.735
+  },
+  {
+   "w": "al",
+   "start": 4.755,
+   "end": 4.805
+  },
+  {
+   "w": "marisco,",
+   "start": 4.856,
+   "end": 5.523
+  },
+  {
+   "w": "pero",
+   "start": 5.714,
+   "end": 5.916
+  },
+  {
+   "w": "tiene",
+   "start": 5.966,
+   "end": 6.239
+  },
+  {
+   "w": "muchas",
+   "start": 6.3,
+   "end": 6.663
+  },
+  {
+   "w": "espinas.",
+   "start": 6.723,
+   "end": 7.39
+  },
+  {
+   "w": "Pídelo",
+   "start": 7.743,
+   "end": 8.147
+  },
+  {
+   "w": "limpio",
+   "start": 8.208,
+   "end": 8.521
+  },
+  {
+   "w": "y",
+   "start": 8.551,
+   "end": 8.571
+  },
+  {
+   "w": "sin",
+   "start": 8.611,
+   "end": 8.733
+  },
+  {
+   "w": "cabeza.",
+   "start": 8.783,
+   "end": 9.57
+  }
+ ],
+ "chars": 137,
+ "vo": "Primero, el pescado. El cabracho es de roca, con un sabor que recuerda al marisco, pero tiene muchas espinas. Pídelo limpio y sin cabeza.",
+ "tempo": 1.15
+}

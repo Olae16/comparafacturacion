@@ -1,0 +1,148 @@
+{
+ "key": "7ce1ab1e3b4d6756d6add4cdd8da55dcb3bfe637",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.142
+  },
+  {
+   "w": "pastel",
+   "start": 0.202,
+   "end": 0.535
+  },
+  {
+   "w": "de",
+   "start": 0.585,
+   "end": 0.657
+  },
+  {
+   "w": "cabracho",
+   "start": 0.697,
+   "end": 1.171
+  },
+  {
+   "w": "de",
+   "start": 1.222,
+   "end": 1.292
+  },
+  {
+   "w": "Arzak,",
+   "start": 1.353,
+   "end": 1.857
+  },
+  {
+   "w": "en",
+   "start": 1.877,
+   "end": 1.969
+  },
+  {
+   "w": "tu",
+   "start": 2.03,
+   "end": 2.13
+  },
+  {
+   "w": "casa.",
+   "start": 2.19,
+   "end": 2.716
+  },
+  {
+   "w": "El",
+   "start": 3.13,
+   "end": 3.281
+  },
+  {
+   "w": "entrante",
+   "start": 3.342,
+   "end": 3.756
+  },
+  {
+   "w": "que",
+   "start": 3.806,
+   "end": 3.897
+  },
+  {
+   "w": "hizo",
+   "start": 3.927,
+   "end": 4.119
+  },
+  {
+   "w": "famoso",
+   "start": 4.17,
+   "end": 4.553
+  },
+  {
+   "w": "Juan",
+   "start": 4.594,
+   "end": 4.755
+  },
+  {
+   "w": "Mari",
+   "start": 4.796,
+   "end": 4.967
+  },
+  {
+   "w": "Arzak",
+   "start": 5.008,
+   "end": 5.33
+  },
+  {
+   "w": "en",
+   "start": 5.391,
+   "end": 5.431
+  },
+  {
+   "w": "los",
+   "start": 5.482,
+   "end": 5.603
+  },
+  {
+   "w": "años",
+   "start": 5.633,
+   "end": 5.876
+  },
+  {
+   "w": "setenta:",
+   "start": 5.896,
+   "end": 6.603
+  },
+  {
+   "w": "cremoso,",
+   "start": 6.865,
+   "end": 7.47
+  },
+  {
+   "w": "frío",
+   "start": 7.521,
+   "end": 7.804
+  },
+  {
+   "w": "y",
+   "start": 7.864,
+   "end": 7.905
+  },
+  {
+   "w": "cuajado",
+   "start": 7.965,
+   "end": 8.39
+  },
+  {
+   "w": "al",
+   "start": 8.46,
+   "end": 8.571
+  },
+  {
+   "w": "baño",
+   "start": 8.622,
+   "end": 8.864
+  },
+  {
+   "w": "maría.",
+   "start": 8.904,
+   "end": 9.813
+  }
+ ],
+ "chars": 147,
+ "vo": "El pastel de cabracho de Arzak, en tu casa. El entrante que hizo famoso Juan Mari Arzak en los años setenta: cremoso, frío y cuajado al baño maría.",
+ "tempo": 1.15
+}

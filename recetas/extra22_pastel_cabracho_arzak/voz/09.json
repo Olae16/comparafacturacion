@@ -1,0 +1,113 @@
+{
+ "key": "e962959e3dec820fc2e9e068b92fc06a95a88194",
+ "words": [
+  {
+   "w": "Unta",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "el",
+   "start": 0.333,
+   "end": 0.374
+  },
+  {
+   "w": "molde",
+   "start": 0.434,
+   "end": 0.677
+  },
+  {
+   "w": "con",
+   "start": 0.727,
+   "end": 0.848
+  },
+  {
+   "w": "mantequilla",
+   "start": 0.898,
+   "end": 1.555
+  },
+  {
+   "w": "y",
+   "start": 1.868,
+   "end": 1.929
+  },
+  {
+   "w": "espolvorea",
+   "start": 1.979,
+   "end": 2.554
+  },
+  {
+   "w": "pan",
+   "start": 2.615,
+   "end": 2.766
+  },
+  {
+   "w": "rallado:",
+   "start": 2.837,
+   "end": 3.453
+  },
+  {
+   "w": "así",
+   "start": 3.766,
+   "end": 4.038
+  },
+  {
+   "w": "se",
+   "start": 4.099,
+   "end": 4.18
+  },
+  {
+   "w": "desmolda",
+   "start": 4.24,
+   "end": 4.664
+  },
+  {
+   "w": "sin",
+   "start": 4.704,
+   "end": 4.836
+  },
+  {
+   "w": "romperse.",
+   "start": 4.897,
+   "end": 5.583
+  },
+  {
+   "w": "Vierte",
+   "start": 5.937,
+   "end": 6.259
+  },
+  {
+   "w": "la",
+   "start": 6.31,
+   "end": 6.39
+  },
+  {
+   "w": "mezcla",
+   "start": 6.441,
+   "end": 6.885
+  },
+  {
+   "w": "y",
+   "start": 7.148,
+   "end": 7.218
+  },
+  {
+   "w": "alisa",
+   "start": 7.279,
+   "end": 7.602
+  },
+  {
+   "w": "la",
+   "start": 7.663,
+   "end": 7.743
+  },
+  {
+   "w": "superficie.",
+   "start": 7.783,
+   "end": 8.924
+  }
+ ],
+ "chars": 125,
+ "vo": "Unta el molde con mantequilla y espolvorea pan rallado: así se desmolda sin romperse. Vierte la mezcla y alisa la superficie.",
+ "tempo": 1.15
+}

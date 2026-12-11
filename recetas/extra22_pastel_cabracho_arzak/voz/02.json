@@ -1,0 +1,138 @@
+{
+ "key": "b0459ae9d711a30f3c86f14297fc5746d09c0d2d",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "un",
+   "start": 0.293,
+   "end": 0.363
+  },
+  {
+   "w": "molde",
+   "start": 0.414,
+   "end": 0.697
+  },
+  {
+   "w": "de",
+   "start": 0.747,
+   "end": 0.828
+  },
+  {
+   "w": "cake:",
+   "start": 0.898,
+   "end": 1.353
+  },
+  {
+   "w": "medio",
+   "start": 1.524,
+   "end": 1.827
+  },
+  {
+   "w": "kilo",
+   "start": 1.877,
+   "end": 2.11
+  },
+  {
+   "w": "de",
+   "start": 2.161,
+   "end": 2.231
+  },
+  {
+   "w": "cabracho,",
+   "start": 2.271,
+   "end": 2.928
+  },
+  {
+   "w": "ocho",
+   "start": 3.049,
+   "end": 3.352
+  },
+  {
+   "w": "huevos,",
+   "start": 3.372,
+   "end": 3.957
+  },
+  {
+   "w": "y",
+   "start": 4.18,
+   "end": 4.25
+  },
+  {
+   "w": "nata",
+   "start": 4.341,
+   "end": 4.573
+  },
+  {
+   "w": "y",
+   "start": 4.603,
+   "end": 4.623
+  },
+  {
+   "w": "tomate",
+   "start": 4.674,
+   "end": 5.037
+  },
+  {
+   "w": "a",
+   "start": 5.088,
+   "end": 5.109
+  },
+  {
+   "w": "partes",
+   "start": 5.169,
+   "end": 5.482
+  },
+  {
+   "w": "iguales.",
+   "start": 5.573,
+   "end": 6.219
+  },
+  {
+   "w": "Guarda",
+   "start": 6.482,
+   "end": 6.835
+  },
+  {
+   "w": "el",
+   "start": 6.855,
+   "end": 6.905
+  },
+  {
+   "w": "vídeo:",
+   "start": 6.956,
+   "end": 7.43
+  },
+  {
+   "w": "las",
+   "start": 7.652,
+   "end": 7.834
+  },
+  {
+   "w": "cantidades,",
+   "start": 7.895,
+   "end": 8.703
+  },
+  {
+   "w": "en",
+   "start": 8.733,
+   "end": 8.854
+  },
+  {
+   "w": "la",
+   "start": 8.904,
+   "end": 8.985
+  },
+  {
+   "w": "descripción.",
+   "start": 9.036,
+   "end": 9.975
+  }
+ ],
+ "chars": 145,
+ "vo": "Para un molde de cake: medio kilo de cabracho, ocho huevos, y nata y tomate a partes iguales. Guarda el vídeo: las cantidades, en la descripción.",
+ "tempo": 1.15
+}

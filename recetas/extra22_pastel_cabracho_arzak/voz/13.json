@@ -1,0 +1,88 @@
+{
+ "key": "beec67233c0f5391926aebc2b2c695b8c729c7ca",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.585
+  },
+  {
+   "w": "a",
+   "start": 0.616,
+   "end": 0.636
+  },
+  {
+   "w": "quien",
+   "start": 0.686,
+   "end": 0.838
+  },
+  {
+   "w": "siempre",
+   "start": 0.889,
+   "end": 1.181
+  },
+  {
+   "w": "compra",
+   "start": 1.222,
+   "end": 1.484
+  },
+  {
+   "w": "el",
+   "start": 1.504,
+   "end": 1.544
+  },
+  {
+   "w": "pastel",
+   "start": 1.605,
+   "end": 1.877
+  },
+  {
+   "w": "de",
+   "start": 1.929,
+   "end": 1.979
+  },
+  {
+   "w": "cabracho",
+   "start": 2.03,
+   "end": 2.494
+  },
+  {
+   "w": "hecho.",
+   "start": 2.534,
+   "end": 2.938
+  },
+  {
+   "w": "Y",
+   "start": 3.079,
+   "end": 3.17
+  },
+  {
+   "w": "mañana,",
+   "start": 3.261,
+   "end": 3.826
+  },
+  {
+   "w": "otra",
+   "start": 3.887,
+   "end": 4.17
+  },
+  {
+   "w": "receta",
+   "start": 4.23,
+   "end": 4.583
+  },
+  {
+   "w": "de",
+   "start": 4.623,
+   "end": 4.684
+  },
+  {
+   "w": "Navidad.",
+   "start": 4.735,
+   "end": 5.371
+  }
+ ],
+ "chars": 95,
+ "vo": "Mándaselo a quien siempre compra el pastel de cabracho hecho. Y mañana, otra receta de Navidad.",
+ "tempo": 1.15
+}

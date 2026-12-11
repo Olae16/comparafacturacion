@@ -1,0 +1,448 @@
+{
+ "slug": "extra22_pastel_cabracho_arzak",
+ "name": "Pastel de cabracho de Arzak (extra, formato largo)",
+ "theme": "PC",
+ "voice": {
+  "id": "HIboPuuVSCxtUQGPBv0v",
+  "name": "Gloria",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.35,
+   "speed": 1.08
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "volume": 0.27
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Recetas de Navidad",
+   "title": "Pastel de cabracho<br>*de Arzak*",
+   "titleSize": 96,
+   "sub": "en tu casa",
+   "subTop": 560,
+   "illus": {
+    "type": "plato",
+    "instant": true,
+    "top": 650
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.6
+    }
+   ],
+   "vo": "El pastel de cabracho de Arzak, en tu casa. El entrante que hizo famoso Juan Mari Arzak en los años setenta: cremoso, frío y cuajado al baño maría."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 1 molde de cake",
+   "title": "Ingredientes",
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 7,
+   "groups": [
+    {
+     "name": "El pastel",
+     "items": [
+      [
+       "🐟",
+       "<b>500 g</b> de cabracho, sin cabeza"
+      ],
+      [
+       "🥚",
+       "<b>8</b> huevos"
+      ],
+      [
+       "🥛",
+       "<b>250 ml</b> de nata líquida"
+      ],
+      [
+       "🍅",
+       "<b>250 ml</b> de salsa de tomate"
+      ],
+      [
+       "🧂",
+       "Sal y pimienta blanca"
+      ]
+     ]
+    },
+    {
+     "name": "Para cocer el pescado",
+     "items": [
+      [
+       "🥬",
+       "<b>1</b> puerro y <b>1</b> zanahoria"
+      ]
+     ]
+    },
+    {
+     "name": "Para el molde",
+     "items": [
+      [
+       "🧈",
+       "Mantequilla y pan rallado"
+      ]
+     ]
+    }
+   ],
+   "vo": "Para un molde de cake: medio kilo de cabracho, ocho huevos, y nata y tomate a partes iguales. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Primero, el pescado",
+   "title": "Cabracho, *ojo a las espinas*",
+   "titleSize": 88,
+   "chips": [
+    [
+     "🪨",
+     "pescado de roca"
+    ],
+    [
+     "🦐",
+     "sabe a marisco"
+    ]
+   ],
+   "illus": {
+    "type": "pez",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.62,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Primero, el pescado. El cabracho es de roca, con un sabor que recuerda al marisco, pero tiene muchas espinas. Pídelo limpio y sin cabeza."
+  },
+  {
+   "type": "step",
+   "title": "Cuécelo *con verduras*",
+   "chips": [
+    [
+     "🥬",
+     "puerro y zanahoria"
+    ],
+    [
+     "🧂",
+     "agua con sal"
+    ]
+   ],
+   "illus": {
+    "type": "olla",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "splash",
+     "at": 0.3,
+     "gain": 0.4
+    },
+    {
+     "type": "boil",
+     "at": 0.35,
+     "durFrac": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Cuécelo en agua con sal, con el puerro y la zanahoria, unos minutos, hasta que la carne se separe sola de la espina."
+  },
+  {
+   "type": "step",
+   "title": "Desmígalo *a mano*",
+   "chips": [
+    [
+     "🖐️",
+     "sin piel, con los dedos"
+    ],
+    [
+     "🚫",
+     "ni una espina"
+    ]
+   ],
+   "illus": {
+    "type": "desmiga",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.4
+    },
+    {
+     "type": "ding",
+     "at": 0.7,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Escúrrelo, quítale la piel y desmígalo con los dedos. Así notas cada espina, y no puede quedar ni una."
+  },
+  {
+   "type": "step",
+   "title": "Horno a *<span class=\"n\">225 °C</span>*",
+   "chips": [
+    [
+     "💧",
+     "bandeja con agua dentro"
+    ]
+   ],
+   "illus": {
+    "type": "horno",
+    "top": 760
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.45,
+     "dur": 1.4,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Enciende el horno a doscientos veinticinco grados, con una bandeja con agua dentro: será el baño maría."
+  },
+  {
+   "type": "step",
+   "title": "<span class=\"n\">8</span> huevos, *batidos*",
+   "chips": [
+    [
+     "🥚",
+     "a punto de tortilla"
+    ]
+   ],
+   "illus": {
+    "type": "huevos",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.2,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.3,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "at": 0.55,
+     "gain": 0.25
+    }
+   ],
+   "vo": "En un bol, bate los ocho huevos como para una tortilla: son los que cuajan el pastel."
+  },
+  {
+   "type": "step",
+   "title": "Nata, tomate *y pescado*",
+   "chips": [
+    [
+     "🥛",
+     "<b>250 ml</b> de nata"
+    ],
+    [
+     "🍅",
+     "<b>250 ml</b> de tomate"
+    ],
+    [
+     "🧂",
+     "sal y pimienta blanca"
+    ]
+   ],
+   "illus": {
+    "type": "mezcla",
+    "top": 860
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.15,
+     "dur": 1.0,
+     "gain": 0.4
+    },
+    {
+     "type": "pour",
+     "at": 0.35,
+     "dur": 1.0,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Añade la nata, la salsa de tomate y el pescado desmigado. Sal y pimienta blanca, y mezcla bien."
+  },
+  {
+   "type": "step",
+   "title": "El molde, *con pan rallado*",
+   "titleSize": 90,
+   "chips": [
+    [
+     "🧈",
+     "mantequilla"
+    ],
+    [
+     "🍞",
+     "pan rallado"
+    ]
+   ],
+   "illus": {
+    "type": "molde",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.6,
+     "dur": 1.6,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Unta el molde con mantequilla y espolvorea pan rallado: así se desmolda sin romperse. Vierte la mezcla y alisa la superficie."
+  },
+  {
+   "type": "step",
+   "title": "Baño maría, *<span class=\"n\">1 hora</span>*",
+   "titleSize": 92,
+   "chips": [
+    [
+     "💧",
+     "el agua no pasa de <b>100 °C</b>"
+    ],
+    [
+     "🍢",
+     "brocheta limpia = hecho"
+    ]
+   ],
+   "illus": {
+    "type": "bano",
+    "top": 840
+   },
+   "sfx": [
+    {
+     "type": "boil",
+     "at": 0.1,
+     "durFrac": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.78,
+     "gain": 0.55
+    }
+   ],
+   "vo": "El molde, dentro del agua, más o menos una hora. El agua no pasa de cien grados: cuaja suave y queda cremoso. Está hecho cuando una brocheta sale limpia."
+  },
+  {
+   "type": "step",
+   "title": "Frío, *y a la mesa*",
+   "chips": [
+    [
+     "❄️",
+     "nevera, <b>2 h</b> mínimo"
+    ],
+    [
+     "🔪",
+     "desmolda en frío"
+    ],
+    [
+     "🥄",
+     "mayonesa o salsa rosa"
+    ]
+   ],
+   "illus": {
+    "type": "servir",
+    "top": 880
+   },
+   "sfx": [
+    {
+     "type": "ice",
+     "at": 0.12,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "at": 0.45,
+     "gain": 0.5
+    },
+    {
+     "type": "knife",
+     "at": 0.55,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Déjalo enfriar y, luego, al menos dos horas en la nevera. Desmóldalo en frío, córtalo en rebanadas y sírvelo con mayonesa o con la salsa rosa del día veintidós."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "cardTop": 450,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "500 g",
+     "Cabracho limpio, sin cabeza"
+    ],
+    [
+     "Cocer",
+     "Agua, sal, puerro y zanahoria"
+    ],
+    [
+     "Espinas",
+     "Sin piel, desmigado a mano"
+    ],
+    [
+     "225 °C",
+     "Horno con bandeja de agua"
+    ],
+    [
+     "8",
+     "Huevos batidos, a tortilla"
+    ],
+    [
+     "250 ml",
+     "Nata + <b>250 ml</b> de tomate"
+    ],
+    [
+     "Molde",
+     "Mantequilla y pan rallado"
+    ],
+    [
+     "1 h",
+     "Baño maría; brocheta limpia"
+    ],
+    [
+     "2 h",
+     "Nevera; mayonesa o salsa rosa"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Navidad."
+  },
+  {
+   "type": "outro",
+   "title": "¡Que *aproveche*!",
+   "titleSize": 130,
+   "emoji": "🐟",
+   "emojiTop": 900,
+   "sub": "Mándaselo a quien siempre lo compra hecho",
+   "subTop": 1110,
+   "vo": "Mándaselo a quien siempre compra el pastel de cabracho hecho. Y mañana, otra receta de Navidad."
+  }
+ ]
+}
