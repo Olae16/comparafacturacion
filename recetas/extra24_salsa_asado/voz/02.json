@@ -1,0 +1,76 @@
+{
+ "key": "241bfdf84eac1ddd5a9f122caa48cd01afc59128",
+ "words": [
+  {
+   "w": "Sirve",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "w": "para",
+   "start": 0.383,
+   "end": 0.534
+  },
+  {
+   "w": "cordero,",
+   "start": 0.592,
+   "end": 1.01
+  },
+  {
+   "w": "pollo,",
+   "start": 1.057,
+   "end": 1.463
+  },
+  {
+   "w": "cochinillo",
+   "start": 1.521,
+   "end": 2.101
+  },
+  {
+   "w": "o",
+   "start": 2.206,
+   "end": 2.276
+  },
+  {
+   "w": "pavo.",
+   "start": 2.334,
+   "end": 2.728
+  },
+  {
+   "w": "Lo",
+   "start": 3.135,
+   "end": 3.251
+  },
+  {
+   "w": "pegado",
+   "start": 3.297,
+   "end": 3.587
+  },
+  {
+   "w": "al",
+   "start": 3.622,
+   "end": 3.68
+  },
+  {
+   "w": "fondo",
+   "start": 3.738,
+   "end": 4.087
+  },
+  {
+   "w": "es",
+   "start": 4.156,
+   "end": 4.331
+  },
+  {
+   "w": "puro",
+   "start": 4.435,
+   "end": 4.69
+  },
+  {
+   "w": "sabor.",
+   "start": 4.748,
+   "end": 5.169
+  }
+ ],
+ "chars": 79
+}

@@ -1,0 +1,76 @@
+{
+ "key": "1dab00edc8b78affc0274f0327ca4d228f2d40ad",
+ "words": [
+  {
+   "w": "Bandeja",
+   "start": 0.0,
+   "end": 0.43
+  },
+  {
+   "w": "al",
+   "start": 0.453,
+   "end": 0.511
+  },
+  {
+   "w": "fuego,",
+   "start": 0.58,
+   "end": 1.033
+  },
+  {
+   "w": "un",
+   "start": 1.219,
+   "end": 1.347
+  },
+  {
+   "w": "chorro",
+   "start": 1.405,
+   "end": 1.73
+  },
+  {
+   "w": "de",
+   "start": 1.776,
+   "end": 1.846
+  },
+  {
+   "w": "vino",
+   "start": 1.904,
+   "end": 2.241
+  },
+  {
+   "w": "o",
+   "start": 2.31,
+   "end": 2.392
+  },
+  {
+   "w": "brandy,",
+   "start": 2.45,
+   "end": 3.03
+  },
+  {
+   "w": "y",
+   "start": 3.32,
+   "end": 3.39
+  },
+  {
+   "w": "rasca",
+   "start": 3.506,
+   "end": 3.785
+  },
+  {
+   "w": "bien",
+   "start": 3.831,
+   "end": 4.005
+  },
+  {
+   "w": "el",
+   "start": 4.063,
+   "end": 4.122
+  },
+  {
+   "w": "fondo.",
+   "start": 4.18,
+   "end": 4.559
+  }
+ ],
+ "chars": 68
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "extra24_salsa_asado",
+  "extra": true,
+  "name": "Salsa del asado",
+  "theme": "SG",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.4},
+  "voice": {"id": "yiWEefwu5z3DQCM79clN", "name": "Laura López", "settings": {"stability": 0.45, "style": 0.3, "speed": 1.1}},
+  "music": {"transpose": -3, "bpm": 100, "timbre": "epiano", "bells": 0.3, "pad": 0.6, "volume": 0.25},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "No tires<br>*lo de la bandeja*",
+      "sub": "es la mejor salsa del asado",
+      "illus": {"type": "plato", "mode": "hook"},
+      "subs": false,
+      "sfx": [{"type": "pour", "t": 0.0, "dur": 2.3, "gain": 0.3}, {"type": "ding", "t": 0.05, "gain": 0.25}, {"type": "sizzle", "t": 0.2, "dur": 2.0, "gain": 0.15}],
+      "vo": "No tires lo de la bandeja: es la mejor salsa."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El secreto",
+      "title": "Lo pegado<br>*es sabor*",
+      "chips": [["🍖", "cordero · pollo · cochinillo · pavo"]],
+      "chipsTop": 560,
+      "illus": {"type": "bandeja", "mode": "fondo"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.45}, {"type": "pop", "at": 0.45, "gain": 0.3}, {"type": "ding", "at": 0.6, "gain": 0.3}],
+      "vo": "Sirve para cordero, pollo, cochinillo o pavo. Lo pegado al fondo es puro sabor."
+    },
+    {
+      "type": "step",
+      "title": "La grasa,<br>*con cuchara*",
+      "chips": [["⏳", "déjala subir unos minutos"]],
+      "chipsTop": 560,
+      "illus": {"type": "vaso"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pour", "at": 0.08, "durFrac": 0.2, "gain": 0.2}, {"type": "clink", "at": 0.5, "gain": 0.3}, {"type": "clink", "at": 0.78, "gain": 0.3}],
+      "vo": "Primero, la grasa que sube: retírala con una cuchara. El jugo de debajo se queda."
+    },
+    {
+      "type": "step",
+      "title": "Un chorro<br>*de vino o brandy*",
+      "chips": [["🔥", "al fuego, rascando el fondo"]],
+      "chipsTop": 560,
+      "illus": {"type": "bandeja", "mode": "vino"},
+      "sfx": [{"type": "pour", "at": 0.08, "durFrac": 0.3, "gain": 0.3}, {"type": "sizzle", "at": 0.2, "durFrac": 0.75, "gain": 0.35}],
+      "vo": "Bandeja al fuego, un chorro de vino o brandy, y rasca bien el fondo."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>250 ml</span><br>*de caldo*",
+      "titleSize": 112,
+      "chips": [["🫙", "reduce unos minutos y cuela"]],
+      "chipsTop": 560,
+      "illus": {"type": "cazo", "mode": "caldo"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "pour", "at": 0.1, "durFrac": 0.3, "gain": 0.3}, {"type": "boil", "at": 0.4, "durFrac": 0.55, "gain": 0.25}],
+      "vo": "Un vaso de caldo, doscientos cincuenta mililitros. Deja que reduzca unos minutos, y cuela."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>1</span> cucharadita<br>*de maicena*",
+      "titleSize": 100,
+      "chips": [["💧", "<span>por cada <span class='n'>250 ml</span>, disuelta en frío</span>"]],
+      "chipsTop": 560,
+      "illus": {"type": "cazo", "mode": "maicena"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "clink", "at": 0.25, "gain": 0.3}, {"type": "clink", "at": 0.35, "gain": 0.25}, {"type": "pour", "at": 0.55, "durFrac": 0.2, "gain": 0.25}, {"type": "boil", "at": 0.6, "durFrac": 0.35, "gain": 0.2}],
+      "vo": "Para espesar: una cucharadita de maicena, disuelta en agua fría para que no haga grumos."
+    },
+    {
+      "type": "step", "trick": true, "badge": "O bien",
+      "title": "Mantequilla,<br>*fuera del fuego*",
+      "titleSize": 100,
+      "chips": [["✨", "liga y da brillo"]],
+      "chipsTop": 560,
+      "illus": {"type": "cazo", "mode": "mantequilla"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pop", "at": 0.4, "gain": 0.3}, {"type": "ding", "at": 0.8, "gain": 0.35}],
+      "vo": "O, sin maicena: un trozo de mantequilla fuera del fuego. Liga y da brillo."
+    },
+    {
+      "type": "step",
+      "title": "La sal,<br>*al final*",
+      "titleSize": 108,
+      "chips": [["🧂", "al reducir, se concentra"]],
+      "chipsTop": 560,
+      "illus": {"type": "cazo", "mode": "sal"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "crunch", "at": 0.3, "gain": 0.25}, {"type": "crunch", "at": 0.45, "gain": 0.2}],
+      "vo": "Y la sal, al final: al reducir, se concentra."
+    },
+    {
+      "type": "cierre",
+      "title": "A la salsera…<br>*y al asado*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Mándaselo a quien hace el asado",
+      "illus": {"type": "plato", "mode": "fin"},
+      "subs": false,
+      "sfx": [{"type": "pour", "at": 0.35, "durFrac": 0.4, "gain": 0.25}, {"type": "ding", "at": 0.85, "gain": 0.35}],
+      "vo": "Para el cordero del día once o el cochinillo del veintiuno. Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

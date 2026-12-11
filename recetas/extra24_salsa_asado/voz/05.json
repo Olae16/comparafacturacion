@@ -1,0 +1,76 @@
+{
+ "key": "f83d24430a73d3dd1b8293769a85caf6b8e9841b",
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "vaso",
+   "start": 0.197,
+   "end": 0.406
+  },
+  {
+   "w": "de",
+   "start": 0.453,
+   "end": 0.511
+  },
+  {
+   "w": "caldo,",
+   "start": 0.557,
+   "end": 0.987
+  },
+  {
+   "w": "doscientos",
+   "start": 1.057,
+   "end": 1.556
+  },
+  {
+   "w": "cincuenta",
+   "start": 1.591,
+   "end": 2.032
+  },
+  {
+   "w": "mililitros.",
+   "start": 2.09,
+   "end": 2.821
+  },
+  {
+   "w": "Deja",
+   "start": 3.228,
+   "end": 3.506
+  },
+  {
+   "w": "que",
+   "start": 3.564,
+   "end": 3.634
+  },
+  {
+   "w": "reduzca",
+   "start": 3.692,
+   "end": 4.04
+  },
+  {
+   "w": "unos",
+   "start": 4.098,
+   "end": 4.272
+  },
+  {
+   "w": "minutos,",
+   "start": 4.319,
+   "end": 4.899
+  },
+  {
+   "w": "y",
+   "start": 5.039,
+   "end": 5.108
+  },
+  {
+   "w": "cuela.",
+   "start": 5.19,
+   "end": 5.587
+  }
+ ],
+ "chars": 90
+}

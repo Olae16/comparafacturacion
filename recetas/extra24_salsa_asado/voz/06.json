@@ -1,0 +1,81 @@
+{
+ "key": "bdef13efe5858572b38a2c994a170f3bf35a355e",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "w": "espesar:",
+   "start": 0.244,
+   "end": 0.882
+  },
+  {
+   "w": "una",
+   "start": 1.045,
+   "end": 1.207
+  },
+  {
+   "w": "cucharadita",
+   "start": 1.254,
+   "end": 1.811
+  },
+  {
+   "w": "de",
+   "start": 1.858,
+   "end": 1.916
+  },
+  {
+   "w": "maicena,",
+   "start": 1.962,
+   "end": 2.577
+  },
+  {
+   "w": "disuelta",
+   "start": 2.659,
+   "end": 3.111
+  },
+  {
+   "w": "en",
+   "start": 3.135,
+   "end": 3.181
+  },
+  {
+   "w": "agua",
+   "start": 3.239,
+   "end": 3.39
+  },
+  {
+   "w": "fría",
+   "start": 3.448,
+   "end": 3.692
+  },
+  {
+   "w": "para",
+   "start": 3.75,
+   "end": 3.913
+  },
+  {
+   "w": "que",
+   "start": 3.971,
+   "end": 4.052
+  },
+  {
+   "w": "no",
+   "start": 4.098,
+   "end": 4.168
+  },
+  {
+   "w": "haga",
+   "start": 4.191,
+   "end": 4.342
+  },
+  {
+   "w": "grumos.",
+   "start": 4.377,
+   "end": 4.893
+  }
+ ],
+ "chars": 88
+}

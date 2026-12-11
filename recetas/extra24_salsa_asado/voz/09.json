@@ -1,0 +1,101 @@
+{
+ "key": "b0880b5b5985e478bd5bbf97c2b972807420bcf4",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "w": "el",
+   "start": 0.244,
+   "end": 0.302
+  },
+  {
+   "w": "cordero",
+   "start": 0.36,
+   "end": 0.697
+  },
+  {
+   "w": "del",
+   "start": 0.755,
+   "end": 0.882
+  },
+  {
+   "w": "día",
+   "start": 0.94,
+   "end": 1.08
+  },
+  {
+   "w": "once",
+   "start": 1.138,
+   "end": 1.463
+  },
+  {
+   "w": "o",
+   "start": 1.602,
+   "end": 1.707
+  },
+  {
+   "w": "el",
+   "start": 1.741,
+   "end": 1.811
+  },
+  {
+   "w": "cochinillo",
+   "start": 1.869,
+   "end": 2.322
+  },
+  {
+   "w": "del",
+   "start": 2.368,
+   "end": 2.473
+  },
+  {
+   "w": "veintiuno.",
+   "start": 2.519,
+   "end": 3.158
+  },
+  {
+   "w": "Guarda",
+   "start": 3.506,
+   "end": 3.82
+  },
+  {
+   "w": "el",
+   "start": 3.843,
+   "end": 3.889
+  },
+  {
+   "w": "vídeo:",
+   "start": 3.947,
+   "end": 4.4
+  },
+  {
+   "w": "las",
+   "start": 4.505,
+   "end": 4.632
+  },
+  {
+   "w": "cantidades,",
+   "start": 4.69,
+   "end": 5.445
+  },
+  {
+   "w": "en",
+   "start": 5.503,
+   "end": 5.619
+  },
+  {
+   "w": "la",
+   "start": 5.666,
+   "end": 5.735
+  },
+  {
+   "w": "descripción.",
+   "start": 5.793,
+   "end": 6.493
+  }
+ ],
+ "chars": 111
+}

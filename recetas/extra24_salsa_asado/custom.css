@@ -1,0 +1,23 @@
+/* Extra 24 · Salsa del asado — estilo "salsera": fondo nogal oscuro con un resplandor ámbar, oro de la salsa,
+   crema y un toque de rojo vino. Títulos en DM Serif Display (cursiva ámbar), cifras en Inter 800. El fondo solo lleva
+   un resplandor fijo y unas motas cálidas muy tenues dentro del cuadro, detrás de todo (nada cruza los textos ni los bordes). */
+.SG{background:radial-gradient(115% 70% at 50% 60%,#4a2a17 0%,#2a170c 50%,#120905 100%);color:#FFF1DF;--acc:#E8A03A}
+.SG #snow{display:none}
+.SG .badge{display:inline-block;background:#B5462A;color:#FFF1DF;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.SG .title{font:400 108px/1.03 'DM Serif Display';letter-spacing:-.5px;color:#FFF1DF;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.SG .title em{font-style:italic;color:#F2B35A}
+.SG .sub{font:700 58px/1.12 Caveat;color:#FFD9A8}
+.SG .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,241,223,.1);border:2px solid rgba(242,179,90,.6);font:600 38px Inter;color:#FFF1DF;white-space:nowrap}
+.SG .chip .n{letter-spacing:-1px}
+.SG .chip.cta{color:#1d100a!important}
+.SG #progress div{background:rgba(255,241,223,.18)}.SG #progress i{background:#F2B35A}
+.SG #subs span.box{background:rgba(18,9,5,.9);color:#FFF1DF}.SG #subs b.on{color:#F2B35A}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.SG .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#120905;background:#FFF1DF;padding:9px 18px;border-radius:999px}
+.SG .title.hk{font-size:122px;line-height:1.0}
+.SG .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF1DF}
+.SG .sub.hk span{display:inline-block;background:#B5462A;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.SG .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.SG .title .n{font-size:.92em}
+.mota{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,196,120,.10) 0%,rgba(255,196,120,0) 70%)}
