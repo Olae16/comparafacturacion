@@ -1,0 +1,122 @@
+{
+ "key": "ec0cbf006d37de34fe61ab1d504f7af571fe2c37",
+ "words": [
+  {
+   "w": "Pocha",
+   "start": 0.0,
+   "end": 0.292
+  },
+  {
+   "w": "una",
+   "start": 0.351,
+   "end": 0.508
+  },
+  {
+   "w": "cebolla",
+   "start": 0.558,
+   "end": 0.961
+  },
+  {
+   "w": "picada",
+   "start": 1.01,
+   "end": 1.433
+  },
+  {
+   "w": "a",
+   "start": 1.522,
+   "end": 1.581
+  },
+  {
+   "w": "fuego",
+   "start": 1.669,
+   "end": 1.994
+  },
+  {
+   "w": "lento,",
+   "start": 2.043,
+   "end": 2.53
+  },
+  {
+   "w": "hasta",
+   "start": 2.55,
+   "end": 2.855
+  },
+  {
+   "w": "que",
+   "start": 2.914,
+   "end": 3.003
+  },
+  {
+   "w": "esté",
+   "start": 3.032,
+   "end": 3.229
+  },
+  {
+   "w": "blanda",
+   "start": 3.278,
+   "end": 3.692
+  },
+  {
+   "w": "y",
+   "start": 3.72,
+   "end": 3.741
+  },
+  {
+   "w": "dorada.",
+   "start": 3.79,
+   "end": 4.331
+  },
+  {
+   "w": "Luego,",
+   "start": 4.48,
+   "end": 5.031
+  },
+  {
+   "w": "un",
+   "start": 5.119,
+   "end": 5.237
+  },
+  {
+   "w": "tomate",
+   "start": 5.286,
+   "end": 5.651
+  },
+  {
+   "w": "rallado,",
+   "start": 5.7,
+   "end": 6.281
+  },
+  {
+   "w": "hasta",
+   "start": 6.33,
+   "end": 6.595
+  },
+  {
+   "w": "que",
+   "start": 6.644,
+   "end": 6.733
+  },
+  {
+   "w": "pierda",
+   "start": 6.792,
+   "end": 7.097
+  },
+  {
+   "w": "el",
+   "start": 7.126,
+   "end": 7.166
+  },
+  {
+   "w": "agua.",
+   "start": 7.254,
+   "end": 7.678
+  }
+ ],
+ "chars": 123,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 10.124,
+  "new_dur": 7.678
+ }
+}

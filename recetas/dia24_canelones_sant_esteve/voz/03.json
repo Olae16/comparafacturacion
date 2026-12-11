@@ -1,0 +1,127 @@
+{
+ "key": "7c3e68f8b209818af92effdbdd5d39afa4d23270",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.631
+  },
+  {
+   "w": "el",
+   "start": 0.692,
+   "end": 0.82
+  },
+  {
+   "w": "truco:",
+   "start": 0.889,
+   "end": 1.411
+  },
+  {
+   "w": "la",
+   "start": 1.579,
+   "end": 1.697
+  },
+  {
+   "w": "carne",
+   "start": 1.756,
+   "end": 2.07
+  },
+  {
+   "w": "ya",
+   "start": 2.11,
+   "end": 2.179
+  },
+  {
+   "w": "está",
+   "start": 2.208,
+   "end": 2.405
+  },
+  {
+   "w": "cocida.",
+   "start": 2.464,
+   "end": 3.094
+  },
+  {
+   "w": "El",
+   "start": 3.245,
+   "end": 3.392
+  },
+  {
+   "w": "jarrete,",
+   "start": 3.442,
+   "end": 4.052
+  },
+  {
+   "w": "la",
+   "start": 4.12,
+   "end": 4.208
+  },
+  {
+   "w": "gallina",
+   "start": 4.268,
+   "end": 4.652
+  },
+  {
+   "w": "y",
+   "start": 4.671,
+   "end": 4.691
+  },
+  {
+   "w": "la",
+   "start": 4.75,
+   "end": 4.819
+  },
+  {
+   "w": "pilota",
+   "start": 4.878,
+   "end": 5.232
+  },
+  {
+   "w": "del",
+   "start": 5.281,
+   "end": 5.39
+  },
+  {
+   "w": "día",
+   "start": 5.419,
+   "end": 5.586
+  },
+  {
+   "w": "uno",
+   "start": 5.675,
+   "end": 5.852
+  },
+  {
+   "w": "solo",
+   "start": 5.911,
+   "end": 6.344
+  },
+  {
+   "w": "necesitan",
+   "start": 6.698,
+   "end": 7.288
+  },
+  {
+   "w": "sofrito",
+   "start": 7.347,
+   "end": 7.81
+  },
+  {
+   "w": "y",
+   "start": 7.879,
+   "end": 7.928
+  },
+  {
+   "w": "bechamel.",
+   "start": 7.987,
+   "end": 8.651
+  }
+ ],
+ "chars": 125,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 11.238,
+  "new_dur": 8.651
+ }
+}

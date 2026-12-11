@@ -1,0 +1,161 @@
+{
+ "key": "c276e624af0d8b336290b3c1a29510fa1cfad453",
+ "words": [
+  {
+   "w": "Bechamel:",
+   "start": 0.0,
+   "end": 0.929
+  },
+  {
+   "w": "derrite",
+   "start": 1.231,
+   "end": 1.672
+  },
+  {
+   "w": "treinta",
+   "start": 1.73,
+   "end": 2.055
+  },
+  {
+   "w": "y",
+   "start": 2.09,
+   "end": 2.113
+  },
+  {
+   "w": "cinco",
+   "start": 2.148,
+   "end": 2.461
+  },
+  {
+   "w": "gramos",
+   "start": 2.508,
+   "end": 2.868
+  },
+  {
+   "w": "de",
+   "start": 2.902,
+   "end": 2.961
+  },
+  {
+   "w": "mantequilla,",
+   "start": 3.03,
+   "end": 3.994
+  },
+  {
+   "w": "añade",
+   "start": 4.296,
+   "end": 4.69
+  },
+  {
+   "w": "treinta",
+   "start": 4.748,
+   "end": 5.085
+  },
+  {
+   "w": "y",
+   "start": 5.12,
+   "end": 5.155
+  },
+  {
+   "w": "cinco",
+   "start": 5.201,
+   "end": 5.55
+  },
+  {
+   "w": "de",
+   "start": 5.608,
+   "end": 5.689
+  },
+  {
+   "w": "harina",
+   "start": 5.735,
+   "end": 6.211
+  },
+  {
+   "w": "y",
+   "start": 6.513,
+   "end": 6.594
+  },
+  {
+   "w": "cuécela",
+   "start": 6.699,
+   "end": 7.256
+  },
+  {
+   "w": "unos",
+   "start": 7.372,
+   "end": 7.651
+  },
+  {
+   "w": "minutos.",
+   "start": 7.732,
+   "end": 8.522
+  },
+  {
+   "w": "Luego,",
+   "start": 8.824,
+   "end": 9.474
+  },
+  {
+   "w": "medio",
+   "start": 9.706,
+   "end": 10.043
+  },
+  {
+   "w": "litro",
+   "start": 10.101,
+   "end": 10.403
+  },
+  {
+   "w": "de",
+   "start": 10.461,
+   "end": 10.53
+  },
+  {
+   "w": "leche,",
+   "start": 10.6,
+   "end": 11.111
+  },
+  {
+   "w": "poco",
+   "start": 11.25,
+   "end": 11.622
+  },
+  {
+   "w": "a",
+   "start": 11.656,
+   "end": 11.691
+  },
+  {
+   "w": "poco,",
+   "start": 11.749,
+   "end": 12.249
+  },
+  {
+   "w": "removiendo.",
+   "start": 12.388,
+   "end": 13.375
+  },
+  {
+   "w": "Sal",
+   "start": 13.735,
+   "end": 14.176
+  },
+  {
+   "w": "y",
+   "start": 14.257,
+   "end": 14.338
+  },
+  {
+   "w": "nuez",
+   "start": 14.443,
+   "end": 14.675
+  },
+  {
+   "w": "moscada.",
+   "start": 14.745,
+   "end": 15.929
+  }
+ ],
+ "chars": 186
+}

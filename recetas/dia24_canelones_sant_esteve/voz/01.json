@@ -1,0 +1,147 @@
+{
+ "key": "89b54384d5953d91aae3866c05f04b5e7880f1ff",
+ "words": [
+  {
+   "w": "Canelones",
+   "start": 0.0,
+   "end": 0.548
+  },
+  {
+   "w": "de",
+   "start": 0.597,
+   "end": 0.666
+  },
+  {
+   "w": "Sant",
+   "start": 0.715,
+   "end": 0.942
+  },
+  {
+   "w": "Esteve",
+   "start": 0.991,
+   "end": 1.355
+  },
+  {
+   "w": "con",
+   "start": 1.394,
+   "end": 1.512
+  },
+  {
+   "w": "la",
+   "start": 1.561,
+   "end": 1.631
+  },
+  {
+   "w": "carne",
+   "start": 1.68,
+   "end": 1.955
+  },
+  {
+   "w": "de",
+   "start": 1.994,
+   "end": 2.043
+  },
+  {
+   "w": "la",
+   "start": 2.092,
+   "end": 2.162
+  },
+  {
+   "w": "sopa",
+   "start": 2.22,
+   "end": 2.516
+  },
+  {
+   "w": "del",
+   "start": 2.555,
+   "end": 2.693
+  },
+  {
+   "w": "día",
+   "start": 2.762,
+   "end": 2.969
+  },
+  {
+   "w": "uno.",
+   "start": 3.057,
+   "end": 3.5
+  },
+  {
+   "w": "Lo",
+   "start": 3.608,
+   "end": 3.746
+  },
+  {
+   "w": "que",
+   "start": 3.786,
+   "end": 3.874
+  },
+  {
+   "w": "sobra",
+   "start": 3.942,
+   "end": 4.228
+  },
+  {
+   "w": "de",
+   "start": 4.287,
+   "end": 4.356
+  },
+  {
+   "w": "la",
+   "start": 4.405,
+   "end": 4.454
+  },
+  {
+   "w": "escudella",
+   "start": 4.474,
+   "end": 4.926
+  },
+  {
+   "w": "de",
+   "start": 4.975,
+   "end": 5.035
+  },
+  {
+   "w": "Navidad,",
+   "start": 5.084,
+   "end": 5.654
+  },
+  {
+   "w": "convertido",
+   "start": 5.871,
+   "end": 6.422
+  },
+  {
+   "w": "en",
+   "start": 6.442,
+   "end": 6.481
+  },
+  {
+   "w": "el",
+   "start": 6.54,
+   "end": 6.599
+  },
+  {
+   "w": "plato",
+   "start": 6.668,
+   "end": 6.943
+  },
+  {
+   "w": "del",
+   "start": 6.992,
+   "end": 7.111
+  },
+  {
+   "w": "veintiséis.",
+   "start": 7.16,
+   "end": 8.082
+  }
+ ],
+ "chars": 141,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 10.077,
+  "new_dur": 8.083
+ }
+}

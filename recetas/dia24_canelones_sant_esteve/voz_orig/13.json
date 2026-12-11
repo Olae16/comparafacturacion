@@ -1,0 +1,81 @@
+{
+ "key": "c170818409ce0410b771566fa001b398d3dc3744",
+ "words": [
+  {
+   "w": "Gracias",
+   "start": 0.0,
+   "end": 0.534
+  },
+  {
+   "w": "por",
+   "start": 0.604,
+   "end": 0.755
+  },
+  {
+   "w": "cocinar",
+   "start": 0.824,
+   "end": 1.324
+  },
+  {
+   "w": "estas",
+   "start": 1.428,
+   "end": 1.8
+  },
+  {
+   "w": "veinticuatro",
+   "start": 1.858,
+   "end": 2.624
+  },
+  {
+   "w": "recetas",
+   "start": 2.694,
+   "end": 3.204
+  },
+  {
+   "w": "con",
+   "start": 3.274,
+   "end": 3.425
+  },
+  {
+   "w": "nosotros.",
+   "start": 3.448,
+   "end": 4.238
+  },
+  {
+   "w": "Síguenos",
+   "start": 4.54,
+   "end": 5.108
+  },
+  {
+   "w": "para",
+   "start": 5.19,
+   "end": 5.399
+  },
+  {
+   "w": "no",
+   "start": 5.468,
+   "end": 5.573
+  },
+  {
+   "w": "perderte",
+   "start": 5.631,
+   "end": 6.153
+  },
+  {
+   "w": "ninguna.",
+   "start": 6.223,
+   "end": 6.92
+  },
+  {
+   "w": "¡Feliz",
+   "start": 7.117,
+   "end": 7.686
+  },
+  {
+   "w": "Navidad!",
+   "start": 7.767,
+   "end": 8.545
+  }
+ ],
+ "chars": 111
+}

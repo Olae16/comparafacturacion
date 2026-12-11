@@ -1,0 +1,137 @@
+{
+ "key": "37ca0bb16398f846a3a543b058e2d5adb9cd13d7",
+ "words": [
+  {
+   "w": "Cubre",
+   "start": 0.0,
+   "end": 0.288
+  },
+  {
+   "w": "con",
+   "start": 0.337,
+   "end": 0.455
+  },
+  {
+   "w": "el",
+   "start": 0.514,
+   "end": 0.573
+  },
+  {
+   "w": "resto",
+   "start": 0.632,
+   "end": 0.888
+  },
+  {
+   "w": "de",
+   "start": 0.937,
+   "end": 0.986
+  },
+  {
+   "w": "la",
+   "start": 1.025,
+   "end": 1.085
+  },
+  {
+   "w": "bechamel",
+   "start": 1.134,
+   "end": 1.655
+  },
+  {
+   "w": "y",
+   "start": 1.725,
+   "end": 1.813
+  },
+  {
+   "w": "queso",
+   "start": 1.902,
+   "end": 2.167
+  },
+  {
+   "w": "rallado.",
+   "start": 2.236,
+   "end": 2.865
+  },
+  {
+   "w": "Horno",
+   "start": 3.17,
+   "end": 3.515
+  },
+  {
+   "w": "a",
+   "start": 3.564,
+   "end": 3.594
+  },
+  {
+   "w": "ciento",
+   "start": 3.623,
+   "end": 3.938
+  },
+  {
+   "w": "ochenta",
+   "start": 3.958,
+   "end": 4.371
+  },
+  {
+   "w": "o",
+   "start": 4.41,
+   "end": 4.43
+  },
+  {
+   "w": "doscientos",
+   "start": 4.469,
+   "end": 4.961
+  },
+  {
+   "w": "grados,",
+   "start": 5.01,
+   "end": 5.496
+  },
+  {
+   "w": "quince",
+   "start": 5.547,
+   "end": 5.97
+  },
+  {
+   "w": "o",
+   "start": 6.059,
+   "end": 6.147
+  },
+  {
+   "w": "veinte",
+   "start": 6.207,
+   "end": 6.472
+  },
+  {
+   "w": "minutos,",
+   "start": 6.521,
+   "end": 7.23
+  },
+  {
+   "w": "hasta",
+   "start": 7.397,
+   "end": 7.703
+  },
+  {
+   "w": "que",
+   "start": 7.752,
+   "end": 7.84
+  },
+  {
+   "w": "se",
+   "start": 7.889,
+   "end": 7.987
+  },
+  {
+   "w": "dore.",
+   "start": 8.036,
+   "end": 8.441
+  }
+ ],
+ "chars": 138,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 10.913,
+  "new_dur": 8.441
+ }
+}
