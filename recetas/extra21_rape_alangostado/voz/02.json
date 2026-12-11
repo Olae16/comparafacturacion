@@ -1,0 +1,41 @@
+{
+ "key": "a7a94dc4af8e75dacb24df072414167ba9b3f470",
+ "words": [
+  {
+   "w": "Rape",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "alangostado:",
+   "start": 0.348,
+   "end": 1.091
+  },
+  {
+   "w": "la",
+   "start": 1.196,
+   "end": 1.289
+  },
+  {
+   "w": "receta",
+   "start": 1.347,
+   "end": 1.73
+  },
+  {
+   "w": "de",
+   "start": 1.776,
+   "end": 1.834
+  },
+  {
+   "w": "Karlos",
+   "start": 1.892,
+   "end": 2.171
+  },
+  {
+   "w": "Arguiñano.",
+   "start": 2.229,
+   "end": 3.297
+  }
+ ],
+ "chars": 48
+}

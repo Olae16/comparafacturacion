@@ -1,0 +1,357 @@
+{
+  "slug": "extra21_rape_alangostado",
+  "extra": true,
+  "name": "Rape alangostado",
+  "theme": "RA",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.15,
+    "hookLead": 0.0,
+    "endTail": 1.4
+  },
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.1
+    }
+  },
+  "music": {
+    "transpose": 2,
+    "bpm": 100,
+    "timbre": "pluck",
+    "bells": 0.3,
+    "pad": 0.65,
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "Parece langosta…<br>*y es rape*",
+      "sub": "rape alangostado",
+      "illus": {
+        "type": "fuente",
+        "mode": "hook"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "pour",
+          "t": 0.0,
+          "dur": 1.6,
+          "gain": 0.3
+        },
+        {
+          "type": "clink",
+          "t": 1.3,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "t": 0.05,
+          "gain": 0.25
+        }
+      ],
+      "vo": "Parece langosta, y es rape."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "La receta de Arguiñano",
+      "title": "La langosta<br>*de los pobres*",
+      "illus": {
+        "type": "corte",
+        "mode": "intro"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.45
+        },
+        {
+          "type": "knife",
+          "at": 0.3,
+          "gain": 0.45
+        },
+        {
+          "type": "knife",
+          "at": 0.55,
+          "gain": 0.45
+        },
+        {
+          "type": "knife",
+          "at": 0.8,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Rape alangostado: la receta de Karlos Arguiñano."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El truco",
+      "title": "Pimentón dulce<br>*por todas partes*",
+      "titleSize": 96,
+      "chips": [
+        [
+          "🌶️",
+          "extendido sobre el papel de aluminio"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "papel",
+        "mode": "rueda"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "pour",
+          "at": 0.12,
+          "durFrac": 0.3,
+          "gain": 0.25
+        },
+        {
+          "type": "pop",
+          "at": 0.55,
+          "gain": 0.3
+        }
+      ],
+      "vo": "El truco: pimentón dulce extendido en el papel de aluminio; pasa el lomo por encima hasta cubrirlo entero."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El error",
+      "title": "Cocerlo de más:<br>*se pone duro*",
+      "illus": {
+        "type": "duro"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.45
+        },
+        {
+          "type": "boil",
+          "at": 0.05,
+          "durFrac": 0.9,
+          "gain": 0.3
+        },
+        {
+          "type": "crunch",
+          "at": 0.6,
+          "gain": 0.4
+        }
+      ],
+      "vo": "El error: cocerlo de más. La carne se pone dura."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>1,5 kg</span> de<br>*lomo de rape*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "👥",
+          "para 4 personas"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "tabla"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "pour",
+          "at": 0.5,
+          "durFrac": 0.3,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Para cuatro, kilo y medio de lomo de rape, con un poco de sal."
+    },
+    {
+      "type": "step",
+      "title": "Envuelto en<br>*el mismo papel*",
+      "chips": [
+        [
+          "📦",
+          "un paquete bien cerrado"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "papel",
+        "mode": "envuelve"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "crunch",
+          "at": 0.35,
+          "gain": 0.3
+        },
+        {
+          "type": "crunch",
+          "at": 0.6,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Envuélvelo en el mismo papel, en un paquete bien cerrado."
+    },
+    {
+      "type": "step",
+      "title": "Solo <span class='n'>6 min</span><br>*a fuego lento*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "💧",
+          "agua hirviendo con sal"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "olla",
+        "mode": "ok"
+      },
+      "sfx": [
+        {
+          "type": "splash",
+          "at": 0.08,
+          "gain": 0.35
+        },
+        {
+          "type": "boil",
+          "at": 0.1,
+          "durFrac": 0.85,
+          "gain": 0.25
+        },
+        {
+          "type": "ding",
+          "at": 0.88,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Al agua hirviendo con un puñadito de sal: seis minutos, a fuego lento."
+    },
+    {
+      "type": "step",
+      "title": "Rodajas de<br>*<span class='n'>0,5 cm</span>*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "❄️",
+          "primero, que se enfríe"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "corte",
+        "mode": "rodajas"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "knife",
+          "at": 0.45,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.6,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.75,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Deja que se enfríe, desenvuélvelo y córtalo en rodajas de medio centímetro."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Para Nochebuena",
+      "title": "Hazlo<br>*la víspera*",
+      "chips": [
+        [
+          "🧊",
+          "hasta 2 días en la nevera"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "nevera"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "pop",
+          "at": 0.45,
+          "gain": 0.35
+        },
+        {
+          "type": "ice",
+          "at": 0.6,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Puedes hacerlo la víspera: aguanta hasta dos días en la nevera, en un recipiente hermético."
+    },
+    {
+      "type": "cierre",
+      "title": "Frío, con<br>*salsa rosa*",
+      "chip": [
+        "🔖",
+        "Cantidades en la descripción"
+      ],
+      "sub": "Mándaselo a quien pone el marisco",
+      "illus": {
+        "type": "fuente",
+        "mode": "fin"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "pour",
+          "t": 0.4,
+          "dur": 1.6,
+          "gain": 0.25
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Sírvelo frío, con salsa rosa. Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

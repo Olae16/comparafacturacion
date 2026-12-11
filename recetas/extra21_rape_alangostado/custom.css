@@ -1,0 +1,22 @@
+/* Extra 21 · Rape alangostado — estilo "mesa de marisco": azul mar de noche, rojo pimentón y nácar.
+   Títulos en DM Serif Display (cursiva pimentón), cifras en Inter 800. Fondo con burbujas lentas que nunca
+   pasan por delante del texto (van en la capa de fondo, detrás de todo). */
+.RA{background:radial-gradient(120% 72% at 50% 58%,#1d4a5c 0%,#10303f 52%,#071a24 100%);color:#FFF3E8;--acc:#F0643C}
+.RA #snow{display:none}
+.RA .badge{display:inline-block;background:#F0643C;color:#FFF3E8;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.RA .title{font:400 108px/1.03 'DM Serif Display';letter-spacing:-.5px;color:#FFF3E8;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.RA .title em{font-style:italic;color:#FF8A5E}
+.RA .sub{font:700 58px/1.12 Caveat;color:#FFC9B0}
+.RA .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,243,232,.1);border:2px solid rgba(255,138,94,.6);font:600 38px Inter;color:#FFF3E8;white-space:nowrap}
+.RA .chip.cta{color:#FFF3E8!important}
+.RA #progress div{background:rgba(255,243,232,.18)}.RA #progress i{background:#FF8A5E}
+.RA #subs span.box{background:rgba(7,26,36,.9);color:#FFF3E8}.RA #subs b.on{color:#FF8A5E}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.RA .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#071a24;background:#FFF3E8;padding:9px 18px;border-radius:999px}
+.RA .title.hk{font-size:122px;line-height:1.0}
+.RA .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF3E8}
+.RA .sub.hk span{display:inline-block;background:#D94A2A;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.RA .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.RA .title .n{font-size:.9em}
+.burb{position:absolute;border-radius:50%;border:3px solid rgba(255,243,232,.22)}
