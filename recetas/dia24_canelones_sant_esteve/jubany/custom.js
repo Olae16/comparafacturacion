@@ -828,3 +828,141 @@ ILL.final = (box, o) => {
   const P = servido(svg, 610, 190, .62);
   return (lt, D, t) => { const k = eBack(p(lt, .3, .6)); svg.style.opacity = clamp(p(lt, .3, .25)); svg.style.transform = `translateY(${(1 - k) * 40}px)`; F.live(t, 1) };
 };
+
+// =====================================================================================================================
+// BANDEJA, 2.ª vuelta (el dueño: «el canelón individual es OK, pero lo que hay en la bandeja está borroso»).
+// La bandeja se monta con EL MISMO canelón del plato, repetido: 4 rollos grandes con contorno nítido, bechamel con borde
+// ondulado y gratinado en parches planos de 3 tonos. Sin desenfoques ni degradados en la comida; sin puntitos sueltos.
+// Tres cuartos: se ven la pared frontal de la fuente, la parte de arriba de cada rollo y el relleno en los extremos.
+// Sustituye a fuente3q en portada, «Rellena y enrolla», «Al horno» y cierre. El canelón del plato (servido) no cambia.
+// =====================================================================================================================
+function blob(cx, cy, r, n = 7, sq = .6) {
+  const pts = [...Array(n)].map((_, i) => { const a = i / n * 6.283, rr2 = r * (.72 + rnd() * .45); return [cx + Math.cos(a) * rr2, cy + Math.sin(a) * rr2 * sq] });
+  let d = ''; pts.forEach((pt, i) => { const q = pts[(i + 1) % n], m = [(pt[0] + q[0]) / 2, (pt[1] + q[1]) / 2]; d += (i ? ' Q' : `M${((pts[n - 1][0] + pt[0]) / 2).toFixed(1)},${((pts[n - 1][1] + pt[1]) / 2).toFixed(1)} Q`) + `${pt[0].toFixed(1)},${pt[1].toFixed(1)} ${m[0].toFixed(1)},${m[1].toFixed(1)}` });
+  return d + 'Z';
+}
+const BECH_T = 'M-118,-40 Q-110,-74 -60,-72 L120,-72 Q168,-70 170,-20 Q172,6 158,10 Q150,-6 140,16 Q128,34 118,10 Q100,-4 86,22 Q70,30 60,6 Q40,-8 24,18 Q6,26 -6,4 Q-30,-8 -46,16 Q-64,24 -74,2 Q-96,-12 -104,8 Q-118,14 -118,-40Z';
+// un canelón como el del plato, en estilo plano: cuerpo, banda de sombra, brillo, bechamel ondulada, gratinado y el extremo con el relleno
+function canelonT(parent, x, y, s = 1) {
+  const g = mk('g', { transform: `translate(${x},${y}) scale(${s})` }, parent);
+  mk('path', { d: 'M-104,40 L126,40 Q150,40 150,52 Q150,62 126,62 L-104,62Z', fill: '#2a0f04', opacity: .55 }, g); // sombra/hueco bajo el rollo
+  const body = mk('g', {}, g);
+  mk('path', { d: 'M-110,-58 L120,-58 Q164,-58 164,-6 Q164,46 120,46 L-110,46Z', fill: '#ecc985', stroke: '#7a4c1a', 'stroke-width': 4 }, body);
+  mk('path', { d: 'M-110,16 L128,16 Q156,14 162,4 Q156,42 120,44 L-110,44Z', fill: '#c9974f' }, body);
+  mk('path', { d: 'M-92,-42 L112,-42', stroke: '#fff3cf', 'stroke-width': 9, 'stroke-linecap': 'round' }, body);
+  const bech = mk('g', {}, g);
+  mk('path', { d: BECH_T, fill: '#fbf1d6', stroke: '#b8955a', 'stroke-width': 3.5 }, bech);
+  mk('path', { d: 'M-40,-62 L96,-62', stroke: '#ffffff', 'stroke-width': 7, 'stroke-linecap': 'round' }, bech);
+  const queso = mk('g', { opacity: 0 }, bech);
+  [[-60, -50], [-10, -56], [40, -48], [90, -55], [130, -40], [10, -38], [70, -36]].forEach(([qx, qy]) => mk('path', { d: blob(qx, qy, 11, 6, .5), fill: '#fff2a0', stroke: '#e3c65c', 'stroke-width': 2 }, queso));
+  const grat = mk('g', { opacity: 0 }, bech);
+  // parches de gratinado: forma irregular y alargada siguiendo el rollo; el tostado oscuro, desplazado hacia la cresta
+  [[-50, -50, 40, 1], [30, -54, 46, 0], [110, -46, 34, 1]].forEach(([gx, gy, r, dk]) => {
+    mk('path', { d: blob(gx, gy, r, 9, .42), fill: '#e7ab52', stroke: '#b9732a', 'stroke-width': 2.5 }, grat);
+    mk('path', { d: blob(gx - r * .25, gy - 4, r * .55, 8, .35), fill: '#cf8a35' }, grat);
+    if (dk) mk('path', { d: blob(gx + r * .35, gy - 6, r * .3, 7, .4), fill: '#a8632a' }, grat) });
+  // extremo abierto: anillo de pasta y relleno de carne en hebras
+  const id = ++uid; defsOf(g).innerHTML = `<clipPath id="ct${id}"><ellipse cx="-110" cy="-6" rx="43" ry="51"/></clipPath>`;
+  mk('ellipse', { cx: -110, cy: -6, rx: 52, ry: 60, fill: '#efcf8c', stroke: '#7a4c1a', 'stroke-width': 4 }, g);
+  mk('ellipse', { cx: -110, cy: -6, rx: 44, ry: 52, fill: '#7d4a2c', stroke: '#5a3018', 'stroke-width': 2 }, g);
+  hebras(mk('g', { 'clip-path': `url(#ct${id})` }, g), -110, -6, 43, 51, 46, 3.5, 6);
+  const bechE = mk('path', { d: 'M-156,-30 Q-140,-66 -100,-64 Q-66,-62 -62,-36 Q-80,-48 -96,-40 Q-112,-30 -126,-40 Q-142,-46 -156,-30Z', fill: '#fbf1d6', stroke: '#b8955a', 'stroke-width': 3 }, g);
+  return { g, bech, bechE, grat, queso, show(k) { g.setAttribute('opacity', k) }, sauce(k) { bech.setAttribute('opacity', k); bechE.setAttribute('opacity', k) } };
+}
+// la fuente en tres cuartos, en estilo plano: borde, suelo, 4 rollos de atrás hacia delante y la pared frontal por delante
+function fuenteT(parent, cx, cy, s = 1, n = 4) {
+  const g = mk('g', { transform: `translate(${cx},${cy}) scale(${s})` }, parent);
+  mk('path', { d: 'M-200,226 L220,226 Q262,226 262,240 Q262,254 220,254 L-200,254 Q-242,254 -242,240 Q-242,226 -200,226Z', fill: 'rgba(0,0,0,.4)' }, g); // sombra en la mesa
+  mk('path', { d: rr(-235, -215, 470, 400, 70, 50), fill: '#d97a42', stroke: '#6e2c0f', 'stroke-width': 5 }, g);          // borde (arriba)
+  mk('path', { d: rr(-210, -196, 420, 360, 52, 38), fill: '#5b230c', stroke: '#6e2c0f', 'stroke-width': 4 }, g);          // interior
+  const capa = mk('path', { d: rr(-206, -192, 412, 352, 50, 36), fill: '#ead39c', opacity: 0 }, g);                         // bechamel del fondo
+  const dy = 80, y0 = -128;
+  const rolls = [...Array(n)].map((_, i) => canelonT(g, 18, y0 + i * dy, 1));
+  // pared frontal y labio del borde, por delante de los rollos
+  mk('path', { d: 'M-235,128 L235,128 L235,150 Q235,214 170,214 L-170,214 Q-235,214 -235,150Z', fill: '#d97a42', stroke: '#6e2c0f', 'stroke-width': 5 }, g);
+  mk('path', { d: 'M-235,160 Q-235,214 -170,214 L170,214 Q235,214 235,160 L235,196 Q235,250 170,250 L-170,250 Q-235,250 -235,196Z', fill: '#9c4320', stroke: '#6e2c0f', 'stroke-width': 5 }, g);
+  mk('path', { d: 'M-205,140 L205,140', stroke: '#f6a874', 'stroke-width': 6, 'stroke-linecap': 'round' }, g);
+  mk('path', { d: 'M-200,236 Q0,246 200,236', fill: 'none', stroke: '#c9622f', 'stroke-width': 5 }, g);
+  return { g, rolls, capa, rollY: i => y0 + i * dy,
+    cover(k) { rolls.forEach((r, i) => r.sauce(clamp(k * n - i))) },
+    cheese(k) { rolls.forEach(r => r.queso.setAttribute('opacity', k)) },
+    gratin(k) { rolls.forEach((r, i) => r.grat.setAttribute('opacity', clamp(k * 1.6 - i * .2))) } };
+}
+
+ILL.portada = (box, o) => {
+  const svg = base(box, o.top || 800, 680); svg.style.transformOrigin = '50% 55%';
+  if (o.firma) div('a c', o.firma, `top:${(o.top || 800) - 72}px;font:600 34px Inter;color:#F7DFA6`, box);
+  const st = vapor(mk('g', {}, svg), 3), st2 = vapor(mk('g', {}, svg), 2);
+  const F = fuenteT(svg, 330, 335, 1.42); F.capa.setAttribute('opacity', 1); F.cover(1); F.cheese(1); F.gratin(1);
+  const P = o.solo ? null : servido(svg, 655, 565, 1.28);
+  return (lt, D, t) => {
+    svg.style.opacity = 1; svg.style.transform = `scale(${lerp(1, 1.04, p(lt, 0, 8))})`;
+    vaporAnim(st, t, 220, 120, 150, 90); vaporAnim(st2, t, 600, 80, 460, 110, P ? .9 : 0);
+    if (!P) return; const k = (Math.sin(t * 1.4) + 1) / 2; P.hilo.setAttribute('d', `M-150,-20 Q${-170 - 4 * k},10 -162,${40 + 6 * k}`); P.gota.setAttribute('cy', 44 + 6 * k);
+  };
+};
+
+ILL.final = (box, o) => {
+  const svg = base(box, o.top || 850, 260);
+  const F = fuenteT(svg, 330, 112, .46); F.capa.setAttribute('opacity', 1); F.cover(1); F.cheese(1); F.gratin(1);
+  servido(svg, 610, 178, .6);
+  return (lt, D, t) => { const k = eBack(p(lt, .3, .6)); svg.style.opacity = clamp(p(lt, .3, .25)); svg.style.transform = `translateY(${(1 - k) * 40}px)` };
+};
+
+ILL.enrolla = (box, o) => {
+  const T = o.top || 760, svg = base(box, T);
+  const id = ++uid; defsOf(svg).innerHTML = `<clipPath id="lr${id}"><rect x="96" y="176" width="290" height="40" rx="20"/></clipPath>`;
+  const tabla = mk('g', {}, svg); tabla.innerHTML = `<path d="M40,60 L500,60 L520,290 L20,290Z" fill="#7a5230"/><path d="M40,46 L500,46 L520,276 L20,276Z" fill="#c4935a" stroke="#7a5230" stroke-width="3"/>`;
+  const placa = mk('path', { fill: '#f6e0a6', stroke: '#b98a45', 'stroke-width': 4 }, svg);
+  const relleno = mk('g', { 'clip-path': `url(#lr${id})` }, svg);
+  mk('rect', { x: 96, y: 176, width: 290, height: 40, rx: 20, fill: '#7d4a2c' }, relleno); hebras(relleno, 241, 196, 140, 18, 60, 3, 5);
+  // el rollo que se forma: el mismo canelón, sin bechamel
+  const R = canelonT(svg, 0, 0, 1); R.sauce(0); R.g.setAttribute('opacity', 0);
+  const C = mk('g', { opacity: 0 }, svg);
+  C.innerHTML = `<rect x="-8" y="-170" width="16" height="150" rx="8" fill="#c3ced4"/><ellipse cy="-6" rx="40" ry="26" fill="#c3ced4"/>`;
+  const carga = monton(C, 0, -12, 28, 12, 20);
+  const F = fuenteT(svg, 690, 430, .56); F.capa.setAttribute('opacity', 1); F.cover(0);
+  F.rolls.forEach((r, i) => r.show(i < 2 ? 1 : 0));
+  const tx = 690 + 18 * .56, ty = 430 + F.rollY(2) * .56;
+  return (lt, D, t) => {
+    enter(svg, lt);
+    const kc = p(lt, D * .06, .3) * (1 - p(lt, D * .3, .3)); C.setAttribute('opacity', kc);
+    const ks = p(lt, D * .1, D * .18); C.setAttribute('transform', `translate(${lerp(120, 360, ks)},${190}) rotate(-20)`);
+    carga.setAttribute('opacity', 1 - ks); svg.querySelector(`#lr${id} rect`).setAttribute('width', 290 * ks);
+    const kr = eInOut(p(lt, D * .32, D * .2)), yb = lerp(250, 110, kr);
+    placa.setAttribute('d', `M80,70 L400,70 L${lerp(420, 404, kr)},${yb} L${lerp(60, 76, kr)},${yb}Z`); placa.setAttribute('opacity', kr < .9 ? 1 : 0);
+    relleno.setAttribute('transform', `translate(0,${lerp(0, yb - 230, kr)})`); relleno.setAttribute('opacity', kr < .6 ? 1 : 0);
+    const kf = eInOut(p(lt, D * .56, .7));
+    const sc = lerp(lerp(.5, .95, kr), .56, kf);
+    R.g.setAttribute('opacity', kr > .3 && kf < 1 ? 1 : 0);
+    R.g.setAttribute('transform', `translate(${lerp(250, tx, kf)},${lerp(yb - 10, ty, kf) - Math.sin(kf * Math.PI) * 70}) scale(${sc})`);
+    F.rolls[2].show(kf >= 1 ? 1 : 0); F.rolls[3].show(clamp(p(lt, D * .84, .3)));
+  };
+};
+
+ILL.horno = (box, o) => {
+  const T = o.top || 760, svg = base(box, T);
+  const marco = mk('g', { opacity: 0 }, svg);
+  marco.innerHTML = `<rect x="10" y="20" width="880" height="590" rx="44" fill="#1d2124" stroke="#4b5359" stroke-width="12"/><rect x="40" y="50" width="820" height="530" rx="30" fill="#3a1d0c"/>`;
+  const glow = mk('rect', { x: 40, y: 50, width: 820, height: 530, rx: 30, fill: '#ff9a3c', opacity: 0 }, marco);
+  const res = mk('path', { d: 'M80,80 L820,80', stroke: '#ff7a2a', 'stroke-width': 10, 'stroke-linecap': 'round', 'stroke-dasharray': '40 18', opacity: 0 }, marco);
+  const F = fuenteT(svg, 440, 335, 1.0); F.capa.setAttribute('opacity', 1); F.cover(0);
+  const cazo = mk('g', { opacity: 0 }, svg);
+  cazo.innerHTML = `<rect x="-200" y="-14" width="150" height="26" rx="12" fill="#3b2b22"/><path d="M-60,-30 L60,-30 L50,40 Q0,60 -50,40Z" fill="#9aa7ae" stroke="#5d6b73" stroke-width="5"/><ellipse cx="0" cy="-30" rx="60" ry="12" fill="${BECH}"/>`;
+  const chorro = mk('path', { fill: 'none', stroke: BECH, 'stroke-width': 22, 'stroke-linecap': 'round', opacity: 0 }, svg);
+  const queso = [...Array(46)].map(() => ({ e: mk('rect', { width: 16, height: 5, rx: 2.5, fill: '#fff2a8', stroke: '#e3c65c', 'stroke-width': 1, opacity: 0 }, svg), x: 260 + rnd() * 400, y: 200 + rnd() * 240, d: rnd(), r: rnd() * 180 }));
+  const st = vapor(mk('g', {}, svg), 4);
+  return (lt, D, t) => {
+    enter(svg, lt);
+    const kb = eInOut(p(lt, D * .04, D * .28)); F.cover(kb);
+    const kz = p(lt, D * .02, .3) * (1 - p(lt, D * .32, .3)); cazo.setAttribute('opacity', kz);
+    const cy = 170 + 300 * kb; cazo.setAttribute('transform', `translate(${640 + 30 * Math.sin(t * 3)},${cy - 120}) rotate(-28)`);
+    chorro.setAttribute('d', `M${620 + 30 * Math.sin(t * 3)},${cy - 100} L${610 + 30 * Math.sin(t * 3)},${cy}`); chorro.setAttribute('opacity', kb > 0 && kb < 1 ? .95 : 0);
+    queso.forEach(q => { const k = p(lt, D * .3 + q.d * D * .14, .4); q.e.setAttribute('opacity', k > 0 && k < 1 ? 1 : 0); q.e.setAttribute('transform', `translate(${q.x},${lerp(120, q.y, eInOut(k))}) rotate(${q.r})`) });
+    F.cheese(p(lt, D * .34, D * .14) * (1 - p(lt, D * .7, D * .1)));
+    const ko = p(lt, D * .48, .4) * (1 - p(lt, D * .9, .35)); marco.setAttribute('opacity', ko);
+    glow.setAttribute('opacity', ko * (.16 + .05 * Math.sin(t * 3))); res.setAttribute('opacity', ko);
+    F.gratin(p(lt, D * .52, D * .35));
+    vaporAnim(st, t, 300, 100, 160, 110, p(lt, D * .88, .4));
+  };
+};

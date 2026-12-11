@@ -70,7 +70,7 @@ De las 24 recetas, ¿cuál ha sido tu favorita? 👇
   proporción por litro con sus cuatro cifras, 100 g · 50 g · 50 g · 1 l, sincronizadas con la voz; luego el cazo:
   mantequilla, cebolla morada en juliana que se poche, harina, leche y varillas) y resumen (filas 75 g / 40 + 40 g / ¾ l;
   `minDur` 7 en vez de 8). El resto, igual.
-- **Rediseño de los alimentos (petición del dueño: «no me gusta nada la imagen de los canelones. Debemos cuidar el diseño
+- **Rediseño de los alimentos, 1.ª vuelta (la bandeja se rehízo después, ver 2.ª vuelta; petición del dueño: «no me gusta nada la imagen de los canelones. Debemos cuidar el diseño
   de los alimentos, es importante»).** Criterio aplicado: alimento protagonista con volumen, en tres cuartos, con textura y
   brillo y enseñando el interior. En `jubany/custom.js` (bloque «REDISEÑO DE LOS ALIMENTOS», que sustituye a las
   ilustraciones de la versión base):
@@ -91,9 +91,22 @@ De las 24 recetas, ¿cuál ha sido tu favorita? 👇
     sobre la tabla), el 3 (grumos de hebras en el sofrito), el 5 (picadora: de hebras gruesas a relleno fino con textura),
     el 7 y los extremos de los canelones.
   - **Prueba de miniatura:** fotograma 0 renderizado sin textos (sin distintivo, título, subtítulo ni firma) y reducido a
-    150 px de ancho: `jubany/miniatura_150.png`. Se leen la fuente de canelones gratinados y el canelón cortado con la
+    150 px de ancho (la versión vigente es la de la 2.ª vuelta, abajo). Se leían la fuente de canelones gratinados y el canelón cortado con la
     carne. Primer intento (fuente más pequeña y pálida, sin surcos entre rollos): no la pasaba; se agrandó el bodegón, se
     marcó el volumen de cada rollo, se calentó el gratinado y se agrandó el canelón servido.
+- **Bandeja, 2.ª vuelta (el dueño: «el canelón individual es OK, pero lo que hay en la bandeja está borroso, no se
+  entiende»).** La fuente de la 1.ª vuelta (6 rollos con degradados suaves, sin contorno, manchas difusas y puntitos) se
+  sustituye por `fuenteT` (bloque «BANDEJA, 2.ª vuelta» de `jubany/custom.js`): **4 rollos** dibujados con **el mismo
+  canelón del plato** (`canelonT`: mismo contorno, misma bechamel de borde ondulado, extremo abierto con la carne en hebras),
+  apilados de atrás hacia delante con una **franja de sombra** entre uno y otro, para poder contarlos. Estilo plano: rellenos
+  lisos con borde limpio, sin desenfoques ni degradados en la comida; gratinado en **parches de forma definida en 3 tonos**,
+  sin puntitos oscuros sueltos. Tres cuartos: se ven el borde, la **pared frontal** (tapa la base del rollo de delante), la
+  parte de arriba de cada rollo y el relleno en los extremos. Se usa en portada, «Rellena y enrolla» (el rollo que se forma
+  es ese mismo canelón, sin bechamel, y entra en su hueco), «Al horno» (bechamel que cubre rollo a rollo, queso y gratinado
+  que aparece poco a poco) y cierre. El canelón del plato (`servido`) no se ha tocado. Cero ElevenLabs.
+  - Prueba de miniatura repetida: `jubany/miniatura_150.png` (fotograma 0 sin texto, 150 px): se cuentan los 4 rollos y se
+    ve el relleno. Recorte grande de la bandeja sola (sin el plato): `jubany/bandeja_recorte.png`. En la revisión se
+    corrigieron la sombra de cada rollo, que asomaba por los lados, y unos parches concéntricos que parecían huevos fritos.
 - **Voz:** Gloria, mismos ajustes (stability 0.5, style 0.3, speed 1.07) y `tempo.py` con `atempo` 1.18.
   **ElevenLabs: 733 caracteres** en esta versión (gancho 117 + bechamel 214 = 331 eran los cambios; **402 se gastaron de
   más por un error mío**: las escenas 2, 6 y 8 se regeneraron porque la caché de `build.py` incluye el texto de las escenas
