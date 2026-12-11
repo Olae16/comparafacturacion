@@ -1,0 +1,67 @@
+{
+ "key": "c00815d887c8d6a9e18c862cc11333ad1a329628",
+ "words": [
+  {
+   "w": "Luego,",
+   "start": 0.0,
+   "end": 0.534
+  },
+  {
+   "w": "un",
+   "start": 0.697,
+   "end": 0.789
+  },
+  {
+   "w": "cuarto",
+   "start": 0.859,
+   "end": 1.149
+  },
+  {
+   "w": "de",
+   "start": 1.196,
+   "end": 1.242
+  },
+  {
+   "w": "litro",
+   "start": 1.289,
+   "end": 1.533
+  },
+  {
+   "w": "de",
+   "start": 1.579,
+   "end": 1.625
+  },
+  {
+   "w": "leche",
+   "start": 1.672,
+   "end": 1.904
+  },
+  {
+   "w": "entera",
+   "start": 1.939,
+   "end": 2.229
+  },
+  {
+   "w": "caliente,",
+   "start": 2.276,
+   "end": 2.856
+  },
+  {
+   "w": "batiendo",
+   "start": 2.937,
+   "end": 3.413
+  },
+  {
+   "w": "con",
+   "start": 3.471,
+   "end": 3.587
+  },
+  {
+   "w": "energía.",
+   "start": 3.646,
+   "end": 4.83
+  }
+ ],
+ "chars": 73,
+ "reused_from": "../voz (mismo texto; solo cambia el contexto previo de la escena 3)"
+}

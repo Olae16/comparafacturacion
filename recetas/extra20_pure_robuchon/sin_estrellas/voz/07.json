@@ -1,0 +1,82 @@
+{
+ "key": "a8eefcc370a40970207127156c42d7b313267512",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.511
+  },
+  {
+   "w": "lo",
+   "start": 0.615,
+   "end": 0.72
+  },
+  {
+   "w": "bestia:",
+   "start": 0.755,
+   "end": 1.3
+  },
+  {
+   "w": "doscientos",
+   "start": 1.44,
+   "end": 1.974
+  },
+  {
+   "w": "cincuenta",
+   "start": 1.997,
+   "end": 2.415
+  },
+  {
+   "w": "gramos",
+   "start": 2.461,
+   "end": 2.752
+  },
+  {
+   "w": "de",
+   "start": 2.798,
+   "end": 2.844
+  },
+  {
+   "w": "mantequilla",
+   "start": 2.891,
+   "end": 3.39
+  },
+  {
+   "w": "muy",
+   "start": 3.437,
+   "end": 3.587
+  },
+  {
+   "w": "fría,",
+   "start": 3.646,
+   "end": 4.052
+  },
+  {
+   "w": "en",
+   "start": 4.238,
+   "end": 4.377
+  },
+  {
+   "w": "dados,",
+   "start": 4.435,
+   "end": 4.818
+  },
+  {
+   "w": "poco",
+   "start": 4.865,
+   "end": 5.097
+  },
+  {
+   "w": "a",
+   "start": 5.132,
+   "end": 5.155
+  },
+  {
+   "w": "poco.",
+   "start": 5.201,
+   "end": 5.898
+  }
+ ],
+ "chars": 93,
+ "reused_from": "../voz (mismo texto; solo cambia el contexto previo de la escena 3)"
+}

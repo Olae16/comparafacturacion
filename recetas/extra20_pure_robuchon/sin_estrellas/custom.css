@@ -1,0 +1,22 @@
+/* Extra 20 · Puré de Robuchon — estilo "bistró de París": verde botella profundo, crema de puré, mantequilla y cobre.
+   Títulos en Fraunces 800 (acento en mantequilla), cifras en Inter 800. Sin logotipos ni símbolos de ninguna guía:
+   las estrellas solo se nombran en texto. */
+.PR{background:radial-gradient(120% 70% at 50% 62%,#2d5442 0%,#18342a 55%,#0b1c16 100%);color:#FFF6E2;--acc:#F6CF5A}
+.PR #snow{display:none}
+.PR .badge{display:inline-block;background:#F6CF5A;color:#12281f;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.PR .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E2;text-shadow:0 6px 30px rgba(0,0,0,.5)}
+.PR .title em{font-style:normal;color:#F6CF5A}
+.PR .sub{font:700 58px/1.12 Caveat;color:#FFE3A0}
+.PR .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,246,226,.1);border:2px solid rgba(246,207,90,.55);font:600 40px Inter;color:#FFF6E2;white-space:nowrap}
+.PR .chip.cta{color:#12281f!important}
+.PR #progress div{background:rgba(255,246,226,.18)}.PR #progress i{background:#F6CF5A}
+.PR #subs span.box{background:rgba(8,20,15,.88);color:#FFF6E2}.PR #subs b.on{color:#F6CF5A}
+/* gancho: distintivo pequeño en la esquina (sin número), título grande en tres líneas, nombre en una píldora */
+.PR .rn{position:absolute;left:54px;top:226px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#12281f;background:#F6CF5A;padding:9px 18px;border-radius:999px}
+.PR .title.hk{font-size:112px;line-height:1.02}
+.PR .sub.hk{font:800 44px Inter;letter-spacing:1px;color:#12281f}
+.PR .sub.hk span{display:inline-block;background:#FFF6E2;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras en Inter 800: números sólidos que se leen en pequeño */
+.PR .title .n,.PR .chip .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-2px}
+.PR .title .n{font-size:.94em}
+.PR .chip .n{color:#F6CF5A;letter-spacing:-1px}

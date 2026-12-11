@@ -1,0 +1,57 @@
+{
+ "key": "8c7697baf163776317f2a8f0a1955cbc26c4cd76",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "error:",
+   "start": 0.244,
+   "end": 0.708
+  },
+  {
+   "w": "la",
+   "start": 0.929,
+   "end": 1.022
+  },
+  {
+   "w": "batidora.",
+   "start": 1.08,
+   "end": 1.672
+  },
+  {
+   "w": "Deja",
+   "start": 2.31,
+   "end": 2.589
+  },
+  {
+   "w": "el",
+   "start": 2.612,
+   "end": 2.67
+  },
+  {
+   "w": "puré",
+   "start": 2.728,
+   "end": 2.937
+  },
+  {
+   "w": "pegajoso,",
+   "start": 2.995,
+   "end": 3.657
+  },
+  {
+   "w": "como",
+   "start": 3.715,
+   "end": 3.936
+  },
+  {
+   "w": "chicle.",
+   "start": 3.994,
+   "end": 5.016
+  }
+ ],
+ "chars": 58,
+ "reused_from": "../voz (mismo texto; solo cambia el contexto previo de la escena 3)"
+}

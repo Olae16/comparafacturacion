@@ -1,0 +1,52 @@
+{
+ "key": "790450cc01f904c2a4251c04a62053a2e9b00964",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.104
+  },
+  {
+   "w": "el",
+   "start": 0.151,
+   "end": 0.209
+  },
+  {
+   "w": "toque",
+   "start": 0.267,
+   "end": 0.464
+  },
+  {
+   "w": "final:",
+   "start": 0.511,
+   "end": 0.975
+  },
+  {
+   "w": "pásalo",
+   "start": 1.265,
+   "end": 1.625
+  },
+  {
+   "w": "por",
+   "start": 1.66,
+   "end": 1.776
+  },
+  {
+   "w": "un",
+   "start": 1.834,
+   "end": 1.881
+  },
+  {
+   "w": "colador",
+   "start": 1.939,
+   "end": 2.276
+  },
+  {
+   "w": "fino.",
+   "start": 2.334,
+   "end": 3.019
+  }
+ ],
+ "chars": 45,
+ "reused_from": "../voz (mismo texto; solo cambia el contexto previo de la escena 3)"
+}
