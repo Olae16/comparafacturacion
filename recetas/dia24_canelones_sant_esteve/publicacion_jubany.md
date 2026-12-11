@@ -100,8 +100,13 @@ De las 24 recetas, ¿cuál ha sido tu favorita? 👇
   vecinas y no reajusté las claves antes de generar; su texto es idéntico al de la base). **Total del día 24 con las dos
   versiones: 1.707 + 733 = 2.440 caracteres**, bajo el tope de 2.500.
 - **Música y master:** los de la versión base (`music.py` a 92 bpm; `master.py` del día 19, aquí con salida
-  `../dia24_canelones_sant_esteve_jubany.mp4`). MASTER
-- **Vídeo final:** VIDEO
+  `../dia24_canelones_sant_esteve_jubany.mp4`). `build.py` dejaba −14,3 LUFS y −1,4 dBTP; ganancia +0,3 dB y limitador: **−14,1 LUFS, −1,8 dBTP** tras el AAC.
+- **Vídeo final:** `dia24_canelones_sant_esteve_jubany.mp4`, 1080×1920, 30 fps, **120,5 s**, **−14,1 LUFS**, pico real
+  **−1,8 dBTP**. **304 palabras** de voz. Control: fotograma 0 con la portada completa (distintivo, título, «con la bechamel de
+  Nandu Jubany», firma con la estrella, fuente gratinada y canelón cortado); un fotograma cada 9 s (0, 9… 117 s) reducido a
+  300 px: ningún texto tapado, cifras legibles, voz y rótulos sincronizados (las cifras 100 g · 50 g · 50 g · 1 l entran
+  con la voz); bordes: 241 fotogramas (uno cada 0,5 s) sin píxeles claros en los 40 px exteriores. Resumen: `minDur` 7,
+  9 filas; terminan de entrar hacia 107,7 s y la pantalla queda limpia hasta 111,5 s (≈ 3,8 s).
 
 ### Fuentes de esta versión
 
@@ -136,4 +141,4 @@ Menjadors Biosca, Anoia Diari), con los mismos datos y las mismas exclusiones (v
 ### Diferencias respecto a los días 7–10
 
 Las mismas que la versión base (ver `publicacion.md`), más: gancho con nombre de chef y estrella (como el día 23) y
-resumen con `minDur` 7. RITMO
+resumen con `minDur` 7. Ritmo: 120,5 s / 304 palabras (días 7–10: 115–125 s / 283–307).
