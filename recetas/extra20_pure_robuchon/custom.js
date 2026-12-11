@@ -182,7 +182,7 @@ ILL.bloque = (box, o) => {
     const ci = cutsAt.findIndex(a => T >= a - .07 && T < a + .05);
     if (ci >= 0) { const q = clamp((T - (cutsAt[ci] - .07)) / .09);
       let x = X0 + (ci + 1) * w - 44 * eOut(clamp((T - .5) / .4)); for (let j = 0; j < ci; j++) x += 22;
-      knife.setAttribute('opacity', 1); knife.setAttribute('transform', `translate(${x - 6},${lerp(top - 210, top + 40, eInOut(q))})`);
+      knife.setAttribute('opacity', 1); knife.setAttribute('transform', `translate(${x - 6},${lerp(top - 60, top + 40, eInOut(q))}) scale(.7)`);
     } else knife.setAttribute('opacity', 0);
     frost.forEach((f, i) => { const tw = Math.sin(t * 3 + i * 1.7); f.setAttribute('transform', `translate(${X0 + 30 + i * 48},${top + 40 + (i % 3) * 30}) scale(${.6 + .3 * tw})`); f.setAttribute('opacity', clamp(.4 + .5 * tw) * (1 - clamp((T - .45) / .1))); });
   };

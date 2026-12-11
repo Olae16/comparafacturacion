@@ -65,7 +65,7 @@ Con 100–125 g de mantequilla por kilo y la leche que pida, sale un puré muy b
 - **Diferencias técnicas con la versión con estrellas:** el gancho admite `subTop` (píldora más arriba, a 556 px, porque el título
   tiene dos líneas) y el cuchillo del bloque de mantequilla es más corto y baja desde más abajo: en la versión con estrellas
   el mango cruzaba el chip «Joël Robuchon, en 2016» entre los segundos ~6 y 8 (defecto que no vi en su control de calidad;
-  allí sigue sin corregir porque se pidió no tocarla).
+  se corrigió después con el mismo arreglo, a petición del publicador)
 - **Vídeo final:** 42,4 s, 1080×1920, 30 fps, −14,1 LUFS, pico real −1,9 dBTP (`master.py` del día 19). Voz desde 0,0 s;
   primer corte a los 2,40 s.
 - **Cómo rehacerlo:** `cd recetas/plantilla && python3 build.py ../extra20_pure_robuchon/sin_estrellas`, luego
