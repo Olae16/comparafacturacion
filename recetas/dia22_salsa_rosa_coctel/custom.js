@@ -301,7 +301,7 @@ ILL.bol = (box, o) => {
       const k = eInOut(p(lt, .4, D * .6));
       num.textContent = Math.round(k * 200) + ' g';
       blobs.forEach(b => { const kk = p(lt, .4 + b.i * D * .12, .45); b.c.setAttribute('transform', `translate(${cx - 120 + b.i * 60},${f1(lerp(860, B.sy + 4, kk * kk))}) scale(${f1(lerp(1, .7, kk))})`); b.c.setAttribute('opacity', kk > 0 && kk < 1 ? 1 : 0); });
-      sp.g.setAttribute('transform', `translate(${cx + 30 + Math.sin(t * 2) * 30},${830}) rotate(${f1(-30 + 10 * Math.sin(t * 4))})`);
+      sp.g.setAttribute('transform', `translate(${cx + 30 + Math.sin(t * 2) * 30},${900}) rotate(${f1(-12 + 8 * Math.sin(t * 4))})`);
       sp.g.setAttribute('opacity', f1(clamp(p(lt, .3, .3)) * (1 - p(lt, D * .75, .3))));
       B.surf.setAttribute('ry', f1(B.ry * .76 * (.6 + .4 * k)));
     };
@@ -314,8 +314,8 @@ ILL.bol = (box, o) => {
     upd = (lt, D, t) => {
       const seg = (D - .8) / n, idx = Math.min(n - 1, Math.floor(Math.max(0, lt - .4) / seg)), loc = (lt - .4 - idx * seg) / seg;
       const tilt = eInOut(clamp((loc - .25) / .25)) * (1 - eInOut(clamp((loc - .7) / .2)));
-      const sx = cx + 120, sy = 820 + (1 - clamp(loc * 4)) * -80;
-      sp.g.setAttribute('transform', `translate(${sx},${f1(sy)}) rotate(${f1(-10 - 40 * tilt)})`);
+      const sx = cx + 120, sy = 900 + (1 - clamp(loc * 4)) * -40;
+      sp.g.setAttribute('transform', `translate(${sx},${f1(sy)}) rotate(${f1(-6 - 24 * tilt)})`);
       sp.fill.setAttribute('opacity', f1(1 - clamp((loc - .45) / .3)));
       sp.g.setAttribute('opacity', f1(clamp(p(lt, .3, .3)) * (lt > D - .3 ? 0 : 1)));
       chorro(str, sx - 56, sy + 18, cx + 30, B.sy, 14 * tilt, tilt > .3 ? 1 : 0);
