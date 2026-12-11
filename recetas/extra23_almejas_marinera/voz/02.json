@@ -1,0 +1,76 @@
+{
+ "key": "5f9a741a007d794fb5af23cb161fead4b62fd132",
+ "words": [
+  {
+   "w": "Almejas",
+   "start": 0.0,
+   "end": 0.557
+  },
+  {
+   "w": "a",
+   "start": 0.615,
+   "end": 0.639
+  },
+  {
+   "w": "la",
+   "start": 0.685,
+   "end": 0.755
+  },
+  {
+   "w": "marinera.",
+   "start": 0.801,
+   "end": 1.393
+  },
+  {
+   "w": "El",
+   "start": 2.032,
+   "end": 2.183
+  },
+  {
+   "w": "error:",
+   "start": 2.241,
+   "end": 2.728
+  },
+  {
+   "w": "no",
+   "start": 2.914,
+   "end": 3.053
+  },
+  {
+   "w": "purgarlas;",
+   "start": 3.111,
+   "end": 3.82
+  },
+  {
+   "w": "aunque",
+   "start": 4.005,
+   "end": 4.226
+  },
+  {
+   "w": "vengan",
+   "start": 4.272,
+   "end": 4.551
+  },
+  {
+   "w": "limpias,",
+   "start": 4.609,
+   "end": 5.12
+  },
+  {
+   "w": "pueden",
+   "start": 5.178,
+   "end": 5.503
+  },
+  {
+   "w": "traer",
+   "start": 5.55,
+   "end": 5.782
+  },
+  {
+   "w": "arena.",
+   "start": 5.828,
+   "end": 6.734
+  }
+ ],
+ "chars": 89
+}

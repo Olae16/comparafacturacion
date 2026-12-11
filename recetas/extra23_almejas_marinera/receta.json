@@ -1,0 +1,104 @@
+{
+  "slug": "extra23_almejas_marinera",
+  "extra": true,
+  "name": "Almejas a la marinera",
+  "theme": "AM",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.4},
+  "voice": {"id": "yiWEefwu5z3DQCM79clN", "name": "Laura López", "settings": {"stability": 0.45, "style": 0.3, "speed": 1.1}},
+  "music": {"transpose": -1, "bpm": 104, "timbre": "marimba", "bells": 0.25, "pad": 0.6, "volume": 0.25},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "Sin arena…<br>*y con salsa<br>para mojar*",
+      "sub": "almejas a la marinera",
+      "illus": {"type": "cazuela", "mode": "hook"},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0.0, "dur": 2.4, "gain": 0.25}, {"type": "ding", "t": 0.05, "gain": 0.25}, {"type": "pop", "t": 1.0, "gain": 0.25}],
+      "vo": "Sin arena, y con salsa para mojar pan."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El error",
+      "title": "Arena en<br>*cada bocado*",
+      "illus": {"type": "arena"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.45}, {"type": "crunch", "at": 0.45, "gain": 0.45}, {"type": "crunch", "at": 0.6, "gain": 0.4}],
+      "vo": "Almejas a la marinera. El error: no purgarlas; aunque vengan limpias, pueden traer arena."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>1 hora</span> en agua<br>*fría con sal*",
+      "titleSize": 100,
+      "chips": [["🧂", "<span class='n'>35 g</span>&nbsp;de sal por litro"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "mode": "purga"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "splash", "at": 0.12, "gain": 0.3}, {"type": "pour", "at": 0.3, "durFrac": 0.25, "gain": 0.2}],
+      "vo": "Una hora en agua fría, con treinta y cinco gramos de sal por litro."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El detalle",
+      "title": "Sácalas<br>*con la mano*",
+      "chips": [["⬇️", "la arena se queda en el fondo"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "mode": "saca"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "splash", "at": 0.35, "gain": 0.3}, {"type": "clink", "at": 0.7, "gain": 0.3}],
+      "vo": "Sácalas con la mano: la arena se queda en el fondo."
+    },
+    {
+      "type": "step",
+      "title": "Cebolla y ajo,<br>*transparentes*",
+      "chips": [["🧅", "<span class='n'>1</span>&nbsp;cebolla · <span class='n'>2</span>&nbsp;dientes de ajo"]],
+      "chipsTop": 560,
+      "illus": {"type": "cazuela", "mode": "sofrito"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "sizzle", "at": 0.15, "durFrac": 0.8, "gain": 0.3}],
+      "vo": "Sofríe una cebolla y dos ajos, hasta que estén transparentes."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>1</span> cucharada<br>*de harina*",
+      "titleSize": 104,
+      "chips": [["🌶️", "+ <span class='n'>1</span>&nbsp;cucharadita de pimentón"]],
+      "chipsTop": 560,
+      "illus": {"type": "cazuela", "mode": "harina"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "pour", "at": 0.15, "durFrac": 0.2, "gain": 0.2}, {"type": "sizzle", "at": 0.2, "durFrac": 0.75, "gain": 0.2}],
+      "vo": "Una cucharada de harina, que espesa la salsa, y una cucharadita de pimentón."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>200 ml</span> de<br>*vino blanco*",
+      "titleSize": 104,
+      "chips": [["🍷", "que se vaya el alcohol"]],
+      "chipsTop": 560,
+      "illus": {"type": "cazuela", "mode": "vino"},
+      "sfx": [{"type": "pour", "at": 0.08, "durFrac": 0.4, "gain": 0.3}, {"type": "sizzle", "at": 0.3, "durFrac": 0.6, "gain": 0.3}],
+      "vo": "Doscientos mililitros de vino blanco; deja que se vaya el alcohol."
+    },
+    {
+      "type": "step",
+      "title": "Tapadas,<br>*unos <span class='n'>5 min</span>*",
+      "titleSize": 104,
+      "chips": [["🔥", "fuego fuerte, meneando la cazuela"]],
+      "chipsTop": 560,
+      "illus": {"type": "cazuela", "mode": "tapa"},
+      "sfx": [{"type": "clink", "at": 0.08, "gain": 0.3}, {"type": "clink", "at": 0.22, "gain": 0.35}, {"type": "boil", "at": 0.25, "durFrac": 0.6, "gain": 0.25}, {"type": "ding", "at": 0.86, "gain": 0.4}],
+      "vo": "Echa el kilo de almejas, tapa y fuego fuerte, unos cinco minutos, meneando la cazuela."
+    },
+    {
+      "type": "step", "trick": true, "badge": "Ojo",
+      "title": "La que no se abre,<br>*fuera*",
+      "titleSize": 92,
+      "illus": {"type": "cerrada"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "clink", "at": 0.45, "gain": 0.35}, {"type": "pop", "at": 0.7, "gain": 0.3}],
+      "vo": "La que no se abra, fuera: puede que ya estuviera muerta."
+    },
+    {
+      "type": "cierre",
+      "title": "Perejil…<br>*y a mojar pan*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Mándaselo a quien siempre moja pan",
+      "illus": {"type": "cazuela", "mode": "fin"},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0.2, "dur": 2.0, "gain": 0.2}, {"type": "ding", "at": 0.8, "gain": 0.35}],
+      "vo": "Perejil y a mojar pan. Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

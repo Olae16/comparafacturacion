@@ -1,0 +1,56 @@
+{
+ "key": "819f9c6b4804cb01b2def4783072178a52ba4cce",
+ "words": [
+  {
+   "w": "Sofríe",
+   "start": 0.0,
+   "end": 0.43
+  },
+  {
+   "w": "una",
+   "start": 0.488,
+   "end": 0.639
+  },
+  {
+   "w": "cebolla",
+   "start": 0.673,
+   "end": 1.068
+  },
+  {
+   "w": "y",
+   "start": 1.184,
+   "end": 1.265
+  },
+  {
+   "w": "dos",
+   "start": 1.324,
+   "end": 1.474
+  },
+  {
+   "w": "ajos,",
+   "start": 1.544,
+   "end": 1.962
+  },
+  {
+   "w": "hasta",
+   "start": 2.125,
+   "end": 2.368
+  },
+  {
+   "w": "que",
+   "start": 2.415,
+   "end": 2.485
+  },
+  {
+   "w": "estén",
+   "start": 2.508,
+   "end": 2.705
+  },
+  {
+   "w": "transparentes.",
+   "start": 2.74,
+   "end": 4.087
+  }
+ ],
+ "chars": 61
+}

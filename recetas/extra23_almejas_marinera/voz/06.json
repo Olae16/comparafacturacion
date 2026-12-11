@@ -1,0 +1,71 @@
+{
+ "key": "140aae0b463623fac1a770db70a5394ca02b1b7b",
+ "words": [
+  {
+   "w": "Una",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "cucharada",
+   "start": 0.244,
+   "end": 0.662
+  },
+  {
+   "w": "de",
+   "start": 0.708,
+   "end": 0.766
+  },
+  {
+   "w": "harina,",
+   "start": 0.789,
+   "end": 1.324
+  },
+  {
+   "w": "que",
+   "start": 1.37,
+   "end": 1.463
+  },
+  {
+   "w": "espesa",
+   "start": 1.486,
+   "end": 1.811
+  },
+  {
+   "w": "la",
+   "start": 1.858,
+   "end": 1.927
+  },
+  {
+   "w": "salsa,",
+   "start": 1.985,
+   "end": 2.473
+  },
+  {
+   "w": "y",
+   "start": 2.612,
+   "end": 2.67
+  },
+  {
+   "w": "una",
+   "start": 2.775,
+   "end": 2.902
+  },
+  {
+   "w": "cucharadita",
+   "start": 2.949,
+   "end": 3.506
+  },
+  {
+   "w": "de",
+   "start": 3.553,
+   "end": 3.611
+  },
+  {
+   "w": "pimentón.",
+   "start": 3.646,
+   "end": 4.876
+  }
+ ],
+ "chars": 76
+}

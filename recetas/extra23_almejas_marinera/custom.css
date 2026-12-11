@@ -1,0 +1,23 @@
+/* Extra 23 · Almejas a la marinera — estilo "cazuela de barro": fondo tostado oscuro, rojo pimentón de la salsa,
+   verde perejil y crema. Títulos en Fraunces (cursiva pimentón), cifras en Inter 800. El fondo solo lleva un
+   resplandor cálido fijo y vapor muy tenue dentro del cuadro, detrás de todo (nada cruza los textos ni los bordes). */
+.AM{background:radial-gradient(115% 70% at 50% 60%,#4a2416 0%,#2a130b 50%,#120705 100%);color:#FFF1DF;--acc:#E8542C}
+.AM #snow{display:none}
+.AM .badge{display:inline-block;background:#E8542C;color:#FFF1DF;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.AM .title{font:700 104px/1.04 Fraunces;letter-spacing:-1px;color:#FFF1DF;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.AM .title em{font-style:italic;font-weight:600;color:#FFA36B}
+.AM .sub{font:700 58px/1.12 Caveat;color:#FFD3A8}
+.AM .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,241,223,.1);border:2px solid rgba(255,163,107,.6);font:600 38px Inter;color:#FFF1DF;white-space:nowrap}
+.AM .chip .n{letter-spacing:-1px}
+.AM .chip.cta{color:#FFF1DF!important}
+.AM #progress div{background:rgba(255,241,223,.18)}.AM #progress i{background:#8FD05E}
+.AM #subs span.box{background:rgba(18,7,5,.9);color:#FFF1DF}.AM #subs b.on{color:#FFA36B}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.AM .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#120705;background:#FFF1DF;padding:9px 18px;border-radius:999px}
+.AM .title.hk{font-size:118px;line-height:1.0}
+.AM .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF1DF}
+.AM .sub.hk span{display:inline-block;background:#C9401E;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.AM .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.AM .title .n{font-size:.9em}
+.vap{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,226,196,.10) 0%,rgba(255,226,196,0) 70%)}
