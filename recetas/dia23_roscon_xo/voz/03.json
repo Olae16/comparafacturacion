@@ -1,0 +1,148 @@
+{
+ "key": "6314d1fab7cf72190144dd6a651790e4c2ca726d",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.571
+  },
+  {
+   "w": "el",
+   "start": 0.755,
+   "end": 0.871
+  },
+  {
+   "w": "truco:",
+   "start": 0.938,
+   "end": 1.645
+  },
+  {
+   "w": "empieza",
+   "start": 1.897,
+   "end": 2.332
+  },
+  {
+   "w": "la",
+   "start": 2.38,
+   "end": 2.428
+  },
+  {
+   "w": "víspera.",
+   "start": 2.476,
+   "end": 3.048
+  },
+  {
+   "w": "Masa",
+   "start": 3.261,
+   "end": 3.56
+  },
+  {
+   "w": "y",
+   "start": 3.619,
+   "end": 3.658
+  },
+  {
+   "w": "primer",
+   "start": 3.715,
+   "end": 3.977
+  },
+  {
+   "w": "levado,",
+   "start": 4.035,
+   "end": 4.499
+  },
+  {
+   "w": "unas",
+   "start": 4.615,
+   "end": 4.818
+  },
+  {
+   "w": "tres",
+   "start": 4.866,
+   "end": 5.041
+  },
+  {
+   "w": "horas;",
+   "start": 5.089,
+   "end": 5.515
+  },
+  {
+   "w": "después,",
+   "start": 5.601,
+   "end": 6.143
+  },
+  {
+   "w": "toda",
+   "start": 6.231,
+   "end": 6.492
+  },
+  {
+   "w": "la",
+   "start": 6.531,
+   "end": 6.579
+  },
+  {
+   "w": "noche",
+   "start": 6.628,
+   "end": 6.859
+  },
+  {
+   "w": "en",
+   "start": 6.917,
+   "end": 6.985
+  },
+  {
+   "w": "la",
+   "start": 7.044,
+   "end": 7.101
+  },
+  {
+   "w": "nevera.",
+   "start": 7.15,
+   "end": 7.644
+  },
+  {
+   "w": "El",
+   "start": 7.944,
+   "end": 8.088
+  },
+  {
+   "w": "día",
+   "start": 8.147,
+   "end": 8.321
+  },
+  {
+   "w": "de",
+   "start": 8.369,
+   "end": 8.427
+  },
+  {
+   "w": "Reyes,",
+   "start": 8.485,
+   "end": 9.066
+  },
+  {
+   "w": "unas",
+   "start": 9.201,
+   "end": 9.404
+  },
+  {
+   "w": "cuatro",
+   "start": 9.452,
+   "end": 9.742
+  },
+  {
+   "w": "horas",
+   "start": 9.782,
+   "end": 10.014
+  },
+  {
+   "w": "más.",
+   "start": 10.072,
+   "end": 10.758
+  }
+ ],
+ "chars": 154,
+ "vo": "Primero, el truco: empieza la víspera. Masa y primer levado, unas tres horas; después, toda la noche en la nevera. El día de Reyes, unas cuatro horas más.",
+ "tempo": 1.2
+}

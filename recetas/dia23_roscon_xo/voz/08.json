@@ -1,0 +1,128 @@
+{
+ "key": "1694841a6ec1b032908247741e27658a9f75e5c3",
+ "words": [
+  {
+   "w": "Deja",
+   "start": 0.0,
+   "end": 0.252
+  },
+  {
+   "w": "que",
+   "start": 0.29,
+   "end": 0.367
+  },
+  {
+   "w": "vuelva",
+   "start": 0.397,
+   "end": 0.657
+  },
+  {
+   "w": "a",
+   "start": 0.678,
+   "end": 0.697
+  },
+  {
+   "w": "doblar,",
+   "start": 0.725,
+   "end": 1.083
+  },
+  {
+   "w": "unas",
+   "start": 1.2,
+   "end": 1.393
+  },
+  {
+   "w": "dos",
+   "start": 1.432,
+   "end": 1.576
+  },
+  {
+   "w": "horas.",
+   "start": 1.635,
+   "end": 2.041
+  },
+  {
+   "w": "Píntalo",
+   "start": 2.38,
+   "end": 2.719
+  },
+  {
+   "w": "con",
+   "start": 2.757,
+   "end": 2.854
+  },
+  {
+   "w": "huevo",
+   "start": 2.884,
+   "end": 3.184
+  },
+  {
+   "w": "y,",
+   "start": 3.241,
+   "end": 3.3
+  },
+  {
+   "w": "en",
+   "start": 3.319,
+   "end": 3.367
+  },
+  {
+   "w": "vez",
+   "start": 3.406,
+   "end": 3.503
+  },
+  {
+   "w": "de",
+   "start": 3.541,
+   "end": 3.589
+  },
+  {
+   "w": "fruta",
+   "start": 3.628,
+   "end": 3.851
+  },
+  {
+   "w": "escarchada,",
+   "start": 3.87,
+   "end": 4.489
+  },
+  {
+   "w": "pon",
+   "start": 4.625,
+   "end": 4.799
+  },
+  {
+   "w": "dados",
+   "start": 4.847,
+   "end": 5.07
+  },
+  {
+   "w": "de",
+   "start": 5.108,
+   "end": 5.157
+  },
+  {
+   "w": "jengibre",
+   "start": 5.205,
+   "end": 5.631
+  },
+  {
+   "w": "confitado",
+   "start": 5.679,
+   "end": 6.115
+  },
+  {
+   "w": "y",
+   "start": 6.173,
+   "end": 6.201
+  },
+  {
+   "w": "azúcar.",
+   "start": 6.24,
+   "end": 7.159
+  }
+ ],
+ "chars": 132,
+ "vo": "Deja que vuelva a doblar, unas dos horas. Píntalo con huevo y, en vez de fruta escarchada, pon dados de jengibre confitado y azúcar.",
+ "tempo": 1.2
+}

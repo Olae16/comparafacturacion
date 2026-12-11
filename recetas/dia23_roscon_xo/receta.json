@@ -1,0 +1,480 @@
+{
+ "slug": "dia23_roscon_xo",
+ "name": "Día 23 · Roscón de Reyes inspirado en el roscón XO de Dabiz Muñoz (formato largo)",
+ "theme": "RX",
+ "voice": {
+  "id": "XJPGNjKfwXiN0kGtutbV",
+  "name": "Gonzalo Varela - Vivid & Natural",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.35,
+   "speed": 1.08
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "volume": 0.28
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 23 · 24 recetas de Navidad",
+   "title": "Roscón de Reyes *XO*",
+   "titleSize": 112,
+   "sub": "guayaba, jengibre<br>y un punto de chile",
+   "subTop": 580,
+   "illus": {
+    "type": "portada",
+    "instant": true,
+    "top": 880
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.6
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Roscón de Reyes inspirado en el roscón XO que hizo famoso Dabiz Muñoz, el cocinero de DiverXO, tres estrellas Michelin. Guayaba, jengibre y un punto de chile. Guárdalo para Reyes."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 8 raciones",
+   "title": "Ingredientes",
+   "cardTop": 420,
+   "subs": false,
+   "minDur": 7.5,
+   "groups": [
+    {
+     "name": "La masa (la víspera)",
+     "items": [
+      [
+       "🌾",
+       "<b>450 g</b> de harina de fuerza"
+      ],
+      [
+       "🫧",
+       "<b>25 g</b> de levadura fresca"
+      ],
+      [
+       "🥛",
+       "<b>100 ml</b> de leche"
+      ],
+      [
+       "🥚",
+       "<b>2</b> huevos (+ <b>1</b> para pintar)"
+      ],
+      [
+       "🍬",
+       "<b>150 g</b> de azúcar"
+      ],
+      [
+       "🧈",
+       "<b>80 g</b> de mantequilla blanda"
+      ],
+      [
+       "🌼",
+       "<b>30 ml</b> de agua de azahar"
+      ],
+      [
+       "🍊",
+       "Ralladura de naranja y limón; sal"
+      ]
+     ]
+    },
+    {
+     "name": "El toque XO",
+     "items": [
+      [
+       "🥛",
+       "<b>400 ml</b> de nata 35 %, muy fría"
+      ],
+      [
+       "🩷",
+       "<b>80 g</b> de pulpa de guayaba"
+      ],
+      [
+       "🫚",
+       "Jengibre fresco y confitado"
+      ],
+      [
+       "🌶️",
+       "<b>1</b> pizca de chile · <b>1</b> lima"
+      ]
+     ]
+    }
+   ],
+   "vo": "Para ocho raciones: brioche con azahar y cítricos. Y el toque XO: nata, guayaba, jengibre, chile y lima. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Primero, el truco",
+   "title": "Empieza *la víspera*",
+   "chips": [
+    [
+     "🌙",
+     "<span>la víspera: <b>3 h</b> y a la nevera</span>"
+    ],
+    [
+     "👑",
+     "<span>el día de Reyes: <b>4 h</b> más</span>"
+    ]
+   ],
+   "illus": {
+    "type": "truco",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2,
+     "gain": 0.35
+    },
+    {
+     "type": "ding",
+     "at": 0.7,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Primero, el truco: empieza la víspera. Masa y primer levado, unas tres horas; después, toda la noche en la nevera. El día de Reyes, unas cuatro horas más."
+  },
+  {
+   "type": "step",
+   "title": "El *prefermento*",
+   "chips": [
+    [
+     "🥛",
+     "<span>leche a <b>40 ºC</b> + levadura</span>"
+    ],
+    [
+     "🌾",
+     "<span><b>100 g</b> de harina · <b>30 min</b></span>"
+    ]
+   ],
+   "illus": {
+    "type": "prefermento",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.1,
+     "dur": 1.6,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.75,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Templa la leche a cuarenta grados y disuelve la levadura. Mézclala con cien gramos de la harina y deja esa bolita media hora: es el prefermento."
+  },
+  {
+   "type": "step",
+   "title": "Amasa *bien*",
+   "chips": [
+    [
+     "🥚",
+     "huevos, azúcar, azahar, cítricos"
+    ],
+    [
+     "🧈",
+     "<span>mantequilla, al final · <b>10 min</b></span>"
+    ]
+   ],
+   "illus": {
+    "type": "amasa",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.15,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "at": 0.62,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Añade el resto de la harina, los huevos, el azúcar, el azahar, las ralladuras y la sal. Amasa diez minutos y, al final, la mantequilla: masa fina y elástica."
+  },
+  {
+   "type": "step",
+   "title": "Que doble, *y a la nevera*",
+   "titleSize": 90,
+   "chips": [
+    [
+     "⏱️",
+     "<span><b>2–3 h</b>: que doble</span>"
+    ],
+    [
+     "❄️",
+     "toda la noche, en la nevera"
+    ]
+   ],
+   "illus": {
+    "type": "levado",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.55,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Tápala y deja que doble su volumen, dos o tres horas. Luego, a la nevera, toda la noche."
+  },
+  {
+   "type": "step",
+   "title": "Forma *el roscón*",
+   "chips": [
+    [
+     "⏰",
+     "<span>fuera de la nevera <b>1 h</b> antes</span>"
+    ],
+    [
+     "⭕",
+     "agujero bien grande"
+    ]
+   ],
+   "illus": {
+    "type": "forma",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.3,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "El día de Reyes, sácala una hora antes. Haz una bola, abre un agujero en el centro y agrándalo mucho: al levar, se cierra."
+  },
+  {
+   "type": "step",
+   "title": "Que vuelva *a doblar*",
+   "chips": [
+    [
+     "⏱️",
+     "<span>unas <b>2 h</b></span>"
+    ],
+    [
+     "🫚",
+     "huevo, jengibre confitado, azúcar"
+    ]
+   ],
+   "illus": {
+    "type": "segundo",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.2,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.66,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.74,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Deja que vuelva a doblar, unas dos horas. Píntalo con huevo y, en vez de fruta escarchada, pon dados de jengibre confitado y azúcar."
+  },
+  {
+   "type": "step",
+   "title": "Al *horno*",
+   "chips": [
+    [
+     "🔥",
+     "<span><b>10 min</b> a <b>200 ºC</b></span>"
+    ],
+    [
+     "🔥",
+     "<span><b>15–20 min</b> a <b>180 ºC</b></span>"
+    ]
+   ],
+   "illus": {
+    "type": "horno",
+    "top": 780
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.15,
+     "gain": 0.4
+    },
+    {
+     "type": "sizzle",
+     "at": 0.25,
+     "durFrac": 0.5,
+     "gain": 0.18
+    },
+    {
+     "type": "ding",
+     "at": 0.82,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Al horno: diez minutos a doscientos grados y quince o veinte más a ciento ochenta. Si se dora mucho, papel de aluminio encima. Y deja que se enfríe del todo."
+  },
+  {
+   "type": "step",
+   "title": "Chantilly *de guayaba*",
+   "chips": [
+    [
+     "🥛",
+     "<span><b>400 ml</b> de nata + <b>40 g</b> de azúcar</span>"
+    ],
+    [
+     "🩷",
+     "<span><b>80 g</b> de guayaba, jengibre, chile</span>"
+    ]
+   ],
+   "illus": {
+    "type": "chantilly",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "boil",
+     "at": 0.1,
+     "durFrac": 0.45,
+     "gain": 0.15
+    },
+    {
+     "type": "pour",
+     "at": 0.6,
+     "dur": 1.0,
+     "gain": 0.3
+    }
+   ],
+   "vo": "El toque XO: monta la nata muy fría con azúcar glas y, al final, añade la guayaba, un poco de jengibre rallado y una pizca de chile. Que pique poco."
+  },
+  {
+   "type": "step",
+   "title": "Rellena *y ralla lima*",
+   "chips": [
+    [
+     "🔪",
+     "córtalo frío, en horizontal"
+    ],
+    [
+     "🍋",
+     "lima rallada por encima"
+    ]
+   ],
+   "illus": {
+    "type": "rellena",
+    "top": 800
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "at": 0.15,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "at": 0.45,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Corta el roscón en horizontal, rellénalo con la chantilly y ralla lima por encima. Dulce, ácido y con un punto picante."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guárdalo para Reyes",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "Víspera",
+     "Prefermento, <b>30 min</b>"
+    ],
+    [
+     "Amasa",
+     "Mantequilla al final"
+    ],
+    [
+     "2–3 h",
+     "Que doble; a la nevera"
+    ],
+    [
+     "Reyes",
+     "Fuera <b>1 h</b>; forma"
+    ],
+    [
+     "2 h",
+     "Que doble; huevo y jengibre"
+    ],
+    [
+     "200 ºC",
+     "<b>10 min</b>; luego…"
+    ],
+    [
+     "180 ºC",
+     "<b>15–20 min</b>; enfriar"
+    ],
+    [
+     "Chantilly",
+     "Guayaba, jengibre, chile"
+    ],
+    [
+     "Rellena",
+     "Y lima rallada"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guárdalo para Reyes."
+  },
+  {
+   "type": "outro",
+   "title": "¡Felices *Reyes*!",
+   "titleSize": 128,
+   "emoji": "👑",
+   "emojiTop": 900,
+   "sub": "Sígueme: mañana, la última receta de Navidad",
+   "subTop": 1110,
+   "vo": "Sígueme para no perderte la última. Mañana, el día veinticuatro."
+  }
+ ]
+}

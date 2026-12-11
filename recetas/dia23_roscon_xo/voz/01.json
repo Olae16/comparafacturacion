@@ -1,0 +1,158 @@
+{
+ "key": "0cd26e1661cffd52ce1288feda34a431910c5c90",
+ "words": [
+  {
+   "w": "Roscón",
+   "start": 0.0,
+   "end": 0.338
+  },
+  {
+   "w": "de",
+   "start": 0.387,
+   "end": 0.435
+  },
+  {
+   "w": "Reyes",
+   "start": 0.483,
+   "end": 0.726
+  },
+  {
+   "w": "inspirado",
+   "start": 0.793,
+   "end": 1.248
+  },
+  {
+   "w": "en",
+   "start": 1.287,
+   "end": 1.354
+  },
+  {
+   "w": "el",
+   "start": 1.413,
+   "end": 1.471
+  },
+  {
+   "w": "roscón",
+   "start": 1.528,
+   "end": 1.819
+  },
+  {
+   "w": "XO",
+   "start": 1.877,
+   "end": 2.38
+  },
+  {
+   "w": "que",
+   "start": 2.564,
+   "end": 2.661
+  },
+  {
+   "w": "hizo",
+   "start": 2.69,
+   "end": 2.883
+  },
+  {
+   "w": "famoso",
+   "start": 2.932,
+   "end": 3.261
+  },
+  {
+   "w": "Dabiz",
+   "start": 3.309,
+   "end": 3.551
+  },
+  {
+   "w": "Muñoz,",
+   "start": 3.609,
+   "end": 4.093
+  },
+  {
+   "w": "el",
+   "start": 4.257,
+   "end": 4.383
+  },
+  {
+   "w": "cocinero",
+   "start": 4.441,
+   "end": 4.848
+  },
+  {
+   "w": "de",
+   "start": 4.896,
+   "end": 4.963
+  },
+  {
+   "w": "DiverXO,",
+   "start": 5.002,
+   "end": 5.631
+  },
+  {
+   "w": "tres",
+   "start": 5.843,
+   "end": 6.066
+  },
+  {
+   "w": "estrellas",
+   "start": 6.124,
+   "end": 6.54
+  },
+  {
+   "w": "Michelin.",
+   "start": 6.598,
+   "end": 7.121
+  },
+  {
+   "w": "Guayaba,",
+   "start": 7.518,
+   "end": 8.059
+  },
+  {
+   "w": "jengibre",
+   "start": 8.175,
+   "end": 8.64
+  },
+  {
+   "w": "y",
+   "start": 8.697,
+   "end": 8.727
+  },
+  {
+   "w": "un",
+   "start": 8.785,
+   "end": 8.833
+  },
+  {
+   "w": "punto",
+   "start": 8.882,
+   "end": 9.104
+  },
+  {
+   "w": "de",
+   "start": 9.143,
+   "end": 9.201
+  },
+  {
+   "w": "chile.",
+   "start": 9.249,
+   "end": 9.617
+  },
+  {
+   "w": "Guárdalo",
+   "start": 9.801,
+   "end": 10.158
+  },
+  {
+   "w": "para",
+   "start": 10.197,
+   "end": 10.353
+  },
+  {
+   "w": "Reyes.",
+   "start": 10.41,
+   "end": 11.029
+  }
+ ],
+ "chars": 179,
+ "vo": "Roscón de Reyes inspirado en el roscón XO que hizo famoso Dabiz Muñoz, el cocinero de DiverXO, tres estrellas Michelin. Guayaba, jengibre y un punto de chile. Guárdalo para Reyes.",
+ "tempo": 1.2
+}

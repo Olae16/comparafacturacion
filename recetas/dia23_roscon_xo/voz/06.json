@@ -1,0 +1,98 @@
+{
+ "key": "359a4c6e75332f612323df86b75b8d62077a1d1f",
+ "words": [
+  {
+   "w": "Tápala",
+   "start": 0.0,
+   "end": 0.397
+  },
+  {
+   "w": "y",
+   "start": 0.435,
+   "end": 0.455
+  },
+  {
+   "w": "deja",
+   "start": 0.503,
+   "end": 0.687
+  },
+  {
+   "w": "que",
+   "start": 0.735,
+   "end": 0.803
+  },
+  {
+   "w": "doble",
+   "start": 0.841,
+   "end": 1.054
+  },
+  {
+   "w": "su",
+   "start": 1.083,
+   "end": 1.171
+  },
+  {
+   "w": "volumen,",
+   "start": 1.209,
+   "end": 1.674
+  },
+  {
+   "w": "dos",
+   "start": 1.838,
+   "end": 2.013
+  },
+  {
+   "w": "o",
+   "start": 2.099,
+   "end": 2.119
+  },
+  {
+   "w": "tres",
+   "start": 2.157,
+   "end": 2.332
+  },
+  {
+   "w": "horas.",
+   "start": 2.37,
+   "end": 2.806
+  },
+  {
+   "w": "Luego,",
+   "start": 3.203,
+   "end": 3.541
+  },
+  {
+   "w": "a",
+   "start": 3.57,
+   "end": 3.589
+  },
+  {
+   "w": "la",
+   "start": 3.638,
+   "end": 3.715
+  },
+  {
+   "w": "nevera,",
+   "start": 3.763,
+   "end": 4.18
+  },
+  {
+   "w": "toda",
+   "start": 4.344,
+   "end": 4.596
+  },
+  {
+   "w": "la",
+   "start": 4.635,
+   "end": 4.693
+  },
+  {
+   "w": "noche.",
+   "start": 4.75,
+   "end": 5.534
+  }
+ ],
+ "chars": 88,
+ "vo": "Tápala y deja que doble su volumen, dos o tres horas. Luego, a la nevera, toda la noche.",
+ "tempo": 1.2
+}

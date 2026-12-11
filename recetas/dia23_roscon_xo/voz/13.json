@@ -1,0 +1,58 @@
+{
+ "key": "ebdcadeb85fde57b27c13c2f0ae6be8d8a2f4b1c",
+ "words": [
+  {
+   "w": "Sígueme",
+   "start": 0.0,
+   "end": 0.378
+  },
+  {
+   "w": "para",
+   "start": 0.426,
+   "end": 0.59
+  },
+  {
+   "w": "no",
+   "start": 0.638,
+   "end": 0.706
+  },
+  {
+   "w": "perderte",
+   "start": 0.755,
+   "end": 1.113
+  },
+  {
+   "w": "la",
+   "start": 1.152,
+   "end": 1.2
+  },
+  {
+   "w": "última.",
+   "start": 1.257,
+   "end": 1.732
+  },
+  {
+   "w": "Mañana,",
+   "start": 1.984,
+   "end": 2.418
+  },
+  {
+   "w": "el",
+   "start": 2.584,
+   "end": 2.7
+  },
+  {
+   "w": "día",
+   "start": 2.748,
+   "end": 2.912
+  },
+  {
+   "w": "veinticuatro.",
+   "start": 2.97,
+   "end": 3.754
+  }
+ ],
+ "chars": 64,
+ "vo": "Sígueme para no perderte la última. Mañana, el día veinticuatro.",
+ "tempo": 1.2
+}

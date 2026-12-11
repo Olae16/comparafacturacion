@@ -1,0 +1,138 @@
+{
+ "key": "6eb225959f57af9528837039b318a2e7f5f9e3c4",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.203
+  },
+  {
+   "w": "ocho",
+   "start": 0.261,
+   "end": 0.474
+  },
+  {
+   "w": "raciones:",
+   "start": 0.523,
+   "end": 1.152
+  },
+  {
+   "w": "brioche",
+   "start": 1.403,
+   "end": 1.78
+  },
+  {
+   "w": "con",
+   "start": 1.809,
+   "end": 1.945
+  },
+  {
+   "w": "azahar",
+   "start": 2.002,
+   "end": 2.293
+  },
+  {
+   "w": "y",
+   "start": 2.39,
+   "end": 2.477
+  },
+  {
+   "w": "cítricos.",
+   "start": 2.535,
+   "end": 3.212
+  },
+  {
+   "w": "Y",
+   "start": 3.377,
+   "end": 3.444
+  },
+  {
+   "w": "el",
+   "start": 3.503,
+   "end": 3.56
+  },
+  {
+   "w": "toque",
+   "start": 3.618,
+   "end": 3.938
+  },
+  {
+   "w": "XO:",
+   "start": 4.189,
+   "end": 4.673
+  },
+  {
+   "w": "nata,",
+   "start": 4.838,
+   "end": 5.341
+  },
+  {
+   "w": "guayaba,",
+   "start": 5.476,
+   "end": 6.027
+  },
+  {
+   "w": "jengibre,",
+   "start": 6.192,
+   "end": 6.657
+  },
+  {
+   "w": "chile",
+   "start": 6.714,
+   "end": 7.043
+  },
+  {
+   "w": "y",
+   "start": 7.131,
+   "end": 7.188
+  },
+  {
+   "w": "lima.",
+   "start": 7.276,
+   "end": 7.682
+  },
+  {
+   "w": "Guarda",
+   "start": 7.982,
+   "end": 8.292
+  },
+  {
+   "w": "el",
+   "start": 8.321,
+   "end": 8.388
+  },
+  {
+   "w": "vídeo:",
+   "start": 8.437,
+   "end": 8.863
+  },
+  {
+   "w": "las",
+   "start": 9.075,
+   "end": 9.201
+  },
+  {
+   "w": "cantidades,",
+   "start": 9.249,
+   "end": 9.839
+  },
+  {
+   "w": "en",
+   "start": 9.878,
+   "end": 9.994
+  },
+  {
+   "w": "la",
+   "start": 10.043,
+   "end": 10.101
+  },
+  {
+   "w": "descripción.",
+   "start": 10.149,
+   "end": 11.184
+  }
+ ],
+ "chars": 156,
+ "vo": "Para ocho raciones: brioche con azahar y cítricos. Y el toque XO: nata, guayaba, jengibre, chile y lima. Guarda el vídeo: las cantidades, en la descripción.",
+ "tempo": 1.2
+}

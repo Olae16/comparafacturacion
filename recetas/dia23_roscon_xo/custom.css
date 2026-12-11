@@ -1,0 +1,28 @@
+/* Día 23 · Roscón de Reyes inspirado en el XO de Dabiz Muñoz · estilo "Noche de Reyes XO": ciruela de medianoche,
+   rosa guayaba, oro de brioche y verde lima. Títulos en DM Serif Display, cifras siempre en Inter 800.
+   Ninguna animación pasa por encima de un texto: todo vive en la caja de la ilustración. */
+.RX{background:radial-gradient(120% 75% at 50% 42%,#4a1a45 0%,#2a0d29 52%,#120512 100%);color:#FFF1EC;--acc:#FF8FAB}
+.RX #snow{display:none}
+.RX .badge{display:inline-block;background:#FF8FAB;color:#2a0718;font:800 28px Inter;letter-spacing:3px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.RX .title{font:400 100px/1.04 'DM Serif Display';color:#FFF1EC;text-shadow:0 6px 28px rgba(0,0,0,.5)}
+.RX .title em{font-style:italic;color:#FF8FAB}
+.RX .sub{font:700 64px/1.08 Caveat;color:#F6C760}
+.RX .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 26px;border-radius:999px;background:rgba(255,241,236,.09);border:3px solid rgba(255,143,171,.75);font:600 37px Inter;color:#FFF1EC;white-space:nowrap}
+.RX .chip b{font-weight:800;color:#F6C760}
+.RX .chip.cta{color:#2a0718!important}
+.RX .card{background:rgba(255,241,236,.07);border:3px solid rgba(255,143,171,.5);border-radius:36px;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.RX .row{color:#FFF1EC;font-size:36px;padding:5px 0}.RX .row b{font-weight:800;color:#F6C760}.RX .grp{color:#FF8FAB}
+.RX .tl{color:#FFF1EC;font-size:35px;gap:22px;padding:12px 0}
+.RX .tl .tt{font:800 35px Inter;color:#F6C760;width:210px;letter-spacing:-.5px}
+.RX .tl .dot{background:#FF8FAB;box-shadow:0 0 0 6px #2a0d29,0 0 0 9px rgba(255,143,171,.6)}
+.RX .tl b{font-weight:800;color:#F6C760}
+.RX .tlwrap:before{left:242px;background:#FF8FAB}
+.RX #progress div{background:rgba(255,241,236,.16)}.RX #progress i{background:#FF8FAB}
+.RX #subs span.box{background:rgba(24,6,22,.86);color:#FFF1EC}.RX #subs b.on{color:#F6C760}
+.lucesRX{position:absolute;border-radius:50%;filter:blur(46px)}
+.estrRX{position:absolute;border-radius:50%;background:#fff3d8}
+.tagrx{position:absolute;font:800 36px Inter;white-space:nowrap;padding:10px 24px;border-radius:999px;background:#F6C760;color:#2a0718}
+.tagrx .emo{margin-right:10px}
+.tagrx.off{background:rgba(255,241,236,.16);color:#FFF1EC}
+.atribRX{position:absolute;left:60px;right:60px;text-align:center;font:600 36px/1.3 Inter;color:#FFF1EC;opacity:.92}
+.atribRX b{font-weight:800;color:#F6C760}

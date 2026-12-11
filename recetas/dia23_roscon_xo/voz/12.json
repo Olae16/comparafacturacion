@@ -1,0 +1,43 @@
+{
+ "key": "de0ac2e5607daf6cd1a9f855b416592e5bea50b0",
+ "words": [
+  {
+   "w": "Aquí",
+   "start": 0.0,
+   "end": 0.271
+  },
+  {
+   "w": "lo",
+   "start": 0.329,
+   "end": 0.406
+  },
+  {
+   "w": "tienes",
+   "start": 0.455,
+   "end": 0.706
+  },
+  {
+   "w": "todo.",
+   "start": 0.745,
+   "end": 1.152
+  },
+  {
+   "w": "Guárdalo",
+   "start": 1.549,
+   "end": 1.916
+  },
+  {
+   "w": "para",
+   "start": 1.954,
+   "end": 2.099
+  },
+  {
+   "w": "Reyes.",
+   "start": 2.157,
+   "end": 2.787
+  }
+ ],
+ "chars": 41,
+ "vo": "Aquí lo tienes todo. Guárdalo para Reyes.",
+ "tempo": 1.2
+}

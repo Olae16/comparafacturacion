@@ -1,0 +1,128 @@
+{
+ "key": "ff47c2b39df88e19efd029cd1442f402918db8f7",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.155
+  },
+  {
+   "w": "día",
+   "start": 0.203,
+   "end": 0.329
+  },
+  {
+   "w": "de",
+   "start": 0.367,
+   "end": 0.426
+  },
+  {
+   "w": "Reyes,",
+   "start": 0.474,
+   "end": 0.909
+  },
+  {
+   "w": "sácala",
+   "start": 1.045,
+   "end": 1.383
+  },
+  {
+   "w": "una",
+   "start": 1.451,
+   "end": 1.606
+  },
+  {
+   "w": "hora",
+   "start": 1.645,
+   "end": 1.809
+  },
+  {
+   "w": "antes.",
+   "start": 1.829,
+   "end": 2.303
+  },
+  {
+   "w": "Haz",
+   "start": 2.516,
+   "end": 2.651
+  },
+  {
+   "w": "una",
+   "start": 2.709,
+   "end": 2.825
+  },
+  {
+   "w": "bola,",
+   "start": 2.864,
+   "end": 3.222
+  },
+  {
+   "w": "abre",
+   "start": 3.435,
+   "end": 3.647
+  },
+  {
+   "w": "un",
+   "start": 3.696,
+   "end": 3.754
+  },
+  {
+   "w": "agujero",
+   "start": 3.803,
+   "end": 4.17
+  },
+  {
+   "w": "en",
+   "start": 4.189,
+   "end": 4.228
+  },
+  {
+   "w": "el",
+   "start": 4.286,
+   "end": 4.344
+  },
+  {
+   "w": "centro",
+   "start": 4.392,
+   "end": 4.77
+  },
+  {
+   "w": "y",
+   "start": 4.954,
+   "end": 5.022
+  },
+  {
+   "w": "agrándalo",
+   "start": 5.079,
+   "end": 5.515
+  },
+  {
+   "w": "mucho:",
+   "start": 5.554,
+   "end": 6.017
+  },
+  {
+   "w": "al",
+   "start": 6.201,
+   "end": 6.317
+  },
+  {
+   "w": "levar,",
+   "start": 6.347,
+   "end": 6.714
+  },
+  {
+   "w": "se",
+   "start": 6.879,
+   "end": 6.995
+  },
+  {
+   "w": "cierra.",
+   "start": 7.044,
+   "end": 8.36
+  }
+ ],
+ "chars": 122,
+ "vo": "El día de Reyes, sácala una hora antes. Haz una bola, abre un agujero en el centro y agrándalo mucho: al levar, se cierra.",
+ "tempo": 1.2
+}

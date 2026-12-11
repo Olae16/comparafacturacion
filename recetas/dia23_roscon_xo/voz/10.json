@@ -1,0 +1,158 @@
+{
+ "key": "ac4fe8e5f068569df7b84ebe43559b9f63ca9f41",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "toque",
+   "start": 0.233,
+   "end": 0.483
+  },
+  {
+   "w": "XO:",
+   "start": 0.542,
+   "end": 1.19
+  },
+  {
+   "w": "monta",
+   "start": 1.654,
+   "end": 1.906
+  },
+  {
+   "w": "la",
+   "start": 1.935,
+   "end": 1.993
+  },
+  {
+   "w": "nata",
+   "start": 2.042,
+   "end": 2.245
+  },
+  {
+   "w": "muy",
+   "start": 2.303,
+   "end": 2.467
+  },
+  {
+   "w": "fría",
+   "start": 2.525,
+   "end": 2.767
+  },
+  {
+   "w": "con",
+   "start": 2.806,
+   "end": 2.922
+  },
+  {
+   "w": "azúcar",
+   "start": 2.97,
+   "end": 3.251
+  },
+  {
+   "w": "glas",
+   "start": 3.289,
+   "end": 3.56
+  },
+  {
+   "w": "y,",
+   "start": 3.658,
+   "end": 3.715
+  },
+  {
+   "w": "al",
+   "start": 3.734,
+   "end": 3.802
+  },
+  {
+   "w": "final,",
+   "start": 3.851,
+   "end": 4.199
+  },
+  {
+   "w": "añade",
+   "start": 4.257,
+   "end": 4.567
+  },
+  {
+   "w": "la",
+   "start": 4.625,
+   "end": 4.712
+  },
+  {
+   "w": "guayaba,",
+   "start": 4.76,
+   "end": 5.331
+  },
+  {
+   "w": "un",
+   "start": 5.447,
+   "end": 5.524
+  },
+  {
+   "w": "poco",
+   "start": 5.573,
+   "end": 5.805
+  },
+  {
+   "w": "de",
+   "start": 5.843,
+   "end": 5.912
+  },
+  {
+   "w": "jengibre",
+   "start": 5.95,
+   "end": 6.414
+  },
+  {
+   "w": "rallado",
+   "start": 6.473,
+   "end": 6.811
+  },
+  {
+   "w": "y",
+   "start": 6.869,
+   "end": 6.888
+  },
+  {
+   "w": "una",
+   "start": 6.937,
+   "end": 7.062
+  },
+  {
+   "w": "pizca",
+   "start": 7.102,
+   "end": 7.382
+  },
+  {
+   "w": "de",
+   "start": 7.421,
+   "end": 7.488
+  },
+  {
+   "w": "chile.",
+   "start": 7.527,
+   "end": 7.963
+  },
+  {
+   "w": "Que",
+   "start": 8.214,
+   "end": 8.311
+  },
+  {
+   "w": "pique",
+   "start": 8.359,
+   "end": 8.553
+  },
+  {
+   "w": "poco.",
+   "start": 8.601,
+   "end": 9.288
+  }
+ ],
+ "chars": 148,
+ "vo": "El toque XO: monta la nata muy fría con azúcar glas y, al final, añade la guayaba, un poco de jengibre rallado y una pizca de chile. Que pique poco.",
+ "tempo": 1.2
+}

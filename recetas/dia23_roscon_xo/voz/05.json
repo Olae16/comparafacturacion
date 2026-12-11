@@ -1,0 +1,153 @@
+{
+ "key": "cd8de57d9bbff7d0e0fbe9b14c260a129a51ca67",
+ "words": [
+  {
+   "w": "Añade",
+   "start": 0.0,
+   "end": 0.319
+  },
+  {
+   "w": "el",
+   "start": 0.338,
+   "end": 0.378
+  },
+  {
+   "w": "resto",
+   "start": 0.445,
+   "end": 0.678
+  },
+  {
+   "w": "de",
+   "start": 0.725,
+   "end": 0.774
+  },
+  {
+   "w": "la",
+   "start": 0.822,
+   "end": 0.871
+  },
+  {
+   "w": "harina,",
+   "start": 0.89,
+   "end": 1.316
+  },
+  {
+   "w": "los",
+   "start": 1.335,
+   "end": 1.471
+  },
+  {
+   "w": "huevos,",
+   "start": 1.5,
+   "end": 1.868
+  },
+  {
+   "w": "el",
+   "start": 1.887,
+   "end": 1.954
+  },
+  {
+   "w": "azúcar,",
+   "start": 2.013,
+   "end": 2.448
+  },
+  {
+   "w": "el",
+   "start": 2.468,
+   "end": 2.516
+  },
+  {
+   "w": "azahar,",
+   "start": 2.573,
+   "end": 3.048
+  },
+  {
+   "w": "las",
+   "start": 3.212,
+   "end": 3.328
+  },
+  {
+   "w": "ralladuras",
+   "start": 3.376,
+   "end": 3.86
+  },
+  {
+   "w": "y",
+   "start": 4.111,
+   "end": 4.18
+  },
+  {
+   "w": "la",
+   "start": 4.238,
+   "end": 4.305
+  },
+  {
+   "w": "sal.",
+   "start": 4.354,
+   "end": 4.693
+  },
+  {
+   "w": "Amasa",
+   "start": 5.427,
+   "end": 5.747
+  },
+  {
+   "w": "diez",
+   "start": 5.785,
+   "end": 5.96
+  },
+  {
+   "w": "minutos",
+   "start": 6.017,
+   "end": 6.424
+  },
+  {
+   "w": "y,",
+   "start": 6.482,
+   "end": 6.521
+  },
+  {
+   "w": "al",
+   "start": 6.54,
+   "end": 6.598
+  },
+  {
+   "w": "final,",
+   "start": 6.636,
+   "end": 6.966
+  },
+  {
+   "w": "la",
+   "start": 7.053,
+   "end": 7.15
+  },
+  {
+   "w": "mantequilla:",
+   "start": 7.188,
+   "end": 7.827
+  },
+  {
+   "w": "masa",
+   "start": 8.011,
+   "end": 8.263
+  },
+  {
+   "w": "fina",
+   "start": 8.301,
+   "end": 8.544
+  },
+  {
+   "w": "y",
+   "start": 8.611,
+   "end": 8.63
+  },
+  {
+   "w": "elástica.",
+   "start": 8.679,
+   "end": 9.52
+  }
+ ],
+ "chars": 157,
+ "vo": "Añade el resto de la harina, los huevos, el azúcar, el azahar, las ralladuras y la sal. Amasa diez minutos y, al final, la mantequilla: masa fina y elástica.",
+ "tempo": 1.2
+}

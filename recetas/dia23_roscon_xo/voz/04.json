@@ -1,0 +1,138 @@
+{
+ "key": "01f43508871789007e13c1e1a9da3e5cb27be350",
+ "words": [
+  {
+   "w": "Templa",
+   "start": 0.0,
+   "end": 0.348
+  },
+  {
+   "w": "la",
+   "start": 0.406,
+   "end": 0.474
+  },
+  {
+   "w": "leche",
+   "start": 0.522,
+   "end": 0.764
+  },
+  {
+   "w": "a",
+   "start": 0.803,
+   "end": 0.822
+  },
+  {
+   "w": "cuarenta",
+   "start": 0.861,
+   "end": 1.171
+  },
+  {
+   "w": "grados",
+   "start": 1.2,
+   "end": 1.49
+  },
+  {
+   "w": "y",
+   "start": 1.674,
+   "end": 1.741
+  },
+  {
+   "w": "disuelve",
+   "start": 1.799,
+   "end": 2.187
+  },
+  {
+   "w": "la",
+   "start": 2.225,
+   "end": 2.293
+  },
+  {
+   "w": "levadura.",
+   "start": 2.332,
+   "end": 2.903
+  },
+  {
+   "w": "Mézclala",
+   "start": 3.241,
+   "end": 3.677
+  },
+  {
+   "w": "con",
+   "start": 3.735,
+   "end": 3.86
+  },
+  {
+   "w": "cien",
+   "start": 3.889,
+   "end": 4.063
+  },
+  {
+   "w": "gramos",
+   "start": 4.092,
+   "end": 4.373
+  },
+  {
+   "w": "de",
+   "start": 4.411,
+   "end": 4.46
+  },
+  {
+   "w": "la",
+   "start": 4.508,
+   "end": 4.566
+  },
+  {
+   "w": "harina",
+   "start": 4.586,
+   "end": 4.915
+  },
+  {
+   "w": "y",
+   "start": 5.05,
+   "end": 5.118
+  },
+  {
+   "w": "deja",
+   "start": 5.176,
+   "end": 5.379
+  },
+  {
+   "w": "esa",
+   "start": 5.418,
+   "end": 5.554
+  },
+  {
+   "w": "bolita",
+   "start": 5.593,
+   "end": 5.873
+  },
+  {
+   "w": "media",
+   "start": 5.931,
+   "end": 6.173
+  },
+  {
+   "w": "hora:",
+   "start": 6.192,
+   "end": 6.628
+  },
+  {
+   "w": "es",
+   "start": 6.84,
+   "end": 6.966
+  },
+  {
+   "w": "el",
+   "start": 7.025,
+   "end": 7.072
+  },
+  {
+   "w": "prefermento.",
+   "start": 7.12,
+   "end": 8.552
+  }
+ ],
+ "chars": 144,
+ "vo": "Templa la leche a cuarenta grados y disuelve la levadura. Mézclala con cien gramos de la harina y deja esa bolita media hora: es el prefermento.",
+ "tempo": 1.2
+}
