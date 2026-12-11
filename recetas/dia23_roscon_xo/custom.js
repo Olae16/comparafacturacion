@@ -398,8 +398,8 @@ ILL.chantilly = (box, o) => {
     enter(svg, lt);
     // la nata sube a picos mientras baten las varillas
     const km = eInOut(p(lt, D * .05, D * .45)), r = 230;
-    let dd = `M${-r},40`; for (let k = 0; k <= 12; k++) { const x = -r + k * r / 6, pk = (k % 2 ? 1 : .6) * lerp(10, 110, km) * (1 - Math.abs(k - 6) / 9);
-      dd += ` Q${x - r / 12},${30 - pk} ${x},${40 - pk * .6}` } dd += ` L${r},200 L${-r},200Z`;
+    let dd = `M${-r},8`; for (let k = 0; k <= 12; k++) { const x = -r + k * r / 6, pk = (k % 2 ? 1 : .6) * lerp(10, 110, km) * (1 - Math.abs(k - 6) / 9);
+      dd += ` Q${x - r / 12},${-2 - pk} ${x},${8 - pk * .6}` } dd += ` L${r},200 L${-r},200Z`;
     crema.setAttribute('d', dd); crema.setAttribute('fill', hexMix(NATA, '#ffc2d2', eInOut(p(lt, D * .56, D * .2))));
     const kv = p(lt, D * .05, D * .45); varillas.setAttribute('opacity', kv > 0 && kv < 1 ? 1 : 0);
     varillas.setAttribute('transform', `translate(${400 + 70 * Math.sin(lt * 9)},${300 + 10 * Math.cos(lt * 9)}) rotate(${12 * Math.sin(lt * 9)})`);
@@ -428,7 +428,7 @@ ILL.rellena = (box, o) => {
   return (lt, D, t) => {
     enter(svg, lt);
     const kk = p(lt, D * .06, D * .22); cuchillo.setAttribute('opacity', kk > 0 && kk < 1 ? 1 : 0);
-    cuchillo.setAttribute('transform', `translate(${lerp(820, 100, eInOut(kk))},${330 + 38})`);
+    cuchillo.setAttribute('transform', `translate(${lerp(620, 140, eInOut(kk))},${330 + 38})`);
     const kl = eInOut(p(lt, D * .2, .5)) * (1 - eInOut(p(lt, D * .42, .45)));
     R.lift = 90 * kl + 16 * clamp(p(lt, D * .3, .3)); R.geo();
     R.cream(clamp(p(lt, D * .26, D * .16)));
