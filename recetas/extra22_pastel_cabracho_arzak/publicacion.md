@@ -61,11 +61,13 @@ El entrante que él hizo famoso en los años 70: cremoso, frío y cuajado al ba�
   marisco, muchas espinas, sin cabeza) → 8 pasos numerados (cocer con puerro y zanahoria, desmigar a mano, horno a
   225 °C con bandeja de agua, 8 huevos batidos, nata + tomate + pescado, molde con mantequilla y pan rallado, baño maría
   1 h + brocheta, frío 2 h + desmoldar + mayonesa o salsa rosa del día 22) → resumen «Todo en una pantalla» → cierre.
-- **Vídeo final:** `extra22_pastel_cabracho_arzak.mp4`, 1080×1920, 30 fps, VIDEO_INFO. **282 palabras** de voz.
-  QC_INFO
+- **Vídeo final:** `extra22_pastel_cabracho_arzak.mp4`, 1080×1920, 30 fps, **118,3 s**, **−14,1 LUFS**, pico real **−1,7 dBTP** (`master.py`: entrada −13,9 LUFS / −1,2 dBTP). **282 palabras** de voz.
+  Revisado en fotogramas a 0, 9, 18… 99, 107, 110,5 y 116 s reducidos a 300 px: portada completa en el fotograma 0
+  (plato, título y «3 estrellas» enteros), ningún texto tapado, cifras legibles (chips, esferas 225 · 8 · 1 · 100 · 2,
+  jarras de 250 ml, resumen), voz y rótulos sincronizados. 2,4 palabras/s.
 - **Voz:** Gloria (`HIboPuuVSCxtUQGPBv0v`) con **los ajustes del extra 16**, como pedía el encargo: stability 0.45,
   style 0.35, speed 1.08 + `atempo` 1.15 en local (`retempo.py`, copia del extra 16). Ojo: el extra 16 usó esos ajustes con
-  la voz de Gonzalo Varela; con Gloria quedan bien de ritmo (2,4 palabras/s). Sin voces nuevas. ElevenLabs:
+  la voz de Gonzalo Varela; con Gloria quedan bien de ritmo (282 palabras en 118,3 s). Sin voces nuevas. ElevenLabs:
   **2.468 caracteres** en total (por debajo de 2.500): la versión final son 1.545 (1.377 de las escenas 2–13 + 168 del
   gancho con estrellas). El resto se gastó así: 147 de una primera petición de la escena 1 cuyo audio no se guardó
   (faltaba la carpeta `voz/`); 168 del gancho sin estrellas (sustituido al cambiar la regla); y 171 + 145 + 145 por un
@@ -83,7 +85,7 @@ El entrante que él hizo famoso en los años 70: cremoso, frío y cuajado al ba�
   mezcla que vira a salmón; molde con mantequilla, pan rallado, mezcla y espátula; molde en el agua con brocheta y ✓;
   nevera, pastel desmoldado, cuchillo, rebanadas y las dos salsas. Ninguna animación pasa por encima de un texto
   (la brocheta se acortó tras ver que tocaba un chip en la prueba).
-- **Resumen:** `minDur` 8, 9 filas (como el día 19). SUMMARY_INFO
+- **Resumen:** `minDur` 8, 9 filas (como el día 19). Las filas terminan de entrar hacia 105,8 s y queda limpio unos 5 s, hasta ~111 s.
 
 ### Las estrellas Michelin: fuentes (abiertas y leídas)
 
