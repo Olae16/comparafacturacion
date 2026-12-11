@@ -369,11 +369,11 @@ ILL.horno = (box, o) => {
   svg.insertAdjacentHTML('beforeend', okSVG);
   return (lt, D, t) => {
     enter(svg, lt);
-    H.heat(lt < D * .36 ? 1 : .8, t);
+    H.heat(lt < D * .25 ? 1 : .8, t);
     R.bake(.1 + .9 * eInOut(p(lt, D * .1, D * .7)));
-    const a1 = eBack(p(lt, D * .04, .4)) * (1 - p(lt, D * .32, .25)), a2 = eBack(p(lt, D * .36, .4));
-    d1(p(lt, D * .05, D * .35), a1); d2(p(lt, D * .05, D * .35), a1);
-    d3(p(lt, D * .38, D * .35), lt > D * .36 ? a2 : 0); d4(p(lt, D * .38, D * .35), lt > D * .36 ? a2 : 0);
+    const a1 = eBack(p(lt, D * .04, .4)) * (1 - p(lt, D * .22, .25)), a2 = eBack(p(lt, D * .25, .4));
+    d1(p(lt, D * .05, D * .17), a1); d2(p(lt, D * .05, D * .17), a1);
+    d3(p(lt, D * .26, D * .4), lt > D * .25 ? a2 : 0); d4(p(lt, D * .26, D * .4), lt > D * .25 ? a2 : 0);
     vaporAnim(st, t, 300, 80, 200, 120, clamp(p(lt, D * .3, .6)) * .9);
     okAnim(svg, lt, D * .86, 820, 500, .6);
   };
