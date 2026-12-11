@@ -1,9 +1,9 @@
-# Recetas de Navidad · Pastel de cabracho de Arzak, en tu casa
+# Recetas de Navidad · Pastel de cabracho de Arzak: el de Juan Mari Arzak (3 estrellas Michelin), en tu casa
 
 ## Texto para la publicación
 
-El pastel de cabracho de Arzak, en tu casa 🐟
-El entrante que hizo famoso Juan Mari Arzak en los años 70: cremoso, frío y cuajado al baño maría.
+El pastel de cabracho de Juan Mari Arzak, el cocinero de 3 estrellas Michelin, en tu casa 🐟
+El entrante que él hizo famoso en los años 70: cremoso, frío y cuajado al baño maría.
 
 📝 INGREDIENTES (1 molde de cake)
 • 500 g de cabracho limpio, sin cabeza
@@ -48,23 +48,29 @@ El entrante que hizo famoso Juan Mari Arzak en los años 70: cremoso, frío y cu
 
 - **Publicación:** 22 de diciembre a las 20:30. Reel **extra** en **formato largo** (el de los días 7–10 y los extras
   16 y 18): no es un «Día N» y no va en `CALENDARIO.md`. Distintivo «Recetas de Navidad», sin número (copiado del extra 16).
-- **Gancho (experimento de las estrellas):** **«El pastel de cabracho de Arzak, en tu casa», SIN estrellas.** No he podido
-  abrir la ficha de Arzak en guide.michelin.com (detalle abajo), así que se aplica la regla: sin «3 estrellas Michelin».
-  En pantalla: «Pastel de cabracho / de Arzak» + «en tu casa». Ningún logotipo, flor, muñeco ni tipografía de Michelin,
-  y ninguna mención a la Guía ni en el vídeo ni en el pie.
+- **Gancho (experimento de las estrellas):** **«El pastel de cabracho de Juan Mari Arzak, el cocinero de 3 estrellas
+  Michelin, en tu casa».** En pantalla: «Pastel de cabracho / de Arzak» + «el cocinero de 3 estrellas Michelin, / en tu
+  casa» (el «3» en Inter 800). Las estrellas se dicen **del cocinero, nunca del plato** (el pastel es de los años 70 y no
+  está en la carta estrellada): nada de «receta» ni «plato de 3 estrellas». Solo texto: ningún logotipo, flor, muñeco ni
+  tipografía de Michelin, y nada que suene a aval de la Guía. Confirmado en la **guía 2027** con dos medios (abajo).
+  Primero había dejado el gancho sin estrellas («El pastel de cabracho de Arzak, en tu casa») porque la ficha de
+  guide.michelin.com no abre desde la nube; se cambió al llegar el ajuste de la regla (vale prensa fiable sobre la 2027).
 - **Atribución:** «el que hizo famoso Juan Mari Arzak» (voz y pie). **No** se dice «la receta de Juan Mari Arzak»: ninguna
   fuente fiable que haya podido abrir le atribuye unas cantidades concretas (ver «Qué no he podido confirmar»).
 - **Estructura (13 escenas, como los extras 16 y 18):** gancho → ingredientes → «Primero, el pescado» (de roca, sabe a
   marisco, muchas espinas, sin cabeza) → 8 pasos numerados (cocer con puerro y zanahoria, desmigar a mano, horno a
   225 °C con bandeja de agua, 8 huevos batidos, nata + tomate + pescado, molde con mantequilla y pan rallado, baño maría
   1 h + brocheta, frío 2 h + desmoldar + mayonesa o salsa rosa del día 22) → resumen «Todo en una pantalla» → cierre.
-- **Vídeo final:** `extra22_pastel_cabracho_arzak.mp4`, 1080×1920, 30 fps, VIDEO_INFO. **279 palabras** de voz.
+- **Vídeo final:** `extra22_pastel_cabracho_arzak.mp4`, 1080×1920, 30 fps, VIDEO_INFO. **282 palabras** de voz.
   QC_INFO
 - **Voz:** Gloria (`HIboPuuVSCxtUQGPBv0v`) con **los ajustes del extra 16**, como pedía el encargo: stability 0.45,
   style 0.35, speed 1.08 + `atempo` 1.15 en local (`retempo.py`, copia del extra 16). Ojo: el extra 16 usó esos ajustes con
   la voz de Gonzalo Varela; con Gloria quedan bien de ritmo (2,4 palabras/s). Sin voces nuevas. ElevenLabs:
-  **1.671 caracteres** (1.524 de la versión final + 147 de una primera petición de la escena 1 cuyo audio no se guardó
-  porque faltaba la carpeta `voz/`; se repitió igual).
+  **2.468 caracteres** en total (por debajo de 2.500): la versión final son 1.545 (1.377 de las escenas 2–13 + 168 del
+  gancho con estrellas). El resto se gastó así: 147 de una primera petición de la escena 1 cuyo audio no se guardó
+  (faltaba la carpeta `voz/`); 168 del gancho sin estrellas (sustituido al cambiar la regla); y 171 + 145 + 145 por un
+  error mío: al poner un salto de línea en el subtítulo de la portada, `sed` lo coló también en el texto de la voz y
+  `build.py` regeneró las escenas 1 y 2 (y la 2 otra vez al arreglarlo).
 - **Música:** propia (`music.py`, copia de la del extra 16), bossa lenta de piano eléctrico, contrabajo y escobillas a
   **92 bpm**, `volume` 0.27, con otra progresión (Fmaj9 · Dm9 · Gm9 · C13) y otra melodía.
 - **Masterizado:** `master.py` copiado del día 19 (ganancia a −14 LUFS + limitador ×4 a −2 dBFS, remux sin recodificar).
@@ -79,21 +85,29 @@ El entrante que hizo famoso Juan Mari Arzak en los años 70: cremoso, frío y cu
   (la brocheta se acortó tras ver que tocaba un chip en la prueba).
 - **Resumen:** `minDur` 8, 9 filas (como el día 19). SUMMARY_INFO
 
-### Las estrellas Michelin: qué intenté y qué dice cada fuente
+### Las estrellas Michelin: fuentes (abiertas y leídas)
 
-- **guide.michelin.com, ficha de Arzak — NO la he podido leer.**
-  - https://guide.michelin.com/es/es/pais-vasco/donostia-san-sebastian/restaurante/arzak y
-    https://guide.michelin.com/en/pais-vasco/donostia-san-sebastian/restaurant/arzak: con `curl` → HTTP 202 y cuerpo vacío;
-    con el navegador (Playwright) → página de error de CloudFront «403 ERROR · The request could not be satisfied · Request
-    blocked». Un agente lector de páginas obtuvo lo mismo (202 vacío) también con `?lang=es`.
-  - El buscador muestra la ficha con otra ruta (https://guide.michelin.com/gb/en/pais-vasco/es-donostia-san-sebastian/restaurant/arzak),
-    pero no la he abierto: el sitio bloquea el acceso automatizado y no he querido forzarlo.
-  - Lo que dicen los **resúmenes del buscador** (no es la ficha leída): Arzak conserva sus 3 estrellas en la Guía
-    MICHELIN España & Andorra **2026**; no he visto nada sobre la de **2027** (hoy, 11-12-2026, no sé si ya ha salido).
-  - Por eso el gancho va **sin estrellas**. Si el dueño abre la ficha en un navegador y confirma 3 estrellas en la guía
-    vigente, solo habría que cambiar el subtítulo de la portada y la primera frase de la voz (≈ 150 caracteres).
-- **Las recetas de MJ** (blog, más abajo) dice de pasada «Desde 1989 tiene las 3»: blog, no se usa.
+**1. orain.eus (EITB), «Bruno Oteiza, El Choko de Remigio, Erre de Roca y Jauregi Barria se estrenan con su primera
+estrella Michelín», 01/12/2026 21:53, foto EFE** —
+https://orain.eus/es/actualidad/sociedad/2026/12/01/estrellas-michelin-2026-bruno-oteiza-el-choko-remigio-erre-roca-jauregi-barria-se-estrenan/
+- Frase exacta: «Así, Arzak, Akelarre, Azurmendi y Martín Berasategi continúan en la lista de los triestrellados este
+  2027.» Y: «Michelín ha presentado este martes en Huesca la Guía Michelin de España y Andorra 2027».
+  (La URL dice «2026», pero el texto habla de la guía 2027, la presentada el 1-12-2026: la vigente.)
 
+**2. naiz.eus, «El Choko de Remigio, Bruno Oteiza y Jauregibarria reciben su primera estrella Michelin», 02/12/2026** —
+https://www.naiz.eus/gaiak/noticia/20261202/el-choko-de-remigio-bruno-oteiza-y-jauregibarria-reciben-su-primera-estrella-michelin
+- Pie de foto: «Todos los premiados por la Guía Michelin 2027 posan felices en Huesca». Frase exacta: «se ha confirmado
+  que los 16 establecimientos con tres estrellas que había hasta esta edición –entre ellos los vascos Arzak, Berasategui,
+  Akelarre y Azurmendi– seguirán conservando esta distinción». Y: «cuatro tienen tres distinciones –Arzak, Berasategui,
+  Azurmendi y Akelarrre–».
+
+**guide.michelin.com (ficha de Arzak) — no se ha podido abrir:**
+https://guide.michelin.com/es/es/pais-vasco/donostia-san-sebastian/restaurante/arzak → con `curl`, HTTP 202 y cuerpo
+vacío; con el navegador, «403 ERROR · Request blocked» de CloudFront (lo mismo con la versión en inglés). No se insistió.
+
+**Matiz:** las estrellas son del **restaurante** Arzak (que llevan Juan Mari y Elena Arzak); «el cocinero de 3 estrellas
+Michelin» es la fórmula pedida por el dueño. Onda Vasca no lo he abierto (en el buscador solo salía una pieza antigua sobre
+cómo se enteró Elena Arzak de las tres estrellas).
 ### Fuentes de la receta y qué se ha comprobado en cada una (páginas abiertas y leídas)
 
 **1. Directo al Paladar, «Los dos trucos de Karlos Arguiñano para hacer el mejor pastel de cabracho posible»
@@ -145,7 +159,7 @@ he leído, así que no las uso. Un PDF «Arzak.Recetas» (is.muni.cz) devolvió 
 
 ### Qué no he podido confirmar (y cómo queda)
 
-- **Las 3 estrellas en la guía vigente:** ficha bloqueada → gancho sin estrellas (ver arriba).
+- **La ficha oficial de Michelin:** bloqueada desde aquí; las 3 estrellas en la guía 2027 se confirman con orain.eus y naiz.eus.
 - **Las cantidades «de Juan Mari Arzak»:** solo blogs y un resumen del buscador (Too Good To Go, de su hija) se las
   atribuyen. → «el que hizo famoso Arzak»; nunca «la receta de Juan Mari Arzak» ni «oficial».
 - **Tiempo de horno:** las fuentes dan 45 min (RAG, a 160 °C), 45–50 min y 1 h (blogs) y 1 h 15 (Arguiñano, a 225 °C).
@@ -172,7 +186,7 @@ he leído, así que no las uso. Un PDF «Arzak.Recetas» (is.muni.cz) devolvió 
 - **Música:** mismo tipo y tempo (92 bpm); volumen 0.27; otra progresión y melodía.
 - **Escenas:** 13, mismo reparto (gancho, ingredientes, 1 escena «primero», 8 pasos numerados, resumen, cierre).
 - **Volumen:** `master.py` con limitador del día 19 (los días 7–10 solo usaban el `loudnorm` de `build.py`).
-- **Gancho:** con nombre de chef y sin estrellas; la fórmula de atribución es la prudente («el que hizo famoso»), no la de
+- **Gancho:** con nombre de chef y las 3 estrellas Michelin dichas del cocinero (experimento del dueño); la fórmula de atribución es la prudente («el que hizo famoso»), no la de
   los extras 16 y 18 («la receta de…»), porque aquí ninguna fuente fiable abierta le atribuye las cantidades.
 - **Plato frío:** la portada no lleva vapor, sino brillos de la salsa.
 - **Pie de foto:** 5 hashtags y «Primer comentario», como los extras 16 y 18.

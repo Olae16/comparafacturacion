@@ -21,12 +21,12 @@
    "badge": "Recetas de Navidad",
    "title": "Pastel de cabracho<br>*de Arzak*",
    "titleSize": 96,
-   "sub": "en tu casa",
-   "subTop": 560,
+   "sub": "el cocinero de <span class=\"n\">3</span> estrellas Michelin,<br>en tu casa",
+   "subTop": 545,
    "illus": {
     "type": "plato",
     "instant": true,
-    "top": 650
+    "top": 720
    },
    "subs": false,
    "sfx": [
@@ -36,7 +36,7 @@
      "gain": 0.6
     }
    ],
-   "vo": "El pastel de cabracho de Arzak, en tu casa. El entrante que hizo famoso Juan Mari Arzak en los años setenta: cremoso, frío y cuajado al baño maría."
+   "vo": "El pastel de cabracho de Juan Mari Arzak, el cocinero de tres estrellas Michelin, en tu casa. Lo hizo famoso en los años setenta: cremoso, frío y cuajado al baño maría."
   },
   {
    "type": "ingredients",

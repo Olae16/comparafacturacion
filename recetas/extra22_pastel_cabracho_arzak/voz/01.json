@@ -1,148 +1,163 @@
 {
- "key": "7ce1ab1e3b4d6756d6add4cdd8da55dcb3bfe637",
+ "key": "23ff75e71aafeef76f8c5bc08f11dd6d1c176e2a",
  "words": [
   {
    "w": "El",
    "start": 0.0,
-   "end": 0.142
+   "end": 0.121
   },
   {
    "w": "pastel",
-   "start": 0.202,
-   "end": 0.535
+   "start": 0.171,
+   "end": 0.495
   },
   {
    "w": "de",
-   "start": 0.585,
-   "end": 0.657
+   "start": 0.545,
+   "end": 0.596
   },
   {
    "w": "cabracho",
-   "start": 0.697,
-   "end": 1.171
+   "start": 0.646,
+   "end": 1.09
   },
   {
    "w": "de",
-   "start": 1.222,
-   "end": 1.292
-  },
-  {
-   "w": "Arzak,",
-   "start": 1.353,
-   "end": 1.857
-  },
-  {
-   "w": "en",
-   "start": 1.877,
-   "end": 1.969
-  },
-  {
-   "w": "tu",
-   "start": 2.03,
-   "end": 2.13
-  },
-  {
-   "w": "casa.",
-   "start": 2.19,
-   "end": 2.716
-  },
-  {
-   "w": "El",
-   "start": 3.13,
-   "end": 3.281
-  },
-  {
-   "w": "entrante",
-   "start": 3.342,
-   "end": 3.756
-  },
-  {
-   "w": "que",
-   "start": 3.806,
-   "end": 3.897
-  },
-  {
-   "w": "hizo",
-   "start": 3.927,
-   "end": 4.119
-  },
-  {
-   "w": "famoso",
-   "start": 4.17,
-   "end": 4.553
+   "start": 1.13,
+   "end": 1.191
   },
   {
    "w": "Juan",
-   "start": 4.594,
-   "end": 4.755
+   "start": 1.252,
+   "end": 1.423
   },
   {
    "w": "Mari",
-   "start": 4.796,
-   "end": 4.967
+   "start": 1.474,
+   "end": 1.676
   },
   {
-   "w": "Arzak",
-   "start": 5.008,
-   "end": 5.33
+   "w": "Arzak,",
+   "start": 1.726,
+   "end": 2.312
+  },
+  {
+   "w": "el",
+   "start": 2.625,
+   "end": 2.757
+  },
+  {
+   "w": "cocinero",
+   "start": 2.817,
+   "end": 3.23
+  },
+  {
+   "w": "de",
+   "start": 3.271,
+   "end": 3.342
+  },
+  {
+   "w": "tres",
+   "start": 3.392,
+   "end": 3.594
+  },
+  {
+   "w": "estrellas",
+   "start": 3.655,
+   "end": 4.099
+  },
+  {
+   "w": "Michelin,",
+   "start": 4.17,
+   "end": 4.724
   },
   {
    "w": "en",
-   "start": 5.391,
-   "end": 5.431
+   "start": 4.745,
+   "end": 4.866
+  },
+  {
+   "w": "tu",
+   "start": 4.917,
+   "end": 5.028
+  },
+  {
+   "w": "casa.",
+   "start": 5.088,
+   "end": 5.623
+  },
+  {
+   "w": "Lo",
+   "start": 5.937,
+   "end": 6.068
+  },
+  {
+   "w": "hizo",
+   "start": 6.088,
+   "end": 6.279
+  },
+  {
+   "w": "famoso",
+   "start": 6.34,
+   "end": 6.714
+  },
+  {
+   "w": "en",
+   "start": 6.734,
+   "end": 6.774
   },
   {
    "w": "los",
-   "start": 5.482,
-   "end": 5.603
+   "start": 6.795,
+   "end": 6.905
   },
   {
    "w": "años",
-   "start": 5.633,
-   "end": 5.876
+   "start": 6.936,
+   "end": 7.178
   },
   {
    "w": "setenta:",
-   "start": 5.896,
-   "end": 6.603
+   "start": 7.198,
+   "end": 7.884
   },
   {
    "w": "cremoso,",
-   "start": 6.865,
-   "end": 7.47
+   "start": 8.077,
+   "end": 8.683
   },
   {
    "w": "frío",
-   "start": 7.521,
-   "end": 7.804
+   "start": 8.803,
+   "end": 9.177
   },
   {
    "w": "y",
-   "start": 7.864,
-   "end": 7.905
+   "start": 9.248,
+   "end": 9.308
   },
   {
    "w": "cuajado",
-   "start": 7.965,
-   "end": 8.39
+   "start": 9.399,
+   "end": 9.964
   },
   {
    "w": "al",
-   "start": 8.46,
-   "end": 8.571
+   "start": 10.004,
+   "end": 10.096
   },
   {
    "w": "baño",
-   "start": 8.622,
-   "end": 8.864
+   "start": 10.146,
+   "end": 10.429
   },
   {
    "w": "maría.",
-   "start": 8.904,
-   "end": 9.813
+   "start": 10.459,
+   "end": 11.348
   }
  ],
- "chars": 147,
- "vo": "El pastel de cabracho de Arzak, en tu casa. El entrante que hizo famoso Juan Mari Arzak en los años setenta: cremoso, frío y cuajado al baño maría.",
+ "chars": 168,
+ "vo": "El pastel de cabracho de Juan Mari Arzak, el cocinero de tres estrellas Michelin, en tu casa. Lo hizo famoso en los años setenta: cremoso, frío y cuajado al baño maría.",
  "tempo": 1.15
 }

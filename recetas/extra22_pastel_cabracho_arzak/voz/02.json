@@ -1,5 +1,5 @@
 {
- "key": "b0459ae9d711a30f3c86f14297fc5746d09c0d2d",
+ "key": "97feee44da1509f96d0b465b973b4bf7276496de",
  "words": [
   {
    "w": "Para",
@@ -8,13 +8,13 @@
   },
   {
    "w": "un",
-   "start": 0.293,
-   "end": 0.363
+   "start": 0.323,
+   "end": 0.383
   },
   {
    "w": "molde",
-   "start": 0.414,
-   "end": 0.697
+   "start": 0.434,
+   "end": 0.686
   },
   {
    "w": "de",
@@ -23,113 +23,113 @@
   },
   {
    "w": "cake:",
-   "start": 0.898,
-   "end": 1.353
+   "start": 0.889,
+   "end": 1.413
   },
   {
    "w": "medio",
-   "start": 1.524,
-   "end": 1.827
+   "start": 1.636,
+   "end": 1.918
   },
   {
    "w": "kilo",
-   "start": 1.877,
-   "end": 2.11
+   "start": 1.969,
+   "end": 2.181
   },
   {
    "w": "de",
-   "start": 2.161,
-   "end": 2.231
+   "start": 2.231,
+   "end": 2.302
   },
   {
    "w": "cabracho,",
-   "start": 2.271,
-   "end": 2.928
+   "start": 2.352,
+   "end": 3.099
   },
   {
    "w": "ocho",
-   "start": 3.049,
-   "end": 3.352
+   "start": 3.221,
+   "end": 3.543
   },
   {
    "w": "huevos,",
-   "start": 3.372,
-   "end": 3.957
+   "start": 3.563,
+   "end": 4.19
   },
   {
    "w": "y",
-   "start": 4.18,
-   "end": 4.25
+   "start": 4.31,
+   "end": 4.371
   },
   {
    "w": "nata",
-   "start": 4.341,
-   "end": 4.573
+   "start": 4.472,
+   "end": 4.735
   },
   {
    "w": "y",
-   "start": 4.603,
-   "end": 4.623
+   "start": 4.755,
+   "end": 4.776
   },
   {
    "w": "tomate",
-   "start": 4.674,
-   "end": 5.037
+   "start": 4.836,
+   "end": 5.371
   },
   {
    "w": "a",
-   "start": 5.088,
-   "end": 5.109
+   "start": 5.543,
+   "end": 5.633
   },
   {
    "w": "partes",
-   "start": 5.169,
-   "end": 5.482
+   "start": 5.704,
+   "end": 6.047
   },
   {
    "w": "iguales.",
-   "start": 5.573,
-   "end": 6.219
+   "start": 6.118,
+   "end": 6.734
   },
   {
    "w": "Guarda",
-   "start": 6.482,
-   "end": 6.835
+   "start": 6.905,
+   "end": 7.259
   },
   {
    "w": "el",
-   "start": 6.855,
-   "end": 6.905
+   "start": 7.279,
+   "end": 7.33
   },
   {
    "w": "vídeo:",
-   "start": 6.956,
-   "end": 7.43
+   "start": 7.39,
+   "end": 7.875
   },
   {
    "w": "las",
-   "start": 7.652,
-   "end": 7.834
+   "start": 8.228,
+   "end": 8.41
   },
   {
    "w": "cantidades,",
-   "start": 7.895,
-   "end": 8.703
+   "start": 8.47,
+   "end": 9.207
   },
   {
    "w": "en",
-   "start": 8.733,
-   "end": 8.854
+   "start": 9.268,
+   "end": 9.358
   },
   {
    "w": "la",
-   "start": 8.904,
-   "end": 8.985
+   "start": 9.419,
+   "end": 9.49
   },
   {
    "w": "descripción.",
-   "start": 9.036,
-   "end": 9.975
+   "start": 9.54,
+   "end": 10.499
   }
  ],
  "chars": 145,
