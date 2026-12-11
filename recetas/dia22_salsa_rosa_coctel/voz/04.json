@@ -1,0 +1,66 @@
+{
+ "key": "3e45252c8ee153f1e2228b340a3573eb4545fd4b",
+ "words": [
+  {
+   "w": "Parte",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "de",
+   "start": 0.36,
+   "end": 0.418
+  },
+  {
+   "w": "doscientos",
+   "start": 0.464,
+   "end": 0.94
+  },
+  {
+   "w": "gramos",
+   "start": 0.987,
+   "end": 1.3
+  },
+  {
+   "w": "de",
+   "start": 1.347,
+   "end": 1.393
+  },
+  {
+   "w": "mayonesa",
+   "start": 1.44,
+   "end": 1.869
+  },
+  {
+   "w": "espesa,",
+   "start": 1.892,
+   "end": 2.45
+  },
+  {
+   "w": "casera",
+   "start": 2.508,
+   "end": 2.984
+  },
+  {
+   "w": "o",
+   "start": 3.204,
+   "end": 3.344
+  },
+  {
+   "w": "de",
+   "start": 3.402,
+   "end": 3.471
+  },
+  {
+   "w": "bote",
+   "start": 3.518,
+   "end": 3.715
+  },
+  {
+   "w": "buena.",
+   "start": 3.762,
+   "end": 4.69
+  }
+ ],
+ "chars": 70
+}

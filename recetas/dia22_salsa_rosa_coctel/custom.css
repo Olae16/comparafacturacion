@@ -1,0 +1,21 @@
+/* Día 22 · Salsa rosa y cóctel de gambas — estilo "copa retro": verde botella de los setenta, rosa salsa y oro.
+   Títulos en Anton (cartel de cóctel), cifras en Inter 800. El fondo (burbujitas de cava) va detrás de todo. */
+.SR{background:radial-gradient(120% 72% at 50% 58%,#24584c 0%,#133a32 52%,#08201b 100%);color:#FFF4EC;--acc:#FF9C86}
+.SR #snow{display:none}
+.SR .badge{display:inline-block;background:#FF9C86;color:#08201b;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.SR .title{font:400 104px/1.06 Anton;letter-spacing:1px;color:#FFF4EC;text-shadow:0 6px 30px rgba(0,0,0,.5);text-transform:uppercase}
+.SR .title em{font-style:normal;color:#FF9C86}
+.SR .sub{font:700 58px/1.12 Caveat;color:#FFD2C4}
+.SR .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,244,236,.1);border:2px solid rgba(255,156,134,.6);font:600 38px Inter;color:#FFF4EC;white-space:nowrap}
+.SR .chip.cta{color:#FFF4EC!important}
+.SR #progress div{background:rgba(255,244,236,.18)}.SR #progress i{background:#FF9C86}
+.SR #subs span.box{background:rgba(8,32,27,.9);color:#FFF4EC}.SR #subs b.on{color:#FF9C86}
+/* gancho: distintivo «Día 22» pequeño en la esquina, título grande */
+.SR .dia{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#08201b;background:#FFF4EC;padding:9px 18px;border-radius:999px}
+.SR .title.hk{font-size:128px;line-height:1.02}
+.SR .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#08201b}
+.SR .sub.hk span{display:inline-block;background:#FF9C86;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.SR .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.SR .title .n{font-size:.92em;text-transform:none}
+.burb{position:absolute;border-radius:50%;background:rgba(255,236,200,.16);border:2px solid rgba(255,236,200,.22)}

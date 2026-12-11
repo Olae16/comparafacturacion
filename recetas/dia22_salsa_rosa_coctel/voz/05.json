@@ -1,0 +1,61 @@
+{
+ "key": "f797c1e85ec60cbea51c9e4fef558a215dd19ef9",
+ "words": [
+  {
+   "w": "Solo",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "dos",
+   "start": 0.348,
+   "end": 0.464
+  },
+  {
+   "w": "cucharadas",
+   "start": 0.522,
+   "end": 1.01
+  },
+  {
+   "w": "de",
+   "start": 1.057,
+   "end": 1.115
+  },
+  {
+   "w": "kétchup:",
+   "start": 1.161,
+   "end": 1.637
+  },
+  {
+   "w": "pone",
+   "start": 1.927,
+   "end": 2.171
+  },
+  {
+   "w": "el",
+   "start": 2.206,
+   "end": 2.31
+  },
+  {
+   "w": "dulce",
+   "start": 2.357,
+   "end": 2.67
+  },
+  {
+   "w": "y",
+   "start": 2.728,
+   "end": 2.752
+  },
+  {
+   "w": "el",
+   "start": 2.786,
+   "end": 2.856
+  },
+  {
+   "w": "color.",
+   "start": 2.914,
+   "end": 3.715
+  }
+ ],
+ "chars": 57
+}

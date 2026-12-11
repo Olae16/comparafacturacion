@@ -1,0 +1,105 @@
+{
+  "slug": "dia22_salsa_rosa_coctel",
+  "day": 22,
+  "name": "Salsa rosa y cóctel de gambas",
+  "theme": "SR",
+  "timing": {"lead": 0.1, "tail": 0.15, "hookLead": 0.0, "endTail": 1.4},
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {"stability": 0.45, "style": 0.3, "speed": 1.1}
+  },
+  "music": {"transpose": 3, "bpm": 108, "timbre": "epiano", "bells": 0.3, "pad": 0.6, "volume": 0.25},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Día 22 · 24 recetas de Navidad",
+      "title": "Salsa rosa<br>*sin sabor a bote*",
+      "sub": "y cóctel de gambas",
+      "illus": {"type": "copa", "mode": "hook", "rim": 900},
+      "subs": false,
+      "sfx": [{"type": "pour", "t": 0.0, "dur": 1.4, "gain": 0.3}, {"type": "pop", "t": 1.45, "gain": 0.35}, {"type": "clink", "t": 1.75, "gain": 0.3}, {"type": "ding", "t": 0.05, "gain": 0.25}],
+      "vo": "La salsa rosa que no sabe a bote."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El secreto",
+      "title": "Dulce, ácido<br>*y alcohol*",
+      "illus": {"type": "trio"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pop", "at": 0.25, "gain": 0.3}, {"type": "pop", "at": 0.45, "gain": 0.3}, {"type": "pop", "at": 0.65, "gain": 0.3}],
+      "vo": "Salsa rosa casera. El secreto es el equilibrio: dulce, ácido y un toque de alcohol."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El error",
+      "title": "Mucho kétchup:<br>*solo sabe a kétchup*",
+      "titleSize": 92,
+      "illus": {"type": "error"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pour", "at": 0.15, "durFrac": 0.6, "gain": 0.35}, {"type": "pop", "at": 0.6, "gain": 0.4}],
+      "vo": "El error: pasarse de kétchup, que lo tapa todo."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>200 g</span> de<br>*mayonesa*",
+      "chips": [["🥚", "casera o de bote buena"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "mode": "mayo"},
+      "sfx": [{"type": "pop", "at": 0.2, "gain": 0.3}, {"type": "pop", "at": 0.4, "gain": 0.3}, {"type": "ding", "at": 0.75, "gain": 0.35}],
+      "vo": "Parte de doscientos gramos de mayonesa espesa, casera o de bote buena."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>2</span> cucharadas<br>*de kétchup*",
+      "chips": [["✋", "ni una más"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "mode": "ketchup"},
+      "sfx": [{"type": "pour", "at": 0.2, "dur": 0.6, "gain": 0.3}, {"type": "pour", "at": 0.6, "dur": 0.6, "gain": 0.3}, {"type": "clink", "at": 0.85, "gain": 0.3}],
+      "vo": "Solo dos cucharadas de kétchup: pone el dulce y el color."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>1</span> cucharada<br>*de brandy*",
+      "chips": [["🥃", "o coñac"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "mode": "brandy"},
+      "sfx": [{"type": "pour", "at": 0.35, "dur": 0.8, "gain": 0.3}, {"type": "clink", "at": 0.8, "gain": 0.3}],
+      "vo": "Una cucharada de brandy o coñac, que le da el aroma."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>2</span> de zumo<br>*de naranja*",
+      "chips": [["💧", "+ gotas de salsa inglesa"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "mode": "naranja"},
+      "sfx": [{"type": "splash", "at": 0.15, "dur": 1.0, "gain": 0.25}, {"type": "pop", "at": 0.65, "gain": 0.3}, {"type": "pop", "at": 0.75, "gain": 0.3}],
+      "vo": "Dos de zumo de naranja, el toque ácido, y unas gotas de salsa inglesa o Tabasco."
+    },
+    {
+      "type": "step", "trick": true, "badge": "Pruébala",
+      "title": "Poco a poco<br>*y prueba*",
+      "chips": [["⚖️", "que ningún sabor mande"]],
+      "chipsTop": 560,
+      "illus": {"type": "bol", "mode": "prueba"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "clink", "at": 0.7, "gain": 0.35}, {"type": "ding", "at": 0.78, "gain": 0.35}],
+      "vo": "Añádelo poco a poco, con varillas, y prueba: que ningún sabor mande."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El cóctel",
+      "title": "Lechuga, gambas<br>*y salsa encima*",
+      "titleSize": 92,
+      "chips": [["🦐", "gambas: el punto del día 3"]],
+      "chipsTop": 560,
+      "illus": {"type": "copa", "mode": "build", "rim": 960, "s": 0.82},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "crunch", "at": 0.12, "gain": 0.3}, {"type": "pop", "at": 0.4, "gain": 0.3}, {"type": "pour", "at": 0.6, "dur": 1.0, "gain": 0.3}, {"type": "ding", "at": 0.9, "gain": 0.3}],
+      "vo": "Para el cóctel: lechuga en juliana, gambas en su punto, como el día tres, y la salsa encima."
+    },
+    {
+      "type": "cierre",
+      "title": "Guárdala para<br>*Nochebuena*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Mañana, el día 23",
+      "illus": {"type": "copa", "mode": "final", "rim": 960, "s": 0.82},
+      "subs": false,
+      "sfx": [{"type": "ding", "t": 0.3, "gain": 0.4}],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}
