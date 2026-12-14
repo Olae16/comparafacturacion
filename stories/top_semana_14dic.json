@@ -1,0 +1,9 @@
+{
+  "titulo": "Lo más visto de la semana",
+  "semana": "Semana del 8 al 14 dic",
+  "reels": [
+    {"titulo": "Cordero asado que se deshace", "vistas": 55071, "carpeta": "dia11_cordero_asado"},
+    {"titulo": "Carrilleras al vino tinto", "vistas": 49710, "carpeta": "dia13_carrilleras_vino_tinto"},
+    {"titulo": "Pulpo a la gallega tierno", "vistas": 27679, "carpeta": "extra13_pulpo_gallega"}
+  ]
+}
