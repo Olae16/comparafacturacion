@@ -1,0 +1,26 @@
+{
+ "A": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "Se deshacen<br>*en la boca*",
+   "sub": "vieiras gratinadas",
+   "illus": {"type": "macro", "top": 760, "w": 820},
+   "sfx": [{"type": "sizzle", "t": 0, "dur": 2.4, "gain": 0.45}, {"type": "crunch", "t": 0.62, "gain": 0.45}],
+   "vo": "Vieiras que se deshacen en la boca."
+  },
+  "cierre_title": "Guárdalo para<br>*la próxima cena*"
+ },
+ "B": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "El error que<br>las deja *como goma*",
+   "titleSize": 104,
+   "subTop": 548,
+   "sub": "vieiras gratinadas",
+   "illus": {"type": "horno"},
+   "sfx": [{"type": "sizzle", "t": 0, "dur": 2.4, "gain": 0.5}, {"type": "whoosh", "t": 0.75, "gain": 0.35}],
+   "vo": "El error que deja las vieiras como goma."
+  },
+  "cierre_title": "Guárdalo para<br>*la próxima cena*"
+ }
+}
