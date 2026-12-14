@@ -99,3 +99,8 @@ ILL.horno = (box, o) => {
       pa.setAttribute('transform', `translate(${300 + (1 - dn) * 140 + up * 140},${285 + pat - (1 - dn) * 60 - up * 60}) rotate(${lerp(-6, 4, dn) + up * 8})`);
       pa.setAttribute('opacity', dn * (1 - up));
     } } }
+
+// ---- Bordes: en el sofrito, el mango de la espátula de madera tocaba el borde izquierdo. Se acorta (520 → 380).
+{ const base = ILL.sarten;
+  ILL.sarten = (box, o) => { const f = base(box, o); const h = box.querySelector('.spat rect:nth-of-type(2)');
+    if (h) { h.setAttribute('y', '-380'); h.setAttribute('height', '330') } return f } }
