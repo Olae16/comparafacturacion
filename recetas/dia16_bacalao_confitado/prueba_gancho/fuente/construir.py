@@ -4,10 +4,11 @@
 uso: python3 construir.py A|B|C|D <carpeta_de_trabajo> [--boceto t1,t2,...]
 
 - Parte de ../../receta.json (el del feed) y cambia SOLO la escena 1 (gancho: rótulo, frase, ilustración) con
-  variantes.json; además, para las 4 por igual (bloque "_comun"): distintivo sin «Día N», rótulo neutro en la
-  escena 2 («El error» → «Cuidado», sin tocar su voz) y cierre sin fecha («Nochebuena» → «la próxima cena»).
-- Voz: las escenas 2–9 reutilizan los mp3 del feed tal cual (no se regeneran); solo la 01 se pide a ElevenLabs,
-  con la misma voz, modelo y ajustes que el feed. Se guarda en fuente/voz_X.
+  variantes.json; además, para las 4 por igual (bloque "_comun"): distintivo sin «Día N», escena 2 neutra (rótulo
+  «Cuidado» y voz nueva «Ojo con la temperatura…»), chip «sécalo con papel» en la escena 6 y cierre sin fecha
+  («Nochebuena» → «la próxima cena»).
+- Voz: la 01 (gancho, fuente/voz_X) y la 02 (común, fuente/voz_comun) se piden a ElevenLabs con la misma voz, modelo
+  y ajustes que el feed; las escenas 3–9 reutilizan los mp3 del feed tal cual (no se regeneran).
 - --boceto: fotogramas sueltos SIN pedir voz (usa la duración de la voz del feed para la escena 1). Para ajustar
   las ilustraciones sin gastar caracteres.
 - Render con plantilla/build.py y masterizado con una copia literal de dia19_merluza_salsa_verde/master.py.
@@ -40,7 +41,14 @@ spec = importlib.util.spec_from_file_location('build', os.path.join(PLANT, 'buil
 B = importlib.util.module_from_spec(spec); spec.loader.exec_module(B)
 _tts = B.tts
 def tts(voice_id, text, prev_text, next_text, out_mp3, out_json, settings=None):
-    if boceto or not out_mp3.endswith('01.mp3'):   # escenas 2+: audio del feed, sin regenerar
+    if out_mp3.endswith('02.mp3') and 'vo' in C.get('scene_fix', {}).get('1', {}):
+        # escena 2 con voz nueva, COMÚN a las 4 variantes: se genera una sola vez (sin texto previo, porque el gancho
+        # cambia en cada variante) y se guarda en fuente/voz_comun
+        cdir = os.path.join(HERE, 'voz_comun'); os.makedirs(cdir, exist_ok=True)
+        meta, new = _tts(voice_id, text, '', next_text, os.path.join(cdir, '02.mp3'), os.path.join(cdir, '02.json'), settings)
+        for ext in ('mp3', 'json'): shutil.copy(os.path.join(cdir, '02.' + ext), out_mp3.replace('.mp3', '.' + ext))
+        return meta, new
+    if boceto or not out_mp3.endswith('01.mp3'):   # escenas 3+: audio del feed, sin regenerar
         return json.load(open(out_json)), False
     meta, new = _tts(voice_id, text, prev_text, next_text, out_mp3, out_json, settings)
     os.makedirs(vdir, exist_ok=True)

@@ -2,7 +2,24 @@
  "_comun": {
   "scene_fix": {
    "1": {
-    "badge": "Cuidado"
+    "badge": "Cuidado",
+    "vo": "Ojo con la temperatura: si burbujea, lo estás friendo."
+   },
+   "5": {
+    "chips": [
+     [
+      "🧄",
+      "ajo"
+     ],
+     [
+      "🌶️",
+      "guindilla"
+     ],
+     [
+      "🧻",
+      "sécalo con papel"
+     ]
+    ]
    }
   },
   "cierre_title": "Guárdalo para<br>*la próxima cena*"

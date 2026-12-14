@@ -1,34 +1,34 @@
 {
- "key": "bf8d4731a3969aa326c0c53d99369eb90ab27401",
+ "key": "debb603f22491a6dbf8c20b96dca3883e229b669",
  "words": [
   {
    "w": "Sesenta",
    "start": 0.0,
-   "end": 0.453
+   "end": 0.476
   },
   {
    "w": "y",
-   "start": 0.488,
-   "end": 0.511
+   "start": 0.511,
+   "end": 0.534
   },
   {
    "w": "cinco",
-   "start": 0.557,
-   "end": 0.824
+   "start": 0.58,
+   "end": 0.848
   },
   {
    "w": "grados,",
-   "start": 0.859,
-   "end": 1.265
+   "start": 0.894,
+   "end": 1.324
   },
   {
    "w": "diez",
-   "start": 1.486,
-   "end": 1.707
+   "start": 1.544,
+   "end": 1.741
   },
   {
    "w": "minutos.",
-   "start": 1.765,
+   "start": 1.8,
    "end": 2.508
   }
  ],
