@@ -220,3 +220,10 @@ ILL.duelo = (box, o) => {
     const mk1 = eBack(p(lt, 1.4, .45)); m1.setAttribute('transform', `translate(${P[1].cx},${PY + 150}) scale(${lerp(.4, 1, mk1)}) translate(${-P[1].cx},${-PY - 150})`);
   };
 };
+
+// ---- Bordes: en «¿Está listo?» (escena 8, plato no instantáneo) el mango del tenedor salía por el borde derecho.
+// En las variantes se acorta el mango (320 → 170 unidades). Nada más cambia en esa escena.
+{ const base = ILL.plato;
+  ILL.plato = (box, o) => { const f = base(box, o);
+    if (o.fork && !o.instant) { const h = box.querySelector('rect[height="320"]'); if (h) { h.setAttribute('y', '-280'); h.setAttribute('height', '170') } }
+    return f } }
