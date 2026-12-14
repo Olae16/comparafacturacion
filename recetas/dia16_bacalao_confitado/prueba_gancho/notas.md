@@ -14,9 +14,9 @@ movimiento de la escena 1. No se ha tocado nada fuera de esta subcarpeta. Métod
 | Píldora | aceite a 65 °C · 10 min | bacalao confitado | bacalao confitado | bacalao confitado | bacalao confitado |
 | Frase (voz) | «Bacalao confitado que se abre en lascas.» | **«Mira qué lascas tan jugosas.»** | **«El error que deja el bacalao seco.»** | **«Sesenta y cinco grados, diez minutos.»** | **«¿Por qué tu bacalao no se abre en lascas?»** |
 | Voz desde | 0,00 s | 0,00 s | 0,00 s | 0,00 s | 0,00 s |
-| Primer corte | 2,84 s | **2,14 s** | **2,14 s** | **2,68 s** | **2,42 s** |
-| Duración | 44,10 s | **43,41 s** | **43,41 s** | **43,93 s** | **43,70 s** |
-| Sonoridad / pico real | −15,2 LUFS / −1,2 dBTP | **−14,2 / −1,8** | **−14,1 / −1,9** | **−14,1 / −1,8** | **−14,1 / −1,8** |
+| Primer corte | 2,84 s | **1,95 s** | **2,27 s** | **2,68 s** | **2,42 s** |
+| Duración | 44,10 s | **41,20 s** | **41,53 s** | **41,93 s** | **41,67 s** |
+| Sonoridad / pico real | −15,2 LUFS / −1,2 dBTP | **−14,1 / −1,7** | **−14,1 / −1,8** | **−14,1 / −1,9** | **−14,2 / −1,9** |
 | Formato | | 1080×1920, 30 fps, AAC 192k | ídem | ídem | ídem |
 
 ## Qué cambia en los primeros 3 s
@@ -27,8 +27,9 @@ movimiento de la escena 1. No se ha tocado nada fuera de esta subcarpeta. Métod
   - Cámara: acercamiento continuo (×1,00 → ×1,10) con un barrido lateral y un leve giro.
   - 0–0,55 s: el tenedor baja y presiona.
   - 0,5–1,3 s: las lascas se abren en abanico y brilla el aceite.
-  - 1,15–2,1 s: el tenedor levanta una lasca de la que gotea aceite, mientras sale vapor.
-  - 0 s lomo cerrado con el tenedor arriba; 1 s abierto; 2 s lasca en el aire.
+  - Desde 1,15 s: el tenedor levanta una lasca de la que gotea aceite, mientras sale vapor (el corte llega a 1,95 s,
+    con la lasca a medio subir).
+  - 0 s lomo cerrado con el tenedor arriba; 1 s abierto; 2 s ya en el fundido hacia la escena 2.
 - **B · error: picado sobre el cazo** (vista desde arriba, que no sale en ningún otro momento del vídeo).
   - Cámara: giro de −3° a +3° y acercamiento ×1,08.
   - 0 s: dos lomos blancos en aceite dorado y quieto, con ajo y guindilla.
@@ -53,7 +54,7 @@ Diferencia media de píxeles entre fotogramas (escala 0–255, `control/control.
 | | 0→1 s | 1→2 s |
 |---|---|---|
 | Feed | 13,8 | 6,3 |
-| A | 13,3 | 15,7 |
+| A | 13,3 | 21,0 (a los 2 s ya está entrando la escena 2) |
 | B | 10,3 | 13,9 |
 | C | 21,7 | 13,8 |
 | D | 9,1 | 7,7 |
@@ -63,43 +64,57 @@ arriba, abriéndose, y las marcas ✗ / ✓.
 
 ## Escena 2 y siguientes (iguales en A, B, C y D)
 
-- **Escena 2, neutralizada solo en el rótulo:** el distintivo «El error» pasa a **«Cuidado»**. El título «Si
-  burbujea, lo estás friendo», el cazo y el termómetro no cambian.
-- **Aviso: la voz de la escena 2 sigue favoreciendo a B.** Dice «El error: el aceite demasiado caliente. Si burbujea,
-  lo estás friendo, y queda seco.», y los subtítulos lo repiten: «El error…». Responde casi palabra por palabra
-  al gancho de B («El error que deja el bacalao seco»). Para A, C y D sigue teniendo sentido (D la recibe como
-  respuesta a su pregunta), pero B gana coherencia inmediata. Neutralizarlo pide voz nueva («Cuidado: el aceite
-  demasiado caliente…»). No se ha hecho, como se pidió.
+- **Escena 2, neutra en rótulo, voz y subtítulo** (corrección pedida después de la primera entrega):
+  - Rótulo: el distintivo «El error» pasa a **«Cuidado»**. El título «Si burbujea, lo estás friendo», el cazo y el
+    termómetro no cambian.
+  - Voz nueva, común a las 4: **«Ojo con la temperatura: si burbujea, lo estás friendo.»** Sustituye a «El error:
+    el aceite demasiado caliente. Si burbujea, lo estás friendo, y queda seco.».
+  - Los subtítulos salen de la voz, así que dicen lo mismo.
+  - Se generó una sola vez, sin texto previo (el gancho cambia en cada variante), y está en `fuente/voz_comun/02.mp3`.
+  - La escena pasa de 6,10 s a 4,09 s. Las animaciones de esa escena (llama, burbujas, termómetro hasta 130 °C, aspa
+    roja) van en proporción a su duración, así que se comprimen sin otro cambio. Ya no favorece a ningún gancho.
+- **Escena 6, chip:** «🧻 bacalao bien seco» pasa a «🧻 sécalo con papel» (solo texto).
+- **Aviso: «seco» sigue en la voz y el subtítulo de la escena 6** («…y sumerge el bacalao, bien seco.»), en las
+  4 variantes. Aquí significa «secado con papel», no el resultado, pero la palabra está. No se ha tocado porque solo
+  se pidió regenerar la escena 2. Si se quiere quitar, la frase podría ser «…y sumerge el bacalao, sin agua.» (unos 80
+  caracteres).
+- **Comprobación de «error» y «seco»** en todos los rótulos, chips, voces y subtítulos de las 4 variantes:
+  - «error»: solo aparece en el gancho de B.
+  - «seco»: aparece en el gancho de B y en la voz y el subtítulo de la escena 6, en las 4 (ver el aviso anterior).
 - **Cierre:** «Guárdalo para *Nochebuena*» pasa a «Guárdalo para *la próxima cena*». Solo cambia el texto en
   pantalla; la voz es la misma.
 - **Borde:** en «¿Está listo?» (escena 8), el mango del tenedor salía por el borde derecho. Ya pasaba en el feed.
-  En las variantes, el mango se acorta de 320 a 170 unidades. Nada más cambia en esa escena.
-- Todo lo demás (escenas 2–9, voz, música, efectos y subtítulos) es igual al feed. Los mp3 de las escenas 2–9 son
-  los del feed, sin regenerar. Como las frases nuevas son más cortas, todo lo que va detrás empieza 0,70 s (A y B),
-  0,16 s (C) o 0,42 s (D) antes.
+  En las variantes, el mango se acorta de 320 a 170 unidades.
+- **Escenas 3–9:** voz, música y efectos iguales al feed, con sus mp3 sin regenerar. Todo lo que va detrás de la
+  escena 2 empieza unos 2,5–2,9 s antes que en el feed.
 
 ## Voz (ElevenLabs)
 
 - Javi Rojas (`aYbngTsp5kp0sibI3Z0T`), `eleven_multilingual_v2`, con los mismos ajustes que el feed: `stability`
-  0,45, `similarity_boost` 0,8, `style` 0,3, `speaker_boost` y `speed` 1,1. Como texto siguiente se da el de la
-  escena 2, igual que en el feed.
-- **Caracteres gastados: 228 en total.**
-  - Frases definitivas, 140: A 28, B 34, C 37, D 41.
-  - Dos primeras versiones descartadas porque retrasaban el primer corte a más de 3 s, 88:
-    - A: «Así se abre un bacalao jugoso: en lascas.» (41 caracteres, 3,24 s, corte a 3,39 s).
-    - C: «Bacalao a sesenta y cinco grados, diez minutos.» (47 caracteres, 2,93 s, corte a 3,08 s).
-
-    Están en `fuente/voz_descartadas/`.
-
+  0,45, `similarity_boost` 0,8, `style` 0,3, `speaker_boost` y `speed` 1,1.
+- **Caracteres gastados: 422 en total.**
+  - Primera entrega, 228:
+    - Ganchos definitivos, 140: A 28, B 34, C 37, D 41.
+    - Dos primeras versiones descartadas, 88. A: «Así se abre un bacalao jugoso: en lascas.» (41 caracteres, corte a
+      3,39 s). C: «Bacalao a sesenta y cinco grados, diez minutos.» (47 caracteres, corte a 3,08 s). Están en
+      `fuente/voz_descartadas/`.
+  - Corrección de la escena 2, 194:
+    - Frase nueva de la escena 2: 54.
+    - **140 no previstos:** la plantilla da a ElevenLabs la frase de la escena siguiente como contexto. Al cambiar la
+      escena 2, cambió el contexto de los 4 ganchos y se regeneraron solos, con el mismo texto (A 28, B 34, C 37,
+      D 41). Las tomas nuevas suenan algo distintas:
+      - A dura 1,77 s (antes 1,95) y su corte pasa a 1,95 s.
+      - B dura 2,09 s (antes 1,95) y su corte pasa a 2,27 s.
+      - C y D quedan igual.
 ## Coherencia con la receta
 
 - **A:** «Lascas jugosas» es la promesa del plato. La cumplen el porqué (lo que une las lascas se funde y el jugo se
   queda dentro) y la señal de punto (las lascas se separan solas al presionar).
-- **B:** el error es el mismo que nombra la escena 2: aceite demasiado caliente, que fríe el pescado y lo deja seco
-  (pie: «se fríe, se encoge y queda seco»).
+- **B:** el error es el que enseña la escena 2 (si burbujea, lo estás friendo): con el aceite demasiado caliente, el
+  pescado se fríe y queda seco (pie: «se fríe, se encoge y queda seco»).
 - **C:** 65 °C y 10 minutos son las cifras del vídeo (escenas 3 y 7). El pie da el margen real: 65–70 °C y 10–12 min
   según el grosor. Por eso la esfera marca una zona y no un número exacto.
-- **D:** la pregunta la responde la escena 2 (el aceite que burbujea), y la escena 8 enseña cómo se ve cuando sí
+- **D:** la pregunta la responde la escena 2 (ojo con la temperatura: si burbujea, lo estás friendo), y la escena 8 enseña cómo se ve cuando sí
   se abre.
 
 ## Control de calidad (`control/`)
