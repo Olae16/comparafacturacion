@@ -88,3 +88,14 @@ ILL.horno = (box, o) => {
     st.forEach(f => f(t)); q('.steam').setAttribute('opacity', .12 + .3 * out);
   };
 };
+
+// ---- Bordes y textos: en «Sécalas bien» la servilleta entraba bajando por encima del título y salía por el borde
+// derecho. En las variantes aparece y se retira desvaneciéndose junto a la concha, dentro del encuadre (mismos
+// momentos y duración). Nada más cambia en esa escena.
+{ const base = ILL.vieira;
+  ILL.vieira = (box, o) => { const f = base(box, o); if (!o.dry) return f; const pa = box.querySelector('.paper');
+    return (lt, D, t) => { f(lt, D, t);
+      const dn = eInOut(p(lt, D * .3, D * .14)), up = eInOut(p(lt, D * .62, D * .14)), pat = Math.sin(lt * 14) * 8 * dn * (1 - up);
+      pa.setAttribute('transform', `translate(${300 + (1 - dn) * 140 + up * 140},${285 + pat - (1 - dn) * 60 - up * 60}) rotate(${lerp(-6, 4, dn) + up * 8})`);
+      pa.setAttribute('opacity', dn * (1 - up));
+    } } }
