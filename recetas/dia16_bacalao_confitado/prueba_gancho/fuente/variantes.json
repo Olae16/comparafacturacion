@@ -1,0 +1,118 @@
+{
+ "_comun": {
+  "scene_fix": {
+   "1": {
+    "badge": "Cuidado"
+   }
+  },
+  "cierre_title": "Guárdalo para<br>*la próxima cena*"
+ },
+ "A": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "Lascas<br>*jugosas*",
+   "sub": "bacalao confitado",
+   "illus": {
+    "type": "macro"
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0,
+     "dur": 1.2,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "t": 0.62,
+     "gain": 0.45
+    },
+    {
+     "type": "pop",
+     "t": 0.95,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Mira qué lascas tan jugosas."
+  }
+ },
+ "B": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "El error que<br>lo deja *seco*",
+   "titleSize": 124,
+   "sub": "bacalao confitado",
+   "illus": {
+    "type": "picado"
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0.3,
+     "dur": 2.4,
+     "gain": 0.7
+    },
+    {
+     "type": "boil",
+     "t": 0.3,
+     "dur": 2.2,
+     "gain": 0.4
+    }
+   ],
+   "vo": "El error que deja el bacalao seco."
+  }
+ },
+ "C": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "*<span class='n'>65 °C</span>*<br><span class='n'>10 min</span>",
+   "titleSize": 150,
+   "sub": "bacalao confitado",
+   "illus": {
+    "type": "inmersion"
+   },
+   "sfx": [
+    {
+     "type": "splash",
+     "t": 0.5,
+     "gain": 0.5
+    },
+    {
+     "type": "ding",
+     "t": 1.5,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Sesenta y cinco grados, diez minutos."
+  }
+ },
+ "D": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "¿Por qué no se<br>*abre en lascas*?",
+   "titleSize": 112,
+   "sub": "bacalao confitado",
+   "illus": {
+    "type": "duelo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "t": 0.55,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "t": 0.9,
+     "gain": 0.45
+    }
+   ],
+   "vo": "¿Por qué tu bacalao no se abre en lascas?"
+  }
+ }
+}
