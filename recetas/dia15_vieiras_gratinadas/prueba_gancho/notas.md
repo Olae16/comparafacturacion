@@ -75,8 +75,9 @@ Diferencia media de píxeles entre fotogramas (escala 0–255): A 13,3 (0→1 s)
 
 - `fotogramas_A.jpg`, `fotogramas_B.jpg`: fotogramas de 0, 1 y 2 s y uno cada 5 s.
 - `bordes_A.jpg`, `bordes_B.jpg`, `control.json`: un fotograma cada 0,5 s. En una banda de 24 px por lado se mide qué
-  parte es contenido y no fondo. Máximo en A y en B: 0,0 % de contenido; las lucecitas del fondo no cuentan. El
-  feed llegaba al 2,3 % por la espátula.
+  parte es contenido y no fondo. Máximo: A 0,03 % (39,0 s) y B 0,04 % (39,5 s). Son 16–18 píxeles de la punta
+  del mango de la cuchara del cierre, que queda a 21 px del borde derecho sin tocarlo, igual que en el feed. En el
+  resto del vídeo, 0 %. El feed llegaba al 2,3 % por la espátula del sofrito, que tocaba el borde.
 - `comparacion_0_3s.jpg`: feed, A y B en 0 / 0,5 / 1 / 1,5 / 2 / 2,5 / 3 s, lado a lado.
 - Sin cifras en el gancho. Las cifras del resto (5 min, 1 min, 220 °C, 7 min) son las del feed, en Inter 800 de
   104–112 px, y se leen a 300 px.
