@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Build a recipe reel end to end.
 
-usage: python3 build.py ../dia01_sopa_galets [--preview] [--no-render]
+usage: python3 build.py ../dia01_sopa_galets [--preview] [--no-render] [--voz-seca]
 
 1. Voice-over per scene with ElevenLabs (with timestamps). Cached in <recipe>/voz/,
-   so re-renders after visual tweaks do not spend characters again.
+   so re-renders after visual tweaks do not spend characters again. A take is reused when its text, voice,
+   model and settings match, even if the neighbouring sentences (sent as context) changed.
+   --voz-seca: only reports which takes would be generated (no API call, no render).
 2. Timeline + word timings -> <recipe>/build/data.json
 3. Frames (engine.html via Playwright) -> build/video.mp4
 4. Original music synthesized to length, ducked under the voice, loudness -14 LUFS
@@ -27,23 +29,53 @@ def dur(path):
                                           "-of", "csv=p=0", path]).decode().strip())
 
 
-def tts(voice_id, text, prev_text, next_text, out_mp3, out_json, settings=None):
-    settings = settings or SETTINGS
-    key = hashlib.sha1(json.dumps([voice_id, text, prev_text, next_text, MODEL, settings]).encode()).hexdigest()
-    if os.path.exists(out_json):
-        meta = json.load(open(out_json))
-        if meta.get("key") == key and os.path.exists(out_mp3):
-            return meta, False
-    body = {"text": text, "model_id": MODEL, "voice_settings": settings}
-    if prev_text: body["previous_text"] = prev_text
-    if next_text: body["next_text"] = next_text
+DRY = False   # modo seco (--voz-seca): no llama a ElevenLabs; solo informa de qué tomas se generarían
+
+
+def cache_keys(voice_id, text, prev_text, next_text, settings):
+    """Dos claves de caché por toma.
+    - "tkey": solo texto + voz + modelo + ajustes. Es la que decide si una toma se reutiliza.
+    - "key": la de siempre (incluye las frases vecinas). Se sigue guardando y aceptando para que las tomas
+      antiguas, que solo tienen "key", se reutilicen igual que antes."""
+    full = hashlib.sha1(json.dumps([voice_id, text, prev_text, next_text, MODEL, settings]).encode()).hexdigest()
+    tk = hashlib.sha1(json.dumps([voice_id, text, MODEL, settings]).encode()).hexdigest()
+    return full, tk
+
+
+def elevenlabs(voice_id, body):
+    """Llamada a la API (aislada para poder sustituirla por un simulacro en las pruebas)."""
     r = subprocess.run(["curl", "-sS", "-f", "-X", "POST",
                         f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128",
                         "-H", "xi-api-key: proxy-injected", "-H", "Content-Type: application/json",
                         "--data-binary", "@-"], input=json.dumps(body).encode(), capture_output=True)
     if r.returncode != 0:
         raise SystemExit(f"ElevenLabs error: {r.stderr.decode()[:400]} {r.stdout.decode()[:400]}")
-    d = json.loads(r.stdout)
+    return json.loads(r.stdout)
+
+
+def tts(voice_id, text, prev_text, next_text, out_mp3, out_json, settings=None):
+    """Devuelve (meta, nueva). Una toma ya generada se reutiliza si coinciden su texto, voz, modelo y ajustes,
+    aunque hayan cambiado las frases vecinas: el contexto (previous_text / next_text) solo se usa al GENERAR una
+    toma nueva, para la entonación, y ya no obliga a regenerar las de al lado."""
+    settings = settings or SETTINGS
+    key, tkey = cache_keys(voice_id, text, prev_text, next_text, settings)
+    if os.path.exists(out_json) and os.path.exists(out_mp3):
+        meta = json.load(open(out_json))
+        if meta.get("tkey") == tkey:
+            return meta, False
+        if meta.get("key") == key:
+            # toma antigua (solo "key"): su clave completa confirma texto, voz y ajustes, así que se le añade "tkey"
+            # (solo metadatos; el mp3 no se toca) para que ya no dependa de las frases vecinas
+            if not DRY:
+                meta["tkey"] = tkey; json.dump(meta, open(out_json, "w"), ensure_ascii=False, indent=1)
+            return meta, False
+    if DRY:
+        print(f"[voz seca] se generaría {os.path.basename(out_mp3)} ({len(text)} caracteres): {text}")
+        return {"key": key, "tkey": tkey, "words": [], "chars": len(text), "dry": True}, True
+    body = {"text": text, "model_id": MODEL, "voice_settings": settings}
+    if prev_text: body["previous_text"] = prev_text
+    if next_text: body["next_text"] = next_text
+    d = elevenlabs(voice_id, body)
     open(out_mp3, "wb").write(base64.b64decode(d["audio_base64"]))
     al = d["alignment"]
     words, cur, st, en = [], "", None, None
@@ -54,7 +86,7 @@ def tts(voice_id, text, prev_text, next_text, out_mp3, out_json, settings=None):
         if not cur: st = s
         cur += ch; en = e
     if cur: words.append({"w": cur, "start": st, "end": en})
-    meta = {"key": key, "words": words, "chars": len(text)}
+    meta = {"key": key, "tkey": tkey, "words": words, "chars": len(text)}
     json.dump(meta, open(out_json, "w"), ensure_ascii=False, indent=1)
     return meta, True
 
@@ -62,6 +94,8 @@ def tts(voice_id, text, prev_text, next_text, out_mp3, out_json, settings=None):
 def main():
     rdir = os.path.abspath(sys.argv[1])
     preview = "--preview" in sys.argv
+    global DRY
+    DRY = "--voz-seca" in sys.argv
     R = json.load(open(os.path.join(rdir, "receta.json")))
     os.makedirs(os.path.join(rdir, "voz"), exist_ok=True)
     os.makedirs(os.path.join(rdir, "build"), exist_ok=True)
@@ -79,6 +113,7 @@ def main():
         meta, new = tts(vid, s["vo"], sc[i-1]["vo"] if i else "", sc[i+1]["vo"] if i + 1 < len(sc) else "",
                         mp3, mp3.replace(".mp3", ".json"), {**SETTINGS, **R["voice"].get("settings", {})})
         if new: spent += meta["chars"]
+        if DRY: continue
         d = dur(mp3)
         lead = hook_lead if i == 0 else lead_n
         s["start"] = round(t, 3)
@@ -88,6 +123,9 @@ def main():
         t += max(lead + d + (tail_n if i + 1 < len(sc) else end_tail), s.get("minDur", 0))
         s["end"] = round(t, 3)
         s["_mp3"] = mp3
+    if DRY:
+        print(f"voz seca: se gastarían {spent} caracteres; no se ha llamado a ElevenLabs ni se ha renderizado nada")
+        return
     R["total"] = round(t, 3)
     print(f"voz: {spent} caracteres nuevos gastados; duración total {t:.1f} s")
     for fn, key in (("custom.js", "customJS"), ("custom.css", "customCSS")):

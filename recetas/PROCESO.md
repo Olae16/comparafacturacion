@@ -79,6 +79,19 @@ Elige la voz por el carácter de la receta y ajusta `voice.settings` (`stability
 Otras voces castellanas: buscar en la biblioteca pública (`/v1/shared-voices?language=es&accent=peninsular`).
 La API key la inyecta el proxy del entorno: en curl usar la cabecera `xi-api-key: proxy-injected`.
 
+**Caché de voz (`voz/NN.mp3` + `NN.json`):**
+- Una toma se reutiliza si coinciden su texto, su voz, el modelo y los ajustes (clave `tkey`), **aunque cambien
+  las frases vecinas**. Cambiar la frase 2 regenera solo la 2.
+- El contexto (`previous_text` / `next_text`) se sigue mandando, pero solo al generar una toma nueva, para la
+  entonación.
+- Antes, la clave incluía las vecinas y una corrección de 54 caracteres llegó a costar 194.
+- Las tomas antiguas (solo `key`) se reutilizan como siempre y reciben `tkey` la primera vez que se reutilizan.
+- `python3 plantilla/migrar_voz.py ../diaNN_x [--aplicar]` añade `tkey` de antemano, sin llamar a la API ni tocar
+  los mp3.
+- Antes de gastar: `python3 build.py ../diaNN_x --voz-seca` dice qué tomas se generarían y cuántos caracteres
+  costarían, sin llamar a ElevenLabs ni renderizar.
+- Prueba con simulacro: `python3 plantilla/test_voz_cache.py`.
+
 ## 6 · Música y efectos (sintetizados, sin derechos)
 - `receta.json → "music"`: `transpose` (semitonos), `bpm`, `timbre` (`musicbox`, `marimba`, `pluck`,
   `epiano`), `bells` (0–1 cascabeles), `pad`, `volume`. Para algo totalmente distinto: `music.py`
