@@ -1,0 +1,38 @@
+{
+ "key": "c85864844beb9e8060bb26ed8e71db4455b75967",
+ "tkey": "e5a4ef5bf74df3df2a8148efb0141d95a8eef6e2",
+ "words": [
+  {
+   "w": "Así",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "riega",
+   "start": 0.374,
+   "end": 0.666
+  },
+  {
+   "w": "Arguiñano",
+   "start": 0.737,
+   "end": 1.252
+  },
+  {
+   "w": "el",
+   "start": 1.272,
+   "end": 1.323
+  },
+  {
+   "w": "besugo.",
+   "start": 1.363,
+   "end": 2.018
+  }
+ ],
+ "chars": 30,
+ "tempo": {
+  "atempo": 1.15,
+  "max_pause": 0.26,
+  "orig_dur": 2.694,
+  "new_dur": 2.017
+ }
+}

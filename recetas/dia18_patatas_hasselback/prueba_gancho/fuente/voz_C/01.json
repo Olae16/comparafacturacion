@@ -1,0 +1,32 @@
+{
+ "key": "c11abab01fa410db33633c2444169ed45fba6c2b",
+ "tkey": "338f0a411911e7463971177fbe2d03edf64023fd",
+ "words": [
+  {
+   "w": "Doscientos",
+   "start": 0.0,
+   "end": 0.546
+  },
+  {
+   "w": "grados",
+   "start": 0.58,
+   "end": 0.906
+  },
+  {
+   "w": "y",
+   "start": 1.01,
+   "end": 1.057
+  },
+  {
+   "w": "dos",
+   "start": 1.115,
+   "end": 1.242
+  },
+  {
+   "w": "palillos.",
+   "start": 1.3,
+   "end": 2.136
+  }
+ ],
+ "chars": 33
+}

@@ -1,0 +1,38 @@
+{
+ "feed": {
+  "dur": 123.7,
+  "LUFS": -14.2,
+  "pico_dBTP": -1.4,
+  "dif_0_1": 6.85,
+  "dif_1_2": 2.64,
+  "borde_max_%": 0,
+  "borde_max_t": null
+ },
+ "30": {
+  "dur": 30.93,
+  "LUFS": -14.1,
+  "pico_dBTP": -2.0,
+  "dif_0_1": 11.29,
+  "dif_1_2": 11.1,
+  "borde_max_%": 0,
+  "borde_max_t": null
+ },
+ "60": {
+  "dur": 60.97,
+  "LUFS": -14.1,
+  "pico_dBTP": -1.9,
+  "dif_0_1": 11.27,
+  "dif_1_2": 11.1,
+  "borde_max_%": 0,
+  "borde_max_t": null
+ },
+ "90": {
+  "dur": 91.43,
+  "LUFS": -14.1,
+  "pico_dBTP": -1.9,
+  "dif_0_1": 11.29,
+  "dif_1_2": 11.1,
+  "borde_max_%": 0,
+  "borde_max_t": null
+ }
+}

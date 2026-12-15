@@ -1,0 +1,42 @@
+{
+ "key": "0fb92b83aae5019c55e840d87da424d61b134d59",
+ "tkey": "6d4ca27b3ac7ee5c3d4bd82077f0b4c04012de21",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "error",
+   "start": 0.209,
+   "end": 0.453
+  },
+  {
+   "w": "que",
+   "start": 0.534,
+   "end": 0.615
+  },
+  {
+   "w": "las",
+   "start": 0.65,
+   "end": 0.766
+  },
+  {
+   "w": "deja",
+   "start": 0.813,
+   "end": 0.998
+  },
+  {
+   "w": "en",
+   "start": 1.022,
+   "end": 1.068
+  },
+  {
+   "w": "rodajas.",
+   "start": 1.138,
+   "end": 1.95
+  }
+ ],
+ "chars": 33
+}

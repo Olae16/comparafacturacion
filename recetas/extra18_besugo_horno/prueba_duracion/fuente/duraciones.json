@@ -1,0 +1,46 @@
+{
+ "_nota": "Cada versión es una lista de escenas del feed («de»: número de escena en ../../receta.json). Sin «voz», la toma del feed entera; con «voz», un trozo de una toma existente (frases enteras, sin regenerar). «cambia» sustituye campos de la escena (solo texto en pantalla).",
+ "_comun": {
+  "timing": {"hookLead": 0.0},
+  "gancho": {
+   "type": "hook",
+   "badge": "Recetas de Navidad",
+   "title": "Así riega Arguiñano<br>*el besugo*",
+   "titleSize": 100,
+   "sub": "con un refrito de ajo y guindilla",
+   "subTop": 560,
+   "illus": {"type": "riegaMacro"},
+   "subs": false,
+   "sfx": [{"type": "pour", "t": 0.0, "dur": 1.9, "gain": 0.45}, {"type": "sizzle", "t": 0.15, "dur": 2.4, "gain": 0.55}, {"type": "pop", "t": 0.7, "gain": 0.3}, {"type": "pop", "t": 1.2, "gain": 0.3}],
+   "vo": "Así riega Arguiñano el besugo."
+  }
+ },
+ "30": [
+  {"de": 4, "voz": {"toma": 4, "texto": "Pela las patatas y córtalas en lonchas de un centímetro."}},
+  {"de": 5, "voz": {"toma": 5, "texto": "Ponlo todo en una sartén con aceite, sazona y cocínalo a fuego medio, unos quince minutos."}},
+  {"de": 8, "voz": {"toma": 8, "texto": "Al horno, a doscientos grados, veinte minutos."}},
+  {"de": 9, "voz": {"toma": 1, "texto": "y, al final, el secreto: un refrito de ajo y guindilla con vinagre."},
+   "cambia": {"title": "El secreto: *el refrito*", "chips": [["🧄", "<b>4</b> ajos y guindilla"], ["🫒", "buena cantidad de aceite"], ["🍷", "vinagre y <b>50 ml</b> de txakoli"]]}},
+  {"de": 11, "voz": {"toma": 11, "texto": "Sirve el besugo con sus patatas, riégalo con el refrito bien caliente y unas hojas de perejil por encima."}}
+ ],
+ "60": [
+  {"de": 4, "voz": {"toma": 4, "texto": "Paso uno: la cama. Pela las patatas y córtalas en lonchas de un centímetro."}},
+  {"de": 5},
+  {"de": 7},
+  {"de": 8, "voz": {"toma": 8, "texto": "Al horno, a doscientos grados, veinte minutos. Está en su punto cuando la carne se separa fácilmente de la espina."}},
+  {"de": 9},
+  {"de": 10},
+  {"de": 11, "voz": {"toma": 11, "texto": "Sirve el besugo con sus patatas, riégalo con el refrito bien caliente y unas hojas de perejil por encima."}}
+ ],
+ "90": [
+  {"de": 2},
+  {"de": 4},
+  {"de": 5},
+  {"de": 6},
+  {"de": 7},
+  {"de": 8},
+  {"de": 9},
+  {"de": 10},
+  {"de": 11}
+ ]
+}

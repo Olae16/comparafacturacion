@@ -1,0 +1,37 @@
+{
+ "key": "fa46cec35571e08caba0f65fa93371b3a48575eb",
+ "tkey": "9820dce801792b5b5651a2caefccc0188a413935",
+ "words": [
+  {
+   "w": "Crujientes",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "w": "por",
+   "start": 0.627,
+   "end": 0.743
+  },
+  {
+   "w": "fuera,",
+   "start": 0.789,
+   "end": 1.219
+  },
+  {
+   "w": "tiernas",
+   "start": 1.358,
+   "end": 1.741
+  },
+  {
+   "w": "por",
+   "start": 1.8,
+   "end": 1.916
+  },
+  {
+   "w": "dentro.",
+   "start": 1.974,
+   "end": 2.461
+  }
+ ],
+ "chars": 41
+}

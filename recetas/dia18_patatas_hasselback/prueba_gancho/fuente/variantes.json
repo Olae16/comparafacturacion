@@ -1,0 +1,40 @@
+{
+ "_comun": {
+  "cierre": {
+   "title": "Guárdala para<br>*la próxima cena*",
+   "sub": "Síguenos: más recetas de Navidad"
+  }
+ },
+ "A": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "Crujientes por fuera,<br>*tiernas por dentro*",
+   "titleSize": 92,
+   "sub": "Patatas Hasselback",
+   "illus": {"type": "abierta"},
+   "sfx": [{"type": "sizzle", "t": 0, "dur": 2.4, "gain": 0.3}, {"type": "crunch", "t": 0.42, "gain": 0.55}, {"type": "crunch", "t": 0.62, "gain": 0.35}],
+   "vo": "Crujientes por fuera, tiernas por dentro."
+  }
+ },
+ "B": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "El error que las<br>deja *en rodajas*",
+   "sub": "Patatas Hasselback",
+   "illus": {"type": "desarma"},
+   "sfx": [{"type": "whoosh", "t": 0.05, "gain": 0.35}, {"type": "clink", "t": 0.45, "gain": 0.35}, {"type": "crunch", "t": 1.0, "gain": 0.45}, {"type": "pop", "t": 1.25, "gain": 0.35}, {"type": "pop", "t": 1.45, "gain": 0.3}],
+   "vo": "El error que las deja en rodajas."
+  }
+ },
+ "C": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "*<span class='n'>200 °C</span>*<br>y <span class='n'>2</span> palillos",
+   "titleSize": 130,
+   "sub": "Patatas Hasselback",
+   "illus": {"type": "hornoPalillos"},
+   "sfx": [{"type": "sizzle", "t": 0, "dur": 1.2, "gain": 0.4}, {"type": "whoosh", "t": 0.95, "gain": 0.4}, {"type": "knife", "t": 1.3, "gain": 0.45}, {"type": "knife", "t": 1.5, "gain": 0.45}, {"type": "knife", "t": 1.7, "gain": 0.45}, {"type": "clink", "t": 1.72, "gain": 0.3}],
+   "vo": "Doscientos grados y dos palillos."
+  }
+ }
+}
