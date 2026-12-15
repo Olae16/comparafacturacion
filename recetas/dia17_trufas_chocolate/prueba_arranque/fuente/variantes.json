@@ -1,0 +1,73 @@
+{
+ "_comun": {
+  "badge": "Recetas de Navidad",
+  "hook_minDur": 3.9,
+  "cierre_title": "Guárdalas para<br>*la próxima cena*",
+  "salida": "trufas",
+  "control": "oscuro"
+ },
+ "P": {
+  "illus": {
+   "type": "arrP"
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 0.95,
+    "gain": 0.3
+   },
+   {
+    "type": "crunch",
+    "t": 1.0,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 1.95,
+    "gain": 0.3
+   },
+   {
+    "type": "ding",
+    "t": 3.05,
+    "gain": 0.35
+   }
+  ]
+ },
+ "M": {
+  "illus": {
+   "type": "arrM"
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 0.95,
+    "gain": 0.3
+   },
+   {
+    "type": "pop",
+    "t": 1.3,
+    "gain": 0.4
+   },
+   {
+    "type": "whoosh",
+    "t": 1.95,
+    "gain": 0.3
+   },
+   {
+    "type": "ding",
+    "t": 3.05,
+    "gain": 0.35
+   }
+  ]
+ }
+}

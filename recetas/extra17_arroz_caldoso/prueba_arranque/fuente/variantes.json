@@ -1,0 +1,92 @@
+{
+ "_comun": {
+  "badge": "Recetas de Navidad",
+  "recortes": [
+   {
+    "escena": 12,
+    "tras": "todo.",
+    "margen": 0.2,
+    "motivo": "quita «Guarda el vídeo para la comida de Navidad.» (fecha concreta); la escena dura igual (minDur 7)"
+   },
+   {
+    "escena": 13,
+    "tras": "langostinos.",
+    "margen": 0.2,
+    "motivo": "quita «Y esta noche, otra receta de Navidad.» (referencia temporal)"
+   }
+  ],
+  "salida": "arroz",
+  "control": "claro"
+ },
+ "P": {
+  "illus": {
+   "type": "arrP"
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0.05,
+    "gain": 0.6
+   },
+   {
+    "type": "pour",
+    "t": 0.3,
+    "dur": 1.6,
+    "gain": 0.45
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "pop",
+    "t": 3.9,
+    "gain": 0.45
+   }
+  ]
+ },
+ "M": {
+  "illus": {
+   "type": "arrM"
+  },
+  "sfx": [
+   {
+    "type": "sizzle",
+    "t": 0.0,
+    "dur": 3.2,
+    "gain": 0.7
+   },
+   {
+    "type": "crunch",
+    "t": 0.1,
+    "gain": 0.6
+   },
+   {
+    "type": "crunch",
+    "t": 0.9,
+    "gain": 0.6
+   },
+   {
+    "type": "crunch",
+    "t": 1.7,
+    "gain": 0.6
+   },
+   {
+    "type": "crunch",
+    "t": 2.5,
+    "gain": 0.55
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "pop",
+    "t": 3.9,
+    "gain": 0.45
+   }
+  ]
+ }
+}
