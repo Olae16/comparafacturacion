@@ -1,0 +1,49 @@
+{
+ "_nota": "Cada versión es una lista de escenas del feed («de»: número de escena en ../../receta.json). Sin «voz», la toma del feed entera; con «voz», un trozo de una toma existente (frases enteras, sin regenerar). «cambia» sustituye campos de la escena (solo texto en pantalla).",
+ "_comun": {
+  "timing": {"hookLead": 0.0},
+  "gancho": {
+   "type": "hook",
+   "badge": "Recetas de Navidad",
+   "title": "Así se liga<br>*la salsa verde*",
+   "titleSize": 108,
+   "sub": "moviendo la cazuela, sin cuchara",
+   "subTop": 560,
+   "illus": {"type": "ligaMacro"},
+   "subs": false,
+   "sfx": [{"type": "boil", "t": 0.0, "dur": 2.4, "gain": 0.3}, {"type": "sizzle", "t": 0.1, "dur": 2.3, "gain": 0.25}],
+   "vo": "Así se liga la salsa verde."
+  }
+ },
+ "30": [
+  {"de": 4, "voz": {"toma": 4, "texto": "Pica dos dientes de ajo y dóralos a fuego suave, en una cazuela baja con aceite."},
+   "cambia": {"title": "Ajo *y cebolleta*", "chips": [["🧄", "<span><b>2</b> dientes, picados</span>"], ["🧅", "<span><b>1</b> cebolleta</span>"], ["🔥", "fuego suave"]]}},
+  {"de": 7, "voz": {"toma": 7, "texto": "Vierte cien mililitros de vino blanco y deja que se evapore el alcohol."},
+   "cambia": {"title": "Harina, vino *y fumet*", "chips": [["🌾", "<span><b>10 g</b> de harina</span>"], ["🍷", "<span><b>100 ml</b> de vino</span>"], ["🍲", "<span><b>200 ml</b> de fumet</span>"]]}},
+  {"de": 8, "voz": {"toma": 8, "texto": "Sala las rodajas de merluza; con su espina, dan más gelatina."}},
+  {"de": 9, "voz": {"toma": 9, "texto": "Y ahora, el vaivén. Coge la cazuela y muévela suave pero sin parar, sin meter cuchara."}},
+  {"de": 11, "voz": {"toma": 11, "texto": "Al final, el perejil picado, bien abundante, y un último meneo."}}
+ ],
+ "60": [
+  {"de": 4, "voz": {"toma": 4, "texto": "Pica dos dientes de ajo y dóralos a fuego suave, en una cazuela baja con aceite."},
+   "cambia": {"title": "Ajo *y cebolleta*", "chips": [["🧄", "<span><b>2</b> dientes, picados</span>"], ["🧅", "<span><b>1</b> cebolleta</span>"], ["🔥", "fuego suave"]]}},
+  {"de": 6, "voz": {"toma": 6, "texto": "Ahora, la harina: solo diez gramos, una cucharada."}},
+  {"de": 7},
+  {"de": 8},
+  {"de": 9},
+  {"de": 10, "voz": {"toma": 10, "texto": "Dale la vuelta a la merluza con cuidado. En total, unos cinco minutos, según el grosor."}},
+  {"de": 11}
+ ],
+ "90": [
+  {"de": 2},
+  {"de": 3, "voz": {"toma": 3, "texto": "Primero, el truco. La merluza suelta gelatina; si mueves la cazuela en vaivén, esa gelatina liga la salsa."}},
+  {"de": 4},
+  {"de": 5},
+  {"de": 6},
+  {"de": 7},
+  {"de": 8},
+  {"de": 9},
+  {"de": 10},
+  {"de": 11}
+ ]
+}

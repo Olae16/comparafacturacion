@@ -1,0 +1,37 @@
+{
+ "key": "cc354c4e7a35b1de743f61de86d59c4a1943de08",
+ "tkey": "6ee71cbe63cdd444550ea208ee9932f68a751e2c",
+ "words": [
+  {
+   "w": "Así",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "w": "se",
+   "start": 0.406,
+   "end": 0.499
+  },
+  {
+   "w": "liga",
+   "start": 0.557,
+   "end": 0.801
+  },
+  {
+   "w": "la",
+   "start": 0.859,
+   "end": 0.952
+  },
+  {
+   "w": "salsa",
+   "start": 1.01,
+   "end": 1.324
+  },
+  {
+   "w": "verde.",
+   "start": 1.37,
+   "end": 2.043
+  }
+ ],
+ "chars": 27
+}
