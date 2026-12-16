@@ -1,0 +1,31 @@
+{
+ "_nota": "Test 2×2. Arranque (P/M): solo cambia la ilustración y los efectos de la escena 1; rótulo, subtítulo y voz son los del gancho del feed (toma voz/01, sin cambios) con el distintivo sin número. Duración (corta/larga): lista de escenas del feed («de»: número de escena en ../../receta.json); sin «voz», la toma entera; con «voz», un trozo de frases enteras de una toma existente; «cambia», solo texto en pantalla.",
+ "_comun": {
+  "timing": {"hookLead": 0.0},
+  "gancho": {"badge": "Recetas de Navidad"},
+  "corte_plato_M": 3.4
+ },
+ "P": {
+  "illus": {"type": "wlP"},
+  "sfx": [{"type": "whoosh", "t": 0.0, "gain": 0.55}, {"type": "knife", "t": 0.15, "gain": 0.4},
+          {"type": "whoosh", "t": 1.5, "gain": 0.3}, {"type": "whoosh", "t": 3.4, "gain": 0.3}]
+ },
+ "M": {
+  "illus": {"type": "wlM"},
+  "sfx": [{"type": "whoosh", "t": 0.0, "gain": 0.45}, {"type": "pop", "t": 0.5, "gain": 0.35},
+          {"type": "whoosh", "t": 1.6, "gain": 0.3}, {"type": "pop", "t": 2.3, "gain": 0.3},
+          {"type": "whoosh", "t": 3.4, "gain": 0.3}]
+ },
+ "corta": [
+  {"de": 6, "voz": {"toma": 6, "texto": "Cuando suelten el jugo, unos diez minutos a fuego fuerte, hasta que no quede agua."}},
+  {"de": 8},
+  {"de": 9, "voz": {"toma": 9, "texto": "Salpimienta la carne, ponla encima y enróllala con el film."},
+   "cambia": {"chips": [["🔥", "<span>sellada <b>30–60 s</b>, fría</span>"], ["🍬", "cerrado como un caramelo"], ["❄️", "<span><b>30 min</b> como mínimo</span>"]]}},
+  {"de": 10, "voz": {"toma": 10, "texto": "Quita el film, envuelve la carne, recorta y vuelve a pintar."}},
+  {"de": 11, "voz": {"toma": 11, "texto": "Marca el hojaldre sin cortarlo, pinta otra vez y al horno a doscientos grados, de quince a veinte minutos, hasta que se dore. Reposa diez minutos antes de cortar."}}
+ ],
+ "larga": [
+  {"de": 2}, {"de": 3}, {"de": 4}, {"de": 5}, {"de": 6}, {"de": 7}, {"de": 8}, {"de": 9}, {"de": 10}, {"de": 11}, {"de": 12},
+  {"de": 13, "voz": {"toma": 13, "texto": "Mándaselo a quien dice que el Wellington es muy difícil."}}
+ ]
+}
