@@ -1,0 +1,47 @@
+{
+ "key": "ab750a67361ec788354b7a22792b23c1923f28ff",
+ "tkey": "093aef3b9ea0dc1601539ef93f1bc3799eab8b43",
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "cuarto",
+   "start": 0.186,
+   "end": 0.453
+  },
+  {
+   "w": "de",
+   "start": 0.499,
+   "end": 0.569
+  },
+  {
+   "w": "kilo",
+   "start": 0.604,
+   "end": 0.801
+  },
+  {
+   "w": "de",
+   "start": 0.836,
+   "end": 0.882
+  },
+  {
+   "w": "mantequilla",
+   "start": 0.929,
+   "end": 1.416
+  },
+  {
+   "w": "por",
+   "start": 1.474,
+   "end": 1.602
+  },
+  {
+   "w": "kilo.",
+   "start": 1.66,
+   "end": 2.183
+  }
+ ],
+ "chars": 42
+}
