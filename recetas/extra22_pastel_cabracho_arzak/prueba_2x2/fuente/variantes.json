@@ -1,0 +1,213 @@
+{
+ "_nota": "Prueba 2×2 (arranque × duración) del pastel de cabracho. Arranque: P (el pastel desmoldado en tres cuartos, con una porción cortada que enseña el interior, en el fotograma 0) o M (una mano vierte la mezcla en el molde; el plato entra a los 3,2 s). Duración: «larga» (todas las escenas del feed) o «corta» (lista de escenas del feed; con «voz», un trozo de frases enteras de una toma existente; «cambia» sustituye solo texto en pantalla). Rótulo, subtítulo del rótulo y voz del arranque: los del feed, iguales en P y M.",
+ "_comun": {
+  "timing": {
+   "hookLead": 0.0
+  },
+  "badge": "Recetas de Navidad",
+  "salida": "cabracho"
+ },
+ "P": {
+  "illus": {
+   "type": "cabraP",
+   "instant": true
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 0.9,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 4.7,
+    "gain": 0.2
+   }
+  ]
+ },
+ "M": {
+  "illus": {
+   "type": "cabraM",
+   "instant": true
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0.05,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 0.9,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 4.7,
+    "gain": 0.2
+   }
+  ]
+ },
+ "larga": {
+  "escenas": [
+   {
+    "de": 2
+   },
+   {
+    "de": 3
+   },
+   {
+    "de": 4
+   },
+   {
+    "de": 5
+   },
+   {
+    "de": 6
+   },
+   {
+    "de": 7
+   },
+   {
+    "de": 8
+   },
+   {
+    "de": 9
+   },
+   {
+    "de": 10
+   },
+   {
+    "de": 11,
+    "voz": {
+     "toma": 11,
+     "texto": "Déjalo enfriar y, luego, al menos dos horas en la nevera."
+    },
+    "motivo": "quita la frase con «la salsa rosa del día veintidós» (fecha); desmoldar en frío y las salsas siguen en los chips"
+   },
+   {
+    "de": 12,
+    "voz": {
+     "toma": 12,
+     "texto": "Aquí lo tienes todo."
+    },
+    "motivo": "quita «Guarda el vídeo para la cena de Navidad.»; la escena dura igual (minDur 8)"
+   },
+   {
+    "de": 13,
+    "voz": {
+     "toma": 13,
+     "texto": "Mándaselo a quien siempre compra el pastel de cabracho hecho."
+    },
+    "motivo": "quita «Y mañana, otra receta de Navidad.»"
+   }
+  ]
+ },
+ "corta": {
+  "escenas": [
+   {
+    "de": 5,
+    "voz": {
+     "toma": 5,
+     "texto": "Escúrrelo, quítale la piel y desmígalo con los dedos."
+    },
+    "cambia": {
+     "chips": [
+      [
+       "🍲",
+       "cocido con puerro y zanahoria"
+      ],
+      [
+       "🖐️",
+       "sin piel, con los dedos"
+      ],
+      [
+       "🚫",
+       "ni una espina"
+      ]
+     ]
+    },
+    "motivo": "la cocción (escena 4) no está: pasa a un chip"
+   },
+   {
+    "de": 8,
+    "voz": {
+     "toma": 8,
+     "texto": "Añade la nata, la salsa de tomate y el pescado desmigado. Sal y pimienta blanca, y mezcla bien."
+    },
+    "cambia": {
+     "chips": [
+      [
+       "🥚",
+       "<span><b>8</b> huevos batidos</span>"
+      ],
+      [
+       "🥛",
+       "<b>250 ml</b> de nata"
+      ],
+      [
+       "🍅",
+       "<b>250 ml</b> de tomate"
+      ]
+     ]
+    },
+    "motivo": "los huevos (escena 7) no están: pasan a un chip"
+   },
+   {
+    "de": 9,
+    "voz": {
+     "toma": 9,
+     "texto": "Vierte la mezcla y alisa la superficie."
+    },
+    "motivo": "mantequilla y pan rallado, en los chips de la escena"
+   },
+   {
+    "de": 10,
+    "voz": {
+     "toma": 10,
+     "texto": "El molde, dentro del agua, más o menos una hora. El agua no pasa de cien grados: cuaja suave y queda cremoso."
+    },
+    "cambia": {
+     "chips": [
+      [
+       "🔥",
+       "<span>horno a <b>225 °C</b></span>"
+      ],
+      [
+       "💧",
+       "el agua no pasa de <b>100 °C</b>"
+      ],
+      [
+       "🍢",
+       "brocheta limpia = hecho"
+      ]
+     ]
+    },
+    "motivo": "el horno (escena 6) no está: pasa a un chip"
+   },
+   {
+    "de": 11,
+    "voz": {
+     "toma": 11,
+     "texto": "Déjalo enfriar y, luego, al menos dos horas en la nevera."
+    },
+    "motivo": "quita la frase con la fecha"
+   }
+  ]
+ }
+}
