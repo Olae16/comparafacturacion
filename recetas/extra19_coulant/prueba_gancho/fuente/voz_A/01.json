@@ -1,0 +1,37 @@
+{
+ "key": "d2bc0d87f2ac512d998f327718beef1c39837d95",
+ "tkey": "bec976ee9e63f3509d010ab60b7d5a97a84d7fdf",
+ "words": [
+  {
+   "w": "Por",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "fuera",
+   "start": 0.197,
+   "end": 0.36
+  },
+  {
+   "w": "bizcocho,",
+   "start": 0.383,
+   "end": 0.964
+  },
+  {
+   "w": "por",
+   "start": 0.998,
+   "end": 1.115
+  },
+  {
+   "w": "dentro",
+   "start": 1.149,
+   "end": 1.37
+  },
+  {
+   "w": "líquido.",
+   "start": 1.405,
+   "end": 1.95
+  }
+ ],
+ "chars": 39
+}

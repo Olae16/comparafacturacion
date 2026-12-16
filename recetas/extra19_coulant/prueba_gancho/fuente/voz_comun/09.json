@@ -1,0 +1,66 @@
+{
+ "recorte_de": "../../../voz/09.mp3 (desde 0,88 s: sin «Para Nochebuena,»)",
+ "words": [
+  {
+   "w": "Déjalos",
+   "start": 0.072,
+   "end": 0.432
+  },
+  {
+   "w": "hechos",
+   "start": 0.467,
+   "end": 0.676
+  },
+  {
+   "w": "y",
+   "start": 0.722,
+   "end": 0.745
+  },
+  {
+   "w": "congelados:",
+   "start": 0.792,
+   "end": 1.419
+  },
+  {
+   "w": "directos",
+   "start": 1.686,
+   "end": 2.092
+  },
+  {
+   "w": "al",
+   "start": 2.162,
+   "end": 2.22
+  },
+  {
+   "w": "horno,",
+   "start": 2.255,
+   "end": 2.568
+  },
+  {
+   "w": "de",
+   "start": 2.661,
+   "end": 2.754
+  },
+  {
+   "w": "once",
+   "start": 2.812,
+   "end": 3.009
+  },
+  {
+   "w": "a",
+   "start": 3.067,
+   "end": 3.091
+  },
+  {
+   "w": "catorce",
+   "start": 3.114,
+   "end": 3.416
+  },
+  {
+   "w": "minutos.",
+   "start": 3.462,
+   "end": 4.275
+  }
+ ],
+ "chars": 0
+}

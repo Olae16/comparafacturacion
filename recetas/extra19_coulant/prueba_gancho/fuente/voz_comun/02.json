@@ -1,0 +1,37 @@
+{
+ "key": "cbe116ce04c4c41574bbbb7eb53b001c95a5a51d",
+ "tkey": "5acdb89c221f640f9ed1468f13225b7d900c0813",
+ "words": [
+  {
+   "w": "Ojo:",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "w": "si",
+   "start": 0.464,
+   "end": 0.604
+  },
+  {
+   "w": "te",
+   "start": 0.65,
+   "end": 0.708
+  },
+  {
+   "w": "pasas,",
+   "start": 0.755,
+   "end": 1.207
+  },
+  {
+   "w": "se",
+   "start": 1.3,
+   "end": 1.416
+  },
+  {
+   "w": "cuaja.",
+   "start": 1.451,
+   "end": 2.09
+  }
+ ],
+ "chars": 27
+}

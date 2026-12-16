@@ -1,0 +1,48 @@
+{
+ "_comun": {
+  "scene_fix": {
+   "1": {
+    "badge": "Cuidado",
+    "title": "Si te pasas<br>*de horno*",
+    "vo": "Ojo: si te pasas, se cuaja."
+   },
+   "8": {
+    "badge": "Para adelantar",
+    "vo": "Déjalos hechos y congelados: directos al horno, de once a catorce minutos."
+   }
+  }
+ },
+ "A": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "Por fuera bizcocho,<br>*por dentro líquido*",
+   "titleSize": 108,
+   "sub": "coulant de chocolate",
+   "illus": {"type": "coulantMacro"},
+   "sfx": [{"type": "pour", "t": 0, "dur": 2.4, "gain": 0.32}, {"type": "pop", "t": 1.32, "gain": 0.4}],
+   "vo": "Por fuera bizcocho, por dentro líquido."
+  }
+ },
+ "B": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "El error que lo deja<br>*sin centro líquido*",
+   "titleSize": 108,
+   "sub": "coulant de chocolate",
+   "illus": {"type": "coulantCuchillo"},
+   "sfx": [{"type": "knife", "t": 0.0, "gain": 0.4}, {"type": "whoosh", "t": 0.35, "gain": 0.35}, {"type": "pour", "t": 0.5, "dur": 2.0, "gain": 0.32}, {"type": "clink", "t": 1.0, "gain": 0.25}],
+   "vo": "El error que lo deja sin centro líquido."
+  }
+ },
+ "C": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "*<span class='n'>190 °C</span>*<br><span class='n'>8</span> a <span class='n'>10</span> min",
+   "titleSize": 136,
+   "sub": "coulant de chocolate",
+   "illus": {"type": "coulantCuchara"},
+   "sfx": [{"type": "clink", "t": 0.05, "gain": 0.3}, {"type": "pour", "t": 0.2, "dur": 2.2, "gain": 0.3}, {"type": "ding", "t": 1.6, "gain": 0.3}],
+   "vo": "Ciento noventa grados, ocho a diez minutos."
+  }
+ }
+}
