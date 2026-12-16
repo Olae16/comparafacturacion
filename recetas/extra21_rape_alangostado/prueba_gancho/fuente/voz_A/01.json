@@ -1,0 +1,37 @@
+{
+ "key": "3b14fb24de238c37688eb9647659445b8a412476",
+ "tkey": "1ade03a9db7b4e190b6b88a413f13ce8256ad0aa",
+ "words": [
+  {
+   "w": "Tierno,",
+   "start": 0.0,
+   "end": 0.534
+  },
+  {
+   "w": "y",
+   "start": 0.592,
+   "end": 0.662
+  },
+  {
+   "w": "rojo",
+   "start": 0.766,
+   "end": 1.022
+  },
+  {
+   "w": "como",
+   "start": 1.068,
+   "end": 1.242
+  },
+  {
+   "w": "la",
+   "start": 1.277,
+   "end": 1.335
+  },
+  {
+   "w": "langosta.",
+   "start": 1.382,
+   "end": 2.322
+  }
+ ],
+ "chars": 32
+}

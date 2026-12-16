@@ -1,0 +1,27 @@
+{
+ "key": "c12f2684b28c96b55f9e987f24f5d96ca8915f1e",
+ "tkey": "b0d941199df30111a6e0bb03fca584fc9036ba80",
+ "words": [
+  {
+   "w": "¿Rape",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "w": "que",
+   "start": 0.406,
+   "end": 0.476
+  },
+  {
+   "w": "parece",
+   "start": 0.522,
+   "end": 0.789
+  },
+  {
+   "w": "langosta?",
+   "start": 0.836,
+   "end": 1.858
+  }
+ ],
+ "chars": 26
+}
