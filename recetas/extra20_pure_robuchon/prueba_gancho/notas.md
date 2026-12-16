@@ -15,7 +15,7 @@ ha usado salvo una toma de voz (ver «Voz»).
 | Fichero | `../extra20_pure_robuchon.mp4` | `robuchon_A.mp4` | `robuchon_B.mp4` | `robuchon_C.mp4` | `robuchon_D.mp4` |
 | Distintivo | «Recetas de Navidad» | ídem | ídem | ídem | ídem |
 | Rótulo | El puré del chef / con *más estrellas* / *Michelin* | **El puré *más cremoso* / que vas a probar** | **El error que lo / deja *como chicle*** | ***250 g* de mantequilla / por *1 kg* de patatas** | **El puré que hizo / *famoso a Robuchon*** |
-| Píldora | Joël Robuchon | Puré de Joël Robuchon | Puré de Joël Robuchon | Puré de Joël Robuchon | Puré de patatas |
+| Píldora | Joël Robuchon | **Puré de patatas** | ídem | ídem | ídem |
 | Frase (voz) | «El puré del chef con más estrellas Michelin de la historia.» | **«El puré más cremoso que vas a probar.»** | **«El error que lo deja como chicle.»** | **«Un cuarto de kilo de mantequilla por kilo.»** | **«El puré que hizo famoso a Joël Robuchon.»** |
 | Voz desde | 0,00 s | 0,00 s | 0,00 s | 0,00 s | 0,00 s |
 | Primer corte | 2,89 s | **2,19 s** | **2,24 s** | **2,37 s** | **2,40 s** |
@@ -26,6 +26,16 @@ ha usado salvo una toma de voz (ver «Voz»).
 D no lleva estrellas Michelin: no hacen falta. Se apoya solo en lo que el pie del feed ya dice («Y decía que este puré le
 dio la fama»; fuente: The Irish Times/Reuters, «These mashed potatoes, it's true, made my reputation», en
 `../publicacion.md`). La palabra «Michelin» no aparece en ninguno de los cuatro vídeos.
+
+## Corrección tras la revisión (devuelto por dos cosas)
+
+1. **Píldora:** en A, B y C decía «Puré de Joël Robuchon», que ya es autoridad y contaminaba la variable. Ahora las cuatro
+   dicen **«Puré de patatas»**; solo D nombra al chef (rótulo y voz).
+2. **Miniatura de D:** la quenelle pequeña en la cuchara parecía un bollo a 150 px. Se rehízo el arranque de D: plato de
+   alta cocina más grande (476 × 214 px, casi todo el ancho) en tres cuartos y, en el centro, el puré emplatado en
+   montículo sedoso, brillante, con surcos de cuchara y copete (ver abajo).
+
+Sin voz nueva (0 caracteres). Se volvieron a renderizar y masterizar las cuatro; bordes, miniaturas y `control/` rehechos.
 
 ## Qué cambia en los primeros 3 s
 
@@ -51,26 +61,30 @@ se funde en el centro. Ninguna variante repite ese plano.
   - Cámara: se abre (×1,08 → ×1,00) y sube, con un giro de +1,5° a −1°.
   - Ninguna cifra en la ilustración: «250 g» y «1 kg» van en el rótulo.
   - 0 s bloque entero; 1 s primer dado hundido y el segundo cayendo; 2 s el bloque casi fundido, regueros largos.
-- **D · autoridad: plato hondo de ala ancha, de alta cocina.**
-  - 0,1–0,55 s: la cuchara baja una **quenelle** grande y brillante (tres caras, aristas de cuchara, cebollino) al centro
-    del plato; se asienta con un pequeño rebote y la cuchara sale.
-  - 0,5–2 s: un charco de mantequilla fundida se extiende alrededor; aparecen gotas de mantequilla y cae cebollino.
-  - Cámara: acercamiento ×1,00 → ×1,14 con un giro de −1,5° a +1,2°.
-  - 0 s quenelle en la cuchara, sobre el plato vacío; 1 s en el plato, mantequilla extendiéndose; 2 s más cerca, con el
-    cebollino.
+- **D · autoridad: plato hondo de ala ancha, de alta cocina, grande y en tres cuartos** (casi todo el ancho del
+  encuadre). En el centro, el puré emplatado en un montículo sedoso, con surcos de cuchara, copete y brillo, sobre un
+  charco de mantequilla.
+  - 0–0,8 s: la cuchara se aparta de la cima y deja el copete.
+  - 0,3–2,5 s: la mantequilla de la cima se funde y baja en tres regueros; el charco del plato se extiende; aparecen gotas
+    de mantequilla y, desde 1,2 s, cae cebollino sobre el puré.
+  - Cámara: acercamiento ×1,00 → ×1,04 (no puede más sin que el plato toque los bordes) con un giro de −1,2° a +1°.
+  - 0 s cuchara en la cima; 1 s cuchara fuera, primeros regueros; 2 s regueros largos y charco extendido.
+  - Primera entrega: una quenelle en la cuchara sobre un plato más pequeño; devuelta porque a 150 px parecía un bollo.
 
 Diferencia media de píxeles entre fotogramas (escala 0–255, `control/control.json`):
 
 | | 0→1 s | 1→2 s |
 |---|---|---|
 | Feed | 11,5 | 8,9 |
-| A | 12,9 | 12,2 |
-| B | 15,5 | 10,7 |
-| C | 11,3 | 9,0 |
-| D | 12,9 | 6,1 |
+| A | 12,5 | 12,2 |
+| B | 15,1 | 10,7 |
+| C | 10,9 | 9,0 |
+| D | 9,3 | 4,5 |
 
-D es la más baja de 1 a 2 s: la quenelle ya está quieta y cambian el charco, el cebollino y el zum. Aun así los tres
-momentos se distinguen (en la cuchara, en el plato, más cerca con el cebollino).
+D es la más baja de 1 a 2 s (4,5): el montículo se queda en su sitio y la cámara casi no puede acercarse sin que el plato
+toque los bordes. Lo que cambia son los regueros de mantequilla, el charco, los surcos y el cebollino que cae. Los tres
+momentos se distinguen a simple vista (cuchara en la cima / cuchara fuera y primeros regueros / regueros largos con
+cebollino), pero es el arranque con menos movimiento de los cuatro.
 
 ## Escena 2 y siguientes (iguales en A, B, C y D)
 
@@ -140,9 +154,10 @@ momentos se distinguen (en la cuchara, en el plato, más cerca con el cebollino)
 - `miniatura_B.png`: cazo de cobre lleno de puré en montículo, brillante, con la batidora encima.
 - `miniatura_C.png`: montículo alto de puré sobre la pizarra con el bloque de mantequilla en la cima. Es la que más
   superficie de comida enseña.
-- `miniatura_D.png`: **la más floja.** La quenelle en la cuchara sobre un plato blanco: el plato ocupa menos encuadre (no
-  puede crecer más sin tocar los bordes) y a 150 px la quenelle se lee como puré solo si se mira; podría pasar por un
-  bollo. Si se quiere reforzar: arrancar más cerca, con el plato cortado por un fondo oscuro, o con un plano de cuchara.
+- `miniatura_D.png` (rehecha): plato grande de ala ancha con el montículo de puré sedoso, surcos brillantes y copete,
+  y la cuchara en la cima. Ahora se lee puré al momento. La anterior (quenelle pequeña) era la más floja.
+- **La más floja ahora: `miniatura_B.png`**, por la batidora gris que tapa parte del encuadre por arriba, aunque el
+  cazo lleno de puré brillante se lee bien.
 
 ## Pies
 
@@ -168,5 +183,5 @@ python3 control.py ../control
 ```
 
 Los ganchos están en `variantes.json`; el bloque `_comun` lleva la escena 2 neutra. Las ilustraciones nuevas (cinta,
-batidora, cascada, quenelle, cuatro) y el arreglo del cierre están en `gancho_extra.js`; el de la escena 3, en
+batidora, cascada, quenelle (que ahora dibuja el montículo emplatado de D), cuatro) y el arreglo del cierre están en `gancho_extra.js`; el de la escena 3, en
 `construir.py`.

@@ -4,9 +4,42 @@
    "badge": "Los ingredientes",
    "title": "Patata, mantequilla,<br>*leche y sal*",
    "titleSize": 92,
-   "chips": [["✨", "y nada más"]],
-   "illus": {"type": "cuatro"},
-   "sfx": [{"type": "whoosh", "t": 0, "gain": 0.4}, {"type": "pop", "at": 0.08, "gain": 0.35}, {"type": "pop", "at": 0.3, "gain": 0.35}, {"type": "pop", "at": 0.55, "gain": 0.35}, {"type": "pop", "at": 0.72, "gain": 0.35}],
+   "chips": [
+    [
+     "✨",
+     "y nada más"
+    ]
+   ],
+   "illus": {
+    "type": "cuatro"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.08,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.55,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.72,
+     "gain": 0.35
+    }
+   ],
    "vo": "Patata, mantequilla, leche y sal."
   }
  },
@@ -15,10 +48,24 @@
    "badge": "Recetas de Navidad",
    "title": "El puré *más cremoso*<br>que vas a probar",
    "titleSize": 100,
-   "sub": "Puré de Joël Robuchon",
+   "sub": "Puré de patatas",
    "subTop": 556,
-   "illus": {"type": "cinta"},
-   "sfx": [{"type": "pour", "t": 0.3, "dur": 1.8, "gain": 0.3}, {"type": "clink", "t": 0.05, "gain": 0.25}],
+   "illus": {
+    "type": "cinta"
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0.3,
+     "dur": 1.8,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 0.05,
+     "gain": 0.25
+    }
+   ],
    "vo": "El puré más cremoso que vas a probar."
   }
  },
@@ -27,10 +74,34 @@
    "badge": "Recetas de Navidad",
    "title": "El error que lo<br>deja *como chicle*",
    "titleSize": 108,
-   "sub": "Puré de Joël Robuchon",
+   "sub": "Puré de patatas",
    "subTop": 556,
-   "illus": {"type": "batidora"},
-   "sfx": [{"type": "whoosh", "t": 0.1, "gain": 0.35}, {"type": "sizzle", "t": 0.45, "dur": 0.7, "gain": 0.35}, {"type": "pop", "t": 1.3, "gain": 0.3}, {"type": "pop", "t": 1.55, "gain": 0.3}],
+   "illus": {
+    "type": "batidora"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.1,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "t": 0.45,
+     "dur": 0.7,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "t": 1.3,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 1.55,
+     "gain": 0.3
+    }
+   ],
    "vo": "El error que lo deja como chicle."
   }
  },
@@ -39,10 +110,34 @@
    "badge": "Recetas de Navidad",
    "title": "*<span class='n'>250 g</span>* de mantequilla<br>por *<span class='n'>1 kg</span>* de patatas",
    "titleSize": 92,
-   "sub": "Puré de Joël Robuchon",
+   "sub": "Puré de patatas",
    "subTop": 556,
-   "illus": {"type": "cascada"},
-   "sfx": [{"type": "pop", "t": 0.35, "gain": 0.35}, {"type": "pop", "t": 0.85, "gain": 0.35}, {"type": "pop", "t": 1.35, "gain": 0.35}, {"type": "pour", "t": 0.2, "dur": 2.2, "gain": 0.2}],
+   "illus": {
+    "type": "cascada"
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "t": 0.35,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "t": 0.85,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "t": 1.35,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "dur": 2.2,
+     "gain": 0.2
+    }
+   ],
    "vo": "Un cuarto de kilo de mantequilla por kilo."
   }
  },
@@ -53,8 +148,31 @@
    "titleSize": 104,
    "sub": "Puré de patatas",
    "subTop": 556,
-   "illus": {"type": "quenelle"},
-   "sfx": [{"type": "clink", "t": 0.1, "gain": 0.3}, {"type": "whoosh", "t": 0.55, "gain": 0.25}, {"type": "clink", "t": 1.05, "gain": 0.3}, {"type": "ding", "t": 1.6, "gain": 0.25}],
+   "illus": {
+    "type": "quenelle"
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.1,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "t": 0.55,
+     "gain": 0.25
+    },
+    {
+     "type": "clink",
+     "t": 1.05,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "t": 1.6,
+     "gain": 0.25
+    }
+   ],
    "vo": "El puré que hizo famoso a Joël Robuchon."
   }
  }

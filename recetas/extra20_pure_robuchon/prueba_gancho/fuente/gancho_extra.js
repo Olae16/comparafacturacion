@@ -265,61 +265,53 @@ ILL.cascada = (box, o) => {
 // ---- D · QUENELLE: plato hondo de alta cocina (ala ancha), muy cerca; una quenelle grande y brillante en la cuchara,
 //      la segunda cuchara la redondea, la deja en el centro del plato y salen las dos; gotas de mantequilla y cebollino ----
 ILL.quenelle = (box, o) => {
-  const id = ++uid, CX = 540, PY = 1310;
+  // (nombre histórico: primero era una quenelle, que a 150 px se leía como un bollo) plato hondo de alta cocina, grande y
+  // en tres cuartos, casi todo el ancho; en el centro, el puré emplatado en montículo sedoso con surcos de cuchara, copete
+  // y brillo, en un charco de mantequilla; la cuchara se aparta de la cima, aparecen gotas de mantequilla y cae cebollino
+  const id = ++uid, CX = 540, PY = 1250, PRX = 476, PRY = 214, WRX = 340, WRY = 150;
   box.innerHTML = GFULL(`
-  <ellipse cx="${CX}" cy="${PY + 70}" rx="430" ry="74" fill="rgba(0,0,0,.45)" style="filter:blur(16px)"/>
-  <ellipse cx="${CX}" cy="${PY + 18}" rx="440" ry="165" fill="#cfc8bb"/>
-  <ellipse cx="${CX}" cy="${PY}" rx="440" ry="165" fill="url(#dp${id})"/>
-  <ellipse cx="${CX}" cy="${PY + 10}" rx="290" ry="104" fill="#ebe5da"/>
-  <ellipse cx="${CX}" cy="${PY + 4}" rx="290" ry="104" fill="none" stroke="#d8d0c2" stroke-width="5"/>
-  <ellipse cx="${CX}" cy="${PY}" rx="440" ry="165" fill="none" stroke="#1f3a2e" stroke-width="4" opacity=".45"/>
-  <path class="bpool" fill="url(#bp${id})"/><path class="bpoolh" fill="rgba(255,255,255,.55)"/>
+  <ellipse cx="${CX}" cy="${PY + 70}" rx="${PRX - 20}" ry="${PRY * .5}" fill="rgba(0,0,0,.45)" style="filter:blur(18px)"/>
+  <ellipse cx="${CX}" cy="${PY + 20}" rx="${PRX}" ry="${PRY}" fill="#cfc8bb"/>
+  <ellipse cx="${CX}" cy="${PY}" rx="${PRX}" ry="${PRY}" fill="url(#dp${id})"/>
+  <ellipse cx="${CX}" cy="${PY + 12}" rx="${WRX}" ry="${WRY}" fill="#ebe5da"/>
+  <ellipse cx="${CX}" cy="${PY + 5}" rx="${WRX}" ry="${WRY}" fill="none" stroke="#d8d0c2" stroke-width="6"/>
+  <ellipse cx="${CX}" cy="${PY}" rx="${PRX}" ry="${PRY}" fill="none" stroke="#1f3a2e" stroke-width="4" opacity=".4"/>
+  <path class="bpool" fill="url(#bp${id})"/><path class="bpoolh" fill="rgba(255,255,255,.6)"/>
   <g class="dots"></g>
-  <ellipse class="qsh" fill="rgba(90,70,30,.25)" style="filter:blur(6px)"/>
-  <g class="spB"></g>
-  <g class="spA"></g>
-  <g class="q"></g>`,
+  <ellipse class="qsh" fill="rgba(110,85,30,.3)" style="filter:blur(8px)"/>
+  <g class="q"></g>
+  <g class="chv"></g>
+  <g class="spA"></g>`,
     pureDefs(id) + `<radialGradient id="dp${id}" cx=".45" cy=".4" r=".65"><stop offset="0" stop-color="#ffffff"/><stop offset=".8" stop-color="#f3efe8"/><stop offset="1" stop-color="#ddd5c8"/></radialGradient>
-    <radialGradient id="bp${id}" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#fbe9a4"/><stop offset="1" stop-color="#ecc75a"/></radialGradient>
-    <radialGradient id="qg${id}" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#fffdf2"/><stop offset=".5" stop-color="#f9ebbd"/><stop offset="1" stop-color="#dcbb66"/></radialGradient>`);
+    <radialGradient id="bp${id}" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#fde996"/><stop offset="1" stop-color="#eec24a"/></radialGradient>
+    <radialGradient id="qg${id}" cx=".38" cy=".22" r=".95"><stop offset="0" stop-color="#fffef8"/><stop offset=".55" stop-color="#fbf1d2"/><stop offset="1" stop-color="#ead49c"/></radialGradient>
+    <clipPath id="qc${id}"><path d="M-250,14 C-236,-80 -110,-128 10,-128 C150,-128 244,-74 254,4 C236,80 130,104 0,104 C-130,104 -236,86 -250,14 Z"/></clipPath>`);
   const svg = box.firstChild, q = s => svg.querySelector(s), cam = q('.cam');
-  const spA = cucharaG(q('.spA'), 1.25), spB = cucharaG(q('.spB'), 1.05);
-  // quenelle (huevo de tres caras): origen en su centro
+  const spA = cucharaG(q('.spA'), 1.1);
+  // el puré, emplatado como en un restaurante: montículo sedoso con surcos de cuchara, copete y brillo
   const Q = q('.q');
-  // quenelle de tres caras: silueta de balón y dos aristas que se juntan en las puntas
-  const QS = 'M-250,14 C-236,-80 -110,-128 10,-128 C150,-128 244,-74 254,4 C236,80 130,104 0,104 C-130,104 -236,86 -250,14 Z';
-  mk('path', { d: QS, fill: `url(#qg${id})`, stroke: '#cfae5c', 'stroke-width': 3 }, Q);
-  mk('path', { d: 'M-250,14 C-130,-92 120,-100 254,4 C120,30 -120,34 -250,14 Z', fill: '#fff8de', opacity: .75 }, Q);
-  mk('path', { d: 'M-250,14 C-120,34 120,30 254,4 C230,76 130,100 0,100 C-130,100 -230,84 -250,14 Z', fill: '#d9b865', opacity: .45 }, Q);
-  mk('path', { d: 'M-246,12 C-130,-90 120,-98 250,4', fill: 'none', stroke: '#ffffff', 'stroke-width': 6, 'stroke-linecap': 'round' }, Q);
-  mk('path', { d: 'M-246,14 C-120,36 120,32 250,4', fill: 'none', stroke: '#fffdf2', 'stroke-width': 4, 'stroke-linecap': 'round', opacity: .9 }, Q);
-  mk('path', { d: 'M-246,20 C-120,42 120,38 250,10', fill: 'none', stroke: '#c9a352', 'stroke-width': 5, 'stroke-linecap': 'round', opacity: .35 }, Q);
-  [[-120, -60, 20], [-10, -70, -30], [90, -52, 60], [40, -40, 10]].forEach(([x, y, r]) => mk('rect', { x: x - 10, y: y - 4, width: 20, height: 8, rx: 3, fill: '#4c8a3a', transform: `rotate(${r} ${x} ${y})` }, Q));
-  const gl = mk('ellipse', { cx: -70, cy: -66, rx: 80, ry: 13, fill: '#fff', transform: 'rotate(-8 -70 -66)' }, Q);
-  const gl2 = mk('ellipse', { cx: 130, cy: 40, rx: 46, ry: 9, fill: '#fff', opacity: .5 }, Q);
+  const DM = domo(Q, id, CX, PY + 30, 300, 300, { persp: .42, ridges: 5, rw: 15, pool: true, rivers: 3 });
   seed = 21;
-  const dots = [...Array(9)].map((_, i) => { const a = (i / 9) * 6.28 + .3, r = .78 + rnd() * .1;
-    return { e: mk('ellipse', { cx: CX + Math.cos(a) * 290 * r, cy: PY + 8 + Math.sin(a) * 104 * r, rx: 0, ry: 0, fill: '#f2c53d', stroke: '#d79f1d', 'stroke-width': 2 }, q('.dots')), r: 9 + (i % 3) * 4, d: i * .08 }; });
-  const chives = [...Array(7)].map((_, i) => { const a = (i / 7) * 6.28 + 1, x = CX + Math.cos(a) * 250, y = PY + 8 + Math.sin(a) * 82;
-    return mk('rect', { x: -9, y: -4, width: 18, height: 8, rx: 3, fill: '#4c8a3a', transform: `translate(${f1(x)},${f1(y)}) rotate(${i * 50})`, opacity: 0 }, q('.dots')); });
+  const dots = [...Array(10)].map((_, i) => { const a = (i / 10) * 6.28 + .3, r = .86 + rnd() * .08;
+    return { e: mk('ellipse', { cx: CX + Math.cos(a) * WRX * r, cy: PY + 10 + Math.sin(a) * WRY * r, rx: 0, ry: 0, fill: '#f2c53d', stroke: '#d79f1d', 'stroke-width': 2 }, q('.dots')), r: 10 + (i % 3) * 4, d: i * .07 }; });
+  const chives = [...Array(9)].map((_, i) => { const f = .35 + (i % 3) * .2, a = .4 + i * .3, [x, y] = DM.pt(f, a);
+    return { e: mk('rect', { x: -15, y: -5, width: 30, height: 10, rx: 4, fill: '#4c8a3a', opacity: 0 }, q('.chv')), x, y, r: i * 50 }; });
   return (lt, Dur, t) => {
     const k = p(lt, 0, 2.8);
-    gCam(cam, CX, 1280, lerp(1.0, 1.14, eInOut(k)), lerp(-1.5, 1.2, k), 0, lerp(0, -30, eInOut(k)));
-    // la cuchara A baja con la quenelle y la deja en el plato (0,35–1,05 s); la B la redondea antes (0–0,6 s)
-    // la cuchara baja la quenelle al plato (0,1–0,55 s) y sale por la derecha (0,45–1,1 s); la mantequilla se extiende
-    const dn = eInOut(p(lt, .1, .45)), ex = eInOut(p(lt, .45, .65)), qx = CX + 20 * (1 - dn), qy = PY - 44 - 90 * (1 - dn);
-    const sq = 1 + .07 * Math.sin(p(lt, .55, .45) * Math.PI);
-    Q.setAttribute('transform', `translate(${f1(qx)},${f1(qy)}) rotate(${f1(-4 - 4 * (1 - dn))}) scale(${(1.12 * Math.sqrt(sq)).toFixed(3)},${(1.12 / sq).toFixed(3)})`);
-    gl.setAttribute('opacity', f1(.55 + .3 * Math.sin(t * 2.4))); gl2.setAttribute('opacity', f1(.3 + .25 * Math.sin(t * 2 + 1)));
-    const sh = q('.qsh'); sh.setAttribute('cx', CX); sh.setAttribute('cy', PY + 40); sh.setAttribute('rx', f1(lerp(170, 250, dn))); sh.setAttribute('ry', f1(lerp(34, 54, dn))); sh.setAttribute('opacity', f1(dn));
-    spA.setAttribute('transform', `translate(${f1(lerp(qx + 30, 700, ex))},${f1(lerp(qy + 84, 1120, ex))}) rotate(${f1(lerp(-8, -22, ex))})`);
-    spA.setAttribute('opacity', f1(1 - p(lt, .6, .35)));
-    spB.setAttribute('opacity', 0);
-    const bk = eOut(p(lt, .5, 1.5)), br = lerp(170, 300, bk);
-    q('.bpool').setAttribute('d', blob(CX, PY + 14, br, br * .33, t, .05)); q('.bpool').setAttribute('opacity', f1(.9 * clamp(bk * 3)));
-    q('.bpoolh').setAttribute('d', blob(CX - br * .5, PY + 6 - br * .06, br * .22, br * .045, t, .1, 18, 2)); q('.bpoolh').setAttribute('opacity', f1(clamp(bk * 3)));
-    dots.forEach(d => { const kk = eBack(p(lt, 1.2 + d.d, .3)); d.e.setAttribute('rx', f1(d.r * kk)); d.e.setAttribute('ry', f1(d.r * .55 * kk)); });
-    chives.forEach((c, i) => { const k = p(lt, 1.15 + i * .07, .35); c.setAttribute('opacity', f1(clamp(k * 4))); c.style.transform = `translateY(${f1(-120 * (1 - eOut(k)))}px)`; });
+    gCam(cam, CX, 1250, lerp(1.0, 1.04, eInOut(k)), lerp(-1.2, 1, k), 0, lerp(0, -16, eInOut(k)));
+    // la cuchara se aparta de la cima (0–0,8 s) y deja el copete; el puré brilla y respira
+    const ex = eInOut(p(lt, 0, .8));
+    DM.upd(t, { rot: .6 + lt * 1.1, melt: eOut(p(lt, .3, 2.2)) });
+    const [tx, ty] = DM.top;
+    spA.setAttribute('transform', `translate(${f1(lerp(tx + 70, 640, ex))},${f1(lerp(ty + 6, 930, ex))}) rotate(${f1(lerp(-20, -24, ex))})`);
+    spA.setAttribute('opacity', f1(1 - p(lt, .6, .3)));
+    const sh = q('.qsh'); sh.setAttribute('cx', CX); sh.setAttribute('cy', PY + 44); sh.setAttribute('rx', 320); sh.setAttribute('ry', 80);
+    // charco de mantequilla: ya asoma en el 0 y se extiende hasta el borde del hueco
+    const bk = .35 + .65 * eOut(p(lt, .2, 1.6)), br = WRX * lerp(.7, 1.0, bk);
+    q('.bpool').setAttribute('d', blob(CX, PY + 16, br, br * .42, t, .04));
+    q('.bpoolh').setAttribute('d', blob(CX - br * .55, PY + 4 - br * .05, br * .2, br * .04, t, .1, 18, 2));
+    dots.forEach(d => { const kk = eBack(p(lt, 1.0 + d.d, .3)); d.e.setAttribute('rx', f1(d.r * kk)); d.e.setAttribute('ry', f1(d.r * .55 * kk)); });
+    chives.forEach((c, i) => { const k = p(lt, 1.2 + i * .08, .35); c.e.setAttribute('opacity', f1(clamp(k * 4))); c.e.setAttribute('transform', `translate(${f1(c.x)},${f1(c.y - 120 * (1 - eOut(k)))}) rotate(${c.r})`); });
   };
 };
 
