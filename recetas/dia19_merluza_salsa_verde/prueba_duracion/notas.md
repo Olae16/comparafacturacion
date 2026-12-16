@@ -29,17 +29,22 @@ nada fuera de esta subcarpeta.
 | Rótulo | Merluza / *en salsa verde* | **Así se liga / *la salsa verde*** |
 | Subtítulo | la salsa que liga sola (sin harina de más) | **moviendo la cazuela, sin cuchara** |
 | Frase (voz) | «Merluza en salsa verde. La salsa que liga sola, sin harina de más: el truco está en cómo mueves la cazuela.» (7,3 s) | **«Así se liga la salsa verde.»** (1,83 s) |
-| Plano | la cazuela entera, más lejos y quieta, con cuatro rodajas y almejas | **tres cuartos, muy cerca, la cazuela meciéndose con un lomo abierto en lascas delante** |
+| Plano | la cazuela entera, más lejos y quieta, con cuatro rodajas y almejas | **dos planos: la cazuela en tres cuartos llenando el ancho, con el lomo grueso delante (0–1 s), y corte a un plano más cenital del lomo abriéndose en lascas (1–2,3 s)** |
 
-- **Plano nuevo** (`fuente/gancho_extra.js`, `ILL.ligaMacro`):
-  - la cazuela de barro en tres cuartos, con la pared alta a la vista (volumen), llena de salsa verde ya ligada, cremosa
-    y brillante, con perejil, rodajas y almejas abiertas;
-  - delante y en el centro, un **lomo grueso abierto en lascas**: cada lasca es un bloque con su cara de arriba y su
-    costado, la piel plateada por detrás y brillo húmedo; las del centro se separan (0–2,2 s) y dejan ver el **interior
-    nacarado y jugoso**, con gotas de jugo que brillan, y humea;
-  - la cazuela se mece en **vaivén** (sin cuchara) y la salsa ondula y brilla con él;
-  - cámara: acercamiento ×1,00 → ×1,06 hacia el lomo, con un giro de −0,6° a +0,6°;
-  - efectos de sonido: hervor suave y chisporroteo (los del feed).
+- **Plano nuevo** (`fuente/gancho_extra.js`, `ILL.ligaMacro`), **rehecho tras la revisión** (la primera versión quedaba
+  pequeña en la miniatura, el lomo se veía plano y los segundos 0–2 estaban casi quietos). Ahora son **dos planos con
+  corte a 1,0 s**:
+  - **A (0–1,0 s):** la cazuela de barro en tres cuartos, **muy de cerca, llenando el ancho** (de 46 a 1034 px, sin asas
+    para no tocar los bordes), con la pared alta a la vista. Salsa verde ligada y brillante que ondula con el vaivén,
+    perejil, rodajas y **almejas que terminan de abrirse**. Delante, un **lomo grueso** (lascas con cara de arriba y
+    costado en capas, piel plateada detrás y **salsa verde por encima**) cuyas lascas empiezan a separarse. Acercamiento
+    rápido ×1,00 → ×1,035 hacia el lomo, con giro de −1,2° a 0°.
+  - **B (1,0–2,28 s):** plano más cenital y más cerca: el lomo llena la cazuela y sus **lascas nacaradas se separan del
+    todo** (de 0,8 a 1,4), dejando ver el **interior jugoso**, con gotas que brillan y vapor; la salsa sigue moviéndose y
+    la cámara se desliza (×1,00 → ×1,04).
+  - Los fotogramas 0, 1 y 2 son claramente distintos (plano A con lascas casi juntas · plano B · plano B con el lomo
+    abierto): ver `control/comparacion_0_5s.jpg`.
+  - Efectos de sonido: hervor suave y chisporroteo (los del feed).
 - La promesa («así se liga…») se cumple en las tres en «Ahora, *el vaivén*» (en la de 90, también en «Gelatina + vaivén»).
 - El gancho no lleva subtítulos de voz (como el del feed); el rótulo dice lo mismo que la voz.
 - Todo el plano vive por debajo del subtítulo (y > 680) y lejos de los bordes, también con el zum y el vaivén.
@@ -107,21 +112,21 @@ Escenas del feed: 1 gancho · 2 ingredientes · 3 «Primero, el truco» (gelatin
 - `bordes_30|60|90.jpg` y `control.json`: un fotograma cada 0,5 s. En una banda de 24 px por lado se mide qué parte es
   contenido y no fondo. Resultado: **0 % en las tres, en todo el vídeo** (el feed también da 0 %).
 - `comparacion_0_5s.jpg`: feed, 30, 60 y 90 en 0 / 0,5 / 1 / 1,5 / 2 / 2,5 / 3 / 4 / 5 s. Las tres versiones son iguales
-  hasta el corte (2,28 s); después, la de 90 pasa a los ingredientes y la de 30 y la de 60, al ajo. El feed sigue con su
+  hasta el corte (2,28 s), con el cambio de plano a 1,0 s; después, la de 90 pasa a los ingredientes y la de 30 y la de 60, al ajo. El feed sigue con su
   portada quieta hasta ≈ 7,8 s.
-- Diferencia media de píxeles entre fotogramas: feed 5,9 (0→1 s) y 2,3 (1→2 s); las tres versiones, 9,1 y 7,5.
+- Diferencia media de píxeles entre fotogramas: feed 5,9 (0→1 s) y 2,3 (1→2 s); las tres versiones, **18,4 y 10,4** (la primera versión del arranque daba 9,1 y 7,5).
 - Comprobado en los receta.json de las tres: ningún «Nochebuena», «mañana» ni «Día N» en rótulos, chips ni voces (solo
   queda en el campo interno `name`, copiado del feed, que no sale en el vídeo).
 - **Masterizado:** copia literal de `../master.py` (≈ −14 LUFS, pico real ≤ −1 dBTP).
 
 ## Miniatura (fotograma 0 sin texto, 150 px de ancho)
 
-`miniatura.png`, la misma para las tres (las tres salen idénticas, byte a byte):
-- la cazuela de barro en tres cuartos con la salsa verde brillante, perejil, rodajas y almejas, y el lomo abierto en
-  lascas delante, con el interior a la vista;
-- se lee como pescado blanco en salsa verde en cazuela.
-- **Punto flojo:** a 150 px el plato ocupa solo la mitad de abajo (arriba va el texto, que en la miniatura no está) y el
-  interior jugoso del lomo se ve como una raya clara: se entiende el plato, pero da menos hambre que un primer plano.
+`miniatura.png`, la misma para las tres (las tres salen idénticas, byte a byte). **Rehecha** con el plano A:
+- la cazuela llena el ancho de la miniatura y casi la mitad de su alto; salsa verde brillante con perejil, almejas y
+  rodajas, y delante el lomo grueso con salsa por encima, en tres cuartos y con volumen;
+- se lee como merluza en salsa verde en cazuela.
+- **Punto más flojo que queda:** el tercio de arriba de la miniatura sigue vacío (ahí va el texto, que la miniatura no
+  lleva), y en el fotograma 0 las lascas aún están casi juntas: el interior jugoso se ve más en el plano B (1–2 s).
 
 ## Pie
 

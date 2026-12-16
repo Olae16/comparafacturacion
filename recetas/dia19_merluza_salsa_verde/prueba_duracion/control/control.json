@@ -12,8 +12,8 @@
   "dur": 30.27,
   "LUFS": -14.2,
   "pico_dBTP": -1.9,
-  "dif_0_1": 9.11,
-  "dif_1_2": 7.5,
+  "dif_0_1": 18.44,
+  "dif_1_2": 10.43,
   "borde_max_%": 0,
   "borde_max_t": null
  },
@@ -21,8 +21,8 @@
   "dur": 60.77,
   "LUFS": -14.1,
   "pico_dBTP": -1.8,
-  "dif_0_1": 9.11,
-  "dif_1_2": 7.5,
+  "dif_0_1": 18.44,
+  "dif_1_2": 10.43,
   "borde_max_%": 0,
   "borde_max_t": null
  },
@@ -30,8 +30,8 @@
   "dur": 90.77,
   "LUFS": -14.1,
   "pico_dBTP": -1.6,
-  "dif_0_1": 9.11,
-  "dif_1_2": 7.49,
+  "dif_0_1": 18.44,
+  "dif_1_2": 10.43,
   "borde_max_%": 0,
   "borde_max_t": null
  }
