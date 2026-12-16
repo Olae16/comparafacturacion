@@ -36,12 +36,18 @@ movimiento de la escena 1. No se ha tocado nada fuera de esta subcarpeta. Métod
     de dominó. A 1,5 s aparece una ✗ roja (sin texto) a la derecha, lejos del rótulo.
   - 0 s patata dorada entera; 1 s en el aire; 2 s en rodajas con la ✗.
 - **C · cifra: dos planos.**
-  - 0–1,15 s: dentro del horno, con su resplandor naranja; la bandeja con tres patatas doradas sale hacia la cámara.
-    Ninguna cifra en la ilustración: «200 °C» va en el rótulo.
+  - 0–1,15 s: la bandeja recién salida del horno, con el resplandor naranja detrás. En ella, dos patatas Hasselback
+    grandes en tres cuartos, vistas desde la punta. Se ven las láminas abiertas en acordeón, con el borde tostado y
+    crujiente, la cara de cada lámina tierna y clara, brillo de mantequilla entre láminas, escamas de sal, romero y vapor.
+    - La cámara se acerca a la de delante (×1,00 → ×1,16) con un giro de −1,5° a +1,5°.
+    - Las láminas se abren un poco más y el resplandor se apaga.
+    - Ninguna cifra en la ilustración: «200 °C» va en el rótulo.
+    - Rehecho a petición: la primera versión arrancaba dentro del horno, con tres patatas pequeñas de lado, y era la
+      miniatura más floja.
   - 1,1–1,3 s: barrido lateral.
   - 1,28–2,3 s: la patata cruda entre dos palillos, de lado y más cerca que en la escena 2; el cuchillo da cinco
     cortes rápidos y en cada uno se para en el palillo (destello). La cámara acompaña hacia la izquierda (×1,04 → ×1,10).
-  - 0 s horno; 1 s bandeja fuera, humeante; 2 s cortes entre los palillos.
+  - 0 s las dos patatas en la bandeja; 1 s la de delante muy cerca, humeante; 2 s cortes entre los palillos.
 
 Diferencia media de píxeles entre fotogramas (escala 0–255, `control/control.json`):
 
@@ -50,7 +56,7 @@ Diferencia media de píxeles entre fotogramas (escala 0–255, `control/control.
 | Feed | 14,0 | 12,8 |
 | A | 16,1 | 12,7 |
 | B | 21,2 | 19,6 |
-| C | 18,0 | 22,9 (a los 2 s ya es el plano de los palillos) |
+| C | 20,3 | 20,4 (a los 2 s ya es el plano de los palillos) |
 
 ## Escena 2 y siguientes (iguales en A, B y C)
 
@@ -106,8 +112,9 @@ Diferencia media de píxeles entre fotogramas (escala 0–255, `control/control.
 - `miniatura_A.png`: una patata dorada en abanico en el plato, con romero y el cuchillo encima. Se lee Hasselback al
   momento.
 - `miniatura_B.png`: la patata dorada en la bandeja, con vapor. La más limpia de las tres.
-- `miniatura_C.png`: tres patatas doradas en el horno, con el resplandor naranja. Se lee «patatas al horno», pero las
-  patatas salen más pequeñas: es la que menos hambre da.
+- `miniatura_C.png` (rehecha): dos patatas Hasselback grandes en tres cuartos sobre la bandeja, con las láminas abiertas,
+  el borde tostado, la cara clara y tierna, brillo, romero y vapor. Es la que más superficie de comida enseña de las tres.
+  La primera versión (tres patatas pequeñas dentro del horno) era la más floja.
 
 ## Pies
 

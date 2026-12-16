@@ -118,21 +118,62 @@ ILL.desarma = (box, o) => {
   };
 };
 
-// ---- C · HORNO Y PALILLOS: 0–1,15 s dentro del horno, la bandeja con tres patatas doradas sale hacia la cámara;
+// ---- C · HORNO Y PALILLOS: 0–1,15 s la bandeja recién salida del horno, con dos patatas grandes en tres cuartos;
 //      barrido; 1,2 s en adelante, la patata cruda entre dos palillos y el cuchillo que corta y se para en el tope ----
+// patata Hasselback en tres cuartos, vista desde su punta: las láminas, de atrás (arriba, pequeñas) a delante (abajo,
+// grandes), cada una con la cara tierna a la vista, el borde tostado y crujiente y un brillo de mantequilla entre las
+// láminas abiertas. (x, y) = base de la lámina de delante; W = ancho máximo; Lp = fondo en píxeles; n = láminas.
+function patata3q(parent, x, y, W, Lp, n) {
+  const g = mk('g', {}, parent), id = ++uid;
+  const defs = mk('defs', {}, g);
+  defs.innerHTML = `<linearGradient id="cf${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#f7d68a"/><stop offset=".25" stop-color="#fff0c6"/><stop offset=".8" stop-color="#fbe3a2"/><stop offset="1" stop-color="#e9b552"/></linearGradient>
+  <linearGradient id="sk${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b8651e"/><stop offset="1" stop-color="#6a3410"/></linearGradient>`;
+  mk('ellipse', { cx: x, cy: y + 26, rx: W * .56, ry: 34, fill: 'rgba(0,0,0,.45)' }, g);
+  const body = mk('path', { fill: `url(#sk${id})`, stroke: '#4a220a', 'stroke-width': 5 }, g);
+  const sl = [];
+  for (let k = 0; k < n; k++) {
+    const u = (k + .5) / n * 2 - 1, wf = Math.sqrt(Math.max(.05, 1 - u * u * .7)), pk = lerp(.86, 1, k / (n - 1));
+    const sg = mk('g', {}, g);
+    sl.push({ k, wf, pk, sg, gap: mk('path', { fill: '#5a2a0a' }, sg), face: mk('path', { fill: `url(#cf${id})` }, sg),
+      rim: mk('path', { fill: 'none', stroke: '#8a3f10', 'stroke-width': 15, 'stroke-linecap': 'round' }, sg),
+      rim2: mk('path', { fill: 'none', stroke: '#e8a03a', 'stroke-width': 6, 'stroke-linecap': 'round' }, sg), sp: [...Array(4)].map(() => mk('circle', { r: 3.5, fill: '#6e300c' }, sg)),
+      gl: mk('ellipse', { fill: '#fff' }, sg), bt: mk('ellipse', { fill: '#ffd95a' }, sg) });
+  }
+  return { g, upd(t, open, j) {
+    const step = Lp / n * lerp(.82, 1, open);
+    let maxA = 0, yBack = 0;
+    sl.forEach(s => {
+      const yb = y - (n - 1 - s.k) * step * lerp(.8, 1, s.pk), a = W / 2 * s.wf * s.pk, b = a * .5, lean = (s.k % 2 ? 1 : -1) * 1.2 * open;
+      if (s.k === 0) yBack = yb - b; maxA = Math.max(maxA, a);
+      const dome = (aa, bb, yy) => `M${f1(x - aa)},${f1(yy)} A${f1(aa)},${f1(bb)} 0 0 1 ${f1(x + aa)},${f1(yy)} Z`;
+      const arc = (aa, bb, yy) => `M${f1(x - aa)},${f1(yy)} A${f1(aa)},${f1(bb)} 0 0 1 ${f1(x + aa)},${f1(yy)}`;
+      s.sg.setAttribute('transform', `rotate(${f1(lean)} ${x} ${f1(yb)})`);
+      s.gap.setAttribute('d', dome(a * .98, b, yb - step * .3 * open));
+      s.face.setAttribute('d', dome(a, b, yb));
+      s.rim.setAttribute('d', arc(a, b, yb)); s.rim2.setAttribute('d', arc(a - 9, b - 9, yb));
+      s.sp.forEach((c, i) => { const th = Math.PI * (.2 + i * .2 + (s.k % 3) * .04); c.setAttribute('cx', f1(x - Math.cos(th) * a)); c.setAttribute('cy', f1(yb - Math.sin(th) * b)) });
+      s.gl.setAttribute('cx', f1(x - a * .35)); s.gl.setAttribute('cy', f1(yb - b * .82)); s.gl.setAttribute('rx', f1(a * .16)); s.gl.setAttribute('ry', f1(b * .07));
+      s.gl.setAttribute('opacity', f1(.35 + .4 * Math.abs(Math.sin(t * 2.4 + s.k * .7 + j))));
+      s.bt.setAttribute('cx', f1(x + a * .1)); s.bt.setAttribute('cy', f1(yb - 4)); s.bt.setAttribute('rx', f1(a * .55)); s.bt.setAttribute('ry', f1(5 + 3 * open));
+      s.bt.setAttribute('opacity', f1(.5 + .3 * Math.sin(t * 3 + s.k)));
+    });
+    // la piel: un «barco» bajo todas las láminas
+    body.setAttribute('d', `M${f1(x - maxA * 1.02)},${f1(y - 40)} Q${f1(x - maxA * 1.05)},${f1(yBack + 30)} ${x},${f1(yBack + 10)} Q${f1(x + maxA * 1.05)},${f1(yBack + 30)} ${f1(x + maxA * 1.02)},${f1(y - 40)} Q${f1(x + maxA * .9)},${f1(y + 22)} ${x},${f1(y + 24)} Q${f1(x - maxA * .9)},${f1(y + 22)} ${f1(x - maxA * 1.02)},${f1(y - 40)}Z`);
+  } };
+}
+
 ILL.hornoPalillos = (box, o) => {
   const id = ++uid, CX = 540;
   box.innerHTML = GFULL(`
   <g class="ph1">
-    <rect x="96" y="640" width="888" height="800" rx="44" fill="#2c3b49" stroke="#0f1923" stroke-width="10"/>
-    <rect x="128" y="672" width="824" height="736" rx="30" fill="#120c08"/>
-    <rect class="glw" x="128" y="672" width="824" height="736" rx="30" fill="url(#hg${id})"/>
-    <path class="res" d="M180,730 L900,730" stroke="#ff7a2a" stroke-width="14" stroke-linecap="round" fill="none"/>
-    <g class="tray"><rect x="170" y="1150" width="740" height="40" rx="12" fill="#3c4a57" stroke="#1d2731" stroke-width="5"/><g class="pots"></g></g>
-    <line x1="150" x2="930" y1="1230" y2="1230" stroke="#8a96a1" stroke-width="9" opacity=".8"/>
+    <ellipse class="glw" cx="540" cy="1080" rx="520" ry="420" fill="url(#hg${id})" opacity=".6"/>
+    <path d="M110,1210 L970,1210 L930,1420 L150,1420Z" fill="#3c4a57" stroke="#1d2731" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M140,1226 L940,1226 L906,1398 L174,1398Z" fill="#4a5a68"/>
+    <path d="M150,1236 L930,1236" stroke="#8fa3b5" stroke-width="6" opacity=".5"/>
+    <g class="pots"></g>${romero(800, 1395, -170, .8)}${romero(170, 1330, -8, .75)}
     <g class="heat" fill="none" stroke="#ffd9a0" stroke-width="6" stroke-linecap="round"></g>
     <g class="st1" fill="none" stroke="#fff" stroke-linecap="round"></g>
-    <rect x="128" y="672" width="824" height="90" rx="30" fill="#fff" opacity=".06"/>
+    <g class="salt"></g><g class="spk1"></g>
   </g>
   <g class="ph2" opacity="0">
     <rect x="140" y="1250" width="800" height="80" rx="26" fill="#b07a45" stroke="#5e3a1a" stroke-width="7"/><rect x="164" y="1264" width="752" height="12" rx="6" fill="#d6a46c" opacity=".55"/>
@@ -142,9 +183,12 @@ ILL.hornoPalillos = (box, o) => {
     <rect x="150" y="1184" width="780" height="58" rx="29" fill="#d9a766" stroke="#7a4f22" stroke-width="7"/><rect x="176" y="1193" width="728" height="11" rx="5" fill="#f3cf98" opacity=".7"/><ellipse cx="904" cy="1213" rx="18" ry="27" fill="#f3d4a2" stroke="#7a4f22" stroke-width="5"/><ellipse cx="904" cy="1213" rx="7" ry="11" fill="none" stroke="#b5874c" stroke-width="3"/>
     <g class="kw"><g transform="scale(1.5)">${cuchilloS}</g></g>${flashS}
   </g>`,
-    `<radialGradient id="hg${id}" cx=".5" cy=".55" r=".7"><stop offset="0" stop-color="#ffb347"/><stop offset=".6" stop-color="#d9641c"/><stop offset="1" stop-color="#5a2208"/></radialGradient>`);
+    `<radialGradient id="hg${id}" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff9a3c" stop-opacity=".55"/><stop offset=".6" stop-color="#d9641c" stop-opacity=".22"/><stop offset="1" stop-color="#5a2208" stop-opacity="0"/></radialGradient>`);
   const svg = box.firstChild, q = s => svg.querySelector(s), cam = q('.cam');
-  const pots = [[292, 1150], [540, 1150], [788, 1150]].map(([x, y]) => papa(q('.pots'), { x, y, s: .58, N: 13 }));
+  // dos patatas grandes en tres cuartos (la de atrás, más pequeña y a la izquierda; la protagonista, delante)
+  const pots = [patata3q(q('.pots'), 340, 1225, 360, 360, 12), patata3q(q('.pots'), 610, 1375, 540, 470, 14)];
+  const salt = [...Array(14)].map((_, i) => mk('rect', { x: 260 + (i * 97) % 560, y: 1000 + (i * 53) % 280, width: 8, height: 8, rx: 2, fill: '#fff', opacity: .85, transform: `rotate(${i * 37} ${260 + (i * 97) % 560} ${1000 + (i * 53) % 280})` }, q('.salt')));
+  const spk1 = [[205, 880], [880, 930], [905, 1160], [170, 1130]].map(([x, y], i) => ({ g: mk('path', { d: estrella, fill: '#FFE7A0' }, q('.spk1')), x, y, i }));
   const heat = [...Array(4)].map(() => mk('path', {}, q('.heat'))), st1 = [...Array(3)].map(() => mk('path', {}, q('.st1')));
   // fase 2: cortes de derecha a izquierda; el filo se para en el palillo (y = 1184)
   const N = 5, xs = [...Array(N)].map((_, i) => 800 - i * 120), STOP = 1184;
@@ -157,15 +201,14 @@ ILL.hornoPalillos = (box, o) => {
     q('.ph1').setAttribute('opacity', f1(1 - sw)); q('.ph2').setAttribute('opacity', f1(sw));
     q('.ph1').setAttribute('transform', `translate(${f1(-260 * sw)},0)`); q('.ph2').setAttribute('transform', `translate(${f1(260 * (1 - sw))},0)`);
     if (lt < 1.3) {
-      // fase 1: la bandeja sale hacia la cámara y la cámara se acerca
+      // fase 1: la bandeja recién salida del horno; la cámara se acerca a la patata de delante y gira un poco
       const out = eInOut(p(lt, 0, 1.15));
-      gCam(cam, CX, 1050, lerp(1, 1.06, out), 0, 0, 0);
-      q('.tray').setAttribute('transform', `translate(${CX},1170) scale(${f1(lerp(1, 1.12, out))}) translate(${-CX},${f1(-1170 + lerp(-40, 70, out))})`);
-      q('.glw').setAttribute('opacity', f1(.62 + .12 * Math.sin(t * 5)));
-      q('.res').setAttribute('stroke', hexMix('#ff7a2a', '#ffd27a', .5 + .5 * Math.sin(t * 7)));
-      pots.forEach((P, i) => P.upd({ open: .9, roast: 1, gloss: s => .5 + .4 * Math.sin(t * 3 + s.i + i) }));
-      heat.forEach((pth, i) => { const ph = (t * .7 + i / 4) % 1, x0 = 250 + i * 190; let d = `M${x0},${f1(1080 - ph * 200)}`; for (let y = 0; y < 70; y += 10) d += ` L${f1(x0 + Math.sin((y + t * 200) / 14) * 9)},${f1(1080 - ph * 200 - y)}`; pth.setAttribute('d', d); pth.setAttribute('opacity', f1(Math.sin(ph * 3.14) * .7)) });
-      st1.forEach((pp, i) => { pp.setAttribute('d', steamD(380 + i * 160, 1040 + 60 * out, i, t * 1.3, 190)); pp.setAttribute('opacity', f1(.12 + .3 * out)); pp.setAttribute('stroke-width', 12 + i * 3) });
+      gCam(cam, 600, 1180, lerp(1, 1.16, out), lerp(-1.5, 1.5, out), lerp(-10, -40, out), lerp(0, -40, out));
+      q('.glw').setAttribute('opacity', f1((1 - .6 * out) * (.5 + .1 * Math.sin(t * 5))));
+      pots.forEach((P, i) => P.upd(t, .75 + .25 * out, i));
+      heat.forEach((pth, i) => { const ph = (t * .7 + i / 4) % 1, x0 = 230 + i * 210; let d = `M${x0},${f1(1000 - ph * 200)}`; for (let y = 0; y < 70; y += 10) d += ` L${f1(x0 + Math.sin((y + t * 200) / 14) * 9)},${f1(1000 - ph * 200 - y)}`; pth.setAttribute('d', d); pth.setAttribute('opacity', f1(Math.sin(ph * 3.14) * .55 * (1 - out))) });
+      st1.forEach((pp, i) => { pp.setAttribute('d', steamD(430 + i * 130, 1010, i, t * 1.3, 230)); pp.setAttribute('opacity', f1(.18 + .25 * out)); pp.setAttribute('stroke-width', 13 + i * 3) });
+      spk1.forEach(s => { const sc = Math.abs(Math.sin(t * 2.4 + s.i * 1.7)); s.g.setAttribute('transform', `translate(${s.x},${s.y}) scale(${f1(.3 + sc)}) rotate(${f1(t * 40)})`); s.g.setAttribute('opacity', f1(.2 + .7 * sc)) });
     } else {
       // fase 2: el cuchillo corta y se para en el palillo; la cámara acompaña hacia la izquierda
       const cp = p(lt, 1.3, 1.3);
