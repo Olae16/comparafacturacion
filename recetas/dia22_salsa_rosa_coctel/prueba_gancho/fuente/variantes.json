@@ -1,0 +1,50 @@
+{
+ "_comun": {
+  "scene_fix": {
+   "8": {"chips": [["🦐", "gambas en su punto"]], "vo": "Para el cóctel: lechuga en juliana, gambas en su punto, y la salsa encima."},
+   "9": {"title": "Guárdala para<br>*la próxima cena*", "sub": "Recetas de Navidad"}
+  }
+ },
+ "A": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "Cremosa, espesa<br>*y bien fría*",
+   "sub": "salsa rosa y cóctel de gambas",
+   "illus": {"type": "copaG", "v": "A"},
+   "sfx": [{"type": "whoosh", "t": 0.1, "gain": 0.25}, {"type": "pop", "t": 0.75, "gain": 0.3}, {"type": "ding", "t": 1.5, "gain": 0.22}],
+   "vo": "Cremosa, espesa, y bien fría."
+  }
+ },
+ "B": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "El error que la deja<br>*sabiendo a kétchup*",
+   "titleSize": 96,
+   "sub": "salsa rosa y cóctel de gambas",
+   "illus": {"type": "copaG", "v": "B"},
+   "sfx": [{"type": "clink", "t": 0.5, "gain": 0.3}, {"type": "pop", "t": 1.2, "gain": 0.3}, {"type": "whoosh", "t": 1.5, "gain": 0.25}],
+   "vo": "El error que la deja sabiendo a kétchup."
+  }
+ },
+ "C": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "<span class='n'>200 g</span> de mayonesa,<br>*solo <span class='n'>2</span> de kétchup*",
+   "titleSize": 96,
+   "sub": "salsa rosa y cóctel de gambas",
+   "illus": {"type": "copaG", "v": "C"},
+   "sfx": [{"type": "whoosh", "t": 0.05, "gain": 0.3}, {"type": "pop", "t": 0.9, "gain": 0.3}, {"type": "clink", "t": 1.2, "gain": 0.25}],
+   "vo": "Doscientos de mayonesa, y solo dos de kétchup."
+  }
+ },
+ "D": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "¿Le pones<br>*naranja*?",
+   "sub": "salsa rosa y cóctel de gambas",
+   "illus": {"type": "copaG", "v": "D"},
+   "sfx": [{"type": "whoosh", "t": 0.2, "gain": 0.25}, {"type": "pop", "t": 1.1, "gain": 0.3}, {"type": "ding", "t": 1.6, "gain": 0.22}],
+   "vo": "¿Le pones naranja a la salsa rosa?"
+  }
+ }
+}

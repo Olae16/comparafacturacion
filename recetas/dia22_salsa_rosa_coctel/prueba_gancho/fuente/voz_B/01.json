@@ -1,0 +1,47 @@
+{
+ "key": "c9cd24ce990435d3ae6efbfe51fefce787f2cef1",
+ "tkey": "e81a49b5504955370ee740a93209e9969aa9a54d",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "error",
+   "start": 0.209,
+   "end": 0.476
+  },
+  {
+   "w": "que",
+   "start": 0.546,
+   "end": 0.639
+  },
+  {
+   "w": "la",
+   "start": 0.673,
+   "end": 0.755
+  },
+  {
+   "w": "deja",
+   "start": 0.801,
+   "end": 0.998
+  },
+  {
+   "w": "sabiendo",
+   "start": 1.033,
+   "end": 1.393
+  },
+  {
+   "w": "a",
+   "start": 1.44,
+   "end": 1.463
+  },
+  {
+   "w": "kétchup.",
+   "start": 1.498,
+   "end": 2.368
+  }
+ ],
+ "chars": 40
+}

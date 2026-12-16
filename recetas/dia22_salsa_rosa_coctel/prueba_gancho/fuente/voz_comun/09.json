@@ -1,0 +1,77 @@
+{
+ "key": "343efa4a471947af9b1d243c546331c654a5dae5",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "el",
+   "start": 0.221,
+   "end": 0.279
+  },
+  {
+   "w": "cóctel:",
+   "start": 0.337,
+   "end": 0.813
+  },
+  {
+   "w": "lechuga",
+   "start": 1.161,
+   "end": 1.556
+  },
+  {
+   "w": "en",
+   "start": 1.579,
+   "end": 1.625
+  },
+  {
+   "w": "juliana,",
+   "start": 1.683,
+   "end": 2.345
+  },
+  {
+   "w": "gambas",
+   "start": 2.566,
+   "end": 2.914
+  },
+  {
+   "w": "en",
+   "start": 2.972,
+   "end": 3.03
+  },
+  {
+   "w": "su",
+   "start": 3.088,
+   "end": 3.193
+  },
+  {
+   "w": "punto,",
+   "start": 3.251,
+   "end": 3.727
+  },
+  {
+   "w": "y",
+   "start": 3.936,
+   "end": 4.005
+  },
+  {
+   "w": "la",
+   "start": 4.075,
+   "end": 4.144
+  },
+  {
+   "w": "salsa",
+   "start": 4.203,
+   "end": 4.47
+  },
+  {
+   "w": "encima.",
+   "start": 4.493,
+   "end": 5.607
+  }
+ ],
+ "chars": 0,
+ "nota": "Recorte de la toma del feed (sin «como el día tres»), sin regenerar"
+}

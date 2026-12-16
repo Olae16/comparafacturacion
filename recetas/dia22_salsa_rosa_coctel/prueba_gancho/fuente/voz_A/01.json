@@ -1,0 +1,32 @@
+{
+ "key": "7d110fd01912bf54f8df8d0049602249568e2a4e",
+ "tkey": "99f76e838cf120ad1e1b748f13f3ba0364452bec",
+ "words": [
+  {
+   "w": "Cremosa,",
+   "start": 0.0,
+   "end": 0.697
+  },
+  {
+   "w": "espesa,",
+   "start": 0.859,
+   "end": 1.533
+  },
+  {
+   "w": "y",
+   "start": 1.591,
+   "end": 1.672
+  },
+  {
+   "w": "bien",
+   "start": 1.73,
+   "end": 1.892
+  },
+  {
+   "w": "fría.",
+   "start": 1.95,
+   "end": 2.601
+  }
+ ],
+ "chars": 29
+}

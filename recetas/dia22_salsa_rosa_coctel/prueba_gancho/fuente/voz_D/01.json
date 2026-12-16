@@ -1,0 +1,42 @@
+{
+ "key": "d24b63d7b551ad632a581a9c6bd374dcd4bd2449",
+ "tkey": "012f7135c2fe67ee6afb8c7874896db44bb49697",
+ "words": [
+  {
+   "w": "¿Le",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "pones",
+   "start": 0.279,
+   "end": 0.476
+  },
+  {
+   "w": "naranja",
+   "start": 0.522,
+   "end": 0.836
+  },
+  {
+   "w": "a",
+   "start": 0.859,
+   "end": 0.882
+  },
+  {
+   "w": "la",
+   "start": 0.917,
+   "end": 0.987
+  },
+  {
+   "w": "salsa",
+   "start": 1.033,
+   "end": 1.265
+  },
+  {
+   "w": "rosa?",
+   "start": 1.324,
+   "end": 1.997
+  }
+ ],
+ "chars": 34
+}
