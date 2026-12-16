@@ -1,0 +1,218 @@
+{
+ "_nota": "Prueba 2×2 (arranque × duración). Arranque: P (plato terminado en el fotograma 0) o M (la mano pinta la piel con manteca; el plato entra a los 3,2 s). Duración: «larga» (todas las escenas del feed) o «corta» (lista de escenas del feed; con «voz», un trozo de frases enteras de una toma existente; «cambia» sustituye solo texto en pantalla). Rótulo, subtítulo del rótulo y voz del arranque: los del feed, iguales en P y M.",
+ "_comun": {
+  "timing": {
+   "hookLead": 0.0
+  },
+  "badge": "Recetas de Navidad",
+  "salida": "cochinillo"
+ },
+ "P": {
+  "illus": {
+   "type": "cochiP"
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.55
+   },
+   {
+    "type": "sizzle",
+    "t": 0.0,
+    "dur": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "crunch",
+    "t": 1.5,
+    "gain": 0.45
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "crunch",
+    "t": 5.0,
+    "gain": 0.6
+   },
+   {
+    "type": "crunch",
+    "t": 5.15,
+    "gain": 0.45
+   }
+  ]
+ },
+ "M": {
+  "illus": {
+   "type": "cochiM"
+  },
+  "sfx": [
+   {
+    "type": "sizzle",
+    "t": 0.0,
+    "dur": 3.2,
+    "gain": 0.45
+   },
+   {
+    "type": "whoosh",
+    "t": 0.05,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 1.5,
+    "gain": 0.25
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "crunch",
+    "t": 5.0,
+    "gain": 0.6
+   },
+   {
+    "type": "crunch",
+    "t": 5.15,
+    "gain": 0.45
+   }
+  ]
+ },
+ "larga": {
+  "escenas": [
+   {
+    "de": 2
+   },
+   {
+    "de": 3
+   },
+   {
+    "de": 4
+   },
+   {
+    "de": 5
+   },
+   {
+    "de": 6
+   },
+   {
+    "de": 7
+   },
+   {
+    "de": 8
+   },
+   {
+    "de": 9
+   },
+   {
+    "de": 10
+   },
+   {
+    "de": 11
+   },
+   {
+    "de": 12,
+    "voz": {
+     "toma": 12,
+     "texto": "Aquí lo tienes todo."
+    },
+    "motivo": "quita «Guarda el vídeo para la cena de Navidad.»; la escena dura igual (minDur 8)"
+   },
+   {
+    "de": 13,
+    "voz": {
+     "toma": 13,
+     "texto": "Sígueme para no perderte ninguna."
+    },
+    "cambia": {
+     "sub": "Sígueme para más recetas de Navidad"
+    },
+    "motivo": "quita «Mañana, otra receta de Navidad.» (voz) y «mañana» (rótulo)"
+   }
+  ]
+ },
+ "corta": {
+  "escenas": [
+   {
+    "de": 5,
+    "voz": {
+     "toma": 5,
+     "texto": "En una fuente, mejor de barro, echa un dedo de agua y pon encima unos palos de laurel."
+    },
+    "cambia": {
+     "chips": [
+      [
+       "🔥",
+       "<span>horno a <b>180 ºC</b></span>"
+      ],
+      [
+       "🧂",
+       "sal gorda, dentro y fuera"
+      ],
+      [
+       "💧",
+       "<span><b>1</b> dedo de agua y laurel</span>"
+      ]
+     ]
+    },
+    "motivo": "la escena de la sal y el horno no está: sus datos pasan a los chips"
+   },
+   {
+    "de": 6,
+    "voz": {
+     "toma": 6,
+     "texto": "Colócalo encima con la piel hacia abajo, y al horno: una hora."
+    }
+   },
+   {
+    "de": 7,
+    "voz": {
+     "toma": 7,
+     "texto": "Pasada la hora, sácalo y dale la vuelta con cuidado: ahora, la piel hacia arriba."
+    }
+   },
+   {
+    "de": 8,
+    "voz": {
+     "toma": 8,
+     "texto": "Pincha la piel por muchos sitios con un tenedor, para que no se formen burbujas."
+    }
+   },
+   {
+    "de": 10,
+    "voz": {
+     "toma": 10,
+     "texto": "Al final, sube a ciento noventa o doscientos grados, quince o veinte minutos."
+    },
+    "cambia": {
+     "chips": [
+      [
+       "⏱️",
+       "<span>antes, <b>45 min</b> a <b>180 ºC</b></span>"
+      ],
+      [
+       "🔥",
+       "<span>luego, <b>190–200 ºC</b></span>"
+      ],
+      [
+       "👀",
+       "<span><b>15–20 min</b>, vigilando</span>"
+      ]
+     ]
+    }
+   },
+   {
+    "de": 11,
+    "voz": {
+     "toma": 11,
+     "texto": "Para servir, el gesto del Mesón de Cándido, en Segovia: con la piel así de crujiente, basta el borde de un plato para trincharlo."
+    }
+   }
+  ]
+ }
+}
