@@ -14,9 +14,9 @@
   "LUFS": -14.1,
   "pico_dBTP": -1.8,
   "dif_0_1": 9.27,
-  "dif_1_2": 4.56,
-  "borde_max_%": 1.14,
-  "borde_max_t": 77.5,
+  "dif_1_2": 4.62,
+  "borde_max_%": 0,
+  "borde_max_t": null,
   "bordes_comprobados": 231
  },
  "M": {
@@ -25,8 +25,8 @@
   "pico_dBTP": -1.7,
   "dif_0_1": 6.84,
   "dif_1_2": 9.42,
-  "borde_max_%": 1.14,
-  "borde_max_t": 77.5,
+  "borde_max_%": 0,
+  "borde_max_t": null,
   "bordes_comprobados": 231
  }
 }

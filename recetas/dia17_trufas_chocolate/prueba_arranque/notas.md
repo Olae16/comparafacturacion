@@ -36,7 +36,8 @@ Método: el de las pruebas de gancho de los días 15 y 16 (`fuente/construir.py`
   - 1,95 s, corte: **macro de las yemas rebozando la bola** en el cacao; se va cubriendo.
   - **3,05 s, corte: el plato terminado**, el mismo plano que P tiene desde 1,95 s.
 - Desde 3,05 s, P y M muestran el mismo plano; desde la escena 2 (3,90 s) son idénticas (diferencia media de píxeles 0,0
-  comprobada a 4,5 s, 10 s y 30 s).
+  en los fotogramas renderizados y en los mp4 a 10, 30 y 43 s; entre 3,9 y ≈ 8,3 s los mp4 difieren 0,2–0,3 por ruido de
+  compresión H.264, que desaparece en el siguiente fotograma clave).
 - **Por qué la escena 1 dura 3,90 s en las dos** (en el feed, 2,92 s): el plato de M tiene que aparecer entre los 3 y los
   5 s y la escena 1 tiene que acabar con el mismo plano en P y M. La voz acaba a los 2,74 s; los 1,16 s restantes van con
   música y efectos. Por eso todo lo que viene después empieza 0,98 s más tarde que en el feed.
@@ -48,7 +49,7 @@ Diferencia media de píxeles entre fotogramas (escala 0–255, `control/control.
 | | 0→1 s | 1→2 s |
 |---|---|---|
 | Feed | 15,9 | 5,8 |
-| P | 26,3 | 12,7 |
+| P | 23,0 | 12,3 |
 | M | 22,3 | 13,8 |
 
 ## Escena 2 (igual en P y M): neutra
@@ -65,6 +66,8 @@ enseña manos ni el plato terminado, así que no completa ni repite ninguno de l
   - Paso 1 («Chocolate 300 g · Nata 150 g»): el asa de la jarra de nata tocaba el borde derecho (3,3 % de la banda a los
     16–17 s). La jarra se desplaza 70 unidades a la izquierda.
   - «Bolitas y cacao puro»: el plato de cacao tocaba el borde izquierdo (0,5 %). Su radio horizontal pasa de 270 a 250.
+- Bordes del arranque de P: el plato del primer plano pasa de 490 a 440 de radio y las dos trufas de fondo del macro se
+  acercan al centro (x 190 → 260 y 900 → 840), con un barrido de ±30 en vez de ±40; así nada roza los bordes al acercarse la cámara.
 - Aleatoriedad: el arranque de M dibuja más cosas que el de P y gastaba más números aleatorios, lo que movía las motas y
   migas de las escenas siguientes. La semilla se fija al construir el plano común y se restaura al salir del arranque.
 
@@ -79,7 +82,7 @@ enseña manos ni el plato terminado, así que no completa ni repite ninguno de l
 
 - `fotogramas_P.jpg`, `fotogramas_M.jpg`: fotogramas de 0, 1 y 2 s y uno cada 5 s.
 - `bordes_P.jpg`, `bordes_M.jpg`, `control.json`: un fotograma cada 0,5 s (87 por vídeo); banda de 24 px por lado;
-  proporción de píxeles de contenido (claros y cálidos, no el fondo cacao ni sus motas). **Máximo: P 0,1 % (a 1,5 s), M 0 %.** El 0,1 % de P es la trufa de fondo del plano macro (izquierda), que roza el borde al final del barrido; ver «Pendiente».
+  proporción de píxeles de contenido (claros y cálidos, no el fondo cacao ni sus motas). **Máximo: P 0 %, M 0 % en todo el vídeo**; además, el gancho se revisó cada 0,1 s (39 fotogramas por variante): 0 %.
   El feed llega al 5,0 % (a los 3 s, la pirámide del gancho).
 - `comparacion_0_5s.jpg`: feed, P y M cada 0,5 s de 0 a 5 s.
 - **Masterizado:** copia literal de `dia19_merluza_salsa_verde/master.py` (≈ −14 LUFS, pico real ≤ −1 dBTP).
@@ -107,8 +110,3 @@ node miniatura.cjs /ruta/trabajo_P/build/data.json ../miniatura_P.png
 python3 control.py ../control
 ```
 
-## Pendiente (parado por orden de producción nocturna, 15 dic ~23:30)
-
-- Trufas P y M están **terminadas y verificadas** (render, master, control, miniaturas). Único retoque opcional: en P, a 1,5 s,
-  la trufa de fondo del macro (`trufaS(id, 190, 760, 150…)` en `ILL.arrP`) roza el borde izquierdo (0,1 % de la banda).
-  Arreglo: moverla a x = 230 o bajar el barrido de ±40 a ±25; después `construir.py P`, miniatura P y `control.py ../control`.

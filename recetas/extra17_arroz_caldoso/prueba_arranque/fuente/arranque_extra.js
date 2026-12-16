@@ -55,7 +55,7 @@ function platoAC(box, sv) {
     shine.forEach((s, i) => s.setAttribute('opacity', (.25 + .15 * Math.sin(t * 2 + i * 2)).toFixed(2)));
     st.forEach((pp, i) => { pp.setAttribute('d', steamD(330 + i * 130, 1080, i, t, 300)); pp.setAttribute('opacity', (.24 + .1 * Math.sin(t * 1.2 + i)).toFixed(2)) });
     const hk = p(lt, ARC.head, .5), e = eBack(hk);
-    hg.setAttribute('opacity', clamp(hk * 2)); tf(hd, 250, 905 + (1 - e) * 60 + Math.sin(t * 2) * 5, -6 + Math.sin(t * 1.3) * 3, .62 * lerp(.7, 1, e));
+    hg.setAttribute('opacity', clamp(hk * 2)); tf(hd, 310, 905 + (1 - e) * 60 + Math.sin(t * 2) * 5, -6 + Math.sin(t * 1.3) * 3, .56 * lerp(.7, 1, e));
     lbl.style.opacity = clamp(p(lt, ARC.head + .15, .3)); lbl.style.transform = `rotate(-6deg) scale(${lerp(.7, 1, eBack(p(lt, ARC.head + .15, .45))).toFixed(3)})`;
   };
 }

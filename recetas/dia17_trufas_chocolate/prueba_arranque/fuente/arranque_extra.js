@@ -100,11 +100,11 @@ ILL.arrP = (box, o) => {
   const svg = box.firstChild, q = s => svg.querySelector(s);
   // S1 (0–0,95 s): plano cercano en tres cuartos: media trufa grande con la ganache a la vista, dos trufas detrás
   const s1 = q('.s1');
-  s1.innerHTML = platoS(id, 540, 1320, 490, 150) + trufaS(id, 300, 1010, 150, 'co', 2) + trufaS(id, 790, 1000, 150, 'co', 5) + trufaS(id, 545, 900, 128, 'co', 4) +
+  s1.innerHTML = platoS(id, 540, 1320, 440, 140) + trufaS(id, 300, 1010, 150, 'co', 2) + trufaS(id, 790, 1000, 150, 'co', 5) + trufaS(id, 545, 900, 128, 'co', 4) +
     `<g class="h1" transform="translate(540,1200)">${mediaS(id, 236, 1)}</g><g class="d1"></g>`;
   // S2 (0,95–1,95 s): macro de la cara de ganache; la gota cae por la cúpula y el brillo se desliza
   const s2 = q('.s2');
-  s2.innerHTML = trufaS(id, 190, 760, 150, 'co', 6) + trufaS(id, 900, 790, 130, 'co', 7) + `<g class="h2" transform="translate(540,1070)">${mediaS(id, 340, 5)}</g><g class="d2"></g>`;
+  s2.innerHTML = trufaS(id, 260, 760, 140, 'co', 6) + trufaS(id, 840, 790, 120, 'co', 7) + `<g class="h2" transform="translate(540,1070)">${mediaS(id, 340, 5)}</g><g class="d2"></g>`;
   const plato = platoFinal(id, q('.s3'));
   const h1 = q('.h1 > g'), h2 = q('.h2 > g');
   const dust = (par, n, y0, y1) => [...Array(n)].map(() => ({ c: mk('circle', { r: f1(3 + rnd() * 5), fill: rnd() > .3 ? '#c58d5c' : '#7a4a2a' }, par), x: 120 + rnd() * 840, v: .45 + rnd() * .4, ph: rnd(), sw: rnd() * 6.28, y0, y1 }));
@@ -115,7 +115,7 @@ ILL.arrP = (box, o) => {
     const a = lt < AR.c1, b = lt >= AR.c1 && lt < AR.c2, c = lt >= AR.c2;
     s1.setAttribute('opacity', a ? 1 : 0); s2.setAttribute('opacity', b ? 1 : 0);
     if (a) { const k = p(lt, 0, AR.c1); camT(s1, 540, 1150, lerp(1, 1.07, k), lerp(-1.5, 0, k), lerp(-26, 10, k), lerp(14, -8, k)); mediaTick(h1, 236, lt, t, .45 + .2 * k); tickD(D1, t) }
-    if (b) { const k = p(lt, AR.c1, AR.c2 - AR.c1); camT(s2, 540, 1070, lerp(1.0, 1.1, eInOut(k)), lerp(2, -1, k), lerp(40, -40, k), 0); mediaTick(h2, 340, lt, t, eInOut(k)); tickD(D2, t) }
+    if (b) { const k = p(lt, AR.c1, AR.c2 - AR.c1); camT(s2, 540, 1070, lerp(1.0, 1.1, eInOut(k)), lerp(2, -1, k), lerp(30, -30, k), 0); mediaTick(h2, 340, lt, t, eInOut(k)); tickD(D2, t) }
     plato(lt, t, c);
   };
 };
