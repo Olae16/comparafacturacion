@@ -1,0 +1,192 @@
+{
+ "_nota": "Prueba 2×2 (arranque × duración) de los canelones de Sant Esteve, versión Jubany (la del feed). Arranque: P (la fuente gratinada en tres cuartos con el canelón de delante levantado y abierto, en el fotograma 0) o M (dos manos enrollan un canelón; el plato entra a los 3,2 s). Duración: «larga» (todas las escenas del feed, sin las frases con fecha) o «corta» (lista de escenas del feed; con «voz», un trozo de frases enteras de una toma existente; «cambia» sustituye solo texto en pantalla). Rótulo, subtítulo, firma de Jubany y voz del arranque: los del feed, iguales en P y M; la voz, sin «la carne de la sopa del día uno y» (empalme local, 0 caracteres).",
+ "_comun": {
+  "timing": {
+   "hookLead": 0.0
+  },
+  "badge": "Recetas de Navidad",
+  "salida": "canelones",
+  "minDurGancho": 6.5,
+  "vozGancho": [
+   [
+    0,
+    1.6
+   ],
+   [
+    3.605,
+    6.85
+   ]
+  ],
+  "_vozGancho": "toma 01 del feed: 0–1,60 s «Canelones de Sant Esteve con la» + 3,605 s–fin «bechamel de Nandu Jubany: su secreto es la cebolla.»; cortes en el silencio antes de «carne» y en la oclusión de la «b» de «bechamel»"
+ },
+ "P": {
+  "illus": {
+   "type": "canelP",
+   "instant": true
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.5
+   },
+   {
+    "type": "boil",
+    "at": 0.0,
+    "durFrac": 0.9,
+    "gain": 0.12
+   },
+   {
+    "type": "whoosh",
+    "t": 0.9,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   }
+  ]
+ },
+ "M": {
+  "illus": {
+   "type": "canelM",
+   "instant": true
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0.05,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 0.9,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "boil",
+    "at": 0.5,
+    "durFrac": 0.45,
+    "gain": 0.12
+   }
+  ]
+ },
+ "larga": {
+  "escenas": [
+   {
+    "de": 2
+   },
+   {
+    "de": 3,
+    "voz": {
+     "toma": 3,
+     "texto": "Primero, el truco: la carne ya está cocida."
+    },
+    "motivo": "quita «El jarrete, la gallina y la pilota del día uno solo necesitan sofrito y bechamel.» (fecha de la serie); el chip lo sigue diciendo"
+   },
+   {
+    "de": 4
+   },
+   {
+    "de": 5
+   },
+   {
+    "de": 6
+   },
+   {
+    "de": 7
+   },
+   {
+    "de": 8
+   },
+   {
+    "de": 9
+   },
+   {
+    "de": 10
+   },
+   {
+    "de": 11
+   },
+   {
+    "de": 12,
+    "voz": {
+     "toma": 12,
+     "texto": "Aquí lo tienes todo."
+    },
+    "motivo": "quita «Guarda el vídeo para el día de Sant Esteve.» (fecha); la escena dura igual (minDur 7)"
+   },
+   {
+    "de": 13,
+    "voz": {
+     "toma": 13,
+     "texto": "Síguenos para no perderte ninguna."
+    },
+    "cambia": {
+     "title": "*Síguenos*",
+     "sub": "para más recetas<br>de Navidad",
+     "chips": [
+      [
+       "➕",
+       "Seguir"
+      ]
+     ]
+    },
+    "motivo": "quita «Gracias por cocinar estas veinticuatro recetas con nosotros.» (cierra la serie) y «¡Feliz Navidad!»; rótulo «Síguenos» + «para más recetas de Navidad» (era «¡Feliz Navidad!» + «Gracias por cocinar estas 24 recetas con nosotros»)"
+   }
+  ]
+ },
+ "corta": {
+  "escenas": [
+   {
+    "de": 7,
+    "motivo": "la bechamel de Jubany, entera (voz, rótulo y chips como en el feed)"
+   },
+   {
+    "de": 8,
+    "cambia": {
+     "chips": [
+      [
+       "🍖",
+       "carne del cocido + sofrito"
+      ],
+      [
+       "🥄",
+       "<span>+ <b>2</b> cdas. de bechamel</span>"
+      ]
+     ]
+    },
+    "motivo": "limpiar la carne, sofrito y brandy (escenas 4–6) no están: la carne del cocido y el sofrito, en un chip"
+   },
+   {
+    "de": 10,
+    "voz": {
+     "toma": 10,
+     "texto": "Pon una cucharada de relleno en cada placa y enróllala."
+    },
+    "cambia": {
+     "chips": [
+      [
+       "🍝",
+       "placas cocidas, sobre un paño"
+      ],
+      [
+       "🥄",
+       "<span><b>1</b> cucharada por placa</span>"
+      ]
+     ]
+    },
+    "motivo": "las placas (escena 9) no están: pasan a un chip"
+   },
+   {
+    "de": 11
+   }
+  ]
+ }
+}
