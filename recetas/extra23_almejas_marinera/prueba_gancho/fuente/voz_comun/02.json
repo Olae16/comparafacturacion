@@ -1,0 +1,75 @@
+{
+ "key": "a3fc9db612986e8d1388d768e343b75bb346263e",
+ "tkey": "c47f498c0b8c6760a2a52eecb798a4dc176e616b",
+ "words": [
+  {
+   "w": "Almejas",
+   "start": 0.0,
+   "end": 0.557
+  },
+  {
+   "w": "a",
+   "start": 0.615,
+   "end": 0.639
+  },
+  {
+   "w": "la",
+   "start": 0.685,
+   "end": 0.755
+  },
+  {
+   "w": "marinera.",
+   "start": 0.801,
+   "end": 1.393
+  },
+  {
+   "w": "Primero,",
+   "start": 1.7,
+   "end": 2.246
+  },
+  {
+   "w": "púrgalas;",
+   "start": 2.28,
+   "end": 3.233
+  },
+  {
+   "w": "aunque",
+   "start": 3.448,
+   "end": 3.669
+  },
+  {
+   "w": "vengan",
+   "start": 3.715,
+   "end": 3.994
+  },
+  {
+   "w": "limpias,",
+   "start": 4.052,
+   "end": 4.563
+  },
+  {
+   "w": "pueden",
+   "start": 4.621,
+   "end": 4.946
+  },
+  {
+   "w": "traer",
+   "start": 4.993,
+   "end": 5.225
+  },
+  {
+   "w": "arena.",
+   "start": 5.271,
+   "end": 6.177
+  }
+ ],
+ "chars": 0,
+ "empalme": {
+  "feed": "02.mp3",
+  "pieza": "pieza_02.mp3",
+  "cortes": [
+   1.7,
+   3.91
+  ]
+ }
+}

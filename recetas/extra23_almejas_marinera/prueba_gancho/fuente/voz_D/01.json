@@ -1,0 +1,27 @@
+{
+ "key": "df4f4598e987f845e1fa802ff6c9c70e5850ad75",
+ "tkey": "e7dc90f7ae2efa46a19108df6afbbabf021c5cb4",
+ "words": [
+  {
+   "w": "¿Eres",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "de",
+   "start": 0.348,
+   "end": 0.406
+  },
+  {
+   "w": "mojar",
+   "start": 0.441,
+   "end": 0.673
+  },
+  {
+   "w": "pan?",
+   "start": 0.731,
+   "end": 1.347
+  }
+ ],
+ "chars": 19
+}

@@ -1,0 +1,37 @@
+{
+ "key": "cdc3ef8925c1cd4062981909a4ef00e036429500",
+ "tkey": "a0039c19583e764e28927944ea0e92d9b2f9f176",
+ "words": [
+  {
+   "w": "Cinco",
+   "start": 0.0,
+   "end": 0.395
+  },
+  {
+   "w": "minutos",
+   "start": 0.43,
+   "end": 0.778
+  },
+  {
+   "w": "tapadas,",
+   "start": 0.836,
+   "end": 1.358
+  },
+  {
+   "w": "a",
+   "start": 1.474,
+   "end": 1.533
+  },
+  {
+   "w": "fuego",
+   "start": 1.591,
+   "end": 1.823
+  },
+  {
+   "w": "fuerte.",
+   "start": 1.881,
+   "end": 2.322
+  }
+ ],
+ "chars": 38
+}

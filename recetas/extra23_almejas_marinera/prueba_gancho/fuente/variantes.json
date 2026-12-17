@@ -1,0 +1,49 @@
+{
+ "_comun": {
+  "scene_fix": {
+   "1": {"badge": "Lo primero", "title": "Púrgalas:<br>*pueden traer arena*", "titleSize": 96,
+         "vo": "Almejas a la marinera. Primero, púrgalas; aunque vengan limpias, pueden traer arena."}
+  }
+ },
+ "A": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "En una salsa<br>*espesa y roja*",
+   "sub": "almejas a la marinera",
+   "illus": {"type": "almejasG", "v": "A"},
+   "sfx": [{"type": "sizzle", "t": 0.0, "dur": 2.4, "gain": 0.22}, {"type": "pour", "t": 0.3, "dur": 1.0, "gain": 0.22}, {"type": "ding", "t": 1.6, "gain": 0.22}],
+   "vo": "En una salsa espesa y roja."
+  }
+ },
+ "B": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "El error que las deja<br>*llenas de arena*",
+   "titleSize": 100,
+   "sub": "almejas a la marinera",
+   "illus": {"type": "almejasG", "v": "B"},
+   "sfx": [{"type": "sizzle", "t": 0.0, "dur": 2.4, "gain": 0.2}, {"type": "clink", "t": 0.85, "gain": 0.3}, {"type": "whoosh", "t": 1.2, "gain": 0.25}],
+   "vo": "El error que las deja llenas de arena."
+  }
+ },
+ "C": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "<span class='n'>5 min</span> tapadas,<br>*a fuego fuerte*",
+   "sub": "almejas a la marinera",
+   "illus": {"type": "almejasG", "v": "C"},
+   "sfx": [{"type": "clink", "t": 0.05, "gain": 0.3}, {"type": "whoosh", "t": 0.3, "gain": 0.28}, {"type": "sizzle", "t": 0.4, "dur": 2.0, "gain": 0.25}],
+   "vo": "Cinco minutos tapadas, a fuego fuerte."
+  }
+ },
+ "D": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "¿Eres de<br>*mojar pan*?",
+   "sub": "almejas a la marinera",
+   "illus": {"type": "almejasG", "v": "D"},
+   "sfx": [{"type": "sizzle", "t": 0.0, "dur": 2.4, "gain": 0.22}, {"type": "whoosh", "t": 0.15, "gain": 0.25}, {"type": "pop", "t": 1.3, "gain": 0.28}],
+   "vo": "¿Eres de mojar pan?"
+  }
+ }
+}

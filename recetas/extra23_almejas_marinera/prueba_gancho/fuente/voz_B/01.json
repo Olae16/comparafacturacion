@@ -1,0 +1,47 @@
+{
+ "key": "4fba0d2e2a2e4b76dc2de8d5ed7c20c365ed7f00",
+ "tkey": "c6416f409de660a9fdc940adb020110cf2e06fd4",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "error",
+   "start": 0.221,
+   "end": 0.464
+  },
+  {
+   "w": "que",
+   "start": 0.522,
+   "end": 0.592
+  },
+  {
+   "w": "las",
+   "start": 0.639,
+   "end": 0.755
+  },
+  {
+   "w": "deja",
+   "start": 0.801,
+   "end": 1.022
+  },
+  {
+   "w": "llenas",
+   "start": 1.045,
+   "end": 1.312
+  },
+  {
+   "w": "de",
+   "start": 1.347,
+   "end": 1.393
+  },
+  {
+   "w": "arena.",
+   "start": 1.416,
+   "end": 2.136
+  }
+ ],
+ "chars": 38
+}
