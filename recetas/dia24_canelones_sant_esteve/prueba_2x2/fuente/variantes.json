@@ -1,5 +1,5 @@
 {
- "_nota": "Prueba 2×2 (arranque × duración) de los canelones de Sant Esteve, versión Jubany (la del feed). Arranque: P (la fuente gratinada en tres cuartos con el canelón de delante levantado y abierto, en el fotograma 0) o M (dos manos enrollan un canelón; el plato entra a los 3,2 s). Duración: «larga» (todas las escenas del feed, sin las frases con fecha) o «corta» (lista de escenas del feed; con «voz», un trozo de frases enteras de una toma existente; «cambia» sustituye solo texto en pantalla). Rótulo, subtítulo, firma de Jubany y voz del arranque: los del feed, iguales en P y M; la voz, sin «la carne de la sopa del día uno y» (empalme local, 0 caracteres).",
+ "_nota": "Prueba 2×2 (arranque × duración) de los canelones de Sant Esteve, versión Jubany (la del feed). Arranque: P (la fuente gratinada en tres cuartos con el canelón de delante levantado y abierto, en el fotograma 0) o M (dos manos enrollan un canelón; el plato entra a los 3,2 s). Duración: «larga» (todas las escenas del feed, sin las frases con fecha) o «corta» (lista de escenas del feed; con «voz», un trozo de frases enteras de una toma existente; «cambia» sustituye solo texto en pantalla). Rótulo, subtítulo, firma de Jubany y voz del arranque: los del feed, iguales en P y M; la voz, sin «la carne de la sopa del día uno y» (toma nueva de esa frase, 83 caracteres).",
  "_comun": {
   "timing": {
    "hookLead": 0.0
@@ -7,17 +7,7 @@
   "badge": "Recetas de Navidad",
   "salida": "canelones",
   "minDurGancho": 6.5,
-  "vozGancho": [
-   [
-    0,
-    1.6
-   ],
-   [
-    3.605,
-    6.85
-   ]
-  ],
-  "_vozGancho": "toma 01 del feed: 0–1,60 s «Canelones de Sant Esteve con la» + 3,605 s–fin «bechamel de Nandu Jubany: su secreto es la cebolla.»; cortes en el silencio antes de «carne» y en la oclusión de la «b» de «bechamel»"
+  "_vozGancho": "toma nueva y entera (voz_gancho.py): «Canelones de Sant Esteve con la bechamel de Nandu Jubany: su secreto es la cebolla.»; el empalme de la toma 01 del feed se descartó (ráfaga de ~30 ms tras el corte)"
  },
  "P": {
   "illus": {

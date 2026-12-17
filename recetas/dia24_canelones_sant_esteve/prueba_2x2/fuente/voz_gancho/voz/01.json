@@ -1,0 +1,88 @@
+{
+ "key": "f217b613ac389093e565e8de11781d203185c778",
+ "tkey": "93091e4ed1c930cc59f04a4fe4a627b9e2b4defe",
+ "words": [
+  {
+   "w": "Canelones",
+   "start": 0.0,
+   "end": 0.527
+  },
+  {
+   "w": "de",
+   "start": 0.557,
+   "end": 0.606
+  },
+  {
+   "w": "Sant",
+   "start": 0.655,
+   "end": 0.842
+  },
+  {
+   "w": "Esteve",
+   "start": 0.911,
+   "end": 1.206
+  },
+  {
+   "w": "con",
+   "start": 1.245,
+   "end": 1.364
+  },
+  {
+   "w": "la",
+   "start": 1.403,
+   "end": 1.452
+  },
+  {
+   "w": "bechamel",
+   "start": 1.501,
+   "end": 1.885
+  },
+  {
+   "w": "de",
+   "start": 1.944,
+   "end": 2.003
+  },
+  {
+   "w": "Nandu",
+   "start": 2.062,
+   "end": 2.327
+  },
+  {
+   "w": "Jubany:",
+   "start": 2.386,
+   "end": 2.928
+  },
+  {
+   "w": "su",
+   "start": 3.025,
+   "end": 3.153
+  },
+  {
+   "w": "secreto",
+   "start": 3.212,
+   "end": 3.625
+  },
+  {
+   "w": "es",
+   "start": 3.644,
+   "end": 3.684
+  },
+  {
+   "w": "la",
+   "start": 3.753,
+   "end": 3.831
+  },
+  {
+   "w": "cebolla.",
+   "start": 3.881,
+   "end": 4.582
+  }
+ ],
+ "chars": 83,
+ "tempo": {
+  "atempo": 1.18,
+  "max_pause": 0.26,
+  "orig_dur": 6.177,
+  "new_dur": 4.582
+ }
+}

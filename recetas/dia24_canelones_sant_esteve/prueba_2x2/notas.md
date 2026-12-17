@@ -8,7 +8,7 @@ queda. Dos variables cruzadas:
 
 - **Arranque:** P (el plato terminado en el fotograma 0) o M (dos manos enrollan un canelón; el plato entra a los 3,2 s).
   P y M llevan el **mismo rótulo** («Canelones / de *Sant Esteve*» · «con la bechamel / de Nandu Jubany» · «Can Jubany,
-  Calldetenes (**1** estrella Michelin)», los del feed, sin tocar) y la **misma frase de voz**. Solo cambia el arranque
+  Calldetenes (**1** estrella Michelin)», los del feed, sin tocar) y la **misma frase de voz** (la del feed sin «la carne de la sopa del día uno», en una toma nueva). Solo cambia el arranque
   visual (0–3,2 s).
 - **Duración:** corta (42,8 s) o larga (109,47 s, la del feed sin las frases con fecha).
 - Las dos cortas son idénticas desde la escena 2; las dos largas, también (ver «Control»).
@@ -18,8 +18,8 @@ queda. Dos variables cruzadas:
   Jubany». Rótulos, firma, escena de la bechamel (voz, cifras y chips) y resumen: los del feed, sin tocar.
 
 Método: copia del de `../../extra22_pastel_cabracho_arzak/prueba_2x2/` y `../../dia21_cochinillo_asado/prueba_2x2/`
-(construir.py, recorte.py, control.py, miniatura.cjs, mismas reglas). Novedad: `recorte.empalme()` para la voz del gancho
-(ver «Voz»). No se ha tocado nada fuera de esta subcarpeta.
+(construir.py, recorte.py, control.py, miniatura.cjs, mismas reglas). Novedad: la voz del gancho es una toma nueva de
+la frase sin la fecha (ver «Voz»). No se ha tocado nada fuera de esta subcarpeta.
 
 | | Feed | P · corta | P · larga | M · corta | M · larga |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Método: copia del de `../../extra22_pastel_cabracho_arzak/prueba_2x2/` y `../..
 | Plato terminado visible | 0,00 s | **0,00 s** | **0,00 s** | **3,20 s** | **3,20 s** |
 | Voz desde | 0,05 s | 0,00 s | 0,00 s | 0,00 s | 0,00 s |
 | Primer corte | — | **0,90 s** | **0,90 s** | **0,90 s** | **0,90 s** |
-| Sonoridad / pico real | −14,1 LUFS / −1,8 dBTP | **−14,1 / −1,9** | **−14,2 / −1,7** | **−14,1 / −2,0** | **−14,2 / −1,9** |
+| Sonoridad / pico real | −14,1 LUFS / −1,8 dBTP | **−14,1 / −2,0** | **−14,1 / −1,9** | **−14,1 / −2,0** | **−14,1 / −1,9** |
 | Formato | | 1080×1920, 30 fps, AAC 192k | ídem | ídem | ídem |
 
 ## Fotograma 0 y primeros segundos
@@ -69,7 +69,7 @@ Escenas del feed: 1 gancho · 2 ingredientes · 3 «Primero, el truco» · 4 lim
 
 | Escena del feed | corta | larga |
 |---|---|---|
-| 1 gancho | **arranque P o M** (voz del feed sin la fecha, ver «Voz») | **arranque P o M** (ídem) |
+| 1 gancho | **arranque P o M** (la frase del feed sin la fecha, toma nueva, ver «Voz») | **arranque P o M** (ídem) |
 | 2 ingredientes | — | entera |
 | 3 el truco | — | trozo: «Primero, el truco: la carne ya está cocida.» (fuera «El jarrete, la gallina y la pilota del día uno solo necesitan sofrito y bechamel.»; el chip sigue diciendo «ya cocida: sofrito y bechamel») |
 | 4 limpia la carne | — | entera |
@@ -99,17 +99,38 @@ Escenas del feed: 1 gancho · 2 ingredientes · 3 «Primero, el truco» · 4 lim
 
 - Gloria (`HIboPuuVSCxtUQGPBv0v`), tomas del feed (ya aceleradas con `../jubany/tempo.py`), enteras o en trozos.
 - **Gancho:** la toma 01 del feed decía «Canelones de Sant Esteve con la carne de la sopa del día uno y la bechamel de Nandu
-  Jubany: su secreto es la cebolla.» «Del día uno» es una fecha de la serie, así que se **empalman dos tramos de la misma
-  toma** (`recorte.empalme`): 0–1,60 s «Canelones de Sant Esteve con la» + 3,605 s–fin «bechamel de Nandu Jubany: su
-  secreto es la cebolla.» → **«Canelones de Sant Esteve con la bechamel de Nandu Jubany: su secreto es la cebolla.»**
-  (4,83 s). Los cortes se eligieron mirando la energía cada 5 ms (las marcas de palabra de ElevenLabs van desplazadas
-  ±50 ms en esta toma): el primero en el silencio de la oclusión de la «c» de «carne» (1,56–1,63 s, energía ≤ 0,003); el
-  segundo en la oclusión de la «b» de «bechamel» (3,60–3,625 s), así que la «b» queda entera. Fundidos de 12 ms. No lo he
-  podido escuchar (no hay salida de audio en la nube): **conviene que el dueño oiga los 2 primeros segundos** antes de
-  publicar. Si no suena natural, la alternativa es una toma nueva de esa frase (84 caracteres).
+  Jubany: su secreto es la cebolla.» «Del día uno» es una fecha de la serie. **Versión vigente: una toma NUEVA y entera**
+  de **«Canelones de Sant Esteve con la bechamel de Nandu Jubany: su secreto es la cebolla.»** (`fuente/voz_gancho.py`:
+  misma voz y ajustes que el feed, mismo modelo, `next_text` = la voz de la escena 2 del feed; luego
+  `fuente/voz_gancho/tempo.py`, copia de `../jubany/tempo.py`, con el mismo `atempo` 1,18 que el feed: 6,18 → 4,58 s). Las
+  dos tomas, la original y la tratada, se guardan en `fuente/voz_gancho/voz_orig/` y `fuente/voz_gancho/voz/`.
+  - **Primera versión, descartada:** un empalme local de dos tramos de la toma 01 del feed (`recorte.empalme`, 0
+    caracteres): 0–1,60 s «Canelones de Sant Esteve con la» + 3,605 s–fin «bechamel…». En la revisión salió una
+    **ráfaga de ≈ 30 ms a 1,776–1,806 s**, justo después del corte, con saltos entre muestras de hasta 35.700 (a 16 kHz).
+    Como no se podía escuchar para descartar un chasquido, se sustituyó por la toma nueva.
+  - **Saltos entre muestras, primeros 4 s** (máximo de |x[n+1] − x[n]|, mono, 16 kHz, `ffmpeg -t 4 … s16le`):
+
+    | | máximo 0–4 s | dónde | 1,75–1,83 s (la ráfaga del empalme) | percentil 99,9 |
+    |---|---|---|---|---|
+    | feed | 31.044 | 3,86 s, la «ch» de «bechamel» | 15.687 | 15.458 |
+    | empalme descartado (P corta) | 35.772 | 1,79 s, justo tras el corte | ≈ 35.700 | 15.346 |
+    | P corta | 27.860 | 2,40 s, la «J» de «Jubany» | 6.534 | 16.118 |
+    | P larga | 27.656 | 1,64 s, la «b» de «bechamel» | 6.367 | 16.039 |
+    | M corta | 27.856 | 2,40 s, la «J» de «Jubany» | 6.385 | 16.314 |
+    | M larga | 27.589 | 2,40 s, la «J» de «Jubany» | 6.365 | 16.137 |
+
+    La ráfaga desaparece: la ventana de 1,75–1,83 s baja de ≈ 35.700 a ≈ 6.400. Los picos que quedan vienen todos de la
+    voz (`vo.wav` del build; los efectos no pasan de 4.500 en los primeros 4 s) y son ráfagas de consonante dentro de
+    palabras de una toma entera, sin cortes: la «b» de «bechamel» (≈ 25 ms) y la «J» de «Jubany» (≈ 13 ms). El feed tiene
+    el mismo tipo de pico en su «bechamel» (31.044). Medido igual en las dos tomas sueltas, antes de mezclar: «bechamel»,
+    25.938 en la del feed y 21.881 en la nueva; «Jubany», 8.316 y 19.239. La nueva pronuncia la «J» y la «s» de «secreto»
+    con más fuerza. Ojo: en los primeros 3,75 s el feed no pasa de 15.687, pero es porque en ese tramo dice «…la carne de la
+    sopa del día uno…»; su «Jubany» y su «secreto» llegan después de los 4 s.
 - `construir.py P|M corta|larga … --voz-seca` (pasa `build.py --voz-seca`), antes de renderizar: **«se gastarían 0
-  caracteres»** en las cuatro. Las tomas enteras se validan con su clave de caché del feed; trozos y empalme, en local.
-- **Caracteres gastados: 0** (objetivo ≤ 150).
+  caracteres»** en las cuatro (la toma del gancho ya estaba generada). Antes de generarla, `voz_gancho.py --voz-seca`:
+  **«se generaría 01.mp3 (83 caracteres)»**. Las tomas enteras del feed se validan con su clave de caché del feed; los
+  trozos, en local.
+- **Caracteres gastados: 83** (la toma nueva del gancho; objetivo ≤ 150).
 
 ## Control de calidad (`control/`)
 
@@ -118,16 +139,17 @@ Escenas del feed: 1 gancho · 2 ingredientes · 3 «Primero, el truco» · 4 lim
   (cálidos y claros, o muy claros; el fondo verde y sus luces desenfocadas no llegan). **Máximo: 0 % en las cuatro, en
   todo el vídeo** (el feed, también 0 %). El arranque se revisó además cada 0,1 s (66 fotogramas por variante, P y M): 0 %.
 - `comparacion_0_5s.jpg`: feed, P y M en 0 / 0,5 / 1 / 1,5 / 2 / 2,5 / 3 / 3,5 / 4 / 5 s.
-- **P = M desde la escena 2** (`control.json`, diferencia media de píxeles en 7 instantes): cortas, 0,0 en todos; largas,
-  0,0 desde 36,7 s y 0,2–0,3 a 7,0 / 9,5 / 12,5 s (ruido de compresión H.264 de los fotogramas que se codifican con
-  referencia al arranque, como en el arroz y el cochinillo).
+- **P = M desde la escena 2** (`control.json`, diferencia media de píxeles en 7 instantes): largas, 0,0 en todos; cortas,
+  0,0 salvo 0,07 y 0,11 a 9,5 y 12,5 s (ruido de compresión H.264 de los fotogramas que se codifican con referencia al
+  arranque, como en el arroz y el cochinillo).
 - **Plano común del arranque (3,2–6,5 s):** el dibujo es idéntico en P y M (fotograma suelto renderizado sin vídeo, a 4,6 s:
   las únicas diferencias están en el antialias de los bordes de las letras del rótulo, 0,2 de media); en el vídeo, 0,6–0,7.
 - **Fotogramas 0, 1 y 2 distintos:** P 35,8 / 33,4 y M 34,5 / 13,7 de diferencia media (el feed: 6,5 / 1,9).
 - **Sin fechas:** `receta.json` de las cuatro, revisados con una expresión regular («día N», «día uno», «24 recetas»,
   «veinticuatro», «mañana», «Nochebuena», «esta noche», «Feliz Navidad», 24/25/26): ninguna coincidencia en textos ni voces.
 - **Masterizado:** copia literal de `dia19_merluza_salsa_verde/master.py` (≈ −14 LUFS, pico real ≤ −1 dBTP): P corta
-  −14,1 LUFS / −1,9 dBTP; P larga −14,2 / −1,7; M corta −14,1 / −2,0; M larga −14,2 / −1,9.
+  −14,1 LUFS / −2,0 dBTP; P larga −14,1 / −1,9; M corta −14,1 / −2,0; M larga −14,1 / −1,9 (render con la toma nueva del
+  gancho; con el empalme salían −14,1/−1,9, −14,2/−1,7, −14,1/−2,0 y −14,2/−1,9).
 - El cierre de la larga se rehízo una vez: con el título en dos líneas («Más recetas / de Navidad») el bodegón pequeño lo
   tapaba; se dejó en una línea («Síguenos») y se volvió a renderizar la P larga (la M larga ya salió con el arreglo).
 

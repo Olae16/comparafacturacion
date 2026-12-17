@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = os.path.abspath(os.path.join(HERE, '..', '..', 'jubany'))   # el reel del feed: la versión Jubany
 PLANT = os.path.abspath(os.path.join(BASE, '..', '..', 'plantilla'))
 sys.path.insert(0, HERE)
-from recorte import fragmento, empalme
+from recorte import fragmento
 
 var, dur, work = sys.argv[1], sys.argv[2], os.path.abspath(sys.argv[3])
 ALL = json.load(open(os.path.join(HERE, 'variantes.json')))
@@ -37,8 +37,12 @@ h = copy.deepcopy(F['scenes'][0])
 h['badge'] = C['badge']; h['sfx'] = V['sfx']; h['minDur'] = C['minDurGancho']
 h['illus'] = {**V['illus'], 'firma': h['illus']['firma'], 'top': h['illus']['top']}   # la firma de Jubany, tal cual el feed
 R['scenes'] = [h]
-# voz del gancho: la toma 01 del feed sin «la carne de la sopa del día uno y» (fecha de la serie): empalme local de dos trozos
-h['vo'] = empalme(os.path.join(BASE, 'voz', '01.mp3'), C['vozGancho'], os.path.join(vz, '01.mp3'))
+# voz del gancho: la del feed sin «la carne de la sopa del día uno y» (fecha de la serie). Toma NUEVA y entera de esa frase
+# (voz_gancho.py, 83 caracteres, misma voz y ajustes, mismo tempo.py); sustituye al empalme local de dos trozos de la toma
+# 01 del feed (recorte.empalme), que dejaba una ráfaga de ~30 ms justo después del corte.
+GV = os.path.join(HERE, 'voz_gancho', 'voz', '01')
+for ext in ('mp3', 'json'): shutil.copy(f'{GV}.{ext}', os.path.join(vz, f'01.{ext}'))
+h['vo'] = ' '.join(w['w'] for w in json.load(open(GV + '.json'))['words'])
 assert 'día' not in h['vo'] and 'sopa' not in h['vo'], h['vo']
 for n, e in enumerate(L, start=2):
     s = copy.deepcopy(F['scenes'][e['de'] - 1]); s.update(e.get('cambia', {}))
@@ -56,7 +60,8 @@ for f in ('custom.css', 'music.py'): shutil.copy(os.path.join(BASE, f), work)
 spec = importlib.util.spec_from_file_location('build', os.path.join(PLANT, 'build.py'))
 B = importlib.util.module_from_spec(spec); spec.loader.exec_module(B)
 _tts = B.tts
-TROZO = {1} | {i + 1 for i, s in enumerate(R['scenes']) if s.get('_trozo')}
+TROZO = {1} | {   # 1: la toma nueva del gancho, ya generada (voz_gancho.py): no se vuelve a pedir
+    i + 1 for i, s in enumerate(R['scenes']) if s.get('_trozo')}
 ORIG = {1: 1, **{n: e['de'] for n, e in enumerate(L, start=2)}}   # escena de la versión -> escena del feed
 def tts(voice_id, text, prev_text, next_text, out_mp3, out_json, settings=None):
     n = int(os.path.basename(out_mp3)[:2])
