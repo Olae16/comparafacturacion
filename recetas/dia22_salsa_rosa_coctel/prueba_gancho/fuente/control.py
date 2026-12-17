@@ -5,6 +5,8 @@
   azul oscuro con burbujas que se mueven: «fondo» = mediana por píxel de 15 fotogramas del feed
   repartidos por todo el vídeo; contenido = lo que se aparta de ese fondo más de 40 (escala 0–255) en algún canal
 - comparación lado a lado 0–5 s: feed, A, B, C, D
+- tira 0–3 s (cada 0,5 s) de A, B, C y D, una al lado de otra (columnas), y diferencia media entre los fotogramas 0
+  de cada par de variantes (lo distintos que son los arranques)
 - duración, sonoridad integrada y pico real de cada mp4
 """
 import os, sys, subprocess, json, re
@@ -72,5 +74,12 @@ rows = [sheet([frame(V[k], t) for t in ts], len(ts), 220) for k in V]
 C = Image.new('RGB', (rows[0].width, sum(r.height for r in rows) + 40), 'white'); y = 0
 for r in rows: C.paste(r, (0, y)); y += r.height + 10
 C.save(os.path.join(OUT, 'comparacion_0_5s.jpg'), quality=88)
+ts3 = [0, .5, 1, 1.5, 2, 2.5, 3]; w3 = 240; h3 = int(w3 * 1920 / 1080)
+T3 = Image.new('RGB', (4 * w3 + 3 * 12, len(ts3) * h3 + (len(ts3) - 1) * 6), 'white')
+for c, k in enumerate('ABCD'):
+    for r, t in enumerate(ts3): T3.paste(Image.fromarray(frame(V[k], t)).resize((w3, h3)), (c * (w3 + 12), r * (h3 + 6)))
+T3.save(os.path.join(OUT, 'tira_0_3s.jpg'), quality=86)
+F0 = {k: frame(V[k], 0).astype(int) for k in 'ABCD'}
+rep['dif_fotograma0_entre_variantes'] = {a + b: round(float(np.abs(F0[a] - F0[b]).mean()), 2) for i, a in enumerate('ABCD') for b in 'ABCD'[i + 1:]}
 json.dump(rep, open(os.path.join(OUT, 'control.json'), 'w'), indent=1, ensure_ascii=False)
 print(json.dumps(rep, indent=1, ensure_ascii=False))

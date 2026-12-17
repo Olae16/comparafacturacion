@@ -29,20 +29,42 @@ Nadie nombrado en ningún arranque. Solo D lleva pregunta (rótulo, voz y pie).
 - **D:** pregunta sobre un ingrediente que la receta lleva (2 cucharadas de zumo de naranja, escena 7). No pregunto por «el
   secreto», porque la escena 2 lo contesta literalmente («El secreto es el equilibrio…») y la favorecería.
 
-## Primeros 3 s (los cuatro con la copa TERMINADA, modo «final» del feed: lechuga, gambas brillantes, salsa rosa cremosa)
+## Primeros 3 s: cuatro planos distintos (retoque tras la revisión)
 
-El feed arranca con la cuchara vertiendo salsa y una gamba que cae sobre la salsa.
-- **A:** macro (×1,10 → ×1,15, giro leve): una gamba grande baja, **se moja** en la salsa (0–0,75 s) y sale cubierta de
-  salsa, con una gota (1,0–1,9 s).
-- **B:** copa **inclinada** (−7° → −4°): una **cuchara** vacía se hunde en la salsa (0–0,8 s) y sale con una cucharada espesa
-  y una gota (1,05–1,95 s).
-- **C:** **travelling lateral** (de +60 px a −10 px, ×1,00 → ×1,07, giro 5° → 1°): una gamba grande baja y **se cuelga del
-  borde**, delante, con rebote (0,15–1,35 s).
-- **D:** **media naranja** encima que gotea zumo sobre la salsa (5 gotas, 0,1–1,4 s) y se va; el gajo de limón del borde pasa
-  a ser **de naranja** y entra por la izquierda (0,9–1,6 s); ×1,14 → ×1,04 con giro −3° → 3°.
+La revisión devolvió que A, C y D arrancaban casi con el mismo plano: la misma copa, el mismo encuadre y el mismo
+ángulo. Se han rehecho **solo los planos de arranque** (`fuente/gancho_extra.js`, `ILL.copaG`). Rótulos, voces, efectos y
+todo desde la escena 2 siguen igual, y el primer corte y la duración no cambian. En A, B y D el dibujo se funde a
+transparente por arriba (y≈600–660, bajo el título) y por abajo (≈1440–1550, sobre la píldora). Así no cruza ningún texto.
 
-Diferencia media entre fotogramas (0–255, `control/control.json`): 0→1 s A 14,3 · B 12,6 · C 13,7 · D 9,7 (feed 12,9);
-1→2 s A 8,2 · B 7,3 · C 10,2 · D 9,7 (feed 8,5). Fotogramas 0, 1 y 2 distintos en las cuatro (`control/comparacion_0_5s.jpg`).
+- **A · macro:** el montón de salsa rosa llena el encuadre (≈920 × 640 px): cúpula con degradado de volumen, surcos de
+  salsa espesa, un rizo, brillos y puntitos de cebollino. Detrás asoman lechuga y dos gambas. Una gamba grande (×2,6)
+  **baja y se moja** (0–0,75 s), recortada por la superficie, con anillos en la salsa, y **sale cubierta** de salsa, con
+  una gota que cae (1,0–1,9 s). La cámara se acerca de ×1,00 a ×1,05 con un giro de +1,5° a −1,5°.
+- **B · picado cenital:** la copa vista **desde arriba**, un círculo de 840 px: cristal, lechuga, 14 gambas en corona
+  (4 colgando del borde), un gajo de limón y la salsa en el centro con espiral y brillo. El plato gira de −8° a +8°. La
+  **cuchara**, vista desde arriba, **se hunde** en la salsa (0–0,8 s), con la salsa tapando el cazo y anillos alrededor, y
+  sale **llena de salsa espesa** (1,05–1,95 s), dejando un hueco y soltando una gota.
+- **C · lateral bajo:** la **copa entera y grande** (×1,2, 860 px de ancho), con el borde aplanado (ry 16 en vez de 74) como
+  vista a ras de mesa, y la línea de la mesa bajo el pie. **Gambas colgando del borde** por delante (tres fijas más las
+  dos de los lados); una más cae (0,1–0,95 s) y se engancha con rebote. Paneo de −12 a +6 px y subida de 30 px, sin zoom
+  (con zoom, las gambas colgadas tocaban el borde).
+- **D · primer plano de la naranja:** **media naranja** grande (×2,45, ≈540 px) con el corte hacia abajo, que **se
+  exprime**: se aplasta y se ensancha a pulsos y se tuerce. Cae un chorrito de zumo, hay **14 gotas** en el aire (ya en el
+  fotograma 0), salpicaduras a los lados y anillos en la salsa. Debajo, la parte de arriba de la copa (salsa, gambas y el
+  gajo de **naranja** en el borde) se funde por abajo. La cámara se acerca de ×1,00 a ×1,05.
+
+Lo que se ve en el **fotograma 0** (también la miniatura):
+A, el montón de salsa brillante con la gamba encima, a punto de mojarse.
+B, la copa redonda desde arriba con la cuchara vacía sobre la salsa.
+C, la copa entera de lado con las gambas colgando.
+D, la media naranja grande goteando sobre la copa.
+
+Diferencia media entre los fotogramas 0 de cada par (0–255; `control/control.json`, «dif_fotograma0_entre_variantes»):
+AB 29,7 · AC 39,2 · AD 33,7 · BC 30,7 · BD 35,8 · CD 36,9. Antes del retoque: AB 21,2 · AC 22,4 · **AD 18,8** · BC 19,8 ·
+BD 21,3 · CD 22,3. Estas cifras incluyen el título y el fondo, que son iguales en las cuatro.
+Diferencia entre fotogramas: 0→1 s A 12,5 · B 18,3 · C 13,7 · D 9,4 (feed 12,9); 1→2 s A 5,5 · B 14,0 · C 9,8 · D 6,0
+(feed 8,5). Los fotogramas 0, 1 y 2 son distintos en las cuatro (`control/tira_0_3s.jpg`: de 0 a 3 s cada 0,5 s, A, B, C y D
+en columnas).
 
 ## Escena 2 y siguientes (iguales en A–D)
 
@@ -52,9 +74,10 @@ Diferencia media entre fotogramas (0–255, `control/control.json`): 0→1 s A 1
   toma del feed (ffmpeg, corte en las pausas 3,84 s y 4,95 s con fundido de 30 ms; `fuente/voz_comun/09.*`). 0 caracteres.
 - **Cierre:** «Guárdala para Nochebuena» → «Guárdala para la próxima cena»; «Mañana, el día 23» → «Recetas de Navidad». La voz
   («Guarda el vídeo: las cantidades, en la descripción.») ya no tenía fechas.
-- Bordes (cada 0,5 s, banda 24 px, fondo = mediana de 15 fotogramas del feed): máximo 0,36–0,38 % en las cuatro, el mismo
-  nivel que el feed (0,37 %, burbujas del fondo en el cierre). Una primera versión de A (×1,27) tocaba el borde izquierdo con
-  la gamba colgada (3,6 %) y B (×1,12) un 0,7 %: se redujo el zoom y se volvió a renderizar.
+- Bordes (cada 0,5 s, banda de 24 px, fondo = mediana de 15 fotogramas del feed): tras el retoque, máximo A 0,37 % · B 0,36 % ·
+  C 0,38 % · D 0,36 %, el mismo nivel que el feed (0,37 %, por las burbujas del fondo). En la primera pasada del retoque, A
+  tocaba el borde derecho (3,1 % a 2,5 s, por el zoom de ×1,07 y el giro) y C también (4,5 % a 3 s, por el paneo y el zoom).
+  Se estrechó el montón de A y se dejó en ×1,05. En C se quitó el zoom y se acortó el paneo (0,54 % → 0,38 %).
 - Masterizado: copia literal de `dia19_merluza_salsa_verde/master.py`.
 
 ## Voz (ElevenLabs)
@@ -64,11 +87,14 @@ Diferencia media entre fotogramas (0–255, `control/control.json`): 0→1 s A 1
 - **Gastados: 149** (una toma por frase, ninguna descartada). Objetivo ≤ 150: cumplido. Escena 2: 0 (no se regeneró).
 - C cortaba a 3,10 s: su toma se aceleró ×1,07 (atempo, sin cambiar el tono) → corte a 2,95 s. 0 caracteres.
 
-## Miniaturas (fotograma 0 sin texto, 150 px)
+## Miniaturas (fotograma 0 sin texto, 150 px), rehechas en el retoque
 
-- `miniatura_A.png`: la copa más grande, montón de gambas y salsa; la que mejor se lee.
-- `miniatura_D.png` y `miniatura_C.png`: la copa entera con salsa y gambas; se leen bien (C con la gamba en el aire).
-- `miniatura_B.png`: **la más floja**: copa inclinada y más pequeña, y la cuchara vacía arriba a la derecha resta.
+- `miniatura_A.png`: el montón de salsa rosa llena media miniatura. Es la que más hambre da: se ve brillo y textura.
+- `miniatura_B.png`: un círculo verde con corona de gambas y la salsa en el centro. Se lee como «cóctel visto desde
+  arriba»; la cuchara se ve. Antes era la más floja; ahora es la más distinta.
+- `miniatura_C.png`: la copa entera de lado, con gambas por todo el borde. Se reconoce al instante como cóctel de gambas.
+- `miniatura_D.png`: la naranja arriba y la copa abajo. Se entiende «naranja sobre salsa rosa», aunque la copa queda más
+  pequeña que en A y C.
 
 ## Pies
 
@@ -83,9 +109,11 @@ python3 fuente/construir.py A /ruta/trabajo_A --voz-seca
 python3 fuente/construir.py A /ruta/trabajo_A          # reutiliza fuente/voz_A/01 (no gasta)
 cp /ruta/trabajo_A/dia22_salsa_rosa_coctel.mp4 salsarosa_A.mp4
 node fuente/miniatura.cjs /ruta/trabajo_A/build/data.json $PWD/miniatura_A.png
-python3 fuente/control.py control
+python3 fuente/control.py control   # también control/tira_0_3s.jpg
 ```
 
 ## Pendiente
 
-Nada pendiente: las cuatro variantes, pies, miniaturas y control están hechos antes del corte de las 06:45.
+Nada pendiente. El retoque de los arranques (A, B, C y D vueltos a renderizar con `master.py`, miniaturas, bordes y
+`control/tira_0_3s.jpg`) está hecho antes de la hora de corte. Voz nueva: **0 caracteres** (se reutilizan
+`fuente/voz_A..D/01` y `voz_comun/09`).
