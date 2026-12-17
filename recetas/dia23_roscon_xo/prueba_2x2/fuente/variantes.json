@@ -1,0 +1,169 @@
+{
+ "_nota": "Prueba 2×2 (arranque × duración) del roscón de Reyes XO. Arranque: P (el roscón en tres cuartos con una porción cortada que enseña la miga y el relleno, en el fotograma 0) o M (una mano forma el aro de masa; el plato entra a los 3,2 s). Duración: «larga» (todas las escenas del feed, sin las frases con fecha) o «corta» (lista de escenas del feed; con «voz», un trozo de frases enteras de una toma existente; «cambia» sustituye solo texto en pantalla). Rótulo, subtítulo, atribución y voz del arranque: los del feed, iguales en P y M.",
+ "_comun": {
+  "timing": {
+   "hookLead": 0.0
+  },
+  "badge": "Recetas de Navidad",
+  "salida": "roscon"
+ },
+ "P": {
+  "illus": {
+   "type": "rosP",
+   "instant": true
+  },
+  "sfx": [
+   {
+    "type": "whoosh",
+    "t": 0.0,
+    "gain": 0.5
+   },
+   {
+    "type": "whoosh",
+    "t": 0.9,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "knife",
+    "t": 4.7,
+    "gain": 0.3
+   }
+  ]
+ },
+ "M": {
+  "illus": {
+   "type": "rosM",
+   "instant": true
+  },
+  "sfx": [
+   {
+    "type": "pop",
+    "t": 0.05,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 0.9,
+    "gain": 0.3
+   },
+   {
+    "type": "whoosh",
+    "t": 3.2,
+    "gain": 0.3
+   },
+   {
+    "type": "knife",
+    "t": 4.7,
+    "gain": 0.3
+   }
+  ]
+ },
+ "larga": {
+  "escenas": [
+   {
+    "de": 2
+   },
+   {
+    "de": 3
+   },
+   {
+    "de": 4
+   },
+   {
+    "de": 5
+   },
+   {
+    "de": 6
+   },
+   {
+    "de": 7
+   },
+   {
+    "de": 8
+   },
+   {
+    "de": 9
+   },
+   {
+    "de": 10
+   },
+   {
+    "de": 11
+   },
+   {
+    "de": 12
+   },
+   {
+    "de": 13,
+    "voz": {
+     "toma": 13,
+     "texto": "Sígueme para no perderte la última."
+    },
+    "cambia": {
+     "sub": "Sígueme para más recetas de Navidad"
+    },
+    "motivo": "quita «Mañana, el día veinticuatro.»; rótulo sin «mañana»"
+   }
+  ]
+ },
+ "corta": {
+  "escenas": [
+   {
+    "de": 7,
+    "voz": {
+     "toma": 7,
+     "texto": "Haz una bola, abre un agujero en el centro y agrándalo mucho: al levar, se cierra."
+    },
+    "cambia": {
+     "chips": [
+      [
+       "🌙",
+       "<span>masa de brioche, levada la víspera</span>"
+      ],
+      [
+       "⭕",
+       "agujero bien grande"
+      ]
+     ]
+    },
+    "motivo": "la masa (escenas 3–6) no está: pasa a un chip; fuera «El día de Reyes, sácala una hora antes.»"
+   },
+   {
+    "de": 8,
+    "voz": {
+     "toma": 8,
+     "texto": "Píntalo con huevo y, en vez de fruta escarchada, pon dados de jengibre confitado y azúcar."
+    },
+    "cambia": {
+     "chips": [
+      [
+       "🫚",
+       "huevo, jengibre confitado, azúcar"
+      ],
+      [
+       "🔥",
+       "<span>horno: <b>200 ºC</b> y luego <b>180 ºC</b></span>"
+      ]
+     ]
+    },
+    "motivo": "el horno (escena 9) no está: pasa a un chip"
+   },
+   {
+    "de": 10,
+    "voz": {
+     "toma": 10,
+     "texto": "El toque XO: monta la nata muy fría con azúcar glas y, al final, añade la guayaba, un poco de jengibre rallado y una pizca de chile."
+    },
+    "motivo": "fuera «Que pique poco.» (frase entera)"
+   },
+   {
+    "de": 11
+   }
+  ]
+ }
+}
