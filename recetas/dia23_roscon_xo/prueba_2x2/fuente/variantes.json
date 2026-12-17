@@ -97,17 +97,6 @@
    },
    {
     "de": 12
-   },
-   {
-    "de": 13,
-    "voz": {
-     "toma": 13,
-     "texto": "Sígueme para no perderte la última."
-    },
-    "cambia": {
-     "sub": "Sígueme para más recetas de Navidad"
-    },
-    "motivo": "quita «Mañana, el día veinticuatro.»; rótulo sin «mañana»"
    }
   ]
  },
@@ -165,5 +154,6 @@
     "de": 11
    }
   ]
- }
+ },
+ "_nota_cierre": "La larga termina en el resumen (escena 12): sin el cierre del feed, porque «Sígueme para no perderte la última.» remite a la serie (decisión de la sesión coordinadora)."
 }

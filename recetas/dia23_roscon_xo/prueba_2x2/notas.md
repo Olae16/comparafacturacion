@@ -11,7 +11,7 @@ prueba. Las ve gente que no sigue la cuenta y pueden salir cualquier día: **sin
   voz**: la toma 01 del feed, entera: «Roscón de Reyes inspirado en el roscón XO que hizo famoso Dabiz Muñoz, el cocinero
   de DiverXO, tres estrellas Michelin. Guayaba, jengibre y un punto de chile. Guárdalo para Reyes.» Solo cambia el
   arranque visual (0–3,2 s).
-- **Duración:** corta (41,67 s) o larga (118,53 s, la del feed sin las frases con fecha).
+- **Duración:** corta (41,67 s) o larga (114,71 s, la del feed sin las frases con fecha y sin el cierre).
 - Las dos cortas son idénticas desde la escena 2 (11,53 s); las dos largas, también (ver «Control»).
 - Atribución: «inspirado en», las estrellas del cocinero y su restaurante, nunca del roscón; igual que el vídeo y el pie
   del feed.
@@ -22,13 +22,13 @@ Método: copia del de `../../extra22_pastel_cabracho_arzak/prueba_2x2/` y `../..
 | | Feed | P · corta | P · larga | M · corta | M · larga |
 |---|---|---|---|---|---|
 | Fichero | `../dia23_roscon_xo.mp4` | `roscon_P_corta.mp4` | `roscon_P_larga.mp4` | `roscon_M_corta.mp4` | `roscon_M_larga.mp4` |
-| Duración | 120,37 s | **41,67 s** | **118,53 s** | **41,67 s** | **118,53 s** |
-| Escenas | 13 | 5 | 13 | 5 | 13 |
+| Duración | 120,37 s | **41,67 s** | **114,71 s** | **41,67 s** | **114,71 s** |
+| Escenas | 13 | 5 | 12 | 5 | 12 |
 | Pasos numerados | 8 | 4 | 8 | 4 | 8 |
 | Plato terminado visible | 0,00 s | **0,00 s** | **0,00 s** | **3,20 s** | **3,20 s** |
 | Voz desde | 0,05 s | 0,00 s | 0,00 s | 0,00 s | 0,00 s |
 | Primer corte | — | **0,90 s** | **0,90 s** | **0,90 s** | **0,90 s** |
-| Sonoridad / pico real | −14,1 LUFS / −1,8 dBTP | **−14,1 / −1,8** | **−14,1 / −1,8** | **−14,1 / −1,7** | **−14,1 / −1,8** |
+| Sonoridad / pico real | −14,1 LUFS / −1,8 dBTP | **−14,1 / −1,8** | **−14,1 / −1,9** | **−14,1 / −1,7** | **−14,1 / −1,8** |
 | Formato | | 1080×1920, 30 fps, AAC | ídem | ídem | ídem |
 
 ## Fotograma 0 y primeros segundos
@@ -81,22 +81,19 @@ lima · 12 resumen · 13 cierre.
 | 10 chantilly | trozo: «El toque XO: monta la nata … y una pizca de chile.» (fuera «Que pique poco.») | entera |
 | 11 rellena | toma entera | entera |
 | 12 resumen | — | entera («Aquí lo tienes todo. Guárdalo para Reyes.»: sin fecha) |
-| 13 cierre | — | trozo: «Sígueme para no perderte la última.» (fuera «Mañana, el día veinticuatro.»); rótulo «Sígueme para más recetas de Navidad» (era «Sígueme: mañana, la última receta de Navidad») |
+| 13 cierre | — | — (fuera entero: «Sígueme para no perderte la última.» remite a la serie y «Mañana, el día veinticuatro.» es fecha; decisión de la sesión coordinadora). La larga acaba en el resumen, con todas las filas a la vista |
 
 - **Corta (0–11,53 arranque · 11,53 forma · 18,05 que vuelva a doblar · 23,92 chantilly · 32,77 rellena · 41,67 fin):**
   formar el aro, segundo levado con huevo, jengibre y azúcar, horno (chip), chantilly de guayaba y rellenar con lima.
   «Paso N de 4». Acaba en «Rellena y ralla lima» con el roscón relleno y el ✓. La masa queda en un chip («levada la
   víspera»); la receta entera, en el pie.
-- **Larga:** las 12 escenas del feed tras el arranque. Baja de 120,37 a 118,53 s por el recorte del cierre y el arranque
-  sin 0,05 s de entrada.
+- **Larga:** las escenas 2–12 del feed tras el arranque (sin el cierre). Baja de 120,37 a 114,71 s por el cierre y el
+  arranque sin 0,05 s de entrada.
 - Comprobado en los `receta.json` de las cuatro: ningún «Día N», «mañana», «veinticuatro» ni «Nochebuena» en rótulos,
   chips ni voces.
-- **Dudas que dejo apuntadas (no tocadas):** (1) «el día de Reyes» sigue en la voz y los chips de las escenas 3 y 7 de la
-  larga y en el resumen («Reyes: fuera 1 h; forma»): es el día en que se come el roscón, no una fecha de publicación; la
-  orden era quitar solo las frases con fecha. En el pie sí lo he quitado («Al día siguiente»), por la regla de «Reyes»
-  con día. (2) El cierre de la larga dice «Sígueme para no perderte la última.»: no tiene fecha, pero «la última» habla de
-  la serie; si molesta, se puede cortar la voz del cierre entera. (3) En la corta, la ilustración del paso «Forma» lleva
-  la esfera «1 h» del feed (era «fuera de la nevera 1 h antes», que ya no se dice).
+- **Decisiones tras la revisión de la sesión coordinadora:** «el día de Reyes» y «Guárdalo para Reyes» se quedan (son la
+  identidad del plato, no una fecha de publicación); el cierre de la larga se quita entero (ver tabla); la mano de M
+  queda como está. En la corta, la ilustración del paso «Forma» lleva la esfera «1 h» del feed (no tocado).
 
 ## Voz (ElevenLabs)
 
