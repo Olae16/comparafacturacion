@@ -1,0 +1,59 @@
+{
+ "key": "487814ae4ad43a7a8618f187f5ae960f224caf11",
+ "tkey": "a5bfdac1f99f3cdb579edcae75711b9fe591d48d",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.131
+  },
+  {
+   "w": "error",
+   "start": 0.192,
+   "end": 0.434
+  },
+  {
+   "w": "del",
+   "start": 0.495,
+   "end": 0.626
+  },
+  {
+   "w": "cerdo",
+   "start": 0.686,
+   "end": 0.949
+  },
+  {
+   "w": "a",
+   "start": 0.979,
+   "end": 1.01
+  },
+  {
+   "w": "la",
+   "start": 1.04,
+   "end": 1.1
+  },
+  {
+   "w": "naranja:",
+   "start": 1.151,
+   "end": 1.747
+  },
+  {
+   "w": "hacerlo",
+   "start": 2.059,
+   "end": 2.413
+  },
+  {
+   "w": "con",
+   "start": 2.463,
+   "end": 2.575
+  },
+  {
+   "w": "lomo.",
+   "start": 2.635,
+   "end": 3.392
+  }
+ ],
+ "chars": 50,
+ "tempo": 1.15,
+ "vo": "El error del cerdo a la naranja: hacerlo con lomo."
+}

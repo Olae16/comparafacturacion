@@ -1,0 +1,54 @@
+{
+ "key": "31bd97f0790ad6d72c2c0d63d18a7f32a8c7724e",
+ "tkey": "fba58d20e62e8d4ce6c0903a59f01c3e0a3ad42f",
+ "words": [
+  {
+   "w": "Jugosísima,",
+   "start": 0.0,
+   "end": 0.757
+  },
+  {
+   "w": "y",
+   "start": 0.777,
+   "end": 0.808
+  },
+  {
+   "w": "con",
+   "start": 0.868,
+   "end": 0.979
+  },
+  {
+   "w": "una",
+   "start": 1.04,
+   "end": 1.161
+  },
+  {
+   "w": "salsa",
+   "start": 1.202,
+   "end": 1.484
+  },
+  {
+   "w": "de",
+   "start": 1.524,
+   "end": 1.585
+  },
+  {
+   "w": "naranja",
+   "start": 1.636,
+   "end": 2.019
+  },
+  {
+   "w": "que",
+   "start": 2.07,
+   "end": 2.15
+  },
+  {
+   "w": "brilla.",
+   "start": 2.181,
+   "end": 2.948
+  }
+ ],
+ "chars": 50,
+ "tempo": 1.15,
+ "vo": "Jugosísima, y con una salsa de naranja que brilla."
+}
