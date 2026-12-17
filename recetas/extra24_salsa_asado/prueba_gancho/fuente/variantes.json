@@ -1,0 +1,138 @@
+{
+ "_comun": {
+  "scene_fix": {
+   "8": {
+    "vo": "Guarda el vídeo: las cantidades, en la descripción."
+   }
+  }
+ },
+ "A": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "Una salsa espesa<br>*y brillante*",
+   "sub": "salsa para el asado",
+   "illus": {
+    "type": "asadoG",
+    "v": "A"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0.0,
+     "dur": 2.2,
+     "gain": 0.15
+    },
+    {
+     "type": "pour",
+     "t": 0.0,
+     "dur": 1.5,
+     "gain": 0.26
+    },
+    {
+     "type": "ding",
+     "t": 1.4,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Una salsa espesa y brillante."
+  }
+ },
+ "B": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "El error: tirar<br>*lo de la bandeja*",
+   "sub": "salsa para el asado",
+   "illus": {
+    "type": "asadoG",
+    "v": "B"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0.0,
+     "dur": 1.6,
+     "gain": 0.26
+    },
+    {
+     "type": "whoosh",
+     "t": 1.55,
+     "gain": 0.25
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "dur": 2.2,
+     "gain": 0.12
+    }
+   ],
+   "vo": "El error: tirar lo de la bandeja."
+  }
+ },
+ "C": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "<span class='n'>1</span> cucharadita<br>*por cada 250 ml*",
+   "titleSize": 100,
+   "sub": "salsa para el asado",
+   "illus": {
+    "type": "asadoG",
+    "v": "C"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0.0,
+     "dur": 1.4,
+     "gain": 0.28
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "dur": 2.4,
+     "gain": 0.18
+    },
+    {
+     "type": "pop",
+     "t": 0.9,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Una cucharadita de maicena por cada vaso de caldo."
+  }
+ },
+ "D": {
+  "gancho": {
+   "badge": "Recetas de Navidad",
+   "title": "¿La haces con<br>*vino o con brandy*?",
+   "sub": "salsa para el asado",
+   "illus": {
+    "type": "asadoG",
+    "v": "D"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0.0,
+     "dur": 2.2,
+     "gain": 0.18
+    },
+    {
+     "type": "whoosh",
+     "t": 0.1,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 1.1,
+     "gain": 0.22
+    }
+   ],
+   "vo": "¿La haces con vino o con brandy?",
+   "titleSize": 92
+  }
+ }
+}

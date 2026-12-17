@@ -1,0 +1,42 @@
+{
+ "key": "cf6f4f6de0fe559e98fb8839f8782c555383ed81",
+ "tkey": "c24ee86ea564bb5f8c6e5d42ea7f4a76beb8b72a",
+ "words": [
+  {
+   "w": "¿La",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "haces",
+   "start": 0.279,
+   "end": 0.476
+  },
+  {
+   "w": "con",
+   "start": 0.534,
+   "end": 0.65
+  },
+  {
+   "w": "vino",
+   "start": 0.697,
+   "end": 0.906
+  },
+  {
+   "w": "o",
+   "start": 1.01,
+   "end": 1.068
+  },
+  {
+   "w": "con",
+   "start": 1.126,
+   "end": 1.231
+  },
+  {
+   "w": "brandy?",
+   "start": 1.277,
+   "end": 2.183
+  }
+ ],
+ "chars": 32
+}

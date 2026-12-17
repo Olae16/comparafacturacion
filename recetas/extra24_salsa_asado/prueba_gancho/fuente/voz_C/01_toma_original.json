@@ -1,0 +1,52 @@
+{
+ "key": "2824bdf0bb3ec9a937612d916e6ab912919939f6",
+ "tkey": "61c6c8d1b8dace78db4645b827141a2b070d1a26",
+ "words": [
+  {
+   "w": "Una",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "cucharadita",
+   "start": 0.255,
+   "end": 0.824
+  },
+  {
+   "w": "de",
+   "start": 0.871,
+   "end": 0.929
+  },
+  {
+   "w": "maicena",
+   "start": 0.987,
+   "end": 1.382
+  },
+  {
+   "w": "por",
+   "start": 1.428,
+   "end": 1.556
+  },
+  {
+   "w": "cada",
+   "start": 1.614,
+   "end": 1.811
+  },
+  {
+   "w": "vaso",
+   "start": 1.858,
+   "end": 2.067
+  },
+  {
+   "w": "de",
+   "start": 2.113,
+   "end": 2.171
+  },
+  {
+   "w": "caldo.",
+   "start": 2.218,
+   "end": 2.879
+  }
+ ],
+ "chars": 50
+}
