@@ -1,0 +1,57 @@
+{
+ "key": "662c09ccbebca66d869416de1f96318b4b420827",
+ "tkey": "7be1e9d01ae20c2a40f3b0876fa46042aa4d6b3f",
+ "words": [
+  {
+   "w": "Horno",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "w": "a",
+   "start": 0.406,
+   "end": 0.43
+  },
+  {
+   "w": "doscientos",
+   "start": 0.464,
+   "end": 0.917
+  },
+  {
+   "w": "grados,",
+   "start": 0.94,
+   "end": 1.405
+  },
+  {
+   "w": "y",
+   "start": 1.486,
+   "end": 1.556
+  },
+  {
+   "w": "bien",
+   "start": 1.602,
+   "end": 1.753
+  },
+  {
+   "w": "caliente",
+   "start": 1.811,
+   "end": 2.183
+  },
+  {
+   "w": "antes",
+   "start": 2.206,
+   "end": 2.415
+  },
+  {
+   "w": "de",
+   "start": 2.438,
+   "end": 2.485
+  },
+  {
+   "w": "meterlos.",
+   "start": 2.519,
+   "end": 3.437
+  }
+ ],
+ "chars": 61
+}

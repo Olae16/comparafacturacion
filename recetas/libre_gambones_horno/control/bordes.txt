@@ -1,0 +1,2 @@
+89 fotogramas (uno cada 0,5 s). Máximo de luminancia en los 40 px exteriores: 40/255. Fotogramas con algún píxel >60 en esa franja: 0
+Diferencia media de píxeles (luminancia): 0-1 s 11.8 · 1-2 s 10.6 · 0-2 s 16.7

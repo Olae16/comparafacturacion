@@ -1,0 +1,299 @@
+{
+  "slug": "gambones_horno",
+  "extra": true,
+  "name": "Gambones al horno",
+  "theme": "GH",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.15,
+    "hookLead": 0.0,
+    "endTail": 1.4
+  },
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.1
+    }
+  },
+  "music": {
+    "transpose": 1,
+    "bpm": 108,
+    "timbre": "pluck",
+    "bells": 0.2,
+    "pad": 0.55,
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "Jugosos<br>*en <span class='n'>8</span> minutos*",
+      "sub": "gambones al horno",
+      "illus": {
+        "type": "fuente",
+        "mode": "hook"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "sizzle",
+          "t": 0.0,
+          "dur": 2.4,
+          "gain": 0.28
+        },
+        {
+          "type": "ding",
+          "t": 0.05,
+          "gain": 0.22
+        },
+        {
+          "type": "pop",
+          "t": 0.9,
+          "gain": 0.25
+        }
+      ],
+      "vo": "Gambones al horno, jugosos en ocho minutos."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El error",
+      "title": "Un minuto de más…<br>*y son goma*",
+      "titleSize": 92,
+      "illus": {
+        "type": "seco"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.45
+        },
+        {
+          "type": "crunch",
+          "at": 0.7,
+          "gain": 0.4
+        }
+      ],
+      "vo": "El error: dejarlos de más. Se pasan enseguida y quedan secos, como de goma."
+    },
+    {
+      "type": "step",
+      "title": "Horno a<br>*<span class='n'>200 °C</span>*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "🔥",
+          "bien caliente antes de meterlos"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "horno"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "clink",
+          "at": 0.15,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Horno a doscientos grados, y bien caliente antes de meterlos."
+    },
+    {
+      "type": "step",
+      "title": "Ajo, perejil<br>*y aceite*",
+      "chips": [
+        [
+          "🧄",
+          "<span class='n'>3</span>&nbsp;dientes · <span class='n'>3</span>&nbsp;cucharadas de perejil"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "mortero"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "knife",
+          "at": 0.25,
+          "gain": 0.3
+        },
+        {
+          "type": "knife",
+          "at": 0.4,
+          "gain": 0.3
+        },
+        {
+          "type": "pour",
+          "at": 0.7,
+          "durFrac": 0.2,
+          "gain": 0.25
+        }
+      ],
+      "vo": "Maja tres dientes de ajo con perejil y un buen chorro de aceite de oliva."
+    },
+    {
+      "type": "step",
+      "title": "Enteros,<br>*con su cáscara*",
+      "chips": [
+        [
+          "🧂",
+          "majado y sal gruesa por encima"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "fuente",
+        "mode": "entra"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "clink",
+          "at": 0.2,
+          "gain": 0.25
+        },
+        {
+          "type": "pour",
+          "at": 0.75,
+          "durFrac": 0.15,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Enteros y con su cáscara, que protege la carne. Píntalos con el majado y sal gruesa por encima."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>8 min</span><br>*y fuera*",
+      "titleSize": 108,
+      "chips": [
+        [
+          "⏱️",
+          "<span class='n'>+1</span>&nbsp;si son muy grandes"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "fuente",
+        "mode": "cuece"
+      },
+      "sfx": [
+        {
+          "type": "sizzle",
+          "at": 0.1,
+          "durFrac": 0.8,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.86,
+          "gain": 0.4
+        }
+      ],
+      "vo": "Ocho minutos; uno más si son muy grandes. Calor fuerte y poco tiempo: se hacen antes de secarse."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Cómo saber",
+      "title": "Naranja fuera,<br>*blanco dentro*",
+      "titleSize": 96,
+      "illus": {
+        "type": "punto"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "pop",
+          "at": 0.75,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Están cuando la cáscara se pone naranja intenso y la carne pasa de translúcida a blanca."
+    },
+    {
+      "type": "step",
+      "title": "Píntalos<br>*con su jugo*",
+      "chips": [
+        [
+          "🍞",
+          "y pan para mojar"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "fuente",
+        "mode": "jugo"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "sizzle",
+          "at": 0.2,
+          "durFrac": 0.6,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Al sacarlos, píntalos con su jugo. Y pan, para mojar."
+    },
+    {
+      "type": "cierre",
+      "title": "Jugosos…<br>*y a la mesa*",
+      "chip": [
+        "🔖",
+        "Cantidades en la descripción"
+      ],
+      "sub": "Mándaselo a quien siempre<br>se pide los gambones",
+      "illus": {
+        "type": "fuente",
+        "mode": "fin"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "sizzle",
+          "t": 0.2,
+          "dur": 2.0,
+          "gain": 0.2
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

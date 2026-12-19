@@ -1,0 +1,87 @@
+{
+ "key": "4aefbc398fcd054998ba55a89b09b5b72ea53e85",
+ "tkey": "bb1fb9e258ba5095cd5d4cbddb052ac2ef2855cd",
+ "words": [
+  {
+   "w": "Están",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "cuando",
+   "start": 0.43,
+   "end": 0.639
+  },
+  {
+   "w": "la",
+   "start": 0.685,
+   "end": 0.755
+  },
+  {
+   "w": "cáscara",
+   "start": 0.801,
+   "end": 1.173
+  },
+  {
+   "w": "se",
+   "start": 1.207,
+   "end": 1.289
+  },
+  {
+   "w": "pone",
+   "start": 1.335,
+   "end": 1.544
+  },
+  {
+   "w": "naranja",
+   "start": 1.591,
+   "end": 1.939
+  },
+  {
+   "w": "intenso",
+   "start": 1.974,
+   "end": 2.519
+  },
+  {
+   "w": "y",
+   "start": 2.868,
+   "end": 2.937
+  },
+  {
+   "w": "la",
+   "start": 3.007,
+   "end": 3.088
+  },
+  {
+   "w": "carne",
+   "start": 3.135,
+   "end": 3.413
+  },
+  {
+   "w": "pasa",
+   "start": 3.46,
+   "end": 3.692
+  },
+  {
+   "w": "de",
+   "start": 3.738,
+   "end": 3.808
+  },
+  {
+   "w": "translúcida",
+   "start": 3.855,
+   "end": 4.481
+  },
+  {
+   "w": "a",
+   "start": 4.563,
+   "end": 4.598
+  },
+  {
+   "w": "blanca.",
+   "start": 4.644,
+   "end": 5.759
+  }
+ ],
+ "chars": 88
+}

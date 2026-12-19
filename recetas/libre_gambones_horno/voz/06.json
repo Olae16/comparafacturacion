@@ -1,0 +1,97 @@
+{
+ "key": "b67d188c821b9421a1f93eb1d088db577f9af0b2",
+ "tkey": "b611ca87584076d32be0fc0434de9e32b7418f34",
+ "words": [
+  {
+   "w": "Ocho",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "minutos;",
+   "start": 0.36,
+   "end": 0.952
+  },
+  {
+   "w": "uno",
+   "start": 1.242,
+   "end": 1.428
+  },
+  {
+   "w": "más",
+   "start": 1.474,
+   "end": 1.73
+  },
+  {
+   "w": "si",
+   "start": 1.834,
+   "end": 1.95
+  },
+  {
+   "w": "son",
+   "start": 1.997,
+   "end": 2.125
+  },
+  {
+   "w": "muy",
+   "start": 2.148,
+   "end": 2.276
+  },
+  {
+   "w": "grandes.",
+   "start": 2.31,
+   "end": 2.833
+  },
+  {
+   "w": "Calor",
+   "start": 3.123,
+   "end": 3.39
+  },
+  {
+   "w": "fuerte",
+   "start": 3.448,
+   "end": 3.785
+  },
+  {
+   "w": "y",
+   "start": 3.82,
+   "end": 3.855
+  },
+  {
+   "w": "poco",
+   "start": 3.924,
+   "end": 4.156
+  },
+  {
+   "w": "tiempo:",
+   "start": 4.203,
+   "end": 4.748
+  },
+  {
+   "w": "se",
+   "start": 5.039,
+   "end": 5.143
+  },
+  {
+   "w": "hacen",
+   "start": 5.201,
+   "end": 5.41
+  },
+  {
+   "w": "antes",
+   "start": 5.468,
+   "end": 5.712
+  },
+  {
+   "w": "de",
+   "start": 5.747,
+   "end": 5.805
+  },
+  {
+   "w": "secarse.",
+   "start": 5.851,
+   "end": 6.827
+  }
+ ],
+ "chars": 96
+}

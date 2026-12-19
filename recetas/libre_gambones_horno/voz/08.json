@@ -1,0 +1,57 @@
+{
+ "key": "d3c819e50978c6d433cdd3269ebcd10221af6f5d",
+ "tkey": "e8bb2a88f64304867de36eb862af71f1e2416d20",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "sacarlos,",
+   "start": 0.174,
+   "end": 0.662
+  },
+  {
+   "w": "píntalos",
+   "start": 0.685,
+   "end": 1.115
+  },
+  {
+   "w": "con",
+   "start": 1.161,
+   "end": 1.265
+  },
+  {
+   "w": "su",
+   "start": 1.3,
+   "end": 1.37
+  },
+  {
+   "w": "jugo.",
+   "start": 1.405,
+   "end": 1.846
+  },
+  {
+   "w": "Y",
+   "start": 2.032,
+   "end": 2.101
+  },
+  {
+   "w": "pan,",
+   "start": 2.206,
+   "end": 2.508
+  },
+  {
+   "w": "para",
+   "start": 2.554,
+   "end": 2.74
+  },
+  {
+   "w": "mojar.",
+   "start": 2.786,
+   "end": 3.576
+  }
+ ],
+ "chars": 53
+}
