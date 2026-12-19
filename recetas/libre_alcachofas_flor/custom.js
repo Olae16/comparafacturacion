@@ -206,6 +206,35 @@ function jamon(parent, x, y, w, h, rot = 0, folds = 3) {
   mk('path', { d: `M${pts(top.slice(3, 10).map(([a1, b1]) => [a1, b1 + h * .3]))}`, fill: 'none', stroke: '#fff', 'stroke-width': 4, 'stroke-linecap': 'round', opacity: .5 }, g);
   return g;
 }
+// loncha fina de jamón ibérico: lámina alargada con los bordes ondulados (pliegues), translúcida, rojo granate rosado,
+// borde de grasa blanca muy fino, vetas finas y brillo
+function loncha(parent, x, y, w, h, rot = 0) {
+  const g = G(parent, { transform: `translate(${f1(x)},${f1(y)}) rotate(${f1(rot)})` });
+  const N = 28, k = Math.PI * 2.6 / w, ph = rnd() * 3, A = h * .18, top = [], bot = [];
+  for (let i = 0; i <= N; i++) {
+    const u = i / N, xx = -w / 2 + u * w, env = Math.sin(Math.PI * u) ** .35;
+    const wav = Math.sin(xx * k + ph) * A;
+    top.push([xx, wav - h / 2 * env + Math.sin(i * 1.9) * 2]); bot.push([xx + Math.sin(i * 2.3) * 2, wav * 1.15 + h / 2 * env]);
+  }
+  const P = a => a.map(([a1, b1]) => `${f1(a1)},${f1(b1)}`).join(' L');
+  const d = `M${P(top)} L${P(bot.slice().reverse())}Z`;
+  const defs = svgDefs(parent), cid = 'lc' + (++uid), cp = mk('clipPath', { id: cid }, defs); mk('path', { d }, cp);
+  mk('path', { d, fill: 'rgba(40,0,8,.25)', transform: 'translate(6,10)' }, g);
+  const gid = 'lg' + (++uid), gr = mk('linearGradient', { id: gid, x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+  [[0, '#E9909A'], [.35, '#CC4F66'], [1, '#9A2743']].forEach(([o, c]) => mk('stop', { offset: o, 'stop-color': c }, gr));
+  mk('path', { d, fill: `url(#${gid})`, opacity: .84 }, g);
+  const inn = G(g, { 'clip-path': `url(#${cid})` });
+  // pliegues: bandas suaves de sombra y de luz que siguen la onda
+  for (let i = 0; i < 6; i++) { const xx = (-w / 2) + ((i + .5) / 6) * w, sh = Math.cos(xx * k + ph); mk('rect', { x: f1(xx - w / 14), y: f1(-h), width: f1(w / 7), height: f1(h * 2), fill: sh > 0 ? 'rgba(255,225,230,.22)' : 'rgba(90,0,25,.22)' }, inn); }
+  // vetas de grasa finas
+  for (let i = 0; i < 7; i++) { const x0 = -w * .42 + rnd() * w * .75, y0 = Math.sin(x0 * k + ph) * A - h * .1 + rnd() * h * .4; mk('path', { d: `M${f1(x0)},${f1(y0)} q${f1(w * .05)},${f1(-h * .12)} ${f1(w * .11)},${f1(-h * .03)} t${f1(w * .1)},${f1(h * .05)}`, stroke: '#F8E3E2', 'stroke-width': f1(1.5 + rnd() * 2), fill: 'none', 'stroke-linecap': 'round', opacity: .85 }, inn); }
+  // borde de grasa, fino, por el lado de arriba
+  mk('path', { d: `M${P(top.map(([a1, b1]) => [a1, b1 + 5]))}`, fill: 'none', stroke: '#FBF1EC', 'stroke-width': 9, 'stroke-linecap': 'round', opacity: .95 }, inn);
+  // brillo
+  mk('path', { d: `M${P(top.slice(4, 13).map(([a1, b1]) => [a1, b1 + h * .28]))}`, fill: 'none', stroke: '#fff', 'stroke-width': 4, 'stroke-linecap': 'round', opacity: .55 }, g);
+  mk('path', { d, fill: 'none', stroke: 'rgba(130,25,45,.6)', 'stroke-width': 2 }, g);
+  return g;
+}
 // escamas de sal
 const escama = (parent, x, y, r) => mk('path', { d: `M${f1(x - r)},${f1(y)} L${f1(x - r * .2)},${f1(y - r * .8)} L${f1(x + r)},${f1(y - r * .2)} L${f1(x + r * .4)},${f1(y + r * .7)}Z`, fill: '#FFFFFF', stroke: '#B9C2C8', 'stroke-width': 1.5 }, parent);
 const estrella = 'M0,-22 L5,-5 L22,0 L5,5 L0,22 L-5,5 L-22,0 L-5,-5Z';
@@ -216,7 +245,7 @@ const plato = (parent, cx, cy, rx, ry) => {
   mk('ellipse', { cx, cy: cy + 12, rx, ry, fill: K.plateShade }, g);
   mk('ellipse', { cx, cy, rx, ry, fill: 'url(#gPlate)', stroke: K.plateRim, 'stroke-width': 4 }, g);
   mk('ellipse', { cx, cy: cy + 8, rx: rx * .72, ry: ry * .7, fill: '#EDE6D8', stroke: '#DDD3C2', 'stroke-width': 3 }, g);
-  mk('path', { d: `M${cx - rx * .8},${cy - ry * .45} Q${cx - rx * .3},${cy - ry * 1.02} ${cx + rx * .35},${cy - ry * .9}`, fill: 'none', stroke: '#fff', 'stroke-width': 10, 'stroke-linecap': 'round', opacity: .8 }, g);
+  mk('path', { d: `M${cx - rx * .8},${cy - ry * .45} Q${cx - rx * .62},${cy - ry * .78} ${cx - rx * .42},${cy - ry * .9}`, fill: 'none', stroke: '#fff', 'stroke-width': 10, 'stroke-linecap': 'round', opacity: .8 }, g);
   return g;
 };
 // tenedor (puntas hacia abajo a la izquierda)
@@ -242,24 +271,25 @@ ILL.plato = (box, o) => {
   const steam = G(zoom), sl = [0, 1, 2, 3].map(() => mk('path', { fill: 'none', stroke: '#fff', 'stroke-linecap': 'round', 'stroke-width': 16 }, steam));
   plato(zoom, cx, cy, solo ? 440 : 488, solo ? 186 : 214);
   const flores = [];
-  const hamBack = G(zoom);
   if (solo) flores.push(alcachofa(zoom, cx, cy - 10, 2.0, { pal: PAL.frita, rot: .2 }));
   else {
     flores.push(alcachofa(zoom, cx - 215, cy - 72, 1.38, { pal: PAL.frita, rot: .5 }));
     flores.push(alcachofa(zoom, cx + 215, cy - 78, 1.38, { pal: PAL.frita, rot: 1.1 }));
   }
-  // jamón entre las flores de atrás
-  if (!solo) jamon(hamBack, cx - 10, cy - 120, 190, 62, -6, 2);
+  const hamBack = G(zoom);
   const front = solo ? flores[0] : alcachofa(zoom, cx + 6, cy + 62, 2.0, { pal: PAL.frita, rot: .9 });
   if (!solo) flores.push(front);
   // jamón del frente (en el gancho cae al principio; en "jamon" cae a mitad; en el cierre ya está)
   const hamG = G(zoom);
-  jamon(hamG, solo ? cx - 40 : cx - 120, solo ? cy + 50 : cy + 120, solo ? 300 : 280, solo ? 80 : 76, solo ? -4 : 6, 3);
-  const ham2 = solo ? G(zoom) : null; if (ham2) jamon(ham2, cx + 150, cy + 100, 200, 66, 10, 2);
+  if (solo) loncha(hamG, cx - 95, cy - 30, 300, 120, -16);
+  else loncha(hamG, cx - 150, cy + 20, 300, 118, -18);
+  if (!solo) { loncha(hamBack, cx + 10, cy - 150, 300, 96, 4); }
+  const ham2 = G(zoom);
+  if (solo) loncha(ham2, cx + 150, cy + 70, 260, 104, 18); else loncha(ham2, cx + 300, cy + 120, 280, 104, 22);
   // sal en escamas sobre las flores
   const salt = G(zoom), saltOn = [...Array(solo ? 26 : 34)].map(() => { const a = rnd() * 6.283, rr = Math.sqrt(rnd()); return escama(salt, cx + Math.cos(a) * rr * (solo ? 200 : 330), cy - 60 + Math.sin(a) * rr * (solo ? 80 : 110), 6 + rnd() * 5); });
   // escamas que caen
-  const fall = G(zoom), falling = [...Array(22)].map(() => ({ e: escama(fall, 0, 0, 6 + rnd() * 5), x: cx - 240 + rnd() * 480, y0: (hook ? 700 : 760) + rnd() * 80, d: rnd() * .5, r: rnd() * 360, ty: cy - 80 + rnd() * 120 }));
+  const fall = G(zoom), falling = [...Array(22)].map(() => ({ e: escama(fall, 0, 0, 6 + rnd() * 5), x: cx - 240 + rnd() * 480, y0: (hook ? 820 : 760) + rnd() * 60, d: rnd() * .5, r: rnd() * 360, ty: cy - 80 + rnd() * 120 }));
   const fork = hook ? tenedor(G(zoom)) : null;
   const crumbs = hook ? [...Array(8)].map(() => mk('circle', { r: f1(4 + rnd() * 4), fill: '#C07B2A' }, zoom)) : [];
   const spk = [[170, cy - 250], [920, cy - 270], [960, cy + 40], [120, cy + 90]].map(([x, y], i) => ({ g: mk('path', { d: estrella, fill: '#FFE7B0' }, G(root)), x, y, i }));
@@ -268,17 +298,17 @@ ILL.plato = (box, o) => {
     if (hook) {
       root.setAttribute('opacity', 1);
       // 0 s: plato entero; 1 s: el jamón ya ha caído y el plano se acerca; 2 s: primer plano, el tenedor entra en el corazón
-      const z = lerp(.9, 1.0, eInOut(p(lt, 0, 2.7)));
-      zoomAt(zoom, cx, cy, z, 0, lerp(-20, 10, eInOut(p(lt, 0, 2.7))));
+      const z = lerp(1.16, 1.26, eInOut(p(lt, 0, 2.7)));
+      zoomAt(zoom, cx, cy, z, 0, lerp(-10, 6, eInOut(p(lt, 0, 2.7))));
     } else {
       appear(root, lt);
       zoomAt(zoom, cx, cy, lerp(.96, 1.0, p(lt, 0, D)));
     }
-    sl.forEach((pp, i) => { pp.setAttribute('d', steamD(cx - 200 + i * 130, cy - 170, i, t, 170)); pp.setAttribute('opacity', f1(.1 + .05 * Math.sin(t * 1.3 + i))); });
+    sl.forEach((pp, i) => { pp.setAttribute('d', steamD(cx - 200 + i * 130, hook ? cy - 150 : cy - 170, i, t, hook ? 110 : 170)); pp.setAttribute('opacity', f1(.1 + .05 * Math.sin(t * 1.3 + i))); });
     // jamón que cae y se posa
     const hk = hook ? eOut(p(lt, .05, .85)) : solo ? eOut(p(lt, D * .12, .7)) : 1;
     hamG.setAttribute('transform', `translate(0,${f1(-(1 - hk) * 230)}) rotate(${f1((1 - hk) * -8)} ${cx} ${cy})`); vis(hamG, hook ? 1 : clamp(hk * 3));
-    if (ham2) { const k2 = eOut(p(lt, D * .3, .7)); ham2.setAttribute('transform', `translate(0,${f1(-(1 - k2) * 230)})`); vis(ham2, clamp(k2 * 3)); }
+    if (solo) { const k2 = eOut(p(lt, D * .3, .7)); ham2.setAttribute('transform', `translate(0,${f1(-(1 - k2) * 230)})`); vis(ham2, clamp(k2 * 3)); }
     // sal: posada (gancho y cierre) o cae (jamon)
     const sk = solo ? clamp(p(lt, D * .5, D * .35)) : 1;
     saltOn.forEach((e, i) => vis(e, solo ? clamp(sk * 1.5 - i / saltOn.length * .5) : 1));
@@ -291,7 +321,7 @@ ILL.plato = (box, o) => {
     // tenedor (gancho): entra por la derecha y se clava en el corazón de la flor de delante
     if (fork) {
       const fk = eInOut(p(lt, .9, 1.0)), push = eOut(p(lt, 1.85, .35));
-      const fx = lerp(800, front.x + 40, fk) - push * 10, fy = lerp(800, front.y - 70, fk) + push * 24;
+      const fx = lerp(720, front.x + 40, fk) - push * 10, fy = lerp(930, front.y - 70, fk) + push * 24;
       fork.setAttribute('transform', `translate(${f1(fx)},${f1(fy)})`); vis(fork, clamp(p(lt, .85, .2)));
       crumbs.forEach((c, i) => { const ck = p(lt, 1.9 + i * .03, .6), a = -2.4 + i * .5; c.setAttribute('cx', f1(front.x + 20 + Math.cos(a) * 120 * ck)); c.setAttribute('cy', f1(front.y - 80 + Math.sin(a) * 90 * ck + 160 * ck * ck)); vis(c, ck > 0 && ck < 1 ? 1 : 0); });
     }
