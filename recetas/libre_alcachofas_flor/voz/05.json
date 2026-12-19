@@ -1,0 +1,92 @@
+{
+ "key": "e4318bedbc5acd565a33da6bb6e052581345d7c0",
+ "tkey": "a47222d08ca9220fb1d0fa250134d0cb016b911c",
+ "words": [
+  {
+   "w": "Confítalas",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "w": "cubiertas",
+   "start": 0.639,
+   "end": 1.045
+  },
+  {
+   "w": "de",
+   "start": 1.08,
+   "end": 1.126
+  },
+  {
+   "w": "aceite,",
+   "start": 1.161,
+   "end": 1.614
+  },
+  {
+   "w": "a",
+   "start": 1.718,
+   "end": 1.776
+  },
+  {
+   "w": "unos",
+   "start": 1.823,
+   "end": 2.02
+  },
+  {
+   "w": "ochenta",
+   "start": 2.078,
+   "end": 2.415
+  },
+  {
+   "w": "grados,",
+   "start": 2.45,
+   "end": 2.972
+  },
+  {
+   "w": "de",
+   "start": 3.158,
+   "end": 3.251
+  },
+  {
+   "w": "cuarenta",
+   "start": 3.309,
+   "end": 3.808
+  },
+  {
+   "w": "a",
+   "start": 3.913,
+   "end": 3.994
+  },
+  {
+   "w": "sesenta",
+   "start": 4.04,
+   "end": 4.47
+  },
+  {
+   "w": "minutos,",
+   "start": 4.516,
+   "end": 5.143
+  },
+  {
+   "w": "hasta",
+   "start": 5.399,
+   "end": 5.677
+  },
+  {
+   "w": "que",
+   "start": 5.724,
+   "end": 5.793
+  },
+  {
+   "w": "estén",
+   "start": 5.817,
+   "end": 6.037
+  },
+  {
+   "w": "tiernas.",
+   "start": 6.095,
+   "end": 7.059
+  }
+ ],
+ "chars": 110
+}

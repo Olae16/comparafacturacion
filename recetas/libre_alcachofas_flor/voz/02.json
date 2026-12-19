@@ -1,0 +1,77 @@
+{
+ "key": "03a1f10e11c5c4423e173232b75377e4b69e7f1d",
+ "tkey": "2fdc9e5b1c4c22cf5e3e46d53ec09d76d6e95919",
+ "words": [
+  {
+   "w": "Alcachofas",
+   "start": 0.0,
+   "end": 0.592
+  },
+  {
+   "w": "en",
+   "start": 0.65,
+   "end": 0.708
+  },
+  {
+   "w": "flor",
+   "start": 0.755,
+   "end": 0.952
+  },
+  {
+   "w": "con",
+   "start": 0.998,
+   "end": 1.115
+  },
+  {
+   "w": "jamón.",
+   "start": 1.149,
+   "end": 1.637
+  },
+  {
+   "w": "El",
+   "start": 2.276,
+   "end": 2.415
+  },
+  {
+   "w": "truco:",
+   "start": 2.473,
+   "end": 2.891
+  },
+  {
+   "w": "dos",
+   "start": 3.053,
+   "end": 3.204
+  },
+  {
+   "w": "fuegos,",
+   "start": 3.262,
+   "end": 3.75
+  },
+  {
+   "w": "primero",
+   "start": 3.82,
+   "end": 4.191
+  },
+  {
+   "w": "suave",
+   "start": 4.238,
+   "end": 4.574
+  },
+  {
+   "w": "y",
+   "start": 4.737,
+   "end": 4.795
+  },
+  {
+   "w": "luego",
+   "start": 4.865,
+   "end": 5.062
+  },
+  {
+   "w": "fuerte.",
+   "start": 5.12,
+   "end": 5.944
+  }
+ ],
+ "chars": 81
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "alcachofas_flor",
+  "extra": true,
+  "name": "Alcachofas en flor con jamón",
+  "theme": "AF",
+  "timing": {"lead": 0.1, "tail": 0.1, "hookLead": 0.0, "endTail": 1.0},
+  "voice": {"id": "yiWEefwu5z3DQCM79clN", "name": "Laura López", "settings": {"stability": 0.45, "style": 0.3, "speed": 1.1}},
+  "music": {"transpose": 2, "bpm": 100, "timbre": "pluck", "bells": 0.2, "pad": 0.6, "volume": 0.25},
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "Crujientes fuera,<br>*tiernas dentro*",
+      "sub": "alcachofas en flor con jamón",
+      "illus": {"type": "plato", "mode": "hook"},
+      "subs": false,
+      "sfx": [{"type": "sizzle", "t": 0.0, "dur": 2.4, "gain": 0.25}, {"type": "crunch", "t": 0.15, "gain": 0.35}, {"type": "crunch", "t": 1.7, "gain": 0.4}],
+      "vo": "Crujientes por fuera y tiernas por dentro."
+    },
+    {
+      "type": "step", "trick": true, "badge": "El truco",
+      "title": "Dos fuegos:<br>*suave y fuerte*",
+      "illus": {"type": "fuegos"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.45}, {"type": "boil", "at": 0.2, "durFrac": 0.3, "gain": 0.2}, {"type": "sizzle", "at": 0.55, "durFrac": 0.4, "gain": 0.3}],
+      "vo": "Alcachofas en flor con jamón. El truco: dos fuegos, primero suave y luego fuerte."
+    },
+    {
+      "type": "step",
+      "title": "Hojas duras,<br>*punta y pelillos*",
+      "illus": {"type": "limpia"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "knife", "at": 0.45, "gain": 0.4}, {"type": "pop", "at": 0.75, "gain": 0.25}],
+      "vo": "Quita las hojas duras, corta la punta y saca los pelillos del centro."
+    },
+    {
+      "type": "step", "trick": true, "badge": "Que no se oscurezcan",
+      "title": "Agua, limón<br>*y perejil*",
+      "chips": [["🍋", "el ácido frena la oxidación"]],
+      "chipsTop": 560,
+      "illus": {"type": "agua"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "splash", "at": 0.3, "gain": 0.35}],
+      "vo": "Y al agua con limón y perejil: el ácido frena la oxidación que las ennegrece."
+    },
+    {
+      "type": "step",
+      "title": "Confitadas<br>*a <span class='n'>80 °C</span>*",
+      "titleSize": 104,
+      "chips": [["⏱️", "<span class='n'>40–60 min</span>&nbsp;· hasta que estén tiernas"]],
+      "chipsTop": 560,
+      "illus": {"type": "confit"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "boil", "at": 0.15, "durFrac": 0.75, "gain": 0.12}],
+      "vo": "Confítalas cubiertas de aceite, a unos ochenta grados, de cuarenta a sesenta minutos, hasta que estén tiernas."
+    },
+    {
+      "type": "step",
+      "title": "Ábrelas<br>*en flor*",
+      "titleSize": 104,
+      "chips": [["🖐️", "blandas, se abren sin romperse"], ["🧻", "y sécalas bien"]],
+      "chipsTop": 560,
+      "illus": {"type": "abrir"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.35}, {"type": "pop", "at": 0.3, "gain": 0.25}, {"type": "pop", "at": 0.45, "gain": 0.25}],
+      "vo": "Escúrrelas, ábrelas con los dedos en flor y sécalas bien: el agua hace saltar el aceite."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>180 °C</span>,<br>*boca abajo*",
+      "titleSize": 104,
+      "chips": [["⏱️", "<span class='n'>2–3 min</span>&nbsp;· hasta dorarse"]],
+      "chipsTop": 560,
+      "illus": {"type": "freir"},
+      "sfx": [{"type": "sizzle", "at": 0.05, "durFrac": 0.85, "gain": 0.4}, {"type": "crunch", "at": 0.85, "gain": 0.4}],
+      "vo": "Fríelas boca abajo, a ciento ochenta grados, dos o tres minutos, hasta que se doren."
+    },
+    {
+      "type": "step",
+      "title": "Jamón ibérico<br>*y sal en escamas*",
+      "titleSize": 96,
+      "illus": {"type": "plato", "mode": "jamon"},
+      "sfx": [{"type": "whoosh", "t": 0, "gain": 0.3}, {"type": "crunch", "at": 0.6, "gain": 0.35}],
+      "vo": "Jamón ibérico y sal en escamas."
+    },
+    {
+      "type": "cierre",
+      "title": "Crujen…<br>*y se deshacen*",
+      "chip": ["🔖", "Cantidades en la descripción"],
+      "sub": "Mándaselo a quien siempre pide alcachofas",
+      "illus": {"type": "plato", "mode": "fin"},
+      "subs": false,
+      "sfx": [{"type": "crunch", "at": 0.3, "gain": 0.3}, {"type": "ding", "at": 0.8, "gain": 0.35}],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+ "key": "67767d8c5552aa45143221aa9cccd40667d297e6",
+ "tkey": "cb35a8ccdd425b8f588ae59b3f62a0cc1a411003",
+ "words": [
+  {
+   "w": "Fríelas",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "boca",
+   "start": 0.476,
+   "end": 0.65
+  },
+  {
+   "w": "abajo,",
+   "start": 0.673,
+   "end": 1.126
+  },
+  {
+   "w": "a",
+   "start": 1.207,
+   "end": 1.289
+  },
+  {
+   "w": "ciento",
+   "start": 1.335,
+   "end": 1.649
+  },
+  {
+   "w": "ochenta",
+   "start": 1.672,
+   "end": 2.009
+  },
+  {
+   "w": "grados,",
+   "start": 2.043,
+   "end": 2.508
+  },
+  {
+   "w": "dos",
+   "start": 2.589,
+   "end": 2.752
+  },
+  {
+   "w": "o",
+   "start": 2.81,
+   "end": 2.833
+  },
+  {
+   "w": "tres",
+   "start": 2.879,
+   "end": 3.065
+  },
+  {
+   "w": "minutos,",
+   "start": 3.111,
+   "end": 3.68
+  },
+  {
+   "w": "hasta",
+   "start": 3.785,
+   "end": 4.063
+  },
+  {
+   "w": "que",
+   "start": 4.11,
+   "end": 4.18
+  },
+  {
+   "w": "se",
+   "start": 4.214,
+   "end": 4.307
+  },
+  {
+   "w": "doren.",
+   "start": 4.354,
+   "end": 5.108
+  }
+ ],
+ "chars": 84
+}
