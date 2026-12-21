@@ -1,0 +1,72 @@
+{
+ "key": "a229ddd93fe3fb15a8bb4e888adf177c380d2ca5",
+ "tkey": "ab7a3a50ce22e8c3a7be46289ece9e498eaf4144",
+ "words": [
+  {
+   "w": "Take",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "w": "them",
+   "start": 0.279,
+   "end": 0.383
+  },
+  {
+   "w": "out",
+   "start": 0.43,
+   "end": 0.534
+  },
+  {
+   "w": "ten",
+   "start": 0.569,
+   "end": 0.708
+  },
+  {
+   "w": "minutes",
+   "start": 0.755,
+   "end": 0.998
+  },
+  {
+   "w": "before",
+   "start": 1.045,
+   "end": 1.312
+  },
+  {
+   "w": "serving,",
+   "start": 1.347,
+   "end": 1.765
+  },
+  {
+   "w": "and",
+   "start": 1.788,
+   "end": 1.927
+  },
+  {
+   "w": "they",
+   "start": 1.974,
+   "end": 2.09
+  },
+  {
+   "w": "melt",
+   "start": 2.148,
+   "end": 2.345
+  },
+  {
+   "w": "in",
+   "start": 2.403,
+   "end": 2.461
+  },
+  {
+   "w": "your",
+   "start": 2.508,
+   "end": 2.612
+  },
+  {
+   "w": "mouth.",
+   "start": 2.647,
+   "end": 3.669
+  }
+ ],
+ "chars": 70
+}

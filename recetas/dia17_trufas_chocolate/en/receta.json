@@ -1,0 +1,342 @@
+{
+ "slug": "truffles_en",
+ "name": "Chocolate truffles",
+ "theme": "T",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.3
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 3,
+  "bpm": 100,
+  "timbre": "musicbox",
+  "bells": 0.45,
+  "pad": 0.8,
+  "volume": 0.26
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Christmas Recipes",
+   "title": "Chocolatier truffles<br>*just <span class='n'>2</span> ingredients*",
+   "sub": "chocolate + cream",
+   "illus": {
+    "type": "trufas",
+    "instant": true,
+    "top": 610,
+    "w": 1100,
+    "left": -10
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "crunch",
+     "t": 0.35,
+     "gain": 0.4
+    },
+    {
+     "type": "ding",
+     "t": 0.05,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Chocolatier-style truffles with just two ingredients."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "The secret",
+   "title": "Twice as much<br>*chocolate* as cream",
+   "illus": {
+    "type": "ratio",
+    "top": 690
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "pop",
+     "at": 0.18,
+     "gain": 0.5
+    },
+    {
+     "type": "pop",
+     "at": 0.28,
+     "gain": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.45
+    }
+   ],
+   "vo": "The secret is the ratio: twice as much chocolate as cream."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "The mistake",
+   "title": "Half and half?<br>*Too soft*",
+   "illus": {
+    "type": "ratio",
+    "top": 690,
+    "bad": true
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "splash",
+     "at": 0.5,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.68,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Go half and half and it stays too soft to roll."
+  },
+  {
+   "type": "step",
+   "title": "Chocolate *<span class='n'>300 g</span>*<br>Cream *<span class='n'>150 g</span>*",
+   "chips": [
+    [
+     "🍫",
+     "dark, finely chopped · <b class='n'>10½ oz</b>"
+    ],
+    [
+     "🥛",
+     "heavy cream · <b class='n'>⅔ cup</b>"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "bol",
+    "top": 720,
+    "chunks": "drop",
+    "jug": true
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "t": 0.1,
+     "gain": 0.4
+    },
+    {
+     "type": "knife",
+     "t": 0.45,
+     "gain": 0.4
+    },
+    {
+     "type": "knife",
+     "t": 0.8,
+     "gain": 0.4
+    },
+    {
+     "type": "clink",
+     "at": 0.55,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Three hundred grams of finely chopped dark chocolate, and a hundred and fifty of heavy cream."
+  },
+  {
+   "type": "step",
+   "title": "Cream: *just to a boil*",
+   "titleSize": 92,
+   "chips": [
+    [
+     "✋",
+     "then straight off the heat"
+    ]
+   ],
+   "chipsTop": 450,
+   "illus": {
+    "type": "cazo",
+    "top": 700
+   },
+   "sfx": [
+    {
+     "type": "boil",
+     "at": 0.25,
+     "durFrac": 0.75,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Heat the cream just until it starts to boil."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Step 2 of 4",
+   "title": "Wait *<span class='n'>1 min</span>*,<br>then stir",
+   "illus": {
+    "type": "bol",
+    "top": 720,
+    "chunks": true,
+    "jug": true,
+    "pour": true,
+    "timer": true,
+    "stir": true
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.06,
+     "dur": 1.1,
+     "gain": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.56,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Pour it over, wait one minute, then stir from the center."
+  },
+  {
+   "type": "step",
+   "title": "*<span class='n'>2 h</span>* in the fridge",
+   "titleSize": 108,
+   "chips": [
+    [
+     "❄️",
+     "until it's firm"
+    ]
+   ],
+   "chipsTop": 470,
+   "illus": {
+    "type": "nevera",
+    "top": 690
+   },
+   "sfx": [
+    {
+     "type": "ice",
+     "t": 0.1,
+     "gain": 0.4
+    },
+    {
+     "type": "ding",
+     "at": 0.78,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Into the fridge for about two hours, until firm."
+  },
+  {
+   "type": "step",
+   "title": "Roll, then coat<br>in *cocoa*",
+   "chips": [
+    [
+     "🍫",
+     "makes about <b class='n'>30</b>"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "bolear",
+    "top": 710
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.1,
+     "gain": 0.45
+    },
+    {
+     "type": "pop",
+     "at": 0.32,
+     "gain": 0.45
+    },
+    {
+     "type": "pop",
+     "at": 0.54,
+     "gain": 0.45
+    },
+    {
+     "type": "pop",
+     "at": 0.76,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Roll into balls with cold hands and coat in unsweetened cocoa: that's the only extra."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "To serve",
+   "title": "*<span class='n'>10 min</span>* out<br>of the fridge",
+   "illus": {
+    "type": "trufas",
+    "top": 790,
+    "solo": true,
+    "w": 960,
+    "timer": {
+     "to": 10,
+     "unit": " min"
+    }
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "crunch",
+     "at": 0.3,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Take them out ten minutes before serving, and they melt in your mouth."
+  },
+  {
+   "type": "cierre",
+   "title": "Save these for<br>*Christmas*",
+   "chip": [
+    "🔖",
+    "Full recipe in the caption"
+   ],
+   "sub": "Send this to your biggest chocolate lover",
+   "illus": {
+    "type": "trufas",
+    "top": 810,
+    "w": 880
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "ding",
+     "t": 0.3,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Save this video: the full recipe's in the caption."
+  }
+ ],
+ "lang": "en"
+}

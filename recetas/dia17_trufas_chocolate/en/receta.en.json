@@ -1,0 +1,98 @@
+{
+ "_doc": "Capa de traducción del reel del feed (../receta.json). Solo lleva lo que cambia con el idioma; dibujos, efectos, música y estilo salen del original. traducir_reel.py la funde con el original.",
+ "lang": "en",
+ "slug": "truffles_en",
+ "name": "Chocolate truffles",
+ "engine": {
+  "step": "Step {n} of {m}",
+  "trick": "Tip",
+  "html_lang": "en"
+ },
+ "custom_js": [
+  [
+   "'blanda' : 'firme'",
+   "'too soft' : 'firm'"
+  ]
+ ],
+ "scenes": [
+  {
+   "badge": "Christmas Recipes",
+   "title": "Chocolatier truffles<br>*just <span class='n'>2</span> ingredients*",
+   "sub": "chocolate + cream",
+   "vo": "Chocolatier-style truffles with just two ingredients."
+  },
+  {
+   "badge": "The secret",
+   "title": "Twice as much<br>*chocolate* as cream",
+   "vo": "The secret is the ratio: twice as much chocolate as cream."
+  },
+  {
+   "badge": "The mistake",
+   "title": "Half and half?<br>*Too soft*",
+   "vo": "Go half and half and it stays too soft to roll."
+  },
+  {
+   "title": "Chocolate *<span class='n'>300 g</span>*<br>Cream *<span class='n'>150 g</span>*",
+   "chips": [
+    [
+     "🍫",
+     "dark, finely chopped · <b class='n'>10½ oz</b>"
+    ],
+    [
+     "🥛",
+     "heavy cream · <b class='n'>⅔ cup</b>"
+    ]
+   ],
+   "vo": "Three hundred grams of finely chopped dark chocolate, and a hundred and fifty of heavy cream."
+  },
+  {
+   "title": "Cream: *just to a boil*",
+   "chips": [
+    [
+     "✋",
+     "then straight off the heat"
+    ]
+   ],
+   "vo": "Heat the cream just until it starts to boil."
+  },
+  {
+   "badge": "Step 2 of 4",
+   "title": "Wait *<span class='n'>1 min</span>*,<br>then stir",
+   "vo": "Pour it over, wait one minute, then stir from the center."
+  },
+  {
+   "title": "*<span class='n'>2 h</span>* in the fridge",
+   "chips": [
+    [
+     "❄️",
+     "until it's firm"
+    ]
+   ],
+   "vo": "Into the fridge for about two hours, until firm."
+  },
+  {
+   "title": "Roll, then coat<br>in *cocoa*",
+   "chips": [
+    [
+     "🍫",
+     "makes about <b class='n'>30</b>"
+    ]
+   ],
+   "vo": "Roll into balls with cold hands and coat in unsweetened cocoa: that's the only extra."
+  },
+  {
+   "badge": "To serve",
+   "title": "*<span class='n'>10 min</span>* out<br>of the fridge",
+   "vo": "Take them out ten minutes before serving, and they melt in your mouth."
+  },
+  {
+   "title": "Save these for<br>*Christmas*",
+   "chip": [
+    "🔖",
+    "Full recipe in the caption"
+   ],
+   "sub": "Send this to your biggest chocolate lover",
+   "vo": "Save this video: the full recipe's in the caption."
+  }
+ ]
+}

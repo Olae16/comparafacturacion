@@ -1,0 +1,52 @@
+{
+ "key": "b784253dabe208f6bb5edf988168090517c50fe3",
+ "tkey": "92ca39ac673c32f42d320e117fe374acc8dcc926",
+ "words": [
+  {
+   "w": "Heat",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "the",
+   "start": 0.29,
+   "end": 0.36
+  },
+  {
+   "w": "cream",
+   "start": 0.406,
+   "end": 0.639
+  },
+  {
+   "w": "just",
+   "start": 0.708,
+   "end": 0.917
+  },
+  {
+   "w": "until",
+   "start": 0.975,
+   "end": 1.219
+  },
+  {
+   "w": "it",
+   "start": 1.265,
+   "end": 1.324
+  },
+  {
+   "w": "starts",
+   "start": 1.358,
+   "end": 1.614
+  },
+  {
+   "w": "to",
+   "start": 1.66,
+   "end": 1.73
+  },
+  {
+   "w": "boil.",
+   "start": 1.788,
+   "end": 2.508
+  }
+ ],
+ "chars": 44
+}

@@ -1,0 +1,52 @@
+{
+ "key": "5ed73965bbd401a8975bc92ed3488526641197ba",
+ "tkey": "b59cac1c8652aea9d414d03e7d99555f261ab47d",
+ "words": [
+  {
+   "w": "Into",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "w": "the",
+   "start": 0.313,
+   "end": 0.383
+  },
+  {
+   "w": "fridge",
+   "start": 0.418,
+   "end": 0.65
+  },
+  {
+   "w": "for",
+   "start": 0.685,
+   "end": 0.789
+  },
+  {
+   "w": "about",
+   "start": 0.824,
+   "end": 1.033
+  },
+  {
+   "w": "two",
+   "start": 1.057,
+   "end": 1.207
+  },
+  {
+   "w": "hours,",
+   "start": 1.265,
+   "end": 1.73
+  },
+  {
+   "w": "until",
+   "start": 1.788,
+   "end": 2.067
+  },
+  {
+   "w": "firm.",
+   "start": 2.125,
+   "end": 2.972
+  }
+ ],
+ "chars": 48
+}

@@ -1,0 +1,62 @@
+{
+ "key": "9dfb100192863e68b883074f3a90e16730f1ae1a",
+ "tkey": "5ba2bd4fdcee8ad7c3d12201f28734c6106602c6",
+ "words": [
+  {
+   "w": "The",
+   "start": 0.0,
+   "end": 0.128
+  },
+  {
+   "w": "secret",
+   "start": 0.174,
+   "end": 0.476
+  },
+  {
+   "w": "is",
+   "start": 0.522,
+   "end": 0.592
+  },
+  {
+   "w": "the",
+   "start": 0.639,
+   "end": 0.708
+  },
+  {
+   "w": "ratio:",
+   "start": 0.755,
+   "end": 1.254
+  },
+  {
+   "w": "twice",
+   "start": 1.393,
+   "end": 1.672
+  },
+  {
+   "w": "as",
+   "start": 1.707,
+   "end": 1.776
+  },
+  {
+   "w": "much",
+   "start": 1.834,
+   "end": 2.02
+  },
+  {
+   "w": "chocolate",
+   "start": 2.078,
+   "end": 2.461
+  },
+  {
+   "w": "as",
+   "start": 2.496,
+   "end": 2.577
+  },
+  {
+   "w": "cream.",
+   "start": 2.635,
+   "end": 3.344
+  }
+ ],
+ "chars": 58
+}

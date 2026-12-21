@@ -1,0 +1,37 @@
+{
+ "key": "b9e5e50ca71f818c5cd43090ab9d7b0f00680203",
+ "tkey": "b9c1b019e1440f093eb5eb53111f8617430bcf3f",
+ "words": [
+  {
+   "w": "Chocolatier-style",
+   "start": 0.0,
+   "end": 0.894
+  },
+  {
+   "w": "truffles",
+   "start": 0.917,
+   "end": 1.324
+  },
+  {
+   "w": "with",
+   "start": 1.37,
+   "end": 1.521
+  },
+  {
+   "w": "just",
+   "start": 1.579,
+   "end": 1.776
+  },
+  {
+   "w": "two",
+   "start": 1.811,
+   "end": 1.974
+  },
+  {
+   "w": "ingredients.",
+   "start": 2.032,
+   "end": 3.158
+  }
+ ],
+ "chars": 53
+}
