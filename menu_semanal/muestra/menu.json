@@ -1,0 +1,1774 @@
+{
+ "titulo": "El menú de la semana",
+ "numero": 0,
+ "semana": "Semana tipo de enero",
+ "lema": "Saludable, barato y fácil. Cocina de siempre.",
+ "linea_aesan": "Menús diseñados según las recomendaciones dietéticas de la AESAN (2022)",
+ "pie_salud": "Información general para adultos sanos. No sustituye el consejo de tu médico o dietista-nutricionista.",
+ "personas_por_defecto": 2,
+ "comidas": [
+  {
+   "dia": "Lunes",
+   "plato": "Garbanzos con espinacas",
+   "raciones": 2,
+   "tiempos": {
+    "preparacion": 15,
+    "coccion": 10,
+    "reposo": 0,
+    "total": 25,
+    "trabajo": 15
+   },
+   "frito": true,
+   "ingredientes": [
+    {
+     "nombre": "Garbanzos secos (cocidos el domingo)",
+     "cantidad_2": 120,
+     "cantidad_4": 240,
+     "unidad": "g",
+     "pasillo": "Legumbres y arroz",
+     "tipo": "legumbre",
+     "clave": "garbanzos"
+    },
+    {
+     "nombre": "Espinacas frescas",
+     "cantidad_2": 250,
+     "cantidad_4": 500,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "espinacas"
+    },
+    {
+     "nombre": "Pan integral",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "rebanada",
+     "pasillo": "Panadería",
+     "tipo": "cereal_integral",
+     "clave": "pan"
+    },
+    {
+     "nombre": "Tomate triturado",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cda",
+     "pasillo": "Conservas",
+     "tipo": "hortaliza",
+     "clave": "tomate"
+    },
+    {
+     "nombre": "Vinagre",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "otro",
+     "clave": "vinagre"
+    },
+    {
+     "nombre": "Comino molido",
+     "cantidad_2": 0.5,
+     "cantidad_4": 1.0,
+     "unidad": "cdta",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "comino"
+    },
+    {
+     "nombre": "Pimentón dulce",
+     "cantidad_2": 0.5,
+     "cantidad_4": 1.0,
+     "unidad": "cdta",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "pimenton"
+    },
+    {
+     "nombre": "Ajo",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "diente",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "ajo"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 3,
+     "cantidad_4": 6,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ],
+   "pasos": [
+    "Lava las espinacas y cuécelas 5 minutos en agua hirviendo. Escúrrelas apretando bien con una cuchara y pícalas.",
+    "En una sartén con el aceite, dora los ajos pelados y sácalos. En ese mismo aceite, dora la rebanada de pan por las dos caras.",
+    "Machaca en el mortero (o con la batidora) los ajos, el pan, el comino, el pimentón, el tomate, el vinagre y medio vaso de agua, hasta tener una pasta espesa: es el majado.",
+    "En la misma sartén, rehoga las espinacas 2 minutos. Añade el majado y deja 2 minutos más, removiendo.",
+    "Añade los garbanzos cocidos y escurridos y deja 5 minutos a fuego suave para que se calienten y cojan el sabor. Sal: poca, y prueba antes de echarla."
+   ],
+   "como_saber_que_esta": "Los garbanzos están calientes por dentro y el majado los envuelve sin que quede caldo: es un guiso seco, de comer con tenedor.",
+   "cambio": "Si no tienes espinacas frescas, usa 200 g de espinacas congeladas: descongélalas y escúrrelas muy bien.",
+   "por_que_funciona": "El majado de pan, ajo, comino y vinagre espesa y da todo el sabor sin necesidad de carne.",
+   "por_que_esta_semana": "Legumbre, la proteína más barata, que ya dejaste cocida el domingo: en 25 minutos está en la mesa. Es el único plato con algo frito de la semana (el pan del majado).",
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-vegetarianas/garbanzos-con-espinacas-receta-tradicional",
+     "que_se_comprobo": "Majado de ajo y pan fritos en el mismo aceite con comino, pimentón, tomate y vinagre; espinacas 2 min + majado 2 min + garbanzos 5 min; guiso seco."
+    },
+    {
+     "url": "https://www.hola.com/cocina/recetas/20250416826522/garbanzos-con-espinacas/",
+     "que_se_comprobo": "Espinacas cocidas 5 min y bien escurridas; mismos ingredientes del majado (ajo, pan, comino, pimentón, vinagre, tomate); proporción 500 g garbanzos cocidos / 400 g espinacas para 4."
+    }
+   ]
+  },
+  {
+   "dia": "Martes",
+   "plato": "Pollo en pepitoria",
+   "raciones": 2,
+   "tiempos": {
+    "preparacion": 10,
+    "coccion": 30,
+    "reposo": 0,
+    "total": 40,
+    "trabajo": 20
+   },
+   "ingredientes": [
+    {
+     "nombre": "Contramuslos de pollo deshuesados",
+     "cantidad_2": 250,
+     "cantidad_4": 500,
+     "unidad": "g",
+     "pasillo": "Carnicería y pollería",
+     "tipo": "ave",
+     "clave": "pollo"
+    },
+    {
+     "nombre": "Almendras crudas peladas",
+     "cantidad_2": 30,
+     "cantidad_4": 60,
+     "unidad": "g",
+     "pasillo": "Frutos secos",
+     "tipo": "fruto_seco",
+     "clave": "almendras"
+    },
+    {
+     "nombre": "Huevos",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Huevos",
+     "tipo": "huevo",
+     "clave": "huevo"
+    },
+    {
+     "nombre": "Vino blanco",
+     "cantidad_2": 100,
+     "cantidad_4": 200,
+     "unidad": "ml",
+     "pasillo": "Despensa y especias",
+     "tipo": "otro",
+     "clave": "vino"
+    },
+    {
+     "nombre": "Harina",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "otro",
+     "clave": "harina"
+    },
+    {
+     "nombre": "Azafrán",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "pizca",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "azafran"
+    },
+    {
+     "nombre": "Laurel",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "hoja",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "laurel"
+    },
+    {
+     "nombre": "Lechuga (cogollos)",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "lechuga"
+    },
+    {
+     "nombre": "Cebolla",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "cebolla"
+    },
+    {
+     "nombre": "Ajo",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "diente",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "ajo"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ],
+   "pasos": [
+    "Pon el huevo a cocer 12 minutos. Enfríalo en agua fría y pélalo.",
+    "Corta el pollo en trozos, échale poca sal y pásalo por la harina. Dóralo por fuera en una cazuela con el aceite, sin que llegue a tostarse, y sácalo a un plato.",
+    "En el mismo aceite, pocha la cebolla picada a fuego lento unos 10 minutos: tiene que quedar transparente, no dorada.",
+    "Mientras, machaca en el mortero el ajo, las almendras y el azafrán.",
+    "Echa el vino a la cebolla y deja que se evapore 2 minutos. Vuelve a meter el pollo, añade lo del mortero, el laurel y agua hasta casi cubrir. Cuece tapado 20 minutos a fuego medio.",
+    "Aplasta la yema del huevo y mézclala con la salsa para que espese. Pica la clara por encima. Sirve con el cogollo de lechuga aliñado al lado."
+   ],
+   "como_saber_que_esta": "El pollo se parte con la cuchara y la salsa, de color amarillo pálido, se queda pegada al dorso de la cuchara.",
+   "cambio": "Si no tienes almendras enteras, usa 30 g de almendra molida y añádela directamente a la salsa.",
+   "por_que_funciona": "La almendra machacada y la yema cocida espesan la salsa: no hace falta nata ni más harina.",
+   "por_que_esta_semana": "Carne de ave, la que se recomienda en primer lugar, en su cantidad justa (125 g por persona). Y primera ración de frutos secos de la semana.",
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-carnes-y-aves/como-hacer-pollo-en-pepitoria-casero-y-tradicional-receta",
+     "que_se_comprobo": "Pollo enharinado y sellado sin dorar; cebolla pochada a fuego lento sin tostar (salsa blanca); almendra, ajo, azafrán, vino, laurel; yema de huevo cocido para espesar y clara picada por encima."
+    },
+    {
+     "url": "https://www.consumer.es/alimentacion/pollo-en-pepitoria-2.html",
+     "que_se_comprobo": "Majado de ajo, azafrán tostado y almendras; huevos cocidos 12 minutos; pollo salpimentado, enharinado y sellado; cebolla rehogada, vino blanco y agua hasta media altura."
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "plato": "Lentejas estofadas con verduras",
+   "raciones": 4,
+   "rinde": "4 raciones: 2 para hoy y 2 para la cena del viernes",
+   "tiempos": {
+    "preparacion": 15,
+    "coccion": 45,
+    "reposo": 0,
+    "total": 60,
+    "trabajo": 15
+   },
+   "ingredientes": [
+    {
+     "nombre": "Lentejas pardinas",
+     "cantidad_2": 240,
+     "cantidad_4": 480,
+     "unidad": "g",
+     "pasillo": "Legumbres y arroz",
+     "tipo": "legumbre",
+     "clave": "lentejas"
+    },
+    {
+     "nombre": "Zanahorias",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "zanahoria"
+    },
+    {
+     "nombre": "Pimiento verde",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "pimiento"
+    },
+    {
+     "nombre": "Puerros",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "puerro"
+    },
+    {
+     "nombre": "Patatas",
+     "cantidad_2": 150,
+     "cantidad_4": 300,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "otro",
+     "clave": "patata"
+    },
+    {
+     "nombre": "Tomate triturado",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Conservas",
+     "tipo": "hortaliza",
+     "clave": "tomate"
+    },
+    {
+     "nombre": "Pimentón dulce",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cdta",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "pimenton"
+    },
+    {
+     "nombre": "Laurel",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "hoja",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "laurel"
+    },
+    {
+     "nombre": "Cebolla",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "cebolla"
+    },
+    {
+     "nombre": "Ajo",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "diente",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "ajo"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ],
+   "pasos": [
+    "Lava las lentejas en un colador con agua fría.",
+    "Pica en trozos pequeños la cebolla, el ajo, el pimiento, la zanahoria y el puerro. Pela la patata y córtala en dados.",
+    "En una olla con el aceite, rehoga 5 minutos la cebolla, el ajo, el pimiento, el puerro y la zanahoria. Añade el tomate y el pimentón y da solo una vuelta, para que el pimentón no se queme.",
+    "Añade las lentejas, la patata y el laurel. Cubre con agua dos dedos por encima y lleva a hervir.",
+    "Baja el fuego y deja hervir suave unos 45 minutos, removiendo de vez en cuando, hasta que estén tiernas. Sal: poca, al final.",
+    "Guarda la mitad en un táper en la nevera para la cena del viernes."
+   ],
+   "como_saber_que_esta": "Aplasta una lenteja contra el plato con la cuchara: se deshace entera, sin punto duro en el centro.",
+   "cambio": "Si no tienes puerro, pon media cebolla más.",
+   "por_que_funciona": "Las verduras picadas se deshacen en el guiso y espesan el caldo sin necesidad de chorizo ni morcilla.",
+   "por_que_esta_semana": "Cocina una vez, come dos: haces 4 raciones y el viernes por la noche cenas sin cocinar. 60 g de lenteja en seco por persona, la ración recomendada.",
+   "fuentes": [
+    {
+     "url": "https://www.consumer.es/alimentacion/lentejas-estofadas.html",
+     "que_se_comprobo": "Lentejas con cebolla, tomate, pimiento verde, zanahoria, ajo, aceite y pimentón; cubrir con agua, hervor suave, sal al final."
+    },
+    {
+     "url": "https://www.hola.com/cocina/recetas/20260119876660/lentejas-con-verduras/",
+     "que_se_comprobo": "Sofreír cebolla, ajo, patata y zanahoria; puerro, laurel; cubrir con agua y cocer 45-50 minutos hasta que estén hechas."
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "plato": "Caballa al horno con patatas",
+   "raciones": 2,
+   "tiempos": {
+    "preparacion": 10,
+    "coccion": 45,
+    "reposo": 0,
+    "total": 55,
+    "trabajo": 10
+   },
+   "ingredientes": [
+    {
+     "nombre": "Caballa limpia",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "ud",
+     "pasillo": "Pescadería",
+     "tipo": "pescado_azul",
+     "clave": "caballa",
+     "neto_g_2": 300
+    },
+    {
+     "nombre": "Patatas",
+     "cantidad_2": 400,
+     "cantidad_4": 800,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "otro",
+     "clave": "patata"
+    },
+    {
+     "nombre": "Pimiento verde",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "pimiento"
+    },
+    {
+     "nombre": "Limones",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "fruta",
+     "clave": "limon"
+    },
+    {
+     "nombre": "Vino blanco",
+     "cantidad_2": 50,
+     "cantidad_4": 100,
+     "unidad": "ml",
+     "pasillo": "Despensa y especias",
+     "tipo": "otro",
+     "clave": "vino"
+    },
+    {
+     "nombre": "Cebolla",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "cebolla"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ],
+   "pasos": [
+    "Enciende el horno a 180 grados, calor arriba y abajo.",
+    "Pela las patatas y córtalas en rodajas finas. Corta la cebolla y el pimiento en aros.",
+    "En una fuente con 1 cucharada de aceite, pon las patatas, la cebolla y el pimiento. Sal: poca. Riega con el vino, el zumo de medio limón y medio vaso de agua. Hornea 30 minutos.",
+    "Pon encima la caballa, con rodajas del otro medio limón y un chorrito de aceite. Hornea 15 minutos más y sírvela recién hecha."
+   ],
+   "como_saber_que_esta": "La carne de la caballa se separa de la espina con el tenedor y ya no brilla por dentro; las patatas se atraviesan con el cuchillo sin esfuerzo.",
+   "cambio": "Si no tienes vino blanco, pon medio vaso más de agua con todo el zumo del limón.",
+   "por_que_funciona": "Las patatas se hacen primero en su jugo y el pescado entra al final, solo 15 minutos: así no se seca.",
+   "por_que_esta_semana": "La ración de pescado azul de la semana (150 g por persona) con uno de los pescados más baratos del mostrador. Pide en la pescadería que te la limpien.",
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/caballa-al-horno-con-hortalizas-asadas-receta",
+     "que_se_comprobo": "Horno a 180 grados arriba y abajo; cama de patata en rodajas finas, cebolla y pimiento verde con vino blanco, zumo de limón y agua; el pescado encima con rodajas de limón y 15 minutos más."
+    },
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/caballa-al-horno-receta",
+     "que_se_comprobo": "Caballas sobre lecho de patata y cebolla en láminas finas con aceite de oliva; horno 200 grados 30-45 min (usamos el escalonado de la otra fuente)."
+    },
+    {
+     "url": "https://www.hola.com/cocina/recetas/20260716844096/caballa-verdel-recetas-pescado-faciles/",
+     "que_se_comprobo": "Pescado azul asequible; no cocinarla en exceso; la espina central se separa con facilidad una vez cocinada."
+    }
+   ]
+  },
+  {
+   "dia": "Viernes",
+   "plato": "Merluza a la gallega",
+   "raciones": 2,
+   "tiempos": {
+    "preparacion": 5,
+    "coccion": 20,
+    "reposo": 5,
+    "total": 30,
+    "trabajo": 15
+   },
+   "ingredientes": [
+    {
+     "nombre": "Merluza en rodajas",
+     "cantidad_2": 300,
+     "cantidad_4": 600,
+     "unidad": "g",
+     "pasillo": "Pescadería",
+     "tipo": "pescado",
+     "clave": "merluza"
+    },
+    {
+     "nombre": "Patatas",
+     "cantidad_2": 300,
+     "cantidad_4": 600,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "otro",
+     "clave": "patata"
+    },
+    {
+     "nombre": "Guisantes congelados",
+     "cantidad_2": 60,
+     "cantidad_4": 120,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "guisantes"
+    },
+    {
+     "nombre": "Pimentón dulce",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cdta",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "pimenton"
+    },
+    {
+     "nombre": "Laurel",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "hoja",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "laurel"
+    },
+    {
+     "nombre": "Cebolla",
+     "cantidad_2": 0.5,
+     "cantidad_4": 1.0,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "cebolla"
+    },
+    {
+     "nombre": "Ajo",
+     "cantidad_2": 3,
+     "cantidad_4": 6,
+     "unidad": "diente",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "ajo"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 3,
+     "cantidad_4": 6,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ],
+   "pasos": [
+    "Pon a hervir en una cazuela agua suficiente para cubrir las patatas, con la cebolla en tiras y el laurel. A los 5 minutos de hervir, añade las patatas peladas en trozos y cuécelas 12 minutos.",
+    "Añade la merluza y los guisantes y deja 5 minutos a fuego suave. Apaga y deja reposar 5 minutos en la cazuela.",
+    "Mientras, en una sartén pequeña, calienta el aceite con los ajos en láminas. Cuando empiecen a tomar color, apaga el fuego, añade el pimentón y remueve. Echa 2 cucharadas del agua de la cazuela.",
+    "Sirve la merluza con las patatas y los guisantes bien escurridos y riega con el refrito de ajo y pimentón. Sal: poca."
+   ],
+   "como_saber_que_esta": "La carne de la merluza está blanca del todo y se separa en láminas junto a la espina cuando la tocas con el tenedor.",
+   "cambio": "Si no tienes merluza fresca, vale la congelada: descongélala la noche antes en la nevera.",
+   "por_que_funciona": "El pimentón se echa con el fuego apagado: con el calor del aceite basta, y así no amarga.",
+   "por_que_esta_semana": "Segundo pescado de la semana, blanco y suave, todo en una cazuela. Viernes tranquilo: la cena ya está hecha (las lentejas del miércoles).",
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/merluza-a-gallega-receta-pescado-que-gusta-a-todo-mundo",
+     "que_se_comprobo": "Cebolla y laurel 5 min en el agua; patatas 12-15 min; merluza 5 min y reposo 5 min; ajada de ajo laminado con el pimentón añadido con el fuego apagado y un poco del caldo. Tiempos 5+20+5 = 30 min."
+    },
+    {
+     "url": "https://www.consumer.es/alimentacion/merluza-a-la-gallega.html",
+     "que_se_comprobo": "Patatas en rodajas con cebolla en tiras; merluza y guisantes añadidos a media cocción; refrito de ajo con pimentón fuera del fuego por encima."
+    }
+   ]
+  },
+  {
+   "dia": "Sábado",
+   "plato": "Alubias blancas con verduras",
+   "raciones": 4,
+   "rinde": "4 raciones: 2 para hoy y 2 para el congelador",
+   "tiempos": {
+    "preparacion": 15,
+    "coccion": 80,
+    "reposo": 0,
+    "total": 95,
+    "trabajo": 20
+   },
+   "remojo": "La noche antes (viernes), en agua fría.",
+   "ingredientes": [
+    {
+     "nombre": "Alubias blancas secas",
+     "cantidad_2": 240,
+     "cantidad_4": 480,
+     "unidad": "g",
+     "pasillo": "Legumbres y arroz",
+     "tipo": "legumbre",
+     "clave": "alubias"
+    },
+    {
+     "nombre": "Zanahorias",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "zanahoria"
+    },
+    {
+     "nombre": "Puerros",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "puerro"
+    },
+    {
+     "nombre": "Pimiento verde",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "pimiento verde"
+    },
+    {
+     "nombre": "Pimiento rojo",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "pimiento rojo"
+    },
+    {
+     "nombre": "Calabaza",
+     "cantidad_2": 150,
+     "cantidad_4": 300,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "calabaza"
+    },
+    {
+     "nombre": "Tomate triturado",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Conservas",
+     "tipo": "hortaliza",
+     "clave": "tomate"
+    },
+    {
+     "nombre": "Laurel",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "hoja",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "laurel"
+    },
+    {
+     "nombre": "Cebolla",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "cebolla"
+    },
+    {
+     "nombre": "Ajo",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "diente",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "ajo"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 3,
+     "cantidad_4": 6,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ],
+   "pasos": [
+    "La noche antes, pon las alubias en remojo en agua fría. Al día siguiente, escúrrelas.",
+    "Pica en trozos pequeños media cebolla, medio pimiento verde, medio pimiento rojo, media zanahoria y medio puerro. Deja enteras las otras mitades y corta la calabaza en trozos grandes.",
+    "En una olla con el aceite, rehoga 10 minutos la verdura picada con los ajos enteros.",
+    "Añade las alubias, las mitades de verdura enteras, la calabaza, el tomate y el laurel. Cubre con agua fría dos dedos por encima y lleva a hervir.",
+    "Baja al mínimo y deja que hiervan muy suave, tapadas a medias, 1 hora y 10 minutos. Quita la espuma de los primeros minutos y, si se quedan sin caldo, añade un poco de agua.",
+    "Saca las verduras enteras, tritúralas con un cazo de alubias y devuélvelo a la olla: el caldo espesa solo. Sal: poca, al final.",
+    "Separa 2 raciones en un táper y congélalas: son una comida hecha para otra semana."
+   ],
+   "como_saber_que_esta": "Una alubia se deshace al apretarla contra el paladar y la piel no se nota dura.",
+   "cambio": "Si no tienes calabaza, pon otra zanahoria.",
+   "por_que_funciona": "Triturar las verduras enteras con unas alubias da un caldo espeso y sabroso sin añadir grasa.",
+   "por_que_esta_semana": "El guiso largo va en sábado: mucho rato de fuego y muy poco trabajo. Haces el doble y te quedan dos raciones congeladas.",
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/receta-alubias-blancas-verduras-clasico-para-comer-legumbres-sanas",
+     "que_se_comprobo": "Remojo la noche antes; mitad de la verdura picada y pochada con los ajos enteros, mitad entera; dos dedos de agua; hervor mínimo; espuma; triturar verduras enteras con un cazo de alubias. Tiempo 10 + 80 min."
+    },
+    {
+     "url": "https://www.consumer.es/alimentacion/alubias-blancas-con-verdura.html",
+     "que_se_comprobo": "Remojo en agua fría la noche anterior; cocer con cebolla, tomate, calabaza en trozos, laurel, ajo y aceite cubiertas de agua fría; bajar el fuego al romper a hervir."
+    }
+   ]
+  },
+  {
+   "dia": "Domingo",
+   "plato": "Arroz con conejo y alcachofas",
+   "raciones": 2,
+   "tiempos": {
+    "preparacion": 10,
+    "coccion": 40,
+    "reposo": 5,
+    "total": 55,
+    "trabajo": 30
+   },
+   "ingredientes": [
+    {
+     "nombre": "Conejo troceado",
+     "cantidad_2": 350,
+     "cantidad_4": 700,
+     "unidad": "g",
+     "pasillo": "Carnicería y pollería",
+     "tipo": "conejo",
+     "clave": "conejo",
+     "neto_g_2": 250
+    },
+    {
+     "nombre": "Arroz redondo",
+     "cantidad_2": 160,
+     "cantidad_4": 320,
+     "unidad": "g",
+     "pasillo": "Legumbres y arroz",
+     "tipo": "cereal",
+     "clave": "arroz"
+    },
+    {
+     "nombre": "Alcachofas",
+     "cantidad_2": 3,
+     "cantidad_4": 6,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "alcachofas"
+    },
+    {
+     "nombre": "Pimiento verde",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "pimiento"
+    },
+    {
+     "nombre": "Tomate triturado",
+     "cantidad_2": 3,
+     "cantidad_4": 6,
+     "unidad": "cda",
+     "pasillo": "Conservas",
+     "tipo": "hortaliza",
+     "clave": "tomate"
+    },
+    {
+     "nombre": "Pimentón dulce",
+     "cantidad_2": 0.5,
+     "cantidad_4": 1.0,
+     "unidad": "cdta",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "pimenton"
+    },
+    {
+     "nombre": "Azafrán",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "pizca",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "azafran"
+    },
+    {
+     "nombre": "Romero fresco",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ramita",
+     "pasillo": "Fruta y verdura",
+     "tipo": "especia",
+     "clave": "romero"
+    },
+    {
+     "nombre": "Ajo",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "diente",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "ajo"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ],
+   "pasos": [
+    "Echa poca sal al conejo y dóralo bien por todos lados en una paella o cazuela ancha con el aceite y los ajos, unos 10 minutos. Ese tostado del fondo es el sabor del arroz.",
+    "Mientras, limpia las alcachofas: quita las hojas duras de fuera hasta que salgan claras, corta la punta y el tallo y pártelas en cuartos.",
+    "Añade el pimiento picado y las alcachofas y rehoga 5 minutos. Echa el tomate y deja 3 minutos más.",
+    "Añade el pimentón, da una vuelta y echa en seguida 550 ml de agua caliente con el azafrán. Deja hervir 10 minutos para que el caldo coja sabor.",
+    "Reparte el arroz por la paella y ya no lo remuevas. Cuece 8 minutos a fuego vivo y 7 minutos a fuego suave.",
+    "Pon el romero encima, apaga el fuego, tapa con un paño limpio y deja reposar 5 minutos."
+   ],
+   "como_saber_que_esta": "El grano está tierno con un puntito firme en el centro y ya no queda caldo por encima: al apartar el arroz con la cuchara se ve el fondo.",
+   "cambio": "Si no tienes conejo, usa la misma cantidad de pollo troceado.",
+   "por_que_funciona": "Dorar bien el conejo al principio deja en el fondo un tostado que luego se suelta en el caldo y da sabor al arroz sin caldo de bote.",
+   "por_que_esta_semana": "El arroz de los domingos, con conejo, carne magra y barata, y la alcachofa, que en enero está en su mejor momento.",
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-arroces/paella-de-conejo-receta",
+     "que_se_comprobo": "Conejo dorado con ajos; pimiento verde y tomate; pimentón y arroz; 8 minutos a fuego vivo + 7 al mínimo; romero por encima, paño y reposo 5-10 min; 300 g de arroz para 4 (75 g por persona)."
+    },
+    {
+     "url": "https://www.elespanol.com/cocinillas/recetas/20260610/jose-andres-anos-chef-arroz-facil-sabroso-no-lleva-sofrito-caldo-ponle-ajos-pasta-pimiento/1003744281095_30.html",
+     "que_se_comprobo": "Arroz con conejo y alcachofas sin caldo preparado (con agua); dorar mucho el conejo para que deje fondo; limpieza de la alcachofa hasta el corazón tierno; azafrán; no remover el arroz."
+    }
+   ]
+  }
+ ],
+ "cenas": [
+  {
+   "dia": "Lunes",
+   "ya_hecho": true,
+   "plato": "Crema de calabaza y puerro con tortilla francesa",
+   "una_linea": "La crema de calabaza que dejaste hecha el domingo (con su puerro, su zanahoria y su cebolla), y una tortilla francesa de un huevo por persona.",
+   "aprovecha": "La crema del domingo (da para hoy y para el miércoles).",
+   "ingredientes": [
+    {
+     "nombre": "Calabaza",
+     "cantidad_2": 600,
+     "cantidad_4": 1200,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "calabaza"
+    },
+    {
+     "nombre": "Puerros",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "puerro"
+    },
+    {
+     "nombre": "Zanahorias",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "zanahoria"
+    },
+    {
+     "nombre": "Huevos",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "ud",
+     "pasillo": "Huevos",
+     "tipo": "huevo",
+     "clave": "tortilla"
+    },
+    {
+     "nombre": "Cebolla",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "cebolla"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ]
+  },
+  {
+   "dia": "Martes",
+   "plato": "Escarola con naranja, nueces y sardinas",
+   "una_linea": "Una escarola pequeña con gajos de naranja, un puñado de nueces y sardinas en aceite escurridas, aliñada con aceite y vinagre, con pan integral.",
+   "aprovecha": "",
+   "ingredientes": [
+    {
+     "nombre": "Escarola pequeña",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "escarola"
+    },
+    {
+     "nombre": "Naranjas",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "fruta",
+     "clave": "naranja"
+    },
+    {
+     "nombre": "Nueces peladas",
+     "cantidad_2": 30,
+     "cantidad_4": 60,
+     "unidad": "g",
+     "pasillo": "Frutos secos",
+     "tipo": "fruto_seco",
+     "clave": "nueces"
+    },
+    {
+     "nombre": "Sardinas en aceite (lata pequeña)",
+     "cantidad_2": 3,
+     "cantidad_4": 6,
+     "unidad": "lata",
+     "pasillo": "Conservas",
+     "tipo": "pescado_azul",
+     "clave": "sardinas",
+     "neto_g_2": 255
+    },
+    {
+     "nombre": "Pan integral",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "rebanada",
+     "pasillo": "Panadería",
+     "tipo": "cereal_integral",
+     "clave": "pan"
+    },
+    {
+     "nombre": "Vinagre",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "otro",
+     "clave": "vinagre"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    }
+   ]
+  },
+  {
+   "dia": "Miércoles",
+   "ya_hecho": true,
+   "plato": "Crema de calabaza y champiñones al ajillo",
+   "una_linea": "El resto de la crema de calabaza y unos champiñones al ajillo, salteados a fuego vivo con el ajo en láminas.",
+   "aprovecha": "La crema del domingo.",
+   "reutiliza": "Lunes cena",
+   "ingredientes": [
+    {
+     "nombre": "Champiñones",
+     "cantidad_2": 200,
+     "cantidad_4": 400,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "champiñones"
+    },
+    {
+     "nombre": "Ajo",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "diente",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "ajo"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ]
+  },
+  {
+   "dia": "Jueves",
+   "ya_hecho": true,
+   "plato": "Ensalada templada de garbanzos",
+   "una_linea": "Garbanzos cocidos del domingo, templados, con zanahoria rallada, cebolleta, unas nueces y un chorrito de vinagre.",
+   "aprovecha": "Los garbanzos que cociste el domingo.",
+   "ingredientes": [
+    {
+     "nombre": "Garbanzos secos (cocidos el domingo)",
+     "cantidad_2": 120,
+     "cantidad_4": 240,
+     "unidad": "g",
+     "pasillo": "Legumbres y arroz",
+     "tipo": "legumbre",
+     "clave": "garbanzos"
+    },
+    {
+     "nombre": "Zanahorias",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "zanahoria"
+    },
+    {
+     "nombre": "Cebolletas",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "cebolleta"
+    },
+    {
+     "nombre": "Nueces peladas",
+     "cantidad_2": 20,
+     "cantidad_4": 40,
+     "unidad": "g",
+     "pasillo": "Frutos secos",
+     "tipo": "fruto_seco",
+     "clave": "nueces"
+    },
+    {
+     "nombre": "Vinagre",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "otro",
+     "clave": "vinagre"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    }
+   ]
+  },
+  {
+   "dia": "Viernes",
+   "ya_hecho": true,
+   "plato": "Lentejas del miércoles",
+   "una_linea": "Las lentejas del miércoles, recalentadas a fuego suave con un chorrito de agua.",
+   "aprovecha": "Las 2 raciones de lentejas que guardaste el miércoles.",
+   "reutiliza": "Miércoles",
+   "ingredientes": []
+  },
+  {
+   "dia": "Sábado",
+   "plato": "Coliflor rehogada con ajo y pimentón, y huevo cocido",
+   "una_linea": "Coliflor cocida 8 minutos y rehogada con ajo y pimentón (fuera del fuego), con un huevo cocido por persona.",
+   "aprovecha": "",
+   "ingredientes": [
+    {
+     "nombre": "Coliflor pequeña",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "coliflor"
+    },
+    {
+     "nombre": "Huevos",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "ud",
+     "pasillo": "Huevos",
+     "tipo": "huevo",
+     "clave": "huevo"
+    },
+    {
+     "nombre": "Pimentón dulce",
+     "cantidad_2": 0.5,
+     "cantidad_4": 1.0,
+     "unidad": "cdta",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "pimenton"
+    },
+    {
+     "nombre": "Ajo",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "diente",
+     "pasillo": "Fruta y verdura",
+     "tipo": "basico",
+     "clave": "ajo"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ]
+  },
+  {
+   "dia": "Domingo",
+   "plato": "Ensalada de col con manzana y nueces, y tortilla francesa",
+   "una_linea": "Col cortada muy fina con manzana en dados y unas nueces, aliñada con aceite y vinagre, y una tortilla francesa de un huevo por persona.",
+   "aprovecha": "",
+   "ingredientes": [
+    {
+     "nombre": "Col (repollo)",
+     "cantidad_2": 300,
+     "cantidad_4": 600,
+     "unidad": "g",
+     "pasillo": "Fruta y verdura",
+     "tipo": "hortaliza",
+     "clave": "col"
+    },
+    {
+     "nombre": "Manzanas",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "fruta",
+     "clave": "manzana"
+    },
+    {
+     "nombre": "Nueces peladas",
+     "cantidad_2": 20,
+     "cantidad_4": 40,
+     "unidad": "g",
+     "pasillo": "Frutos secos",
+     "tipo": "fruto_seco",
+     "clave": "nueces"
+    },
+    {
+     "nombre": "Huevos",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "ud",
+     "pasillo": "Huevos",
+     "tipo": "huevo",
+     "clave": "tortilla"
+    },
+    {
+     "nombre": "Vinagre",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "otro",
+     "clave": "vinagre"
+    },
+    {
+     "nombre": "Aceite de oliva",
+     "cantidad_2": 2,
+     "cantidad_4": 4,
+     "unidad": "cda",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "aceite"
+    },
+    {
+     "nombre": "Sal",
+     "cantidad_2": 0,
+     "cantidad_4": 0,
+     "unidad": "poca",
+     "pasillo": "Despensa y especias",
+     "tipo": "basico",
+     "clave": "sal"
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "concepto": "Fruta de postre (comidas y cenas)",
+   "ingredientes": [
+    {
+     "nombre": "Fruta de temporada para postre (naranjas, mandarinas, manzanas, peras, kiwis)",
+     "cantidad_2": 28,
+     "cantidad_4": 56,
+     "unidad": "ud",
+     "pasillo": "Fruta y verdura",
+     "tipo": "fruta",
+     "clave": "fruta"
+    }
+   ],
+   "nota": "Una pieza por persona en cada comida y cena."
+  },
+  {
+   "concepto": "Cocer los garbanzos el domingo",
+   "ingredientes": [
+    {
+     "nombre": "Laurel",
+     "cantidad_2": 1,
+     "cantidad_4": 2,
+     "unidad": "hoja",
+     "pasillo": "Despensa y especias",
+     "tipo": "especia",
+     "clave": "laurel"
+    }
+   ],
+   "nota": "Para la olla de garbanzos del domingo."
+  }
+ ],
+ "temporada": {
+  "verduras": [
+   "alcachofa",
+   "coliflor",
+   "escarola",
+   "espinaca",
+   "puerro",
+   "calabaza",
+   "zanahoria",
+   "acelga",
+   "col",
+   "brócoli"
+  ],
+  "frutas": [
+   "naranja",
+   "mandarina",
+   "kiwi",
+   "manzana",
+   "pera",
+   "pomelo"
+  ],
+  "nota": "En enero la huerta da sobre todo hoja verde, coles y raíces: son baratas y aguantan bien en la nevera."
+ },
+ "lista_compra": {
+  "Fruta y verdura": [
+   {
+    "nombre": "Ajo",
+    "unidad": "diente",
+    "para_2": 15,
+    "para_4": 30,
+    "basico": true
+   },
+   {
+    "nombre": "Alcachofas",
+    "unidad": "ud",
+    "para_2": 3,
+    "para_4": 6,
+    "basico": false
+   },
+   {
+    "nombre": "Calabaza",
+    "unidad": "g",
+    "para_2": 750,
+    "para_4": 1500,
+    "basico": false
+   },
+   {
+    "nombre": "Cebolla",
+    "unidad": "ud",
+    "para_2": 5.5,
+    "para_4": 11,
+    "basico": true
+   },
+   {
+    "nombre": "Cebolletas",
+    "unidad": "ud",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": false
+   },
+   {
+    "nombre": "Champiñones",
+    "unidad": "g",
+    "para_2": 200,
+    "para_4": 400,
+    "basico": false
+   },
+   {
+    "nombre": "Col (repollo)",
+    "unidad": "g",
+    "para_2": 300,
+    "para_4": 600,
+    "basico": false
+   },
+   {
+    "nombre": "Coliflor pequeña",
+    "unidad": "ud",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": false
+   },
+   {
+    "nombre": "Escarola pequeña",
+    "unidad": "ud",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": false
+   },
+   {
+    "nombre": "Espinacas frescas",
+    "unidad": "g",
+    "para_2": 250,
+    "para_4": 500,
+    "basico": false
+   },
+   {
+    "nombre": "Fruta de temporada para postre (naranjas, mandarinas, manzanas, peras, kiwis)",
+    "unidad": "ud",
+    "para_2": 28,
+    "para_4": 56,
+    "basico": false
+   },
+   {
+    "nombre": "Guisantes congelados",
+    "unidad": "g",
+    "para_2": 60,
+    "para_4": 120,
+    "basico": false
+   },
+   {
+    "nombre": "Lechuga (cogollos)",
+    "unidad": "ud",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": false
+   },
+   {
+    "nombre": "Limones",
+    "unidad": "ud",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": false
+   },
+   {
+    "nombre": "Manzanas",
+    "unidad": "ud",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": false
+   },
+   {
+    "nombre": "Naranjas",
+    "unidad": "ud",
+    "para_2": 2,
+    "para_4": 4,
+    "basico": false
+   },
+   {
+    "nombre": "Patatas",
+    "unidad": "g",
+    "para_2": 850,
+    "para_4": 1700,
+    "basico": false
+   },
+   {
+    "nombre": "Pimiento rojo",
+    "unidad": "ud",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": false
+   },
+   {
+    "nombre": "Pimiento verde",
+    "unidad": "ud",
+    "para_2": 4,
+    "para_4": 8,
+    "basico": false
+   },
+   {
+    "nombre": "Puerros",
+    "unidad": "ud",
+    "para_2": 3,
+    "para_4": 6,
+    "basico": false
+   },
+   {
+    "nombre": "Romero fresco",
+    "unidad": "ramita",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": false
+   },
+   {
+    "nombre": "Zanahorias",
+    "unidad": "ud",
+    "para_2": 5,
+    "para_4": 10,
+    "basico": false
+   }
+  ],
+  "Carnicería y pollería": [
+   {
+    "nombre": "Conejo troceado",
+    "unidad": "g",
+    "para_2": 350,
+    "para_4": 700,
+    "basico": false
+   },
+   {
+    "nombre": "Contramuslos de pollo deshuesados",
+    "unidad": "g",
+    "para_2": 250,
+    "para_4": 500,
+    "basico": false
+   }
+  ],
+  "Pescadería": [
+   {
+    "nombre": "Caballa limpia",
+    "unidad": "ud",
+    "para_2": 2,
+    "para_4": 4,
+    "basico": false
+   },
+   {
+    "nombre": "Merluza en rodajas",
+    "unidad": "g",
+    "para_2": 300,
+    "para_4": 600,
+    "basico": false
+   }
+  ],
+  "Huevos": [
+   {
+    "nombre": "Huevos",
+    "unidad": "ud",
+    "para_2": 7,
+    "para_4": 14,
+    "basico": false
+   }
+  ],
+  "Legumbres y arroz": [
+   {
+    "nombre": "Alubias blancas secas",
+    "unidad": "g",
+    "para_2": 240,
+    "para_4": 480,
+    "basico": false
+   },
+   {
+    "nombre": "Arroz redondo",
+    "unidad": "g",
+    "para_2": 160,
+    "para_4": 320,
+    "basico": false
+   },
+   {
+    "nombre": "Garbanzos secos (cocidos el domingo)",
+    "unidad": "g",
+    "para_2": 240,
+    "para_4": 480,
+    "basico": false
+   },
+   {
+    "nombre": "Lentejas pardinas",
+    "unidad": "g",
+    "para_2": 240,
+    "para_4": 480,
+    "basico": false
+   }
+  ],
+  "Frutos secos": [
+   {
+    "nombre": "Almendras crudas peladas",
+    "unidad": "g",
+    "para_2": 30,
+    "para_4": 60,
+    "basico": false
+   },
+   {
+    "nombre": "Nueces peladas",
+    "unidad": "g",
+    "para_2": 70,
+    "para_4": 140,
+    "basico": false
+   }
+  ],
+  "Conservas": [
+   {
+    "nombre": "Sardinas en aceite (lata pequeña)",
+    "unidad": "lata",
+    "para_2": 3,
+    "para_4": 6,
+    "basico": false
+   },
+   {
+    "nombre": "Tomate triturado",
+    "unidad": "cda",
+    "para_2": 8,
+    "para_4": 16,
+    "basico": false
+   }
+  ],
+  "Panadería": [
+   {
+    "nombre": "Pan integral",
+    "unidad": "rebanada",
+    "para_2": 3,
+    "para_4": 6,
+    "basico": false
+   }
+  ],
+  "Despensa y especias": [
+   {
+    "nombre": "Aceite de oliva",
+    "unidad": "cda",
+    "para_2": 27,
+    "para_4": 54,
+    "basico": true
+   },
+   {
+    "nombre": "Azafrán",
+    "unidad": "pizca",
+    "para_2": 2,
+    "para_4": 4,
+    "basico": true
+   },
+   {
+    "nombre": "Comino molido",
+    "unidad": "cdta",
+    "para_2": 0.5,
+    "para_4": 1,
+    "basico": true
+   },
+   {
+    "nombre": "Harina",
+    "unidad": "cda",
+    "para_2": 1,
+    "para_4": 2,
+    "basico": true
+   },
+   {
+    "nombre": "Laurel",
+    "unidad": "hoja",
+    "para_2": 5,
+    "para_4": 10,
+    "basico": true
+   },
+   {
+    "nombre": "Pimentón dulce",
+    "unidad": "cdta",
+    "para_2": 3.5,
+    "para_4": 7,
+    "basico": true
+   },
+   {
+    "nombre": "Sal",
+    "unidad": "poca",
+    "para_2": 0,
+    "para_4": 0,
+    "basico": true
+   },
+   {
+    "nombre": "Vinagre",
+    "unidad": "cda",
+    "para_2": 4,
+    "para_4": 8,
+    "basico": true
+   },
+   {
+    "nombre": "Vino blanco",
+    "unidad": "ml",
+    "para_2": 150,
+    "para_4": 300,
+    "basico": true
+   }
+  ]
+ },
+ "domingo_en_una_hora": [
+  {
+   "min": "0",
+   "que": "La noche del sábado: pon 240 g de garbanzos secos (480 g si sois 4) en remojo con agua abundante."
+  },
+  {
+   "min": "0–5",
+   "que": "Escurre los garbanzos y ponlos en la olla con agua caliente y una hoja de laurel. Que cuezan suave, tapados a medias, hasta que estén tiernos: cuenta con más de una hora (en olla rápida, mucho menos; mira las instrucciones de tu olla). Mientras, el resto:"
+  },
+  {
+   "min": "5–20",
+   "que": "Crema para lunes y miércoles: rehoga 10 minutos 1 cebolla, 1 puerro y 1 zanahoria picados con 2 cucharadas de aceite. Añade 600 g de calabaza en dados, cubre justo de agua y cuece 20 minutos."
+  },
+  {
+   "min": "20–35",
+   "que": "Mete al congelador el conejo (para el domingo que viene) y el pescado si lo has comprado hoy: pásalos a la nevera la noche antes de cocinarlos."
+  },
+  {
+   "min": "35–45",
+   "que": "Tritura la crema, prueba de sal (poca) y guárdala en dos tápers, uno para el lunes y otro para el miércoles."
+  },
+  {
+   "min": "45–55",
+   "que": "Pega en la nevera la hoja de la semana: así se ve de un vistazo qué toca cada día."
+  },
+  {
+   "min": "al final",
+   "que": "Cuando los garbanzos estén tiernos, escúrrelos, deja que se enfríen y guárdalos en dos tápers: uno para el lunes y otro para la cena del jueves. En la nevera, hasta 3–4 días."
+  }
+ ],
+ "cocina_una_vez": [
+  {
+   "cuando": "Domingo",
+   "que": "Cueces garbanzos",
+   "sirve_para": "Comida del lunes y cena del jueves"
+  },
+  {
+   "cuando": "Domingo",
+   "que": "Haces crema de calabaza",
+   "sirve_para": "Cenas del lunes y del miércoles"
+  },
+  {
+   "cuando": "Miércoles",
+   "que": "Lentejas para 4",
+   "sirve_para": "Cena del viernes"
+  },
+  {
+   "cuando": "Sábado",
+   "que": "Alubias para 4",
+   "sirve_para": "Dos raciones al congelador"
+  }
+ ]
+}

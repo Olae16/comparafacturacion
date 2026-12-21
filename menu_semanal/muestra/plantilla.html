@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El menú de la semana · Nº 0</title>
+<meta name="description" content="Saludable, barato y fácil. Cocina de siempre. Una semana tipo de enero, con lista de la compra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/*FUENTES*/
+:root{
+  --papel:#FFF8EE; --papel2:#F6EBDA; --tinta:#1E1913; --tinta2:#4A3F33;
+  --teja:#A83A17; --teja-cl:#F3D9C9; --verde:#2C5F2D; --verde-cl:#DDEBD3;
+  --mostaza:#F2C46D; --azul:#24527A; --azul-cl:#D8E5F0; --borde:#D9C7AE;
+  --titulo:'Fraunces',Georgia,serif; --mano:'Caveat',cursive;
+  --texto:'Inter',Arial,Helvetica,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 20px/1.55 var(--texto)}
+main{max-width:860px;margin:0 auto;padding:0 16px 40px}
+h1,h2,h3{font-family:var(--titulo);font-weight:600;line-height:1.15;margin:0}
+h2{font-size:32px;margin:44px 0 14px;color:var(--tinta)}
+h2#esquema{margin-top:22px}
+h2 .mano{display:block;font:700 30px var(--mano);color:var(--teja);margin-bottom:2px}
+h3{font-size:27px}
+p{margin:.4em 0}
+b,strong{font-weight:800}
+.cab{background:var(--teja);color:#FFF8EE;padding:18px 16px 26px;margin:0 -16px}
+.cab .marca{display:flex;justify-content:space-between;align-items:center;gap:10px;font:800 15px var(--texto);letter-spacing:2px;text-transform:uppercase}
+.cab .marca span:last-child{background:#FFF8EE;color:var(--teja);padding:6px 12px;border-radius:999px;letter-spacing:1px}
+.cab .nombre{font:700 34px var(--mano);margin:16px 0 0;color:var(--mostaza)}
+.cab h1{font-size:38px;margin:4px 0 8px;color:#FFF8EE}
+.cab h1 em{font-style:italic;font-weight:500;color:var(--mostaza)}
+.cab .sub{font-size:20px;margin:0}
+.aesan{display:flex;gap:10px;align-items:flex-start;background:var(--verde-cl);color:var(--verde);border-left:6px solid var(--verde);padding:12px 14px;margin:16px 0 0;font-weight:600;font-size:19px;border-radius:0 10px 10px 0}
+.personas{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 0}
+.personas b{font-size:19px}
+.btn{font:800 20px var(--texto);min-height:56px;padding:12px 20px;border-radius:14px;border:3px solid var(--tinta);background:#fff;color:var(--tinta);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none}
+.btn:focus-visible{outline:4px solid var(--azul);outline-offset:3px}
+.btn.on,.btn.prin{background:var(--tinta);color:#fff}
+.btn.wa{background:#1F7A3E;border-color:#1F7A3E;color:#fff}
+.btn.peq{min-height:48px;font-size:18px;padding:8px 14px}
+.personas .btn{min-width:72px}
+
+/* esquema */
+.semana{border:3px solid var(--tinta);border-radius:16px;overflow:hidden;background:#fff}
+.dia{display:grid;grid-template-columns:96px 1fr;border-top:2px solid var(--borde)}
+.dia:first-child{border-top:0}
+.dia .nd{background:var(--papel2);font:600 22px var(--titulo);padding:12px 10px;display:flex;align-items:center}
+.dia .cs{padding:10px 12px}
+.dia .fila{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.dia .fila+.fila{margin-top:6px}
+.dia .qm{font:800 13px var(--texto);text-transform:uppercase;letter-spacing:1px;color:var(--tinta2);width:58px;flex:none}
+.dia .pl{font-weight:600;flex:1;min-width:0}
+.dia a.pl{color:var(--tinta);text-decoration-thickness:2px;text-underline-offset:3px}
+.tag{display:inline-block;font:800 13px/1 var(--texto);letter-spacing:.5px;text-transform:uppercase;padding:6px 8px;border-radius:999px;white-space:nowrap}
+.t-leg{background:#F4E3C3;color:#6B4A0F}.t-pes{background:var(--azul-cl);color:var(--azul)}.t-ave{background:var(--teja-cl);color:var(--teja)}
+.t-sob{background:var(--verde-cl);color:var(--verde)}.t-hue{background:#FFF1B8;color:#6B5600}
+.leyenda{font-size:17px;color:var(--tinta2);margin:10px 2px 0}
+
+.cuadros{display:grid;gap:14px;margin-top:16px}
+.cuadro{background:#fff;border:2px solid var(--borde);border-radius:16px;padding:16px}
+.cuadro h3{font-size:24px;margin-bottom:8px}
+.cuadro ul{margin:0;padding-left:22px}
+.cuadro li{margin:4px 0}
+.pilar h3{display:flex;align-items:center;gap:10px}
+.pilar h3 svg{flex:none}
+.cuenta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cuenta span{background:var(--papel2);border-radius:10px;padding:6px 10px;font-size:17px}
+.cuenta b{font-size:20px}
+.una-vez{list-style:none;padding:0;margin:0}
+.una-vez li{display:grid;grid-template-columns:110px 1fr;gap:8px;padding:8px 0;border-top:1px dashed var(--borde)}
+.una-vez li:first-child{border-top:0}
+.una-vez b{color:var(--teja)}
+.temporada .chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+.temporada .chips span{background:var(--verde-cl);color:var(--verde);border-radius:999px;padding:6px 12px;font-weight:600;font-size:18px}
+.temporada .chips.fr span{background:#FFE7C7;color:#7A3F00}
+ol.domingo{list-style:none;padding:0;margin:0;counter-reset:d}
+ol.domingo li{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:10px 0;border-top:1px dashed var(--borde)}
+ol.domingo li:first-child{border-top:0}
+ol.domingo .min{font:800 17px var(--texto);color:var(--teja)}
+
+/* recetas */
+.receta{background:#fff;border:3px solid var(--tinta);border-radius:18px;margin:26px 0;overflow:hidden}
+.receta .rc{display:grid;grid-template-columns:1fr 120px;gap:12px;align-items:center;padding:16px 16px 10px;background:var(--papel2);border-bottom:2px solid var(--borde)}
+.receta .rd{font:800 15px var(--texto);letter-spacing:2px;text-transform:uppercase;color:var(--teja)}
+.receta h3{font-size:30px;margin:4px 0}
+.receta .rinde{font-size:17px;color:var(--tinta2)}
+.receta svg.ilu{width:120px;height:120px}
+.receta .cuerpo{padding:14px 16px 18px}
+.tiempos{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 12px}
+.tiempos span{border:2px solid var(--tinta);border-radius:12px;padding:6px 10px;font-size:17px;background:#fff}
+.tiempos span b{font-size:21px}
+.semana-l{background:var(--verde-cl);border-radius:12px;padding:10px 12px;font-size:18px;color:#1d3f1e;margin:0 0 12px}
+.semana-l b{color:var(--verde)}
+table.ing{width:100%;border-collapse:collapse;font-size:19px;margin:6px 0 4px}
+table.ing th{text-align:left;font:800 14px var(--texto);text-transform:uppercase;letter-spacing:1px;color:var(--tinta2);padding:6px 4px;border-bottom:2px solid var(--tinta)}
+table.ing th.n,table.ing td.n{text-align:right;white-space:nowrap;width:1%;padding-left:12px}
+table.ing td{padding:7px 4px;border-bottom:1px solid var(--borde);vertical-align:top}
+table.ing tr.bas td{color:var(--tinta2)}
+table.ing td.n.sel,table.ing th.n.sel{background:#FFF3D6;font-weight:800}
+.nota-bas{font-size:16px;color:var(--tinta2);margin:4px 0 12px}
+ol.pasos{padding:0;margin:8px 0 0;list-style:none;counter-reset:p}
+ol.pasos li{counter-increment:p;position:relative;padding:8px 0 8px 52px;border-top:1px dashed var(--borde)}
+ol.pasos li:first-child{border-top:0}
+ol.pasos li::before{content:counter(p);position:absolute;left:0;top:8px;width:38px;height:38px;border-radius:50%;background:var(--teja);color:#fff;font:800 20px/38px var(--texto);text-align:center}
+.claves{display:grid;gap:10px;margin-top:14px}
+.clave{border-radius:12px;padding:10px 12px;font-size:19px}
+.clave .et{display:block;font:800 14px var(--texto);text-transform:uppercase;letter-spacing:1px;margin-bottom:2px}
+.k-listo{background:#FFF1B8}.k-listo .et{color:#6B5600}
+.k-cambio{background:var(--azul-cl)}.k-cambio .et{color:var(--azul)}
+.k-porque{background:var(--papel2)}.k-porque .et{color:var(--teja)}
+.receta .acc{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+
+/* cenas */
+.cenas{list-style:none;padding:0;margin:0;background:#fff;border:3px solid var(--tinta);border-radius:16px;overflow:hidden}
+.cenas li{padding:12px 14px;border-top:2px solid var(--borde)}
+.cenas li:first-child{border-top:0}
+.cenas .cd{font:800 14px var(--texto);text-transform:uppercase;letter-spacing:1px;color:var(--teja)}
+.cenas .cp{font:600 22px var(--titulo);margin:2px 0}
+.cenas .ap{font-size:17px;color:var(--verde);font-weight:600}
+
+/* lista */
+.lista-acc{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.pasillo{background:#fff;border:2px solid var(--borde);border-radius:16px;margin:0 0 14px;overflow:hidden}
+.pasillo h3{font-size:22px;background:var(--papel2);padding:10px 14px}
+.item{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:8px 12px;border-top:1px solid var(--borde)}
+.item label.chk{display:flex;align-items:center;justify-content:center;width:48px;height:48px;cursor:pointer}
+.item input[type=checkbox]{width:34px;height:34px;accent-color:var(--verde);cursor:pointer}
+.item .nm{font-weight:600}
+.item .q{font-size:18px;color:var(--tinta2)}
+.item .q b{color:var(--tinta)}
+.item.hecho .nm{text-decoration:line-through;color:#7a6f63}
+.tengo{font:700 15px var(--texto);border:2px solid var(--tinta2);border-radius:10px;padding:8px 10px;background:#fff;color:var(--tinta2);min-height:48px;cursor:pointer;white-space:nowrap}
+.tengo[aria-pressed=true]{background:var(--verde);border-color:var(--verde);color:#fff}
+.item.en-casa .nm{color:#7a6f63}
+.cols-impr{display:none}
+.bas-impr{display:none}
+.impr2,.lista-cab{display:none}
+@media print{.item .pant{display:none}.item .impr2{display:inline}}
+.pilar .lema{display:none}
+.pie{margin-top:40px;padding-top:16px;border-top:3px solid var(--tinta);font-size:17px;color:var(--tinta2)}
+.pie .salud{font-weight:600;color:var(--tinta)}
+
+/* modo cocina */
+#cocina{position:fixed;inset:0;background:#FFFDF8;z-index:50;display:none;flex-direction:column}
+#cocina.abierto{display:flex}
+#cocina .ct{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;background:var(--tinta);color:#fff}
+#cocina .ct b{font:600 22px var(--titulo)}
+#cocina .ct .btn{background:#fff;color:var(--tinta);border-color:#fff;min-height:52px}
+#cocina .paso{flex:1;overflow:auto;padding:22px 18px;font-size:32px;line-height:1.4}
+#cocina .paso .np{font:800 20px var(--texto);letter-spacing:2px;text-transform:uppercase;color:var(--teja);margin-bottom:10px}
+#cocina .paso ul{padding-left:28px;font-size:28px;margin:0}
+#cocina .cb{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 16px 18px;border-top:2px solid var(--borde);background:var(--papel)}
+#cocina .cb .btn{min-height:72px;font-size:24px}
+#cocina .cb .leer{grid-column:1 / -1;background:var(--teja);border-color:var(--teja);color:#fff}
+.oculto{display:none!important}
+
+@media (max-width:600px){
+  table.ing .c2:not(.sel),table.ing .c4:not(.sel){display:none}
+  .solo-movil{display:inline!important}
+}
+.solo-movil{display:none}
+@media (min-width:720px){
+  .cab{margin:0;border-radius:0 0 24px 24px;padding:24px 28px 30px}
+  .cab h1{font-size:58px}
+  .cuadros.tres{grid-template-columns:repeat(3,1fr)}
+  .cuadros.dos{grid-template-columns:1fr 1fr}
+  .dia{grid-template-columns:130px 1fr}
+  .receta .rc{grid-template-columns:1fr 150px}
+  .receta svg.ilu{width:150px;height:150px}
+  .receta .cuerpo{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+  .receta .cuerpo .ancho{grid-column:1 / -1}
+}
+
+/* ---------- impresión (PDF A4 de 3–4 páginas) ---------- */
+@page{size:A4;margin:11mm 11mm 12mm}
+@media print{
+  body{font-size:9.6pt;line-height:1.35;background:#fff}
+  main{max-width:none;padding:0}
+  .no-impr,.btn,.personas,.tengo,.item label.chk,#cocina{display:none!important}
+  h2{font-size:16pt;margin:10pt 0 5pt}
+  h2 .mano{font-size:14pt}
+  .cab{margin:0;padding:10pt 12pt 12pt;border-radius:10pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cab .nombre{font-size:17pt;margin-top:6pt}
+  .cab h1{font-size:25pt}
+  .cab .sub{font-size:10.5pt}
+  .cab .marca{font-size:8pt}
+  .aesan{font-size:9.5pt;padding:5pt 8pt;margin-top:7pt}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .semana{border-width:1.5pt;border-radius:8pt}
+  .dia{grid-template-columns:70pt 1fr}
+  .dia .nd{font-size:12pt;padding:4pt 7pt}
+  .dia .cs{padding:4pt 8pt}
+  .dia .fila+.fila{margin-top:1pt}
+  .dia .qm{font-size:6.8pt;width:36pt}
+  .dia .pl{min-width:0;font-size:10pt}
+  .tag{font-size:6.5pt;padding:2.5pt 4pt}
+  .leyenda{font-size:8.5pt;margin-top:3pt}
+  .cuadros{gap:7pt;margin-top:7pt}
+  .cuadros.tres{grid-template-columns:repeat(3,1fr)}
+  .cuadros.dos{grid-template-columns:1fr 1fr}
+  .cuadro{padding:7pt 9pt;border-radius:8pt;break-inside:avoid}
+  .cuadro h3{font-size:12pt;margin-bottom:3pt}
+  .cuadro li{margin:1pt 0}
+  .pilar h3 svg{width:20pt;height:20pt}
+  .cuenta span{font-size:8pt;padding:2pt 5pt}.cuenta b{font-size:9.5pt}
+  .una-vez li{grid-template-columns:52pt 1fr;padding:2pt 0}
+  .temporada .chips span{font-size:8.5pt;padding:2pt 6pt}
+  .temporada .chips{gap:4pt;margin:3pt 0 5pt}
+  ol.domingo li{grid-template-columns:44pt 1fr;padding:2.5pt 0;gap:5pt}
+  ol.domingo .min{font-size:8.5pt}
+  .salto{break-before:page}
+  .recetas{display:block}
+  .receta{break-inside:avoid;margin:0 0 6pt;border-width:1.2pt;border-radius:8pt;display:block}
+  .receta .rc{grid-template-columns:1fr 26pt;padding:2pt 8pt 1pt;gap:6pt;border-bottom-width:1pt}
+  .receta svg.ilu{width:26pt;height:26pt}
+  .receta h3{font-size:12.5pt;margin:0;display:inline}
+  .receta .rd{font-size:7pt;display:inline;margin-right:6pt}
+  .receta .rinde{font-size:7.5pt}
+  .receta .cuerpo{padding:3pt 8pt 4pt;display:grid;grid-template-columns:43% 1fr;gap:0 10pt}
+  .receta .rinde,.nota-bas,table.ing tr.bas{display:none}
+  .bas-impr{display:block!important;font-size:7.3pt;color:var(--tinta2);margin:1pt 0 0;line-height:1.2}
+  table.ing td:first-child{white-space:normal}
+  .receta .cuerpo .ancho{grid-column:1 / -1}
+  .tiempos{gap:3pt;margin:0 0 2pt;display:inline-flex}
+  .tiempos span{font-size:7.5pt;padding:0 4pt;border-width:.8pt;border-radius:5pt}
+  .tiempos span b{font-size:8pt}
+  .semana-l{font-size:7.6pt;padding:1pt 5pt;margin:0 0 2pt;border-radius:5pt;line-height:1.25}
+  table.ing{font-size:7.9pt;margin:0}
+  table.ing th{font-size:6.2pt;padding:0 2pt;border-bottom-width:1pt}
+  table.ing td{padding:.4pt 2pt;line-height:1.2}
+  table.ing td.n.sel,table.ing th.n.sel{background:none;font-weight:400}
+  .nota-bas{font-size:6.6pt;margin:0}
+  ol.pasos{margin:0}
+  ol.pasos li{padding:.5pt 0 .5pt 13pt;font-size:7.8pt;line-height:1.22;border-top:0}
+  ol.pasos li::before{width:10pt;height:10pt;font-size:6.5pt;line-height:10pt;top:1.6pt}
+  .claves{gap:4pt;margin-top:2pt;grid-template-columns:1fr 1fr 1fr}
+  .clave{font-size:7.3pt;padding:1.5pt 5pt;border-radius:5pt;line-height:1.2}
+  .clave .et{font-size:6.2pt}
+  .cenas{border-width:1.5pt;border-radius:8pt}
+  .cenas li{padding:2.5pt 8pt;break-inside:avoid}
+  .cenas .cd{font-size:7pt}.cenas .cp{font-size:10.5pt;margin:0}.cenas .ap{font-size:8pt}
+  .cenas .ul{font-size:9pt}
+  .lista{columns:3;column-gap:8pt}
+  .pasillo{break-inside:avoid;border-radius:7pt;margin:0 0 6pt;border-width:1pt}
+  .pasillo h3{font-size:10.5pt;padding:2pt 7pt}
+  .item{grid-template-columns:12pt 1fr auto;gap:5pt;padding:1.6pt 7pt;font-size:9pt}
+  .item .q{font-size:8.6pt}
+  .item::before{content:"";width:9pt;height:9pt;border:1pt solid var(--tinta);border-radius:2pt}
+  .item.hecho .nm,.item.en-casa .nm{text-decoration:none;color:var(--tinta)}
+  .item .cols-impr{display:inline}
+  .pie{margin-top:8pt;padding-top:5pt;font-size:8pt;border-top-width:1.5pt}
+
+  /* compactar para que quepa en 4 hojas */
+  .salto{break-before:auto}
+  .cab{padding:7pt 11pt 8pt}
+  .cab .nombre{font-size:14pt;margin-top:3pt}
+  .cab h1{font-size:21pt;margin:1pt 0 3pt}
+  .cab .sub{font-size:9pt}
+  h2{font-size:14pt;margin:7pt 0 3pt}
+  h2 .mano{font-size:11pt;display:inline;margin-right:6pt}
+  .dia .fila{display:inline-flex;width:49.5%;vertical-align:top;gap:3pt;flex-wrap:nowrap}
+  .dia .fila+.fila{margin-top:0}
+  .dia .pl{font-size:9pt;line-height:1.2}
+  .dia .tag{display:none}
+  .dia .fila .tag:first-of-type{display:inline-block}
+  .pilar ul{display:none}
+  .pilar h3{font-size:11pt;margin:0}
+  .cuenta{margin-top:3pt}
+  .pilar .lema{display:block!important;font-size:8.4pt;line-height:1.25;margin-top:2pt}
+  .cuadro{padding:5pt 8pt}
+  ol.domingo li{font-size:8.6pt;line-height:1.25;padding:1.5pt 0}
+  .una-vez li{font-size:8.6pt;line-height:1.25}
+  .temporada p{font-size:8.4pt}
+  .receta .cuerpo{grid-template-columns:43% 1fr}
+  .receta .cuerpo .izq-semana{display:block}
+  .cenas{columns:2;column-gap:0;border-width:1.2pt}
+  .cenas li{border-top:0;border-bottom:1pt solid var(--borde)}
+  .cenas .cp{font-size:9.5pt}.cenas .ul{font-size:8pt;line-height:1.25}.cenas .ap{font-size:7.4pt}
+  .item > div{display:flex;justify-content:space-between;gap:0 4pt;align-items:baseline;flex-wrap:wrap}
+  .item .q{margin-left:auto}
+  .item{grid-template-columns:9pt 1fr;padding:.4pt 6pt;line-height:1.12}
+  .item .nm{font-size:8.3pt;font-weight:600}
+  .item .q{font-size:7.8pt;text-align:right;white-space:nowrap}
+  .item .q .cols-impr{display:none}
+  .item .q .xtra{display:none}
+  .item > span,.item > .tengo{display:none}
+  .lista-cab{display:flex!important;justify-content:flex-end;font:800 6.5pt var(--texto);letter-spacing:.5pt;text-transform:uppercase;color:var(--tinta2);margin:-2pt 0 2pt}
+  ol.domingo li{font-size:8pt;line-height:1.2;padding:1pt 0}
+  .pilar .cuenta{display:none}
+  h2#esquema{margin-top:6pt}
+  .aesan{margin-top:5pt}
+  .dia .nd{padding:2pt 7pt;font-size:11pt}
+  .dia .cs{padding:2.5pt 8pt}
+  .leyenda{margin-top:1pt}
+  .temporada .chips span{padding:1pt 5pt;font-size:8pt}
+  #domingo-c{margin-top:7pt!important}
+  #domingo-c p{font-size:8pt;margin:0 0 2pt!important}
+  .cab .sub{display:none}
+  .cenas li{padding:1.5pt 7pt}
+  .cenas .ul{font-size:7.8pt;line-height:1.2}
+  .item .nm{font-size:7.9pt}.item .q{font-size:7.5pt}
+  .pasillo h3{font-size:9.5pt;padding:1pt 6pt}
+  .pasillo{margin:0 0 4pt}
+  .pie{margin-top:4pt;padding-top:3pt}
+  .pie p{margin:1pt 0}
+  .pasillo{break-inside:auto;border:0;border-radius:0}
+  .pasillo h3{break-after:avoid;border-radius:4pt}
+  .item{break-inside:avoid;border-top:.5pt solid var(--borde)}
+  .pie{font-size:7.4pt;margin-top:2pt}
+  .pie p:last-child,#aesan2{display:none}
+  h2#lista{margin-top:4pt}
+  .cenas .ap{display:none}
+  /* hoja para la nevera */
+  body.nevera .solo-pdf{display:none!important}
+  body:not(.nevera) .solo-nevera{display:none!important}
+}
+body:not(.nevera) .solo-nevera{display:none}
+.nevera-hoja h1{font:600 30pt var(--titulo);margin:0 0 6pt}
+@media print{
+  body.nevera .nevera-hoja{display:block}
+  body.nevera .nevera-hoja .salto{break-before:page}
+  body.nevera .semana .dia{grid-template-columns:92pt 1fr}
+  body.nevera .semana .dia .pl{font-size:14pt;line-height:1.25}
+  body.nevera .semana .dia .nd{font-size:17pt;padding:8pt 10pt}
+  body.nevera .semana .dia .cs{padding:8pt 10pt}
+  body.nevera .semana .dia .qm{font-size:8.5pt;width:46pt}
+  body.nevera .semana .dia .fila{width:49%}
+  body.nevera .leyenda{font-size:11pt;margin-top:6pt}
+  body.nevera .lista{columns:2;column-gap:14pt}
+  body.nevera .item{padding:2.4pt 7pt;grid-template-columns:12pt 1fr}
+  body.nevera .item::before{width:11pt;height:11pt}
+  body.nevera .item .nm{font-size:11pt}
+  body.nevera .item .q{font-size:10.5pt}
+  body.nevera .pasillo h3{font-size:12.5pt;padding:2pt 7pt}
+  body.nevera .lista-cab{font-size:8pt}
+}
+
+</style>
+</head>
+<body>
+<main>
+<div class="solo-pdf">
+<header class="cab">
+  <div class="marca"><span>La receta buena</span><span>Nº 0 · muestra gratuita</span></div>
+  <p class="nombre">El menú de la semana</p>
+  <h1>Saludable, barato y fácil. <em>Cocina de siempre.</em></h1>
+  <p class="sub">Semana tipo de enero · 7 comidas, 7 cenas y una sola lista de la compra.</p>
+</header>
+<h2 id="esquema"><span class="mano">De un vistazo</span>La semana</h2>
+<div class="semana" id="semana"></div>
+<p class="leyenda">Toca el nombre de una comida para ir a su receta. De postre, fruta de temporada.</p>
+
+<p class="aesan"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2C5F2D"/><path d="M6.5 12.5l3.6 3.4 7.4-8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="aesan"></span></p>
+
+<div class="personas no-impr" role="group" aria-label="Para cuántas personas cocinas">
+  <b>Cocino para:</b>
+  <button class="btn peq" data-p="2">2</button>
+  <button class="btn peq" data-p="4">4</button>
+  <a class="btn peq" href="#lista">Ir a la lista ↓</a>
+</div>
+
+<div class="cuadros tres" id="pilares"></div>
+
+<div class="cuadros dos">
+  <section class="cuadro"><h3>Cocina una vez, come dos</h3><ul class="una-vez" id="unavez"></ul></section>
+  <section class="cuadro temporada" id="temporada"></section>
+</div>
+
+<section class="cuadro" style="margin-top:14px" id="domingo-c">
+  <h3>El domingo, en una hora</h3>
+  <p style="margin:0 0 6px">Lo que conviene dejar hecho antes de empezar la semana.</p>
+  <ol class="domingo" id="domingo"></ol>
+</section>
+
+<div class="salto"></div>
+<h2 id="recetas"><span class="mano">Para cada día</span>Las 7 comidas</h2>
+<div class="recetas" id="lista-recetas"></div>
+
+<div class="salto"></div>
+<h2 id="cenas-t"><span class="mano">Rápidas y aprovechando</span>Las 7 cenas</h2>
+<ul class="cenas" id="cenas"></ul>
+</div>
+
+<div class="nevera-hoja solo-nevera">
+  <h1>El menú de la semana · enero</h1>
+  <div class="semana" id="semana-nev"></div>
+  <p class="leyenda">Saludable, barato y fácil. Cocina de siempre. — De postre, fruta de temporada.</p>
+  <div class="salto"></div>
+  <h1>La lista de la compra</h1>
+</div>
+
+<h2 id="lista" class="solo-pdf"><span class="mano">Una sola vez al súper</span>La lista de la compra</h2>
+<div class="lista-acc no-impr">
+  <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.6L3 29l7-2.2c1.8 1 3.9 1.5 6 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23c-2 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.4 9.9 10.2 5.2 16 5.2s10.6 4.7 10.6 10.5S21.8 26 16 26zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.3z"/></svg>Enviar por WhatsApp</a>
+  <button class="btn" id="imp-nev">Imprimir para la nevera</button>
+  <button class="btn peq" id="limpiar">Desmarcar todo</button>
+</div>
+<p class="no-impr" style="font-size:18px;margin:0 0 12px">Marca la casilla cuando lo metas en el carro. Lo de despensa que ya tengas, márcalo como <b>«ya lo tengo»</b> y no saldrá en el WhatsApp. El móvil lo recuerda aunque cierres la página. El pescado y la carne, mejor comprarlos cerca del día, o congelarlos al llegar.</p>
+<p class="solo-pdf cols-impr-p" style="display:none"></p>
+<p class="lista-cab">Cantidades: <b>&nbsp;para 2&nbsp;</b> | para 4</p>
+<div class="lista" id="lista-compra"></div>
+
+<footer class="pie">
+  <p id="aesan2"></p>
+  <p class="salud" id="pie-salud"></p>
+  <p>El menú de la semana · La receta buena · Número 0 (muestra).</p>
+</footer>
+</main>
+
+<div id="cocina" role="dialog" aria-modal="true" aria-label="Modo cocina">
+  <div class="ct"><b id="ck-t"></b><button class="btn peq" id="ck-x">Salir ✕</button></div>
+  <div class="paso" id="ck-p" aria-live="polite"></div>
+  <div class="cb">
+    <button class="btn" id="ck-a">← Atrás</button>
+    <button class="btn prin" id="ck-s">Siguiente →</button>
+    <button class="btn leer" id="ck-l">🔊 Léemelo</button>
+  </div>
+</div>
+
+<script type="application/json" id="datos">/*MENU*/</script>
+<script>
+(function(){
+const M = JSON.parse(document.getElementById('datos').textContent);
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const guarda = (k, v) => { try { localStorage.setItem('mds0-' + k, JSON.stringify(v)); } catch (e) {} };
+const lee = (k, def) => { try { const v = localStorage.getItem('mds0-' + k); return v ? JSON.parse(v) : def; } catch (e) { return def; } };
+let personas = lee('personas', 2) === 4 ? 4 : 2;
+
+// ---------- cantidades ----------
+const UNI = {g:['g','g'], ml:['ml','ml'], cda:['cucharada','cucharadas'], cdta:['cucharadita','cucharaditas'],
+  diente:['diente','dientes'], hoja:['hoja','hojas'], lata:['lata','latas'], rebanada:['rebanada','rebanadas'],
+  pizca:['pizca','pizcas'], ramita:['ramita','ramitas'], ud:['',''], poca:['','']};
+function num(n){
+  const e = Math.floor(n), f = +(n - e).toFixed(2);
+  const fr = f === 0.5 ? '½' : f === 0.25 ? '¼' : f === 0.75 ? '¾' : (f ? String(f).slice(1) : '');
+  return (e ? e + (fr ? ' ' : '') : '') + fr || '0';
+}
+function cant(n, u){
+  if (u === 'poca') return 'poca';
+  if (u === 'pizca' && n <= 2) return n === 1 ? 'una pizca' : 'dos pizcas';
+  const [s, p] = UNI[u] || [u, u];
+  const w = (n === 1 || (n < 1 && n > 0)) ? s : p;
+  return num(n) + (w ? ' ' + w : '');
+}
+function extra(e, n){
+  if (e.unidad === 'cda' && n >= 6) return ' (unos ' + Math.round(n * 15 / 10) * 10 + ' ml)';
+  if (e.nombre.startsWith('Tomate triturado')) return ' (1 bote pequeño)';
+  if (e.unidad === 'g' && n >= 1000) return ' (' + num(n / 1000) + ' kg)';
+  return '';
+}
+
+// ---------- dibujos propios (mismo estilo plano que los reels: plato visto desde arriba) ----------
+const DEFS = '<defs><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#F4ECDF"/><stop offset="1" stop-color="#C9BBA4"/></linearGradient><radialGradient id="sh" cx=".38" cy=".3" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></radialGradient></defs>';
+function rnd(seed){ let s = seed; return () => (s = (s * 9301 + 49297) % 233280) / 233280; }
+function puntos(n, r0, col, rr, seed, extraAttr=''){
+  const R = rnd(seed); let o = '';
+  for (let i = 0; i < n; i++){ const a = R() * 6.283, d = Math.sqrt(R()) * r0;
+    o += `<circle cx="${(60 + Math.cos(a) * d).toFixed(1)}" cy="${(60 + Math.sin(a) * d).toFixed(1)}" r="${(rr * (.8 + R() * .4)).toFixed(1)}" fill="${col}" ${extraAttr}/>`; }
+  return o;
+}
+function hojas(n, r0, col, seed){
+  const R = rnd(seed); let o = '';
+  for (let i = 0; i < n; i++){ const a = R() * 6.283, d = Math.sqrt(R()) * r0, x = 60 + Math.cos(a) * d, y = 60 + Math.sin(a) * d, g = R() * 180;
+    o += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="7" ry="3.6" fill="${col}" transform="rotate(${g.toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`; }
+  return o;
+}
+function plato(fondo, cosas, hondo){
+  return `<svg class="ilu" viewBox="0 0 120 120" aria-hidden="true">${DEFS}<ellipse cx="62" cy="64" rx="56" ry="56" fill="#000" opacity=".12"/><circle cx="60" cy="60" r="56" fill="url(#rim)" stroke="#BFAF98" stroke-width="1.2"/><circle cx="60" cy="60" r="${hondo?40:44}" fill="${fondo}"/>${cosas}<circle cx="60" cy="60" r="${hondo?40:44}" fill="url(#sh)"/></svg>`;
+}
+const DIB = {
+  'Lunes': () => plato('#7B5A1E', puntos(34, 34, '#E2C38A', 5.2, 3, 'stroke="#B08C4E" stroke-width=".8"') + hojas(26, 34, '#2F6B21', 7) + puntos(6, 30, '#C9562C', 2, 9), true),
+  'Martes': () => plato('#EDC95C', puntos(7, 26, '#F6E8C8', 10, 11, 'stroke="#D9B98A" stroke-width="1"') + puntos(14, 34, '#FFFFFF', 2.2, 4) + puntos(10, 34, '#E9DCC0', 2.6, 8), false),
+  'Miércoles': () => plato('#6A4426', puntos(70, 36, '#8A5A2E', 2.8, 5) + puntos(10, 32, '#EB7A2A', 3.6, 13) + puntos(7, 30, '#5E9A2E', 3, 21) + puntos(6, 30, '#F3E2B6', 4, 2), true),
+  'Jueves': () => plato('#E9C98A', puntos(9, 34, '#F4DDA0', 7, 17, 'stroke="#C9A25A" stroke-width="1"') +
+      '<g transform="rotate(-18 60 60)"><path d="M24 60 Q50 42 84 56 L98 46 L96 74 L84 64 Q50 78 24 60Z" fill="#5C7A8E"/><path d="M30 58 Q52 48 80 57" stroke="#22394A" stroke-width="2.4" fill="none" stroke-dasharray="5 4"/><path d="M28 62 Q52 72 82 63" fill="#D9E2E6"/><circle cx="33" cy="58" r="2.2" fill="#1E1913"/></g>' +
+      '<circle cx="86" cy="86" r="7" fill="#F6D64A" stroke="#E0B92A" stroke-width="1.4"/>', false),
+  'Viernes': () => plato('#F1E4CE', puntos(6, 30, '#F3DFA6', 9, 25, 'stroke="#D2B676" stroke-width="1"') +
+      '<ellipse cx="50" cy="52" rx="17" ry="13" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="1.4"/><ellipse cx="74" cy="66" rx="15" ry="12" fill="#FFFFFF" stroke="#D8D2C6" stroke-width="1.4"/>' +
+      puntos(12, 34, '#5FA83A', 2.6, 31) + puntos(18, 28, '#C8352B', 1.5, 41), false),
+  'Sábado': () => plato('#C98A4B', puntos(44, 35, '#FBF4E6', 4.4, 6, 'stroke="#E4D5BC" stroke-width=".8"') + puntos(8, 32, '#EB7A2A', 3.6, 15) + puntos(6, 30, '#3C8A2E', 3, 19) + puntos(5, 30, '#D63A22', 3, 23), true),
+  'Domingo': () => plato('#E8B33C', puntos(90, 38, '#F7DC8A', 1.8, 7) + puntos(5, 30, '#C9763E', 7, 29, 'stroke="#9C5220" stroke-width="1"') + hojas(10, 30, '#6E8F3A', 33) + puntos(4, 30, '#3E7F24', 4, 37) + '<path d="M44 44 l30 30" stroke="#3E6B1F" stroke-width="2"/>', false),
+};
+const ICO = {
+  salud: '<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#DDEBD3"/><path d="M17 8c-5 3-7 8-5 13 2 4 7 5 10 2 3-4 1-11-5-15z" fill="#2C5F2D"/><path d="M14 25 Q17 18 18 11" stroke="#DDEBD3" stroke-width="1.6" fill="none"/></svg>',
+  barato: '<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#F4E3C3"/><path d="M9 13h16l-2 12H11z" fill="#A83A17"/><path d="M12 13c0-4 10-4 10 0" stroke="#A83A17" stroke-width="2" fill="none"/></svg>',
+  facil: '<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="#D8E5F0"/><circle cx="17" cy="18" r="9" fill="#fff" stroke="#24527A" stroke-width="2.4"/><path d="M17 12v6l4 2" stroke="#24527A" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>',
+};
+
+// ---------- etiquetas ----------
+function etiquetas(ings, sobras){
+  const t = new Set(ings.map(i => i.tipo)); const o = [];
+  if (t.has('legumbre')) o.push('<span class="tag t-leg">Legumbre</span>');
+  if (t.has('pescado_azul')) o.push('<span class="tag t-pes">Pescado azul</span>');
+  else if (t.has('pescado')) o.push('<span class="tag t-pes">Pescado</span>');
+  if (t.has('ave')) o.push('<span class="tag t-ave">Ave</span>');
+  if (t.has('conejo')) o.push('<span class="tag t-ave">Conejo</span>');
+  if (t.has('huevo') && !t.has('ave')) o.push('<span class="tag t-hue">Huevo</span>');
+  if (sobras) o.push('<span class="tag t-sob">Ya hecho</span>');
+  return o.join(' ');
+}
+const comidaDe = d => M.comidas.find(r => r.dia === d);
+function ingsCena(c){
+  let i = c.ingredientes.slice();
+  if (c.reutiliza){ const r = comidaDe(c.reutiliza); if (r) i = i.concat(r.ingredientes); }
+  return i;
+}
+const ancla = d => 'r-' + d.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+function semana(el, enlaces){
+  el.innerHTML = M.comidas.map((r, k) => { const c = M.cenas[k];
+    const nom = enlaces ? `<a class="pl" href="#${ancla(r.dia)}">${esc(r.plato)}</a>` : `<span class="pl">${esc(r.plato)}</span>`;
+    const ya = !!c.ya_hecho;
+    return `<div class="dia"><div class="nd">${esc(r.dia)}</div><div class="cs">
+      <div class="fila"><span class="qm">Comida</span>${nom} ${etiquetas(r.ingredientes)}</div>
+      <div class="fila"><span class="qm">Cena</span><span class="pl" style="font-weight:400">${esc(c.plato)}</span> ${etiquetas(ingsCena(c), ya)}</div>
+    </div></div>`; }).join('');
+}
+
+// ---------- pintar ----------
+$('#aesan').textContent = M.linea_aesan + '.';
+$('#aesan2').textContent = M.linea_aesan + '.';
+$('#pie-salud').textContent = M.pie_salud;
+semana($('#semana'), true);
+semana($('#semana-nev'), false);
+
+(function pilares(){
+  const all = M.comidas.map(r => r.ingredientes).concat(M.cenas.map(ingsCena));
+  const n = f => all.filter(f).length;
+  const has = t => ings => ings.some(i => i.tipo === t);
+  const leg = n(has('legumbre')), pes = n(i => i.some(x => /pescado/.test(x.tipo))), azul = n(has('pescado_azul')),
+        car = n(i => i.some(x => x.tipo === 'ave' || x.tipo === 'conejo')), fs = n(has('fruto_seco'));
+  const hue = M.comidas.concat(M.cenas).flatMap(r => r.ingredientes).filter(i => i.tipo === 'huevo').reduce((a, i) => a + i.cantidad_2, 0) / 2;
+  $('#pilares').innerHTML = `
+  <section class="cuadro pilar"><h3>${ICO.salud}Saludable</h3><span class="lema">Legumbre, pescado y verdura mandan; carne poca y de ave o conejo; fruta de postre; aceite de oliva y sal: poca.</span>
+    <ul><li>Legumbre, pescado y verdura mandan; la carne, poca y de ave o conejo.</li><li>Verdura en todas las comidas y cenas; fruta de postre.</li><li>Aceite de oliva, sal: poca, y un solo plato con algo frito.</li></ul>
+    <div class="cuenta"><span><b>${leg}</b> legumbre</span><span><b>${pes}</b> pescado (${azul} azul)</span><span><b>${car}</b> carne</span><span><b>${hue}</b> huevos/persona</span><span><b>${fs}</b> frutos secos</span></div></section>
+  <section class="cuadro pilar"><h3>${ICO.barato}Barato</h3><span class="lema">Lo que da la huerta en enero, legumbre y huevo como proteína, pescados de los baratos y nada de marisco ni cortes caros.</span>
+    <ul><li>Lo que da la huerta en enero.</li><li>Legumbre y huevo como proteína; pescados de los baratos.</li><li>Nada de marisco ni cortes caros. Cocina una vez, come dos.</li></ul></section>
+  <section class="cuadro pilar"><h3>${ICO.facil}Fácil</h3><span class="lema">De lunes a viernes, 30 minutos de trabajo como mucho y 8 ingredientes o menos. Lo largo, el fin de semana.</span>
+    <ul><li>De lunes a viernes, 30 minutos de trabajo como mucho.</li><li>8 ingredientes o menos (sin contar aceite, sal, ajo y cebolla).</li><li>Todo del súper de siempre. Lo largo, el fin de semana.</li></ul></section>`;
+})();
+
+$('#unavez').innerHTML = M.cocina_una_vez.map(x => `<li><b>${esc(x.cuando)}</b><span>${esc(x.que)} → ${esc(x.sirve_para)}</span></li>`).join('');
+$('#temporada').innerHTML = `<h3>Qué está de temporada en enero</h3>
+  <div><b>Verduras</b></div><div class="chips">${M.temporada.verduras.map(v => `<span>${esc(v)}</span>`).join('')}</div>
+  <div><b>Fruta</b></div><div class="chips fr">${M.temporada.frutas.map(v => `<span>${esc(v)}</span>`).join('')}</div>
+  <p style="margin:0">${esc(M.temporada.nota)}</p>`;
+$('#domingo').innerHTML = M.domingo_en_una_hora.map(x => `<li><span class="min">${/^\d/.test(x.min) ? esc(x.min) + ' min' : esc(x.min)}</span><span>${esc(x.que)}</span></li>`).join('');
+
+function tablaIng(r){
+  const filas = r.ingredientes.map(i => {
+    const bas = i.tipo === 'basico';
+    return `<tr class="${bas ? 'bas' : ''}"><td>${esc(i.nombre)}</td><td class="n c2">${cant(i.cantidad_2, i.unidad)}</td><td class="n c4">${cant(i.cantidad_4, i.unidad)}</td></tr>`; }).join('');
+  const bas = r.ingredientes.filter(i => i.tipo === 'basico').map(i => i.unidad === 'poca' ? 'sal: poca' : `${i.nombre.toLowerCase()} ${cant(i.cantidad_2, i.unidad)} (${cant(i.cantidad_4, i.unidad)})`).join(' · ');
+  return `<table class="ing"><thead><tr><th>Ingredientes</th><th class="n c2">Para 2</th><th class="n c4">Para 4</th></tr></thead><tbody>${filas}</tbody></table><p class="bas-impr">Y de casa: ${esc(bas)}.</p>`;
+}
+$('#lista-recetas').innerHTML = M.comidas.map((r, k) => {
+  const t = r.tiempos;
+  return `<article class="receta" id="${ancla(r.dia)}">
+  <div class="rc"><div><div class="rd">${esc(r.dia)} · comida</div><h3>${esc(r.plato)}</h3>
+    <div class="rinde">${esc(r.rinde || 'Para 2 personas (o 4 con la otra columna)')}</div></div>${DIB[r.dia]()}</div>
+  <div class="cuerpo">
+    <div class="ancho">
+      <div class="tiempos"><span>Trabajo <b>${t.trabajo} min</b></span><span>Total <b>${t.total >= 60 ? Math.floor(t.total / 60) + ' h' + (t.total % 60 ? ' ' + t.total % 60 + ' min' : '') : t.total + ' min'}</b></span>${r.remojo ? '<span>Remojo: <b>la noche antes</b></span>' : ''}<span>Sal: <b>poca</b></span></div>
+      <p class="semana-l"><b>Por qué esta semana:</b> ${esc(r.por_que_esta_semana)}</p>
+    </div>
+    <div>${tablaIng(r)}<p class="nota-bas">En gris, lo que suele haber en casa.<span class="solo-movil"> Para ver las cantidades para 4, toca «4» en «Cocino para», arriba.</span></p></div>
+    <div><ol class="pasos">${r.pasos.map(p => `<li>${esc(p)}</li>`).join('')}</ol></div>
+    <div class="ancho claves">
+      <div class="clave k-listo"><span class="et">Cómo saber que está</span>${esc(r.como_saber_que_esta)}</div>
+      <div class="clave k-cambio"><span class="et">Si no tienes…</span>${esc(r.cambio)}</div>
+      <div class="clave k-porque"><span class="et">Por qué funciona</span>${esc(r.por_que_funciona)}</div>
+    </div>
+    <div class="ancho acc no-impr"><button class="btn prin" data-cocina="${k}">👩‍🍳 Modo cocina: paso a paso</button></div>
+  </div></article>`; }).join('');
+
+$('#cenas').innerHTML = M.cenas.map(c => `<li><div class="cd">${esc(c.dia)}</div><div class="cp">${esc(c.plato)}</div><div class="ul">${esc(c.una_linea)}</div>${c.aprovecha ? `<div class="ap">↻ ${esc(c.aprovecha)}</div>` : ''}</li>`).join('');
+
+// ---------- lista de la compra ----------
+let comprado = lee('comprado', {}), tengo = lee('tengo', {});
+const idDe = e => e.nombre + '|' + e.unidad;
+function pintaLista(){
+  $('#lista-compra').innerHTML = Object.entries(M.lista_compra).map(([pas, items]) => `<section class="pasillo"><h3>${esc(pas)}</h3>${
+    items.map(e => { const id = idDe(e), n = personas === 4 ? e.para_4 : e.para_2;
+      return `<div class="item ${comprado[id] ? 'hecho' : ''} ${tengo[id] ? 'en-casa' : ''}" data-id="${esc(id)}">
+        <label class="chk"><input type="checkbox" ${comprado[id] ? 'checked' : ''} aria-label="Comprado: ${esc(e.nombre)}"></label>
+        <div><div class="nm">${esc(e.nombre)}</div><div class="q"><span class="pant"><b>${cant(n, e.unidad)}</b><span class="xtra">${extra(e, n)}</span></span><span class="impr2"><b>${cant(e.para_2, e.unidad)}</b> | ${cant(e.para_4, e.unidad)}</span></div></div>
+        ${e.basico ? `<button class="tengo" aria-pressed="${tengo[id] ? 'true' : 'false'}">${tengo[id] ? '✓ Ya lo tengo' : 'Ya lo tengo'}</button>` : '<span></span>'}
+      </div>`; }).join('')}</section>`).join('');
+}
+$('#lista-compra').addEventListener('change', ev => {
+  const it = ev.target.closest('.item'); if (!it) return;
+  comprado[it.dataset.id] = ev.target.checked; if (!ev.target.checked) delete comprado[it.dataset.id];
+  guarda('comprado', comprado); it.classList.toggle('hecho', ev.target.checked); pintaWa();
+});
+$('#lista-compra').addEventListener('click', ev => {
+  const b = ev.target.closest('.tengo'); if (!b) return;
+  const id = b.closest('.item').dataset.id; tengo[id] = !tengo[id]; if (!tengo[id]) delete tengo[id];
+  guarda('tengo', tengo); pintaLista(); pintaWa();
+});
+$('#limpiar').addEventListener('click', () => { comprado = {}; tengo = {}; guarda('comprado', comprado); guarda('tengo', tengo); pintaLista(); pintaWa(); });
+function textoLista(){
+  let t = `Lista de la compra · El menú de la semana (para ${personas})\n`;
+  for (const [pas, items] of Object.entries(M.lista_compra)){
+    const v = items.filter(e => !tengo[idDe(e)] && !comprado[idDe(e)]);
+    if (!v.length) continue;
+    t += `\n*${pas.toUpperCase()}*\n` + v.map(e => { const n = personas === 4 ? e.para_4 : e.para_2;
+      return `☐ ${e.nombre}: ${cant(n, e.unidad)}${extra(e, n)}`; }).join('\n') + '\n';
+  }
+  return t;
+}
+function pintaWa(){ $('#wa').href = 'https://wa.me/?text=' + encodeURIComponent(textoLista()); }
+
+// ---------- 2 o 4 personas ----------
+function ponPersonas(p){
+  personas = p; guarda('personas', p);
+  document.querySelectorAll('.personas .btn[data-p]').forEach(b => { b.classList.toggle('on', +b.dataset.p === p); b.setAttribute('aria-pressed', +b.dataset.p === p); });
+  document.querySelectorAll('.c2').forEach(x => x.classList.toggle('sel', p === 2));
+  document.querySelectorAll('.c4').forEach(x => x.classList.toggle('sel', p === 4));
+  pintaLista(); pintaWa();
+}
+document.querySelectorAll('.personas .btn[data-p]').forEach(b => b.addEventListener('click', () => ponPersonas(+b.dataset.p)));
+ponPersonas(personas);
+
+$('#imp-nev').addEventListener('click', () => { document.body.classList.add('nevera'); window.print(); });
+window.addEventListener('afterprint', () => document.body.classList.remove('nevera'));
+if (/nevera/.test(location.hash)) document.body.classList.add('nevera');
+
+// ---------- modo cocina ----------
+let rc = null, pi = 0, pantallas = [];
+const voz = 'speechSynthesis' in window;
+if (!voz) $('#ck-l').classList.add('oculto');
+function abrir(k){
+  rc = M.comidas[k]; pi = 0;
+  const ingTxt = rc.ingredientes.map(i => `${i.nombre}: ${cant(personas === 4 ? i.cantidad_4 : i.cantidad_2, i.unidad)}`);
+  pantallas = [{t: 'Prepara antes de empezar (para ' + personas + ')', html: '<ul>' + ingTxt.map(x => `<li>${esc(x)}</li>`).join('') + '</ul>', voz: 'Prepara: ' + ingTxt.join('. ')}]
+    .concat(rc.pasos.map((p, n) => ({t: 'Paso ' + (n + 1) + ' de ' + rc.pasos.length, html: esc(p), voz: p})))
+    .concat([{t: 'Cómo saber que está', html: esc(rc.como_saber_que_esta), voz: rc.como_saber_que_esta}]);
+  $('#ck-t').textContent = rc.plato;
+  $('#cocina').classList.add('abierto'); document.body.style.overflow = 'hidden';
+  pinta();
+  try { if (navigator.wakeLock) navigator.wakeLock.request('screen').catch(() => {}); } catch (e) {}
+}
+function pinta(){
+  const p = pantallas[pi];
+  $('#ck-p').innerHTML = `<div class="np">${esc(p.t)}</div>${p.html}`;
+  $('#ck-a').disabled = pi === 0; $('#ck-a').style.opacity = pi === 0 ? .4 : 1;
+  $('#ck-s').textContent = pi === pantallas.length - 1 ? 'Terminar ✓' : 'Sigue →';
+  if (voz) speechSynthesis.cancel();
+}
+function leer(){
+  if (!voz) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(pantallas[pi].voz);
+  const vs = speechSynthesis.getVoices();
+  u.voice = vs.find(v => v.lang === 'es-ES') || vs.find(v => /^es/.test(v.lang)) || null;
+  u.lang = 'es-ES'; u.rate = .92;
+  speechSynthesis.speak(u);
+}
+function cerrar(){ $('#cocina').classList.remove('abierto'); document.body.style.overflow = ''; if (voz) speechSynthesis.cancel(); }
+document.addEventListener('click', ev => { const b = ev.target.closest('[data-cocina]'); if (b) abrir(+b.dataset.cocina); });
+$('#ck-x').addEventListener('click', cerrar);
+$('#ck-a').addEventListener('click', () => { if (pi > 0){ pi--; pinta(); } });
+$('#ck-s').addEventListener('click', () => { if (pi < pantallas.length - 1){ pi++; pinta(); } else cerrar(); });
+$('#ck-l').addEventListener('click', leer);
+document.addEventListener('keydown', ev => { if (!$('#cocina').classList.contains('abierto')) return;
+  if (ev.key === 'Escape') cerrar(); if (ev.key === 'ArrowRight') $('#ck-s').click(); if (ev.key === 'ArrowLeft') $('#ck-a').click(); });
+})();
+</script>
+</body>
+</html>
