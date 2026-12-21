@@ -11,6 +11,8 @@ css = "".join(f"@font-face{{font-family:'{fam}';font-style:{st};font-weight:{w};
     ("Fraunces", "italic", "500", "ddaaa58483.woff2", "woff2", "woff2"),
     ("Caveat", "normal", "700", "14ecf1bb08.woff2", "woff2", "woff2")])
 menu = json.loads((AQUI / "menu.json").read_text(encoding="utf-8"))
+# las fuentes NO van dentro de la página: se quedan en menu.json y notas.md
+for r in menu["comidas"]: r.pop("fuentes", None)
 html = (AQUI / "plantilla.html").read_text(encoding="utf-8")
 html = html.replace("/*FUENTES*/", css).replace("/*MENU*/", json.dumps(menu, ensure_ascii=False).replace("</", "<\\/"))
 (AQUI / "index.html").write_text(html, encoding="utf-8")

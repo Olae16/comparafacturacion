@@ -139,6 +139,7 @@ ol.pasos li::before{content:counter(p);position:absolute;left:0;top:8px;width:38
 .item.en-casa .nm{color:#7a6f63}
 .cols-impr{display:none}
 .bas-impr{display:none}
+.ing-cab{display:none}
 .impr2,.lista-cab{display:none}
 @media print{.item .pant{display:none}.item .impr2{display:inline}}
 .pilar .lema{display:none}
@@ -159,6 +160,16 @@ ol.pasos li::before{content:counter(p);position:absolute;left:0;top:8px;width:38
 #cocina .cb .leer{grid-column:1 / -1;background:var(--teja);border-color:var(--teja);color:#fff}
 .oculto{display:none!important}
 
+
+.dia .pc{flex:1;min-width:0}
+.dia .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.dia .tags:empty{display:none}
+@media (max-width:600px){
+  .dia{grid-template-columns:1fr}
+  .dia .nd{padding:6px 12px;font-size:21px;border-bottom:1px solid var(--borde)}
+  .dia .fila{flex-wrap:nowrap}
+  .dia .qm{width:62px}
+}
 @media (max-width:600px){
   table.ing .c2:not(.sel),table.ing .c4:not(.sel){display:none}
   .solo-movil{display:inline!important}
@@ -340,6 +351,101 @@ body:not(.nevera) .solo-nevera{display:none}
   body.nevera .lista-cab{font-size:8pt}
 }
 
+
+/* ---- impresión legible (petición de revisión: cuerpo >= 11 pt) ---- */
+@media print{
+  body:not(.nevera){font-size:11pt;line-height:1.4}
+  body:not(.nevera) .tags{margin-top:1pt;gap:3pt}
+  body:not(.nevera) .dia .tag{display:none}
+  body:not(.nevera) .cab .nombre{font-size:18pt}
+  body:not(.nevera) .cab h1{font-size:28pt}
+  body:not(.nevera) .cab .marca{font-size:9pt}
+  body:not(.nevera) .aesan{font-size:11pt}
+  body:not(.nevera) h2{font-size:21pt;margin:12pt 0 6pt}
+  body:not(.nevera) h2 .mano{font-size:16pt}
+  body:not(.nevera) .dia{grid-template-columns:82pt 1fr}
+  body:not(.nevera) .dia .nd{font-size:13pt;padding:4pt 8pt}
+  body:not(.nevera) .dia .cs{padding:3pt 8pt}
+  body:not(.nevera) .dia .qm{font-size:8pt;width:44pt}
+  body:not(.nevera) .dia .pl{font-size:11pt;line-height:1.25}
+  body:not(.nevera) .leyenda{font-size:10pt}
+  body:not(.nevera) .cuadro h3,body:not(.nevera) .pilar h3{font-size:14pt}
+  body:not(.nevera) .pilar .lema,body:not(.nevera) .una-vez li,body:not(.nevera) ol.domingo li,body:not(.nevera) .temporada p,body:not(.nevera) #domingo-c p{font-size:11pt;line-height:1.35}
+  body:not(.nevera) .temporada .chips span{font-size:10.5pt}
+  body:not(.nevera) ol.domingo li{grid-template-columns:58pt 1fr}
+  body:not(.nevera) ol.domingo .min{font-size:10.5pt}
+  body:not(.nevera) .una-vez li{grid-template-columns:64pt 1fr}
+  body:not(.nevera) .salto{break-before:page}
+  body:not(.nevera) .receta{margin:0 0 10pt;border-width:1.5pt}
+  body:not(.nevera) .receta .rc{grid-template-columns:1fr 40pt;padding:5pt 10pt 4pt}
+  body:not(.nevera) .receta svg.ilu{width:40pt;height:40pt}
+  body:not(.nevera) .receta h3{font-size:17pt}
+  body:not(.nevera) .receta .rd{font-size:9pt}
+  body:not(.nevera) .receta .cuerpo{padding:6pt 10pt 8pt;grid-template-columns:44% 1fr;gap:0 12pt}
+  body:not(.nevera) .tiempos span{font-size:10.5pt;padding:1pt 6pt}
+  body:not(.nevera) .tiempos span b{font-size:11pt}
+  body:not(.nevera) .semana-l{font-size:11pt;padding:3pt 7pt;line-height:1.35}
+  body:not(.nevera) table.ing{font-size:11pt}
+  body:not(.nevera) table.ing th{font-size:8.5pt}
+  body:not(.nevera) table.ing td{padding:1.5pt 2pt;line-height:1.3}
+  body:not(.nevera) .bas-impr{font-size:10pt;line-height:1.3}
+  body:not(.nevera) ol.pasos li{font-size:11pt;line-height:1.35;padding:1.5pt 0 1.5pt 18pt}
+  body:not(.nevera) ol.pasos li::before{width:14pt;height:14pt;font-size:8.5pt;line-height:14pt;top:2.5pt}
+  body:not(.nevera) .claves{gap:5pt;margin-top:5pt}
+  body:not(.nevera) .clave{font-size:11pt;line-height:1.35;padding:3pt 7pt}
+  body:not(.nevera) .clave .et{font-size:8.5pt}
+  body:not(.nevera) .cenas li{padding:3pt 9pt}
+  body:not(.nevera) .cenas .cd{font-size:8.5pt}
+  body:not(.nevera) .cenas .cp{font-size:13pt}
+  body:not(.nevera) .cenas .ul{font-size:11pt;line-height:1.35}
+  body:not(.nevera) .cenas .ap{display:block;font-size:10.5pt}
+  body:not(.nevera) .lista{columns:2;column-gap:14pt}
+  body:not(.nevera) .item{padding:1.5pt 7pt;grid-template-columns:11pt 1fr}
+  body:not(.nevera) .item::before{width:10pt;height:10pt}
+  body:not(.nevera) .item .nm{font-size:11pt}
+  body:not(.nevera) .item .q{font-size:10.5pt}
+  body:not(.nevera) .pasillo h3{font-size:13pt;padding:2pt 7pt}
+  body:not(.nevera) .lista-cab{font-size:8.5pt}
+  body:not(.nevera) .pie{font-size:10pt}
+  body:not(.nevera) #aesan2{display:block}
+  body:not(.nevera){line-height:1.3}
+  body:not(.nevera) .salto{break-before:auto}
+  body:not(.nevera) .receta{break-inside:auto;margin:0 0 9pt}
+  body:not(.nevera) .receta .rc{break-after:avoid;break-inside:avoid;padding:3pt 10pt 2pt;grid-template-columns:1fr 30pt}
+  body:not(.nevera) .receta svg.ilu{width:30pt;height:30pt}
+  body:not(.nevera) .receta .rinde{font-size:9.5pt}
+  body:not(.nevera) .receta .cuerpo > div{break-inside:avoid}
+  body:not(.nevera) .receta .cuerpo > .ancho:first-child,body:not(.nevera) .receta .cuerpo > div:nth-child(2){break-after:avoid}
+  body:not(.nevera) h2{break-after:avoid}
+  body:not(.nevera) .receta .cuerpo > div:nth-child(3){break-inside:auto}
+  body:not(.nevera) .cuadros,body:not(.nevera) .cuadro{break-inside:auto}
+  body:not(.nevera) .cuadro h3{break-after:avoid}
+  body:not(.nevera) ol.domingo li,body:not(.nevera) .una-vez li{break-inside:avoid}
+  body:not(.nevera) .pie{break-before:avoid}
+  body:not(.nevera) .receta .cuerpo{display:block;padding:4pt 10pt 6pt}
+  body:not(.nevera) .tiempos{display:flex;margin:0 0 3pt}
+  body:not(.nevera) .semana-l{margin:0 0 4pt;padding:2pt 7pt}
+  body:not(.nevera) table.ing{display:block;columns:2;column-gap:16pt;column-rule:.6pt solid var(--borde)}
+  body:not(.nevera) table.ing thead{display:none}
+  body:not(.nevera) table.ing tbody{display:block}
+  body:not(.nevera) table.ing tr{display:flex;justify-content:space-between;gap:6pt;break-inside:avoid;border-bottom:.5pt solid var(--borde)}
+  body:not(.nevera) table.ing tr.bas{display:none}
+  body:not(.nevera) table.ing td{border:0;padding:.6pt 0;line-height:1.25}
+  body:not(.nevera) table.ing td:first-child{flex:1}
+  body:not(.nevera) table.ing td.n{width:auto;padding-left:0;font-weight:400}
+  body:not(.nevera) table.ing td.c2{font-weight:800}
+  body:not(.nevera) table.ing td.c4::before{content:"| ";color:var(--tinta2)}
+  body:not(.nevera) table.ing td.c4{color:var(--tinta2)}
+  body:not(.nevera) .ing-cab{display:block!important;font:800 8.5pt var(--texto);letter-spacing:.5pt;text-transform:uppercase;color:var(--tinta2);margin:0 0 1pt}
+  body:not(.nevera) .bas-impr{margin:1pt 0 3pt}
+  body:not(.nevera) ol.pasos li{line-height:1.3;padding:1pt 0 1pt 18pt}
+  body:not(.nevera) .clave,body:not(.nevera) .semana-l{line-height:1.3}
+  body:not(.nevera) .claves{margin-top:4pt}
+  body:not(.nevera) .clave{padding:2pt 6pt}
+  body:not(.nevera) .cuadro{padding:5pt 9pt}
+  body:not(.nevera) .pilar .lema,body:not(.nevera) .una-vez li,body:not(.nevera) ol.domingo li{line-height:1.3}
+  body:not(.nevera) ol.domingo li{padding:2pt 0}
+}
 </style>
 </head>
 <body>
@@ -517,8 +623,8 @@ function semana(el, enlaces){
     const nom = enlaces ? `<a class="pl" href="#${ancla(r.dia)}">${esc(r.plato)}</a>` : `<span class="pl">${esc(r.plato)}</span>`;
     const ya = !!c.ya_hecho;
     return `<div class="dia"><div class="nd">${esc(r.dia)}</div><div class="cs">
-      <div class="fila"><span class="qm">Comida</span>${nom} ${etiquetas(r.ingredientes)}</div>
-      <div class="fila"><span class="qm">Cena</span><span class="pl" style="font-weight:400">${esc(c.plato)}</span> ${etiquetas(ingsCena(c), ya)}</div>
+      <div class="fila"><span class="qm">Comida</span><div class="pc">${nom}<div class="tags">${etiquetas(r.ingredientes)}</div></div></div>
+      <div class="fila"><span class="qm">Cena</span><div class="pc"><span class="pl" style="font-weight:400">${esc(c.plato)}</span><div class="tags">${etiquetas(ingsCena(c), ya)}</div></div></div>
     </div></div>`; }).join('');
 }
 
@@ -558,7 +664,7 @@ function tablaIng(r){
     const bas = i.tipo === 'basico';
     return `<tr class="${bas ? 'bas' : ''}"><td>${esc(i.nombre)}</td><td class="n c2">${cant(i.cantidad_2, i.unidad)}</td><td class="n c4">${cant(i.cantidad_4, i.unidad)}</td></tr>`; }).join('');
   const bas = r.ingredientes.filter(i => i.tipo === 'basico').map(i => i.unidad === 'poca' ? 'sal: poca' : `${i.nombre.toLowerCase()} ${cant(i.cantidad_2, i.unidad)} (${cant(i.cantidad_4, i.unidad)})`).join(' · ');
-  return `<table class="ing"><thead><tr><th>Ingredientes</th><th class="n c2">Para 2</th><th class="n c4">Para 4</th></tr></thead><tbody>${filas}</tbody></table><p class="bas-impr">Y de casa: ${esc(bas)}.</p>`;
+  return `<p class="ing-cab">Ingredientes · para 2 | para 4</p><table class="ing"><thead><tr><th>Ingredientes</th><th class="n c2">Para 2</th><th class="n c4">Para 4</th></tr></thead><tbody>${filas}</tbody></table><p class="bas-impr">Y de casa: ${esc(bas)}.</p>`;
 }
 $('#lista-recetas').innerHTML = M.comidas.map((r, k) => {
   const t = r.tiempos;

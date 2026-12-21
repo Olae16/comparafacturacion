@@ -6,8 +6,8 @@ Para revisión del CEO. **No publicado ni enlazado en ningún sitio.**
 
 | Archivo | Qué es |
 |---|---|
-| `index.html` | Página autónoma, móvil primero (cuerpo 20 px). Fuentes de la marca (Fraunces, Caveat) incrustadas; Inter desde Google Fonts con Arial de reserva. Esquema de la semana en la primera pantalla, 7 recetas, 7 cenas, lista de la compra con casillas (localStorage con try/catch), «ya lo tengo» para despensa, botón de WhatsApp (wa.me), modo cocina con «Léemelo» (speechSynthesis, voz es-ES), botón de imprimir para la nevera. |
-| `menu_semana_muestra.pdf` | A4, **4 páginas**: portada + esquema + pilares + temporada + domingo / recetas / recetas / receta del domingo + cenas + lista. |
+| `index.html` | Página autónoma, móvil primero (cuerpo 20 px). Fuentes de la marca (Fraunces, Caveat) incrustadas; Inter desde Google Fonts con Arial de reserva. Las fuentes (URLs) **no** van dentro de la página: `generar.py` las quita del JSON incrustado; solo están en `menu.json` y aquí. Esquema de la semana en la primera pantalla, 7 recetas, 7 cenas, lista de la compra con casillas (localStorage con try/catch), «ya lo tengo» para despensa, botón de WhatsApp (wa.me), modo cocina con «Léemelo» (speechSynthesis, voz es-ES), botón de imprimir para la nevera. |
+| `menu_semana_muestra.pdf` | A4, **8 páginas**, cuerpo de 11 pt (ver «Revisión 1»). |
 | `menu_nevera.pdf` | A4, 2 hojas: la semana en grande y la lista con casillas. |
 | `menu.json` | Datos estructurados (los campos pedidos, más `tiempos`, `como_saber_que_esta`, `cambio`, `tipo` y `unidad` por ingrediente). |
 | `comprobar_menu.py` | Control de calidad: sale con código 1 si algo no cuadra. |
@@ -95,7 +95,7 @@ Cómo cumple los criterios de la AESAN (lo comprueba el script): legumbre 5 vece
 - **Cantidades:** para 2 por defecto, con la columna para 4 siempre visible en papel. En el móvil (pantallas estrechas) solo se ve la columna elegida en «Cocino para: 2 / 4», para que la tabla no se apriete. La lista y el WhatsApp siguen esa elección.
 - **WhatsApp:** manda solo lo que falta (ni lo marcado como comprado ni lo marcado «ya lo tengo»).
 - **Ilustraciones:** platos vistos desde arriba, dibujados en SVG con el mismo estilo plano que los reels (borde de plato con el mismo degradado que `custom.js`). No hay imágenes ni textos de otros.
-- **PDF en 4 hojas:** para que quepa todo, la letra del PDF completo baja a 8–9,5 pt. Para alguien mayor el papel cómodo es la **versión nevera** (14 pt en la semana, 11 pt en la lista) y la web (20 px). Si se quiere un PDF con letra grande, serían unas 7 hojas.
+- **PDF:** la primera versión cabía en 4 hojas con letra de 8–9,5 pt; en la revisión 1 se pasó a 11 pt (ver abajo).
 - **Sin euros, sin chefs, sin ElevenLabs** (0 caracteres), sin Higgsfield ni Canva. La voz del modo cocina es la del propio móvil.
 
 ## Lectura final «como alguien de 65 años que cocina de siempre» — qué cambié
@@ -165,10 +165,16 @@ También lo probé **en negativo** (con un menú estropeado a propósito: «Sopa
 - **Modo cocina hecho**, pero «Léemelo» depende de que el móvil tenga voz en español instalada (casi todos los Android e iPhone la traen). No lo he podido oír aquí: en la máquina de producción no hay altavoz ni voces.
 - El **botón de WhatsApp** está probado (genera bien el enlace con la lista), pero no he abierto WhatsApp de verdad.
 - **Inter** viene de Google Fonts: sin internet la web usa Arial (se ve bien, pero no es la letra de la marca).
-- La letra del **PDF de 4 páginas** es pequeña para el público (ver «Decisiones»).
 - La **caballa** no es de temporada en enero (ver arriba).
 - No hay **información nutricional** por plato (kcal, etc.): no la pedía el encargo y no quería dar cifras sin contrastar.
 
 ## Minutos
 
 Sesión de reloj: de las 02:10 a las 02:30 (hora de Madrid), unos **20 minutos**. Investigación de fuentes ≈ 6 min, receta y datos ≈ 4 min, script ≈ 3 min, web + PDF (casi todo, encajar el PDF en 4 hojas) ≈ 7 min.
+
+## Revisión 1 (devuelto por la sesión que encargó el número)
+
+1. **Esquema de la semana en el móvil:** a 360–390 px el día pasa a ser la cabecera de cada bloque, a todo el ancho, y las etiquetas (LEGUMBRE, PESCADO…) van en su propia línea debajo del nombre del plato. `node capturas.cjs` saca las capturas de `control/movil_360_*.png` y `control/movil_390_*.png` y además mide los solapes: **0 etiquetas solapadas** y página sin desplazamiento lateral, a 360 y a 390 px.
+2. **Fuentes fuera del producto:** `index.html` ya no lleva el campo «fuentes» ni ninguna URL de recetas (comprobado con grep: 0 apariciones de directoalpaladar o elespanol). Las fuentes siguen en `menu.json` y en estas notas.
+3. **PDF legible:** cuerpo de **11 pt** como mínimo (ingredientes, pasos, «cómo saber que está», «si no tienes», cenas y lista), títulos de receta de 17 pt y de sección de 21 pt. Ocupa **8 páginas** (capturas en `control/pdf_pagina-*.png`). Pedían 5 o 6, pero a 11 pt no caben: solo las 7 recetas suman unas 4 páginas de texto (medido en Chromium: cada receta ocupa del 51 al 64 % de una hoja), y la portada, las cenas y la lista suman otras 3. Para no perder papel, una receta puede pasar a la página siguiente entre dos pasos; nunca se parten la cabecera con los ingredientes, un paso suelto ni los recuadros finales. Si se prefiere una receta por hoja sin partir, serían 10–11 páginas. La versión nevera (2 hojas) no cambia.
+4. No se ha cambiado ninguna receta ni ningún dato; `comprobar_menu.py` sigue en verde (salida de arriba, ya con el index.html nuevo).
