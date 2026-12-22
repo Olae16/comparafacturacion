@@ -1,0 +1,23 @@
+/* Huevos rellenos (prueba libre) — estilo "azulejo de noche": fondo azul petróleo muy oscuro para que el blanco de la
+   clara y el amarillo de la yema salten; cursivas amarillo yema, rojo pimentón en distintivos, verde perejil en la barra.
+   Títulos en DM Serif Display, cifras en Inter 800. El fondo solo lleva motas de luz muy tenues, detrás de todo. */
+.HR{background:radial-gradient(115% 70% at 50% 58%,#22495a 0%,#132c38 50%,#07131a 100%);color:#FFF8EC;--acc:#FFC93C}
+.HR #snow{display:none}
+.HR .badge{display:inline-block;background:#D8412F;color:#FFF8EC;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.HR .title{font:400 106px/1.04 'DM Serif Display';color:#FFF8EC;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.HR .title em{font-style:italic;color:#FFC93C}
+.HR .sub{font:700 58px/1.12 Caveat;color:#FFE7A8}
+.HR .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,248,236,.1);border:2px solid rgba(255,201,60,.6);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.HR .chip.cta{color:#FFF8EC!important}
+.HR #progress div{background:rgba(255,248,236,.18)}.HR #progress i{background:#7CC35A}
+.HR #subs span.box{background:rgba(7,19,26,.9);color:#FFF8EC}.HR #subs b.on{color:#FFC93C}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.HR .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#07131a;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.HR .title.hk{font-size:122px;line-height:1.0}
+.HR .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF8EC}
+.HR .sub.hk span{display:inline-block;background:#D8412F;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.HR .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.HR .title .n{font-size:.88em}
+.HR .chip .n{letter-spacing:-1px}
+.mota{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,226,150,.09) 0%,rgba(255,226,150,0) 70%)}

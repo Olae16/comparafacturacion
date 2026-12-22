@@ -1,0 +1,72 @@
+{
+ "key": "14e3775b3e7c24b8c75d8c332da3937e5b440d44",
+ "tkey": "ab02103c6bd3743662aa9f98181ecd3b3b0fcea8",
+ "words": [
+  {
+   "w": "Seis",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "huevos",
+   "start": 0.337,
+   "end": 0.662
+  },
+  {
+   "w": "al",
+   "start": 0.731,
+   "end": 0.813
+  },
+  {
+   "w": "agua",
+   "start": 0.882,
+   "end": 1.091
+  },
+  {
+   "w": "cuando",
+   "start": 1.138,
+   "end": 1.416
+  },
+  {
+   "w": "ya",
+   "start": 1.474,
+   "end": 1.591
+  },
+  {
+   "w": "hierva.",
+   "start": 1.637,
+   "end": 2.101
+  },
+  {
+   "w": "Diez",
+   "start": 2.322,
+   "end": 2.554
+  },
+  {
+   "w": "minutos;",
+   "start": 2.612,
+   "end": 3.181
+  },
+  {
+   "w": "doce",
+   "start": 3.367,
+   "end": 3.68
+  },
+  {
+   "w": "si",
+   "start": 3.727,
+   "end": 3.808
+  },
+  {
+   "w": "son",
+   "start": 3.866,
+   "end": 3.994
+  },
+  {
+   "w": "grandes.",
+   "start": 4.04,
+   "end": 4.737
+  }
+ ],
+ "chars": 72
+}

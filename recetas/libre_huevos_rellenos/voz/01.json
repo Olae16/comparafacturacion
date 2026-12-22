@@ -1,0 +1,42 @@
+{
+ "key": "84bf37e53035bd46e374ab4646b58e486a3be01a",
+ "tkey": "0ec97d39318d9d49c60767de16d3133fefc8bc97",
+ "words": [
+  {
+   "w": "Huevos",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "w": "rellenos",
+   "start": 0.383,
+   "end": 0.708
+  },
+  {
+   "w": "de",
+   "start": 0.755,
+   "end": 0.813
+  },
+  {
+   "w": "siempre,",
+   "start": 0.859,
+   "end": 1.265
+  },
+  {
+   "w": "sin",
+   "start": 1.312,
+   "end": 1.474
+  },
+  {
+   "w": "cerco",
+   "start": 1.509,
+   "end": 1.765
+  },
+  {
+   "w": "verde.",
+   "start": 1.8,
+   "end": 2.415
+  }
+ ],
+ "chars": 44
+}

@@ -1,0 +1,77 @@
+{
+ "key": "5d24f0db0007bd82f7cd8fbc1697cb893803a0c2",
+ "tkey": "e8415657dc2a44dc377d54f69910538a98e7dbf6",
+ "words": [
+  {
+   "w": "Rellena",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "las",
+   "start": 0.395,
+   "end": 0.511
+  },
+  {
+   "w": "claras,",
+   "start": 0.557,
+   "end": 1.103
+  },
+  {
+   "w": "cubre",
+   "start": 1.207,
+   "end": 1.486
+  },
+  {
+   "w": "con",
+   "start": 1.533,
+   "end": 1.649
+  },
+  {
+   "w": "más",
+   "start": 1.707,
+   "end": 1.869
+  },
+  {
+   "w": "mayonesa",
+   "start": 1.927,
+   "end": 2.426
+  },
+  {
+   "w": "y",
+   "start": 2.531,
+   "end": 2.589
+  },
+  {
+   "w": "un",
+   "start": 2.659,
+   "end": 2.728
+  },
+  {
+   "w": "toque",
+   "start": 2.786,
+   "end": 2.984
+  },
+  {
+   "w": "de",
+   "start": 3.03,
+   "end": 3.088
+  },
+  {
+   "w": "pimentón",
+   "start": 3.123,
+   "end": 3.553
+  },
+  {
+   "w": "o",
+   "start": 3.611,
+   "end": 3.634
+  },
+  {
+   "w": "perejil.",
+   "start": 3.68,
+   "end": 4.69
+  }
+ ],
+ "chars": 76
+}
