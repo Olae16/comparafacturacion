@@ -1,0 +1,23 @@
+/* Mejillones a la marinera (prueba libre) — estilo "Atlántico": fondo azul tinta muy oscuro (mar de noche) para que la
+   cacerola crema y la salsa roja salten, cursivas en coral pimentón, crema y acento verde perejil. Títulos en
+   Fraunces (no repite el DM Serif de los gambones), cifras en Inter 800. El fondo solo lleva burbujas muy tenues
+   que suben, detrás de todo y dentro del cuadro. */
+.MM{background:radial-gradient(115% 70% at 50% 60%,#1f3a5a 0%,#10213a 50%,#060c17 100%);color:#FFF5EA;--acc:#FF6B4A}
+.MM #snow{display:none}
+.MM .badge{display:inline-block;background:#E5432A;color:#FFF5EA;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.MM .title{font:800 102px/1.04 Fraunces;letter-spacing:-1px;color:#FFF5EA;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.MM .title em{font-style:italic;font-weight:500;color:#FF8466}
+.MM .sub{font:700 58px/1.12 Caveat;color:#FFDCCB}
+.MM .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,245,234,.1);border:2px solid rgba(255,132,102,.6);font:600 38px Inter;color:#FFF5EA;white-space:nowrap}
+.MM .chip.cta{color:#FFF5EA!important}
+.MM #progress div{background:rgba(255,245,234,.18)}.MM #progress i{background:#7CC85A}
+.MM #subs span.box{background:rgba(6,12,23,.9);color:#FFF5EA}.MM #subs b.on{color:#FF8466}
+/* gancho */
+.MM .title.hk{font-size:126px;line-height:1.0}
+.MM .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF5EA}
+.MM .sub.hk span{display:inline-block;background:#D63A22;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.MM .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.MM .title .n{font-size:.9em}
+.MM .chip .n{letter-spacing:-1px}
+.burb{position:absolute;border-radius:50%;border:3px solid rgba(160,200,240,.10);background:radial-gradient(circle at 35% 30%,rgba(200,225,255,.10),rgba(200,225,255,0) 60%)}

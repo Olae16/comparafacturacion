@@ -1,0 +1,367 @@
+{
+  "slug": "mejillones_marinera",
+  "extra": true,
+  "name": "Mejillones a la marinera",
+  "theme": "MM",
+  "timing": {
+    "lead": 0.06,
+    "tail": 0.08,
+    "hookLead": 0.0,
+    "endTail": 1.25
+  },
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.1
+    }
+  },
+  "music": {
+    "transpose": 2,
+    "bpm": 112,
+    "timbre": "epiano",
+    "bells": 0.15,
+    "pad": 0.6,
+    "volume": 0.25
+  },
+  "scenes": [
+    {
+      "type": "gancho",
+      "title": "La salsa<br>*que pide pan*",
+      "sub": "mejillones a la marinera",
+      "illus": {
+        "type": "cacerola",
+        "mode": "hook"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "boil",
+          "t": 0.0,
+          "dur": 2.6,
+          "gain": 0.22
+        },
+        {
+          "type": "ding",
+          "t": 0.05,
+          "gain": 0.2
+        },
+        {
+          "type": "splash",
+          "t": 0.75,
+          "gain": 0.22
+        }
+      ],
+      "vo": "Mejillones a la marinera: la salsa que pide pan."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El error",
+      "title": "Pasados…<br>*secos y gomosos*",
+      "titleSize": 96,
+      "illus": {
+        "type": "pasado"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.45
+        },
+        {
+          "type": "crunch",
+          "at": 0.7,
+          "gain": 0.35
+        }
+      ],
+      "vo": "El error: pasarlos. Quedan secos y gomosos."
+    },
+    {
+      "type": "step",
+      "title": "Barbas fuera,<br>*concha limpia*",
+      "titleSize": 98,
+      "chips": [
+        [
+          "🧽",
+          "estropajo · los rotos, a la basura"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "limpia"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "knife",
+          "at": 0.3,
+          "gain": 0.35
+        },
+        {
+          "type": "crunch",
+          "at": 0.62,
+          "gain": 0.2
+        },
+        {
+          "type": "crunch",
+          "at": 0.72,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Límpialos: corta las barbas y frota las conchas. Los rotos, fuera."
+    },
+    {
+      "type": "step",
+      "title": "Olla tapada,<br>*fuego fuerte*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "⚖️",
+          "<span class='n'>2&nbsp;kg</span> · fuera según se abren"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "olla"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "boil",
+          "at": 0.1,
+          "durFrac": 0.8,
+          "gain": 0.3
+        },
+        {
+          "type": "clink",
+          "at": 0.45,
+          "gain": 0.25
+        },
+        {
+          "type": "pop",
+          "at": 0.6,
+          "gain": 0.25
+        },
+        {
+          "type": "pop",
+          "at": 0.75,
+          "gain": 0.25
+        }
+      ],
+      "vo": "Dos kilos, en olla tapada a fuego fuerte. Sácalos según se abran."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Ojo",
+      "title": "El que no se abre,<br>*fuera*",
+      "titleSize": 94,
+      "illus": {
+        "type": "cerrado"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "pop",
+          "at": 0.55,
+          "gain": 0.3
+        },
+        {
+          "type": "clink",
+          "at": 0.8,
+          "gain": 0.3
+        }
+      ],
+      "vo": "El que no se abra, fuera: probablemente ya estaba muerto."
+    },
+    {
+      "type": "step",
+      "title": "Cebolla y ajo,<br>*pochados*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🧅",
+          "<span class='n'>2</span>&nbsp;cebollas · <span class='n'>2</span>&nbsp;ajos"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cacerola",
+        "mode": "sofrito"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "sizzle",
+          "at": 0.15,
+          "durFrac": 0.8,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Para la salsa, pocha dos cebollas y dos ajos."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>2</span> cucharadas<br>*de harina*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🥄",
+          "espesa · que no sepa a crudo"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cacerola",
+        "mode": "harina"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "sizzle",
+          "at": 0.2,
+          "durFrac": 0.7,
+          "gain": 0.22
+        }
+      ],
+      "vo": "Dos cucharadas de harina, para espesar. Que no sepa a crudo."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>200 ml</span><br>*de vino blanco*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "🌶️",
+          "caldo colado, tomate y <span class='n'>1</span>&nbsp;cda. de pimentón"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cacerola",
+        "mode": "salsa"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pour",
+          "at": 0.08,
+          "durFrac": 0.25,
+          "gain": 0.3
+        },
+        {
+          "type": "boil",
+          "at": 0.4,
+          "durFrac": 0.55,
+          "gain": 0.25
+        },
+        {
+          "type": "ding",
+          "at": 0.9,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Doscientos mililitros de vino blanco, un vaso de su caldo, tomate y una cucharada de pimentón: cinco minutos."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>2 min</span><br>*en la salsa*",
+      "titleSize": 108,
+      "chips": [
+        [
+          "🐚",
+          "cada uno en su media concha"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "cacerola",
+        "mode": "junta"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "clink",
+          "at": 0.15,
+          "gain": 0.22
+        },
+        {
+          "type": "clink",
+          "at": 0.3,
+          "gain": 0.22
+        },
+        {
+          "type": "boil",
+          "at": 0.4,
+          "durFrac": 0.5,
+          "gain": 0.22
+        },
+        {
+          "type": "ding",
+          "at": 0.88,
+          "gain": 0.35
+        }
+      ],
+      "vo": "En su media concha, dos minutos en la salsa."
+    },
+    {
+      "type": "cierre",
+      "title": "Rojo, brillante…<br>*y con pan*",
+      "chip": [
+        "🔖",
+        "Cantidades en la descripción"
+      ],
+      "sub": "Mándaselo a quien siempre<br>rebaña la salsa",
+      "illus": {
+        "type": "cacerola",
+        "mode": "fin"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "boil",
+          "t": 0.2,
+          "dur": 2.0,
+          "gain": 0.18
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Guarda el vídeo: las cantidades, en la descripción."
+    }
+  ]
+}

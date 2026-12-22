@@ -1,0 +1,57 @@
+{
+ "key": "1cb798fe3a3c7b648b347c07e394baec10155e1f",
+ "tkey": "d7dd43a22cd11064770cd9e43da2c83c7b2fcb8d",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "que",
+   "start": 0.232,
+   "end": 0.302
+  },
+  {
+   "w": "no",
+   "start": 0.36,
+   "end": 0.441
+  },
+  {
+   "w": "se",
+   "start": 0.499,
+   "end": 0.592
+  },
+  {
+   "w": "abra,",
+   "start": 0.65,
+   "end": 1.057
+  },
+  {
+   "w": "fuera:",
+   "start": 1.242,
+   "end": 1.788
+  },
+  {
+   "w": "probablemente",
+   "start": 2.136,
+   "end": 2.81
+  },
+  {
+   "w": "ya",
+   "start": 2.868,
+   "end": 2.937
+  },
+  {
+   "w": "estaba",
+   "start": 2.961,
+   "end": 3.262
+  },
+  {
+   "w": "muerto.",
+   "start": 3.309,
+   "end": 4.319
+  }
+ ],
+ "chars": 57
+}

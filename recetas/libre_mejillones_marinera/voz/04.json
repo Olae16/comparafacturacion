@@ -1,0 +1,67 @@
+{
+ "key": "8dedfc864ebb4ac2ba094c1e1dc96902cc1a6b3f",
+ "tkey": "c33f975160dbe09b728a03293bcc617bb0d74a3b",
+ "words": [
+  {
+   "w": "Dos",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "kilos,",
+   "start": 0.267,
+   "end": 0.789
+  },
+  {
+   "w": "en",
+   "start": 0.848,
+   "end": 0.964
+  },
+  {
+   "w": "olla",
+   "start": 1.033,
+   "end": 1.196
+  },
+  {
+   "w": "tapada",
+   "start": 1.254,
+   "end": 1.637
+  },
+  {
+   "w": "a",
+   "start": 1.683,
+   "end": 1.718
+  },
+  {
+   "w": "fuego",
+   "start": 1.776,
+   "end": 2.009
+  },
+  {
+   "w": "fuerte.",
+   "start": 2.067,
+   "end": 2.566
+  },
+  {
+   "w": "Sácalos",
+   "start": 3.111,
+   "end": 3.576
+  },
+  {
+   "w": "según",
+   "start": 3.634,
+   "end": 3.901
+  },
+  {
+   "w": "se",
+   "start": 3.959,
+   "end": 4.052
+  },
+  {
+   "w": "abran.",
+   "start": 4.11,
+   "end": 4.83
+  }
+ ],
+ "chars": 65
+}

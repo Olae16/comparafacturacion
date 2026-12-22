@@ -1,0 +1,52 @@
+{
+ "key": "d7daefd63960ba803578858e84830e32e558da28",
+ "tkey": "1b49fe21c729ea8fdac2e7b42fb3297225fb78b2",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "su",
+   "start": 0.197,
+   "end": 0.29
+  },
+  {
+   "w": "media",
+   "start": 0.348,
+   "end": 0.569
+  },
+  {
+   "w": "concha,",
+   "start": 0.615,
+   "end": 1.126
+  },
+  {
+   "w": "dos",
+   "start": 1.242,
+   "end": 1.382
+  },
+  {
+   "w": "minutos",
+   "start": 1.44,
+   "end": 1.788
+  },
+  {
+   "w": "en",
+   "start": 1.846,
+   "end": 1.892
+  },
+  {
+   "w": "la",
+   "start": 1.939,
+   "end": 2.009
+  },
+  {
+   "w": "salsa.",
+   "start": 2.055,
+   "end": 2.926
+  }
+ ],
+ "chars": 44
+}

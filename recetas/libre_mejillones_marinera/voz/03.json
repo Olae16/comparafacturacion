@@ -1,0 +1,62 @@
+{
+ "key": "3a290730c6763f796d69b93a3ef345dbba243c0d",
+ "tkey": "f204946138a71e903d11137b712ea1ba5899154b",
+ "words": [
+  {
+   "w": "Límpialos:",
+   "start": 0.0,
+   "end": 0.697
+  },
+  {
+   "w": "corta",
+   "start": 0.743,
+   "end": 1.033
+  },
+  {
+   "w": "las",
+   "start": 1.08,
+   "end": 1.196
+  },
+  {
+   "w": "barbas",
+   "start": 1.242,
+   "end": 1.556
+  },
+  {
+   "w": "y",
+   "start": 1.614,
+   "end": 1.637
+  },
+  {
+   "w": "frota",
+   "start": 1.695,
+   "end": 1.95
+  },
+  {
+   "w": "las",
+   "start": 1.997,
+   "end": 2.101
+  },
+  {
+   "w": "conchas.",
+   "start": 2.159,
+   "end": 2.694
+  },
+  {
+   "w": "Los",
+   "start": 2.914,
+   "end": 3.065
+  },
+  {
+   "w": "rotos,",
+   "start": 3.123,
+   "end": 3.541
+  },
+  {
+   "w": "fuera.",
+   "start": 3.576,
+   "end": 4.505
+  }
+ ],
+ "chars": 66
+}

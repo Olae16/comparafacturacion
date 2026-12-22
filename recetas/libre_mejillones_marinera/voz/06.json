@@ -1,0 +1,52 @@
+{
+ "key": "1c1771510adbf5f95fece18960d68d52f4dd35e8",
+ "tkey": "02ada38a0ce6a1e5c4391fd540803954de088a6a",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "la",
+   "start": 0.279,
+   "end": 0.36
+  },
+  {
+   "w": "salsa,",
+   "start": 0.406,
+   "end": 0.964
+  },
+  {
+   "w": "pocha",
+   "start": 1.068,
+   "end": 1.382
+  },
+  {
+   "w": "dos",
+   "start": 1.428,
+   "end": 1.567
+  },
+  {
+   "w": "cebollas",
+   "start": 1.602,
+   "end": 2.02
+  },
+  {
+   "w": "y",
+   "start": 2.078,
+   "end": 2.113
+  },
+  {
+   "w": "dos",
+   "start": 2.159,
+   "end": 2.299
+  },
+  {
+   "w": "ajos.",
+   "start": 2.357,
+   "end": 3.158
+  }
+ ],
+ "chars": 45
+}

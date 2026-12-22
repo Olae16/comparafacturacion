@@ -1,0 +1,62 @@
+{
+ "key": "994094ff2ba90dd319dfe04569521ca3819cb4d7",
+ "tkey": "9c095a48694092bf9307fbf023c1e416a1ce00ea",
+ "words": [
+  {
+   "w": "Dos",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "cucharadas",
+   "start": 0.221,
+   "end": 0.708
+  },
+  {
+   "w": "de",
+   "start": 0.755,
+   "end": 0.801
+  },
+  {
+   "w": "harina,",
+   "start": 0.824,
+   "end": 1.265
+  },
+  {
+   "w": "para",
+   "start": 1.486,
+   "end": 1.672
+  },
+  {
+   "w": "espesar.",
+   "start": 1.695,
+   "end": 2.194
+  },
+  {
+   "w": "Que",
+   "start": 2.543,
+   "end": 2.659
+  },
+  {
+   "w": "no",
+   "start": 2.717,
+   "end": 2.786
+  },
+  {
+   "w": "sepa",
+   "start": 2.844,
+   "end": 3.065
+  },
+  {
+   "w": "a",
+   "start": 3.1,
+   "end": 3.123
+  },
+  {
+   "w": "crudo.",
+   "start": 3.158,
+   "end": 4.226
+  }
+ ],
+ "chars": 60
+}

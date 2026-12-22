@@ -1,0 +1,52 @@
+{
+ "key": "fb2078eaa6ae867fb99cfae57c39f588b7e776a6",
+ "tkey": "2d40a444d30005b22a8552c6a9eb4dadb8c62cca",
+ "words": [
+  {
+   "w": "Mejillones",
+   "start": 0.0,
+   "end": 0.615
+  },
+  {
+   "w": "a",
+   "start": 0.673,
+   "end": 0.697
+  },
+  {
+   "w": "la",
+   "start": 0.731,
+   "end": 0.789
+  },
+  {
+   "w": "marinera:",
+   "start": 0.836,
+   "end": 1.382
+  },
+  {
+   "w": "la",
+   "start": 1.486,
+   "end": 1.591
+  },
+  {
+   "w": "salsa",
+   "start": 1.649,
+   "end": 2.009
+  },
+  {
+   "w": "que",
+   "start": 2.055,
+   "end": 2.125
+  },
+  {
+   "w": "pide",
+   "start": 2.171,
+   "end": 2.345
+  },
+  {
+   "w": "pan.",
+   "start": 2.403,
+   "end": 2.972
+  }
+ ],
+ "chars": 48
+}

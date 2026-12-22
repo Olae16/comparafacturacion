@@ -1,0 +1,97 @@
+{
+ "key": "ee9fab8bc21f316ebf038c294ee07a6f2dc2eb93",
+ "tkey": "94d2f5e73300c67550679aa4125e6439a10f1a96",
+ "words": [
+  {
+   "w": "Doscientos",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "w": "mililitros",
+   "start": 0.639,
+   "end": 1.126
+  },
+  {
+   "w": "de",
+   "start": 1.149,
+   "end": 1.207
+  },
+  {
+   "w": "vino",
+   "start": 1.242,
+   "end": 1.428
+  },
+  {
+   "w": "blanco,",
+   "start": 1.451,
+   "end": 2.02
+  },
+  {
+   "w": "un",
+   "start": 2.276,
+   "end": 2.345
+  },
+  {
+   "w": "vaso",
+   "start": 2.38,
+   "end": 2.566
+  },
+  {
+   "w": "de",
+   "start": 2.612,
+   "end": 2.682
+  },
+  {
+   "w": "su",
+   "start": 2.717,
+   "end": 2.81
+  },
+  {
+   "w": "caldo,",
+   "start": 2.868,
+   "end": 3.332
+  },
+  {
+   "w": "tomate",
+   "start": 3.413,
+   "end": 3.936
+  },
+  {
+   "w": "y",
+   "start": 4.156,
+   "end": 4.214
+  },
+  {
+   "w": "una",
+   "start": 4.272,
+   "end": 4.389
+  },
+  {
+   "w": "cucharada",
+   "start": 4.447,
+   "end": 4.841
+  },
+  {
+   "w": "de",
+   "start": 4.888,
+   "end": 4.946
+  },
+  {
+   "w": "pimentón:",
+   "start": 4.992,
+   "end": 5.584
+  },
+  {
+   "w": "cinco",
+   "start": 5.875,
+   "end": 6.2
+  },
+  {
+   "w": "minutos.",
+   "start": 6.258,
+   "end": 7.198
+  }
+ ],
+ "chars": 109
+}

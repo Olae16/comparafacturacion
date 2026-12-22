@@ -1,0 +1,42 @@
+{
+ "key": "37e6050ebbe6263f98c3a42c3a474d499897d35d",
+ "tkey": "a4dc5d50be80f3fa3f4c544fba3b69ee139b9bda",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "error:",
+   "start": 0.267,
+   "end": 0.755
+  },
+  {
+   "w": "pasarlos.",
+   "start": 1.045,
+   "end": 1.741
+  },
+  {
+   "w": "Quedan",
+   "start": 2.09,
+   "end": 2.368
+  },
+  {
+   "w": "secos",
+   "start": 2.438,
+   "end": 2.821
+  },
+  {
+   "w": "y",
+   "start": 2.879,
+   "end": 2.914
+  },
+  {
+   "w": "gomosos.",
+   "start": 2.972,
+   "end": 4.133
+  }
+ ],
+ "chars": 43
+}
