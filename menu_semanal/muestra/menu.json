@@ -424,25 +424,24 @@
   },
   {
    "dia": "Jueves",
-   "plato": "Caballa al horno con patatas",
+   "plato": "Palometa al horno con patatas",
    "raciones": 2,
    "tiempos": {
     "preparacion": 10,
-    "coccion": 45,
+    "coccion": 50,
     "reposo": 0,
-    "total": 55,
+    "total": 60,
     "trabajo": 10
    },
    "ingredientes": [
     {
-     "nombre": "Caballa limpia",
-     "cantidad_2": 2,
-     "cantidad_4": 4,
-     "unidad": "ud",
+     "nombre": "Palometa en rodajas, sin piel",
+     "cantidad_2": 300,
+     "cantidad_4": 600,
+     "unidad": "g",
      "pasillo": "Pescadería",
      "tipo": "pescado_azul",
-     "clave": "caballa",
-     "neto_g_2": 300
+     "clave": "palometa"
     },
     {
      "nombre": "Patatas",
@@ -512,24 +511,32 @@
     "Enciende el horno a 180 grados, calor arriba y abajo.",
     "Pela las patatas y córtalas en rodajas finas. Corta la cebolla y el pimiento en aros.",
     "En una fuente con 1 cucharada de aceite, pon las patatas, la cebolla y el pimiento. Sal: poca. Riega con el vino, el zumo de medio limón y medio vaso de agua. Hornea 30 minutos.",
-    "Pon encima la caballa, con rodajas del otro medio limón y un chorrito de aceite. Hornea 15 minutos más y sírvela recién hecha."
+    "Pon encima las rodajas de palometa, con rodajas del otro medio limón y un chorrito de aceite. Hornea 20 minutos más y sírvela recién hecha."
    ],
-   "como_saber_que_esta": "La carne de la caballa se separa de la espina con el tenedor y ya no brilla por dentro; las patatas se atraviesan con el cuchillo sin esfuerzo.",
+   "como_saber_que_esta": "La carne de la palometa, que en crudo es oscura, se vuelve blanca y se separa de la espina con el tenedor; las patatas se atraviesan con el cuchillo sin esfuerzo.",
    "cambio": "Si no tienes vino blanco, pon medio vaso más de agua con todo el zumo del limón.",
-   "por_que_funciona": "Las patatas se hacen primero en su jugo y el pescado entra al final, solo 15 minutos: así no se seca.",
-   "por_que_esta_semana": "La ración de pescado azul de la semana (150 g por persona) con uno de los pescados más baratos del mostrador. Pide en la pescadería que te la limpien.",
+   "por_que_funciona": "Las patatas se hacen primero en su jugo y el pescado entra al final, solo 20 minutos: así no se seca.",
+   "por_que_esta_semana": "La ración de pescado azul de la semana (150 g por persona) con un pescado que en invierno está en su mejor momento y es de los más baratos del mostrador. Pide en la pescadería que te la corten en rodajas y le quiten la piel, que es algo dura.",
    "fuentes": [
     {
+     "url": "https://www.ocu.org/alimentacion/alimentos/informe/disfruta-pescado-azul",
+     "que_se_comprobo": "La palometa figura entre los pescados azules; «el invierno es el momento para el jurel y la palometa»; temporada de la palometa: de noviembre a abril."
+    },
+    {
+     "url": "https://www.directoalpaladar.com/ingredientes-y-alimentos/palometa-japuta-zapatero-castaneta-pescado-azul-rico-proteinas-barato-muy-sabroso-que-como-cocinarlo",
+     "que_se_comprobo": "«De los más económicos del mercado»; disponible todo el año, en otoño e invierno en su mejor momento; rodajas y lomos al horno; conviene retirar la piel, algo dura; blanquea una vez cocinada."
+    },
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/palometa-al-horno-con-pimientos-asados-y-queso-feta-receta",
+     "que_se_comprobo": "Palometa al horno: filetes con aceite, horno a 200 grados 15-20 minutos; sugiere acompañarla con patatas asadas."
+    },
+    {
+     "url": "https://okdiario.com/recetas/palometa-horno-40271",
+     "que_se_comprobo": "Palometa al horno a 180 grados con cebolla y pimiento verde: 10 minutos, se añade el líquido (sidra) y 10 minutos más (20 en total)."
+    },
+    {
      "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/caballa-al-horno-con-hortalizas-asadas-receta",
-     "que_se_comprobo": "Horno a 180 grados arriba y abajo; cama de patata en rodajas finas, cebolla y pimiento verde con vino blanco, zumo de limón y agua; el pescado encima con rodajas de limón y 15 minutos más."
-    },
-    {
-     "url": "https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/caballa-al-horno-receta",
-     "que_se_comprobo": "Caballas sobre lecho de patata y cebolla en láminas finas con aceite de oliva; horno 200 grados 30-45 min (usamos el escalonado de la otra fuente)."
-    },
-    {
-     "url": "https://www.hola.com/cocina/recetas/20260716844096/caballa-verdel-recetas-pescado-faciles/",
-     "que_se_comprobo": "Pescado azul asequible; no cocinarla en exceso; la espina central se separa con facilidad una vez cocinada."
+     "que_se_comprobo": "Método de la cama de patatas (se mantiene del número anterior): horno a 180 grados; patata en rodajas finas, cebolla y pimiento verde con vino blanco, zumo de limón y agua, 30 minutos antes de poner el pescado encima."
     }
    ]
   },
@@ -1003,6 +1010,24 @@
      "tipo": "basico",
      "clave": "sal"
     }
+   ],
+   "fuentes": [
+    {
+     "url": "https://www.consumer.es/alimentacion/crema-de-calabaza-y-puerro.html",
+     "que_se_comprobo": "Crema de calabaza y puerro: rehogar puerro y cebolleta, añadir calabaza y zanahoria, cubrir de agua y triturar. Da 40 min de hervor (con patata)."
+    },
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-sopas-y-cremas/crema-calabaza-receta-casera-facil-siete-trucos-quede-perfecta",
+     "que_se_comprobo": "Puerro, cebolla y zanahoria; se puede hacer solo con agua; «unos 20 minutos, bate bien el puré»."
+    },
+    {
+     "url": "https://www.hola.com/cocina/recetas/20260226885793/como-hacer-tortilla-francesa-esponjosa/",
+     "que_se_comprobo": "Tortilla francesa: batir los huevos; «con una cucharadita [de aceite] será suficiente»."
+    },
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-huevos-y-tortillas/como-hacer-tortilla-francesa-perfecta-paso-a-paso-receta-basica-trucos-salga-bien-jugosa",
+     "que_se_comprobo": "Huevos ligeramente batidos, cocinada en sartén; vale aceite de oliva virgen extra."
+    }
    ]
   },
   {
@@ -1075,13 +1100,27 @@
      "tipo": "basico",
      "clave": "aceite"
     }
+   ],
+   "fuentes": [
+    {
+     "url": "https://www.consumer.es/alimentacion/ensalada-de-escarola-y-naranja-con-frutos-secos.html",
+     "que_se_comprobo": "Escarola con gajos de naranja y frutos secos (cacahuete y pistacho, no nueces), aceite y vinagre."
+    },
+    {
+     "url": "https://www.consumer.es/alimentacion/ensalada-de-escarola-y-achicoria-con-naranjas-y-vinagreta-de-avellanas.html",
+     "que_se_comprobo": "Escarola con naranja, aceite y vinagre de jerez (con avellanas)."
+    },
+    {
+     "url": "https://www.consumer.es/alimentacion/ensalada-de-escarola-con-mejillones-granada-y-nueces.html",
+     "que_se_comprobo": "Apoyo: escarola con nueces y una conserva (mejillones), aceite y vinagre de jerez. Ninguna fuente junta escarola + naranja + nueces + sardinas."
+    }
    ]
   },
   {
    "dia": "Miércoles",
    "ya_hecho": true,
    "plato": "Crema de calabaza y champiñones al ajillo",
-   "una_linea": "El resto de la crema de calabaza y unos champiñones al ajillo, salteados a fuego vivo con el ajo en láminas.",
+   "una_linea": "El resto de la crema de calabaza y unos champiñones al ajillo: con el ajo en láminas, 10 minutos a fuego medio y un último golpe a fuego fuerte.",
    "aprovecha": "La crema del domingo.",
    "reutiliza": "Lunes cena",
    "ingredientes": [
@@ -1120,6 +1159,16 @@
      "pasillo": "Despensa y especias",
      "tipo": "basico",
      "clave": "sal"
+    }
+   ],
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/champinones-al-ajillo-receta",
+     "que_se_comprobo": "Ajos laminados dorados muy ligeramente; champiñones a fuego mediano 10 minutos y luego fuego fuerte 5 minutos."
+    },
+    {
+     "url": "https://www.abc.es/recetasderechupete/champinones-al-ajillo-perfectos-para-una-tapa/92581/",
+     "que_se_comprobo": "Ajos laminados; rehogar 8-10 minutos, subir el fuego y 2-3 minutos más."
     }
    ]
   },
@@ -1184,6 +1233,20 @@
      "tipo": "basico",
      "clave": "aceite"
     }
+   ],
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-legumbres-y-verduras/ensalada-de-garbanzos-agridulce-receta",
+     "que_se_comprobo": "Garbanzos cocidos con zanahoria, cebolleta, vinagre y aceite (la zanahoria va en rodajas salteada y lleva pasas)."
+    },
+    {
+     "url": "https://www.consumer.es/alimentacion/ensalada-de-garbanzos-4.html",
+     "que_se_comprobo": "Garbanzos con cebolleta picada y vinagreta de aceite y vinagre (se sirve fría)."
+    },
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-ensaladas/ensaladilla-garbanzos-atun-huevo-receta-facil-rapida-para-disfrutar-buena-compania",
+     "que_se_comprobo": "Apoyo para la zanahoria rallada con garbanzos («pelamos la zanahoria y la rallamos»)."
+    }
    ]
   },
   {
@@ -1193,7 +1256,17 @@
    "una_linea": "Las lentejas del miércoles, recalentadas a fuego suave con un chorrito de agua.",
    "aprovecha": "Las 2 raciones de lentejas que guardaste el miércoles.",
    "reutiliza": "Miércoles",
-   "ingredientes": []
+   "ingredientes": [],
+   "fuentes": [
+    {
+     "url": "https://www.hola.com/cocina/noticias/20260428898213/cuanto-dura-la-comida-en-la-nevera/",
+     "que_se_comprobo": "Legumbres, sopas y cremas cocinadas: tres o cuatro días en la nevera, bien enfriadas y en recipiente cerrado."
+    },
+    {
+     "url": "https://www.consumer.es/seguridad-alimentaria/cuanto-tiempo-seguro-comer-alimento-abierto.html",
+     "que_se_comprobo": "«La mayor parte de las comidas cocinadas aguantan unos 3-4 días en el frigorífico»."
+    }
+   ]
   },
   {
    "dia": "Sábado",
@@ -1254,6 +1327,24 @@
      "pasillo": "Despensa y especias",
      "tipo": "basico",
      "clave": "sal"
+    }
+   ],
+   "fuentes": [
+    {
+     "url": "https://www.directoalpaladar.com/recetas-vegetarianas/coliflor-rehogada-guarnicion-que-combina-todo",
+     "que_se_comprobo": "Coliflor al vapor 8 a 10 minutos; retirar la sartén del fuego y añadir el pimentón para que no se queme."
+    },
+    {
+     "url": "https://realacademiadegastronomia.com/recetas/coliflor-al-ajoarriero/",
+     "que_se_comprobo": "Coliflor cocida hasta tierna (sin tiempo); ajo dorado y, fuera del fuego, el pimentón."
+    },
+    {
+     "url": "https://www.hola.com/cocina/tecnicas-de-cocina/20210922196179/tiempos-de-coccion-del-huevo/",
+     "que_se_comprobo": "Huevo duro: entre 10 y 12 minutos."
+    },
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-ensaladas/ensaladilla-garbanzos-atun-huevo-receta-facil-rapida-para-disfrutar-buena-compania",
+     "que_se_comprobo": "Huevos: 10-12 minutos desde que arranca a hervir."
     }
    ]
   },
@@ -1326,6 +1417,20 @@
      "tipo": "basico",
      "clave": "sal"
     }
+   ],
+   "fuentes": [
+    {
+     "url": "https://www.consumer.es/alimentacion/ensalada-de-col-y-manzana.html",
+     "que_se_comprobo": "Col picada en tiras finas con manzana en cubitos y vinagreta de aceite y vinagre (sin nueces; lleva yogur)."
+    },
+    {
+     "url": "https://www.directoalpaladar.com/recetas-de-ensaladas/ensalada-crujiente-lombarda-manzana-zanahoria-thermomix-receta-facil-rapida-navidad",
+     "que_se_comprobo": "Lombarda con manzana y nueces peladas, aceite de oliva (sin vinagre, con mostaza)."
+    },
+    {
+     "url": "https://www.hola.com/cocina/recetas/20260226885793/como-hacer-tortilla-francesa-esponjosa/",
+     "que_se_comprobo": "Tortilla francesa (ver lunes)."
+    }
    ]
   }
  ],
@@ -1334,7 +1439,7 @@
    "concepto": "Fruta de postre (comidas y cenas)",
    "ingredientes": [
     {
-     "nombre": "Fruta de temporada para postre (naranjas, mandarinas, manzanas, peras, kiwis)",
+     "nombre": "Fruta de temporada para postre (naranjas, mandarinas, manzanas, kiwis)",
      "cantidad_2": 28,
      "cantidad_4": 56,
      "unidad": "ud",
@@ -1368,7 +1473,6 @@
    "escarola",
    "espinaca",
    "puerro",
-   "calabaza",
    "zanahoria",
    "acelga",
    "col",
@@ -1379,10 +1483,34 @@
    "mandarina",
    "kiwi",
    "manzana",
-   "pera",
    "pomelo"
   ],
-  "nota": "En enero la huerta da sobre todo hoja verde, coles y raíces: son baratas y aguantan bien en la nevera."
+  "pescado": [
+   "palometa"
+  ],
+  "nota": "En enero la huerta da sobre todo hoja verde, coles y raíces: son baratas y aguantan bien en la nevera.",
+  "fuentes": [
+   {
+    "url": "https://www.bankinter.com/blog/finanzas-personales/frutas-verduras-temporada-enero",
+    "que_se_comprobo": "Tabla de enero (fuente: OCU), marcadas como de temporada: acelgas, alcachofa, brócoli, col lombarda y repollo, coliflor, escarola, espinaca, puerro, zanahoria; kiwi, manzana, naranja, pomelo, mandarina. La calabaza y la pera NO salen marcadas."
+   },
+   {
+    "url": "https://www.casacochecurro.com/las-38-frutas-y-verduras-de-temporada-para-comer-en-enero.html",
+    "que_se_comprobo": "Verduras de enero: acelga, alcachofa, brócoli, calabaza, col lombarda, coliflor, escarola, espinaca, puerro, repollo, zanahoria; frutas: kiwi, mandarina, manzana, naranja, pera, pomelo."
+   },
+   {
+    "url": "https://muyinteresante.okdiario.com/naturaleza/58136.html",
+    "que_se_comprobo": "Apoyo: en invierno siguen las verduras de hoja (escarola, col, acelga, espinaca), el puerro y la zanahoria."
+   },
+   {
+    "url": "https://www.ocu.org/alimentacion/alimentos/informe/disfruta-pescado-azul",
+    "que_se_comprobo": "Palometa: pescado azul, temporada de noviembre a abril."
+   },
+   {
+    "url": "https://www.directoalpaladar.com/ingredientes-y-alimentos/palometa-japuta-zapatero-castaneta-pescado-azul-rico-proteinas-barato-muy-sabroso-que-como-cocinarlo",
+    "que_se_comprobo": "Palometa: en otoño e invierno en su mejor momento; de los más económicos del mercado."
+   }
+  ]
  },
  "lista_compra": {
   "Fruta y verdura": [
@@ -1457,7 +1585,7 @@
     "basico": false
    },
    {
-    "nombre": "Fruta de temporada para postre (naranjas, mandarinas, manzanas, peras, kiwis)",
+    "nombre": "Fruta de temporada para postre (naranjas, mandarinas, manzanas, kiwis)",
     "unidad": "ud",
     "para_2": 28,
     "para_4": 56,
@@ -1559,14 +1687,14 @@
   ],
   "Pescadería": [
    {
-    "nombre": "Caballa limpia",
-    "unidad": "ud",
-    "para_2": 2,
-    "para_4": 4,
+    "nombre": "Merluza en rodajas",
+    "unidad": "g",
+    "para_2": 300,
+    "para_4": 600,
     "basico": false
    },
    {
-    "nombre": "Merluza en rodajas",
+    "nombre": "Palometa en rodajas, sin piel",
     "unidad": "g",
     "para_2": 300,
     "para_4": 600,

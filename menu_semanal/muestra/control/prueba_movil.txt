@@ -1,0 +1,48 @@
+
+== iPhone 13 (390×664, UA de Safari iOS; motor: Chromium)
+  ✓ el enlace es https://wa.me/?text=…
+  ✓ el texto empieza con la cabecera «(para 2)»
+  ✓ lo marcado como comprado no sale («Alcachofas»)
+  ✓ lo marcado «ya lo tengo» no sale («Ajo»)
+  ✓ salen las otras 43 líneas (45 antes de marcar)
+  ✓ la palometa sale con 300 g para 2
+  ✓ al pasar a 4 el texto cambia (palometa 600 g)
+  ✓ al tocar el botón se abre una pestaña nueva que pide exactamente ese enlace (2415 caracteres)
+    (muestra del mensaje) Lista de la compra · El menú de la semana (para 2) /  / *FRUTA Y VERDURA* / ☐ Calabaza: 750 g / ☐ Cebolla: 5 ½
+  ✓ [real] el botón «Léemelo» se ve en el modo cocina
+    speechSynthesis: existe; voces instaladas: 0; tras tocar: speaking=false, pending=false; botón: «🔇 Este móvil no tiene voz instalada»
+  ✓ [real] el navegador tiene speechSynthesis
+  ✓ [real] sin errores de JavaScript ni de consola
+  ✓ [real] ninguna petición externa salvo wa.me
+  ✓ [espiado] el botón «Léemelo» se ve en el modo cocina
+  ✓ [espiado] speechSynthesis.speak() llamado 1 vez
+  ✓ [espiado] utterance.lang = es-ES
+  ✓ [espiado] elige la voz es-ES aunque haya es-MX antes (es-ES)
+  ✓ [espiado] lee el texto del paso en pantalla: «Enciende el horno a 180 grados, calor arriba y abajo.…»
+  ✓ [espiado] sin errores de JavaScript ni de consola
+  ✓ [espiado] ninguna petición externa salvo wa.me
+
+== Pixel 7 (412×839, UA de Chrome Android; motor: Chromium)
+  ✓ el enlace es https://wa.me/?text=…
+  ✓ el texto empieza con la cabecera «(para 2)»
+  ✓ lo marcado como comprado no sale («Alcachofas»)
+  ✓ lo marcado «ya lo tengo» no sale («Ajo»)
+  ✓ salen las otras 43 líneas (45 antes de marcar)
+  ✓ la palometa sale con 300 g para 2
+  ✓ al pasar a 4 el texto cambia (palometa 600 g)
+  ✓ al tocar el botón se abre una pestaña nueva que pide exactamente ese enlace (2415 caracteres)
+    (muestra del mensaje) Lista de la compra · El menú de la semana (para 2) /  / *FRUTA Y VERDURA* / ☐ Calabaza: 750 g / ☐ Cebolla: 5 ½
+  ✓ [real] el botón «Léemelo» se ve en el modo cocina
+    speechSynthesis: existe; voces instaladas: 0; tras tocar: speaking=false, pending=false; botón: «🔇 Este móvil no tiene voz instalada»
+  ✓ [real] el navegador tiene speechSynthesis
+  ✓ [real] sin errores de JavaScript ni de consola
+  ✓ [real] ninguna petición externa salvo wa.me
+  ✓ [espiado] el botón «Léemelo» se ve en el modo cocina
+  ✓ [espiado] speechSynthesis.speak() llamado 1 vez
+  ✓ [espiado] utterance.lang = es-ES
+  ✓ [espiado] elige la voz es-ES aunque haya es-MX antes (es-ES)
+  ✓ [espiado] lee el texto del paso en pantalla: «Enciende el horno a 180 grados, calor arriba y abajo.…»
+  ✓ [espiado] sin errores de JavaScript ni de consola
+  ✓ [espiado] ninguna petición externa salvo wa.me
+
+✓ TODO EN VERDE

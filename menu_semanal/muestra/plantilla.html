@@ -5,9 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>El menú de la semana · Nº 0</title>
 <meta name="description" content="Saludable, barato y fácil. Cocina de siempre. Una semana tipo de enero, con lista de la compra.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /*FUENTES*/
 :root{
@@ -78,6 +75,7 @@ b,strong{font-weight:800}
 .temporada .chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
 .temporada .chips span{background:var(--verde-cl);color:var(--verde);border-radius:999px;padding:6px 12px;font-weight:600;font-size:18px}
 .temporada .chips.fr span{background:#FFE7C7;color:#7A3F00}
+.temporada .chips.pz span{background:#DCEBF5;color:#1F4E6E}
 ol.domingo{list-style:none;padding:0;margin:0;counter-reset:d}
 ol.domingo li{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:10px 0;border-top:1px dashed var(--borde)}
 ol.domingo li:first-child{border-top:0}
@@ -349,7 +347,22 @@ body:not(.nevera) .solo-nevera{display:none}
   body.nevera .item .q{font-size:10.5pt}
   body.nevera .pasillo h3{font-size:12.5pt;padding:2pt 7pt}
   body.nevera .lista-cab{font-size:8pt}
+  /* hoja 1 de la nevera: ocupa TODA la A4 (297 − 23 mm de márgenes) con letra grande */
+  body.nevera .nev-p1{height:272mm;display:flex;flex-direction:column}
+  body.nevera .nev-p1 h1{font-size:34pt;margin:0 0 8pt}
+  body.nevera .nev-p1 .semana{flex:1;display:flex;flex-direction:column;border-width:2pt}
+  body.nevera .nev-p1 .semana .dia{flex:1;grid-template-columns:116pt 1fr}
+  body.nevera .nev-p1 .semana .dia .nd{font-size:21pt;padding:4pt 10pt}
+  body.nevera .nev-p1 .semana .dia .cs{padding:4pt 10pt;display:flex;align-items:center;gap:8pt}
+  body.nevera .nev-p1 .semana .dia .fila{width:auto;flex:1;margin:0}
+  body.nevera .nev-p1 .semana .dia .qm{font-size:10pt;width:auto;display:block;margin-bottom:2pt}
+  body.nevera .nev-p1 .semana .dia .fila{display:block}
+  body.nevera .nev-p1 .semana .dia .pl{font-size:16pt;line-height:1.2}
+  body.nevera .nev-p1 .semana .dia .tag{font-size:8.5pt}
+  body.nevera .nev-p1 .nev-dos{font-size:12.5pt;line-height:1.35;margin:9pt 0 0}
+  body.nevera .nev-p1 .leyenda{font-size:12.5pt;margin:5pt 0 0}
 }
+body:not(.nevera) .nev-dos{display:none}
 
 
 /* ---- impresión legible (petición de revisión: cuerpo >= 11 pt) ---- */
@@ -493,9 +506,12 @@ body:not(.nevera) .solo-nevera{display:none}
 </div>
 
 <div class="nevera-hoja solo-nevera">
+ <div class="nev-p1">
   <h1>El menú de la semana · enero</h1>
   <div class="semana" id="semana-nev"></div>
+  <p class="nev-dos" id="nev-dos"></p>
   <p class="leyenda">Saludable, barato y fácil. Cocina de siempre. — De postre, fruta de temporada.</p>
+ </div>
   <div class="salto"></div>
   <h1>La lista de la compra</h1>
 </div>
@@ -634,6 +650,7 @@ $('#aesan2').textContent = M.linea_aesan + '.';
 $('#pie-salud').textContent = M.pie_salud;
 semana($('#semana'), true);
 semana($('#semana-nev'), false);
+$('#nev-dos').innerHTML = '<b>Cocina una vez, come dos:</b> ' + M.cocina_una_vez.map(x => `${esc(x.cuando)}, ${esc(x.que.toLowerCase())} → ${esc(x.sirve_para.toLowerCase())}`).join(' · ');
 
 (function pilares(){
   const all = M.comidas.map(r => r.ingredientes).concat(M.cenas.map(ingsCena));
@@ -656,6 +673,7 @@ $('#unavez').innerHTML = M.cocina_una_vez.map(x => `<li><b>${esc(x.cuando)}</b><
 $('#temporada').innerHTML = `<h3>Qué está de temporada en enero</h3>
   <div><b>Verduras</b></div><div class="chips">${M.temporada.verduras.map(v => `<span>${esc(v)}</span>`).join('')}</div>
   <div><b>Fruta</b></div><div class="chips fr">${M.temporada.frutas.map(v => `<span>${esc(v)}</span>`).join('')}</div>
+  ${(M.temporada.pescado||[]).length ? `<div><b>Pescado</b></div><div class="chips pz">${M.temporada.pescado.map(v => `<span>${esc(v)}</span>`).join('')}</div>` : ''}
   <p style="margin:0">${esc(M.temporada.nota)}</p>`;
 $('#domingo').innerHTML = M.domingo_en_una_hora.map(x => `<li><span class="min">${/^\d/.test(x.min) ? esc(x.min) + ' min' : esc(x.min)}</span><span>${esc(x.que)}</span></li>`).join('');
 
@@ -742,6 +760,10 @@ if (/nevera/.test(location.hash)) document.body.classList.add('nevera');
 let rc = null, pi = 0, pantallas = [];
 const voz = 'speechSynthesis' in window;
 if (!voz) $('#ck-l').classList.add('oculto');
+// las voces llegan tarde en Chrome/Android y Safari: se guardan cuando el navegador avisa
+let voces = [];
+const cargaVoces = () => { try { voces = speechSynthesis.getVoices() || []; } catch (e) {} };
+if (voz){ cargaVoces(); try { speechSynthesis.addEventListener('voiceschanged', cargaVoces); } catch (e) {} }
 function abrir(k){
   rc = M.comidas[k]; pi = 0;
   const ingTxt = rc.ingredientes.map(i => `${i.nombre}: ${cant(personas === 4 ? i.cantidad_4 : i.cantidad_2, i.unidad)}`);
@@ -764,9 +786,13 @@ function leer(){
   if (!voz) return;
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(pantallas[pi].voz);
-  const vs = speechSynthesis.getVoices();
+  if (!voces.length) cargaVoces();
+  const vs = voces;
   u.voice = vs.find(v => v.lang === 'es-ES') || vs.find(v => /^es/.test(v.lang)) || null;
   u.lang = 'es-ES'; u.rate = .92;
+  // si el móvil no tiene voz (o falla), se avisa en el propio botón en vez de quedarse callado
+  u.onerror = e => { if (e.error === 'interrupted' || e.error === 'canceled') return;
+    const bt = $('#ck-l'); bt.textContent = '🔇 Este móvil no tiene voz instalada'; setTimeout(() => { bt.textContent = '🔊 Léemelo'; }, 4000); };
   speechSynthesis.speak(u);
 }
 function cerrar(){ $('#cocina').classList.remove('abierto'); document.body.style.overflow = ''; if (voz) speechSynthesis.cancel(); }
