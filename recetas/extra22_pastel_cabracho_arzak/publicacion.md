@@ -192,3 +192,21 @@ he leído, así que no las uso. Un PDF «Arzak.Recetas» (is.muni.cz) devolvió 
   los extras 16 y 18 («la receta de…»), porque aquí ninguna fuente fiable abierta le atribuye las cantidades.
 - **Plato frío:** la portada no lleva vapor, sino brillos de la salsa.
 - **Pie de foto:** 5 hashtags y «Primer comentario», como los extras 16 y 18.
+
+## Remezcla del 22 dic (voz por delante)
+
+El dueño borró el reel publicado el 22 dic a las 20:30 (DhQz5dbT9B6) porque la música tapaba la voz.
+
+Remezcla solo de audio, con `recetas/herramientas/remezclar.py . -17 200`:
+- misma imagen y misma voz, 0 caracteres de ElevenLabs;
+- música 17 dB más baja (volumen 0,27 → 0,038) y con paso alto a 200 Hz;
+- máster de siempre: −14,0 LUFS y pico real −1,9 dBTP.
+
+Medida con `recetas/herramientas/medir_voz.py` (huecos del 15 % frente a voz del 45 %, en tramos de 100 ms):
+
+| Versión | Margen | Graves | ¿Cumple? |
+|---|---|---|---|
+| Antes | 3,0 dB | +2,3 dB | No |
+| Ahora | 15,1 dB | −10,8 dB | Sí |
+
+Mínimos: margen de 14 dB o más y graves de −8 dB o menos.
