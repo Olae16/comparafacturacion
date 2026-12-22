@@ -85,8 +85,9 @@ function huevo(parent, x, y, s = 1, rot = 0) {
   const hole = mk('ellipse', { cx: -4, cy: 3, rx: 52, ry: 25, fill: 'url(#hHole)' }, g);
   const yolkG = G(g);
   mk('ellipse', { cx: -4, cy: 3, rx: 52, ry: 25, fill: 'url(#hYolk)' }, yolkG);
-  const ring = mk('ellipse', { cx: -4, cy: 3, rx: 49, ry: 23, fill: 'none', stroke: K.green, 'stroke-width': 9, opacity: 0 }, yolkG);
-  const ring2 = mk('ellipse', { cx: -4, cy: 3, rx: 44, ry: 20, fill: 'none', stroke: '#8C8F3A', 'stroke-width': 5, opacity: 0 }, yolkG);
+  const pale = mk('ellipse', { cx: -4, cy: 3, rx: 52, ry: 25, fill: '#CFC27E', opacity: 0 }, yolkG);
+  const ring = mk('ellipse', { cx: -4, cy: 3, rx: 47, ry: 21.5, fill: 'none', stroke: '#56633A', 'stroke-width': 12, opacity: 0 }, yolkG);
+  const ring2 = mk('ellipse', { cx: -4, cy: 3, rx: 39, ry: 17, fill: 'none', stroke: '#7E8556', 'stroke-width': 6, opacity: 0 }, yolkG);
   mk('ellipse', { cx: -20, cy: -6, rx: 15, ry: 5, fill: '#fff', opacity: .55 }, yolkG);
   // relleno en relieve (se reconstruye según su altura)
   const fillG = G(g);
@@ -107,7 +108,7 @@ function huevo(parent, x, y, s = 1, rot = 0) {
   const H = { g, x, y, s, rot };
   H.set = (o = {}) => {
     const yk = o.yolk ?? 1, gr = o.green || 0, fl = o.fill || 0, my = o.mayo || 0, pm = o.pim || 0, pr = o.per || 0;
-    vis(yolkG, yk); vis(hole, 1 - yk > 0 ? 1 : 0); vis(ring, gr * .95); vis(ring2, gr * .6);
+    vis(yolkG, yk); vis(hole, 1 - yk > 0 ? 1 : 0); vis(pale, gr * .85); vis(ring, gr); vis(ring2, gr * .7);
     // relieve: base algo más ancha que el hueco y cúpula de altura h
     const h = 54 * fl, w = 52 + 26 * fl, top = 3 - h;
     vis(fillG, fl > .02 ? 1 : 0);
@@ -207,33 +208,34 @@ ILL.fuente = (box, o) => {
   };
 };
 
-// ---- EL ERROR: dos medios huevos; el reloj sigue y el de la derecha se pone verde ----
+// ---- EL ERROR: a la izquierda, bien cocido (yema amarilla); a la derecha, cocido de más (yema apagada con cerco gris verdoso) ----
 ILL.error = (box, o) => {
   const svg = page(box, DEFS), root = G(svg);
-  const L = huevo(root, 290, 1060, 1.95, 3), Rr = huevo(root, 800, 1060, 1.95, -3);
-  const tm = timer(root, 540, 790, 82, 'min');
-  // azufre (de la clara) que viaja hacia la yema del huevo de la derecha; hierro dentro de la yema
-  const parts = [...Array(14)].map((_, i) => { const a = i / 14 * 6.283; return { c: mk('circle', { r: 7, fill: '#E9E27A', stroke: '#8a8a2a', 'stroke-width': 2 }, root), a, ph: rnd() }; });
+  const L = huevo(root, 290, 1020, 2.0, 3), Rr = huevo(root, 800, 1020, 2.0, -3);
+  // azufre (de la clara) que viaja hacia la yema del huevo de la derecha
+  const parts = [...Array(14)].map((_, i) => ({ c: mk('circle', { r: 7, fill: '#E9E27A', stroke: '#8a8a2a', 'stroke-width': 2 }, root), a: i / 14 * 6.283, ph: rnd() }));
   const labels = G(root);
   const lab = (x, txt, col, ok) => {
     const g = G(labels);
-    g.innerHTML = `<circle cx="${x - 120}" cy="1312" r="30" fill="${col}"/>` + (ok ? `<path d="M${x - 134},1312 L${x - 124},1324 L${x - 104},1298" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>` : `<path d="M${x - 132},1300 L${x - 108},1324 M${x - 108},1300 L${x - 132},1324" stroke="#fff" stroke-width="8" stroke-linecap="round"/>`) + `<text x="${x - 76}" y="1328" font-family="Inter" font-weight="800" font-size="46" fill="${K.cream}">${txt}</text>`;
+    g.innerHTML = `<circle cx="${x - 120}" cy="1292" r="30" fill="${col}"/>` + (ok ? `<path d="M${x - 134},1292 L${x - 124},1304 L${x - 104},1278" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>` : `<path d="M${x - 132},1280 L${x - 108},1304 M${x - 108},1280 L${x - 132},1304" stroke="#fff" stroke-width="8" stroke-linecap="round"/>`) + `<text x="${x - 76}" y="1308" font-family="Inter" font-weight="800" font-size="46" fill="${K.cream}">${txt}</text>`;
     return g;
   };
-  const okL = lab(290, '10 min', '#3E9A4A', true), koR = lab(800, 'de más', '#C8321E', false);
+  const okL = lab(290, 'en su punto', '#3E9A4A', true), koR = lab(800, 'de más', '#C8321E', false);
+  // flecha que señala el cerco (fuera del texto: entre el rótulo de arriba y el huevo)
+  const arrow = G(root);
+  arrow.innerHTML = `<path d="M905,760 C915,820 895,870 860,905" fill="none" stroke="#FFC93C" stroke-width="10" stroke-linecap="round"/><path d="M842,880 L856,912 L890,900" fill="none" stroke="#FFC93C" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`;
   return (lt, D, t) => {
     appear(root, lt);
-    const k = eInOut(p(lt, D * .08, D * .62));           // 0 → 15 minutos
-    const mins = k * 15, over = clamp((mins - 10) / 5);
-    tm.set(k, 15, over > 0 ? hexMix('#FFC93C', '#C8321E', over) : null);
-    tr(L.g, L.x, L.y + (mins >= 10 ? -10 * eBack(clamp((mins - 10) / 1.2)) + 10 : 0), L.s, L.rot);
     L.set({ yolk: 1, green: 0 });
-    Rr.set({ yolk: 1, green: eInOut(over) });
-    vis(okL, clamp((mins - 10) * 1.5)); vis(koR, clamp((lt - D * .74) / .3));
+    // el cerco ya se ve al entrar y se oscurece un poco más con el tiempo
+    Rr.set({ yolk: 1, green: .8 + .2 * clamp(lt / (D * .6)) });
+    tr(Rr.g, Rr.x, Rr.y + Math.sin(t * 2) * 4, Rr.s, Rr.rot);
+    vis(okL, clamp((lt - .2) / .3)); vis(koR, clamp((lt - .35) / .3));
+    vis(arrow, clamp((lt - .5) / .3) * (.75 + .25 * Math.sin(t * 5)));
     parts.forEach(q => {
       const ph = ((lt * .55 + q.ph) % 1), rad = lerp(1.0, .52, ph);
-      q.c.setAttribute('cx', f1(800 - 8 + Math.cos(q.a) * 99 * 1.95 * rad)); q.c.setAttribute('cy', f1(1060 + 6 + Math.sin(q.a) * 44 * 1.95 * rad));
-      vis(q.c, over > 0 ? Math.sin(Math.PI * ph) * clamp(over * 3) * (1 - clamp((lt - D * .85) / .3)) : 0);
+      q.c.setAttribute('cx', f1(800 - 8 + Math.cos(q.a) * 99 * 2.0 * rad)); q.c.setAttribute('cy', f1(1020 + 6 + Math.sin(q.a) * 44 * 2.0 * rad));
+      vis(q.c, lt > D * .3 ? Math.sin(Math.PI * ph) * clamp((lt - D * .3) / .4) * .9 : 0);
     });
   };
 };

@@ -36,7 +36,7 @@ Relleno de atún (sin langostinos ni marisco).
 | # | Escena | Pantalla | Voz |
 |---|---|---|---|
 | 1 | gancho | Yema amarilla, sin cerco verde · «huevos rellenos de siempre» | Huevos rellenos de siempre, sin cerco verde. |
-| 2 | El error | Cocerlos de más: cerco verde · reloj 0→15, «✓ 10 min» / «✗ de más» | El error: cocerlos de más. El azufre de la clara se junta con el hierro de la yema, y sale ese cerco verde. |
+| 2 | El error | Cocerlos de más: cerco verde · «✓ en su punto» / «✗ de más» | El error: cocerlos de más. El azufre de la clara se junta con el hierro de la yema, y sale ese cerco verde. |
 | 3 | Paso 1 | 10 min desde que hierve · «12 si son grandes» | Seis huevos al agua cuando ya hierva. Diez minutos; doce si son grandes. |
 | 4 | Paso 2 | Agua con hielo · «corta la cocción y se pelan mejor» | Y directos a agua con hielo: corta la cocción, la yema se queda amarilla y se pelan mejor. |
 | 5 | Paso 3 | Yemas, atún y mayonesa · «2 latas · 3 cucharadas» | Pártelos a lo largo. Chafa las yemas con dos latas de atún bien escurrido y tres cucharadas de mayonesa. |
@@ -46,8 +46,8 @@ Relleno de atún (sin langostinos ni marisco).
 Dibujos (todos propios, SVG en `custom.js`): medio huevo con volumen en tres cuartos (curva de la clara con degradado,
 brillo y sombra; cara del corte; yema con degradado y brillo, cerco verde regulable; hueco; relleno en relieve que crece, con
 vetas y atún; capa de mayonesa con destellos; pimentón y perejil), huevo entero con cáscara morena y pelado, fuente de
-cerámica, reloj 0→15 que se pone rojo pasado el 10 mientras el huevo de la derecha se vuelve verde y el azufre viaja hacia la
-yema, olla con agua hirviendo y cuchara que mete los seis huevos con temporizador 0→10, bol de cristal con hielo donde caen
+cerámica, el error (a la izquierda medio huevo en su punto, yema amarilla; a la derecha, cocido de más, yema apagada con un
+anillo gris verdoso bien visible desde que entra la escena, una flecha que lo señala y el azufre que viaja hacia la yema), olla con agua hirviendo y cuchara que mete los seis huevos con temporizador 0→10, bol de cristal con hielo donde caen
 los huevos y un huevo que se pela solo, bol con yemas, dos latas de atún que se vuelcan, tres cucharadas de mayonesa y tenedor
 que lo vuelve crema, tres claras que se rellenan, se cubren y se espolvorean. Cifras en Inter 800 (títulos, chips, relojes y
 etiquetas), legibles a 300 px (`control/hoja_300px.jpg`). Nada animado pasa por encima de un texto.
@@ -119,6 +119,16 @@ Música y efectos sintetizados en local (`plantilla/music.py`, `marimba`, 104 bp
 (1.343 caracteres, 5 hashtags, sin fechas), `miniatura.png` (fotograma 0 sin texto), `control/` (fotogramas 0, 1, 2 y cada
 5 s, `arranque_0_1_2s.jpg`, miniatura a 150 y 300 px, hoja a 300 px, bordes). `plantilla/`, `PROCESO.md` y las demás
 carpetas no se han tocado.
+
+## Revisión 1 (devuelto por la escena del error)
+- Fallo: en la escena «Cocerlos de más: cerco verde» (≈ 5 s) los dos huevos tenían la yema amarilla limpia; el cerco solo
+  aparecía al final de la escena, con el reloj pasado de 10. El dibujo contradecía el rótulo.
+- Arreglo: el huevo de la derecha sale ya **cocido de más**, con la yema pálida y apagada y un anillo gris verdoso grueso
+  (doble trazo), y lo señala una flecha amarilla. Al lado, el de la izquierda está **en su punto** (yema amarilla). Rótulos
+  en Inter 800, «✓ en su punto» / «✗ de más». Quité el reloj (0→15) porque, con el cerco visible desde el principio,
+  contradecía el dibujo. Se lee a 300 px (`control/error_300px.png`).
+- Sin cambios en la voz (**0 caracteres nuevos**), ni en los tiempos ni en las demás escenas. Vuelto a montar y masterizar:
+  39,03 s, −14,1 LUFS, pico real −2,0 dBTP; bordes 45/255 como máximo; arranque 13,8 / 11,3 / 17,3. `control/` actualizado.
 
 ## Pendiente
 - Nada del encargo. Detalle menor: la cuchara del paso 4 rellena desde arriba sin tocar la clara; se entiende, pero es el gesto más flojo.
