@@ -1,0 +1,82 @@
+{
+ "key": "1d965f8f623dea9e99dd92c698c5a36bd9e4c22a",
+ "tkey": "61c0d8b6d70241f43dd9f0676e57df756008abe4",
+ "words": [
+  {
+   "w": "Frota",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "la",
+   "start": 0.36,
+   "end": 0.418
+  },
+  {
+   "w": "fuente",
+   "start": 0.476,
+   "end": 0.766
+  },
+  {
+   "w": "con",
+   "start": 0.813,
+   "end": 0.94
+  },
+  {
+   "w": "ajo",
+   "start": 1.01,
+   "end": 1.265
+  },
+  {
+   "w": "y",
+   "start": 1.614,
+   "end": 1.683
+  },
+  {
+   "w": "monta",
+   "start": 1.741,
+   "end": 2.009
+  },
+  {
+   "w": "las",
+   "start": 2.055,
+   "end": 2.183
+  },
+  {
+   "w": "capas",
+   "start": 2.241,
+   "end": 2.519
+  },
+  {
+   "w": "con",
+   "start": 2.589,
+   "end": 2.728
+  },
+  {
+   "w": "sal,",
+   "start": 2.786,
+   "end": 3.111
+  },
+  {
+   "w": "pimienta",
+   "start": 3.158,
+   "end": 3.704
+  },
+  {
+   "w": "y",
+   "start": 3.75,
+   "end": 3.773
+  },
+  {
+   "w": "nuez",
+   "start": 3.82,
+   "end": 4.005
+  },
+  {
+   "w": "moscada.",
+   "start": 4.063,
+   "end": 5.201
+  }
+ ],
+ "chars": 75
+}

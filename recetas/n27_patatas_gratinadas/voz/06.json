@@ -1,0 +1,72 @@
+{
+ "key": "3c3a4f334613a9049b79504a9895acbf6e122dfc",
+ "tkey": "3a9b544f0fb26e70a6d2e7a91875359c647b59af",
+ "words": [
+  {
+   "w": "Cúbrelas",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "w": "con",
+   "start": 0.511,
+   "end": 0.639
+  },
+  {
+   "w": "doscientos",
+   "start": 0.673,
+   "end": 1.138
+  },
+  {
+   "w": "cincuenta",
+   "start": 1.161,
+   "end": 1.591
+  },
+  {
+   "w": "mililitros",
+   "start": 1.637,
+   "end": 2.125
+  },
+  {
+   "w": "de",
+   "start": 2.159,
+   "end": 2.218
+  },
+  {
+   "w": "nata",
+   "start": 2.264,
+   "end": 2.601
+  },
+  {
+   "w": "y",
+   "start": 2.891,
+   "end": 2.961
+  },
+  {
+   "w": "otros",
+   "start": 3.03,
+   "end": 3.251
+  },
+  {
+   "w": "doscientos",
+   "start": 3.297,
+   "end": 3.738
+  },
+  {
+   "w": "cincuenta",
+   "start": 3.762,
+   "end": 4.168
+  },
+  {
+   "w": "de",
+   "start": 4.214,
+   "end": 4.284
+  },
+  {
+   "w": "leche.",
+   "start": 4.319,
+   "end": 5.016
+  }
+ ],
+ "chars": 91
+}
