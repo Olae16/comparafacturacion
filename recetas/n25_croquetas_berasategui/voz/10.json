@@ -1,0 +1,102 @@
+{
+ "key": "73370414f17c52fcfedc57540a1518a0b07da4bd",
+ "tkey": "a5a1fe5c28fea289912bbe0ef30a7d1d8aa848c0",
+ "words": [
+  {
+   "w": "Harina",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "w": "en",
+   "start": 0.395,
+   "end": 0.441
+  },
+  {
+   "w": "las",
+   "start": 0.476,
+   "end": 0.592
+  },
+  {
+   "w": "manos,",
+   "start": 0.65,
+   "end": 1.103
+  },
+  {
+   "w": "dos",
+   "start": 1.265,
+   "end": 1.416
+  },
+  {
+   "w": "palmadas",
+   "start": 1.474,
+   "end": 1.974
+  },
+  {
+   "w": "y",
+   "start": 2.078,
+   "end": 2.148
+  },
+  {
+   "w": "vuelve",
+   "start": 2.206,
+   "end": 2.485
+  },
+  {
+   "w": "a",
+   "start": 2.508,
+   "end": 2.531
+  },
+  {
+   "w": "bolear:",
+   "start": 2.566,
+   "end": 3.088
+  },
+  {
+   "w": "capa",
+   "start": 3.379,
+   "end": 3.657
+  },
+  {
+   "w": "finísima.",
+   "start": 3.727,
+   "end": 4.481
+  },
+  {
+   "w": "Luego,",
+   "start": 4.737,
+   "end": 5.317
+  },
+  {
+   "w": "huevo",
+   "start": 5.503,
+   "end": 5.863
+  },
+  {
+   "w": "bien",
+   "start": 5.909,
+   "end": 6.049
+  },
+  {
+   "w": "escurrido",
+   "start": 6.095,
+   "end": 6.536
+  },
+  {
+   "w": "y",
+   "start": 6.56,
+   "end": 6.583
+  },
+  {
+   "w": "pan",
+   "start": 6.641,
+   "end": 6.792
+  },
+  {
+   "w": "rallado.",
+   "start": 6.861,
+   "end": 7.709
+  }
+ ],
+ "chars": 110
+}

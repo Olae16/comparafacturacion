@@ -1,0 +1,87 @@
+{
+ "key": "726005486848f6015d41f5c21e2dfcce917ded3b",
+ "tkey": "cd1555fbbca6f232c901ddeace0985f2e87c4f92",
+ "words": [
+  {
+   "w": "Que",
+   "start": 0.0,
+   "end": 0.128
+  },
+  {
+   "w": "se",
+   "start": 0.174,
+   "end": 0.232
+  },
+  {
+   "w": "enfríe",
+   "start": 0.255,
+   "end": 0.569
+  },
+  {
+   "w": "fuera",
+   "start": 0.615,
+   "end": 0.824
+  },
+  {
+   "w": "del",
+   "start": 0.859,
+   "end": 0.964
+  },
+  {
+   "w": "fuego,",
+   "start": 1.01,
+   "end": 1.533
+  },
+  {
+   "w": "y",
+   "start": 1.695,
+   "end": 1.718
+  },
+  {
+   "w": "la",
+   "start": 1.776,
+   "end": 1.834
+  },
+  {
+   "w": "leche",
+   "start": 1.892,
+   "end": 2.078
+  },
+  {
+   "w": "caliente",
+   "start": 2.125,
+   "end": 2.508
+  },
+  {
+   "w": "a",
+   "start": 2.543,
+   "end": 2.566
+  },
+  {
+   "w": "cazos,",
+   "start": 2.601,
+   "end": 3.042
+  },
+  {
+   "w": "con",
+   "start": 3.077,
+   "end": 3.216
+  },
+  {
+   "w": "varillas:",
+   "start": 3.262,
+   "end": 3.924
+  },
+  {
+   "w": "sin",
+   "start": 4.145,
+   "end": 4.342
+  },
+  {
+   "w": "grumos.",
+   "start": 4.4,
+   "end": 5.851
+  }
+ ],
+ "chars": 85
+}

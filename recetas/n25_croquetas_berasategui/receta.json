@@ -1,0 +1,538 @@
+{
+ "slug": "n25_croquetas_berasategui",
+ "extra": true,
+ "name": "Croquetas de Martín Berasategui con el jamón que sobra (formato largo)",
+ "theme": "CQ",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.3,
+  "hookLead": 0.0,
+  "endTail": 1.6
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 100,
+  "timbre": "pluck",
+  "bells": 0.15,
+  "pad": 0.55,
+  "volume": 0.22
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "¿Por qué se te<br>*abren* las croquetas?",
+   "sub": "las de Martín Berasategui",
+   "illus": {
+    "type": "croqueta",
+    "mode": "hook"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "t": 0.05,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "t": 0.88,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "t": 1.78,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 3.4,
+     "gain": 0.2
+    }
+   ],
+   "vo": "¿Por qué se te abren las croquetas? Por un paso que casi todos se saltan."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El error típico",
+   "title": "Freírlas<br>*recién boleadas*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "🌡️",
+     "masa templada = se abre"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "revienta"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.05,
+     "durFrac": 0.9,
+     "gain": 0.28
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.3
+    }
+   ],
+   "vo": "El error típico: freírlas recién boleadas. Con la masa templada, la bechamel se escapa."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Según Martín Berasategui",
+   "title": "Con el jamón *que sobra*",
+   "titleSize": 92,
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 9,
+   "groups": [
+    {
+     "name": "La masa",
+     "items": [
+      [
+       "🍖",
+       "<b>300 g</b> de jamón ibérico picadito"
+      ],
+      [
+       "🥚",
+       "<b>2</b> huevos cocidos picados"
+      ],
+      [
+       "🥛",
+       "<b>3 L</b> largos de leche entera (quedan <b>2 L</b>)"
+      ],
+      [
+       "🌾",
+       "<b>225 g</b> de harina tamizada"
+      ],
+      [
+       "🧈",
+       "<b>75 g</b> de mantequilla"
+      ],
+      [
+       "🫒",
+       "<b>75 g</b> de aceite de oliva virgen extra"
+      ],
+      [
+       "🧅",
+       "<b>75 g</b> de cebolleta muy picada"
+      ]
+     ]
+    },
+    {
+     "name": "Para rebozar y freír",
+     "items": [
+      [
+       "🍞",
+       "Harina, huevo y pan rallado"
+      ],
+      [
+       "🔥",
+       "Aceite de oliva abundante · sal"
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Las de Martín Berasategui, con el jamón que sobra: trescientos gramos, dos huevos cocidos, tres litros largos de leche y doscientos veinticinco de harina."
+  },
+  {
+   "type": "step",
+   "title": "La leche,<br>*sin hervir*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🔥",
+     "fuego muy lento"
+    ],
+    [
+     "🥛",
+     "<span class='n'>3 L</span>&nbsp;→&nbsp;<span class='n'>2 L</span>"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "leche"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "at": 0.08,
+     "dur": 1.2,
+     "gain": 0.25
+    }
+   ],
+   "vo": "La leche, a fuego muy lento y sin hervir, hasta que queden dos litros."
+  },
+  {
+   "type": "step",
+   "title": "Sofrito y<br>*harina tamizada*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "⚖️",
+     "<span class='n'>75 g</span>&nbsp;de cada"
+    ],
+    [
+     "⏱️",
+     "<span class='n'>4–5</span>&nbsp;min"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "roux"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "at": 0.05,
+     "durFrac": 0.4,
+     "gain": 0.22
+    },
+    {
+     "type": "ding",
+     "at": 0.9,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Setenta y cinco gramos de mantequilla, de aceite y de cebolleta, juntos. Luego la harina, tamizada: cuatro o cinco minutos, que no sepa a crudo."
+  },
+  {
+   "type": "step",
+   "title": "Roux frío,<br>*leche caliente*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🥄",
+     "a cazos, con varillas"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "cazos"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "at": 0.3,
+     "dur": 0.8,
+     "gain": 0.25
+    },
+    {
+     "type": "pour",
+     "at": 0.55,
+     "dur": 0.8,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Que se enfríe fuera del fuego, y la leche caliente a cazos, con varillas: sin grumos."
+  },
+  {
+   "type": "step",
+   "title": "Túrmix, <span class='n'>12</span> min<br>*y el jamón*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "🧂",
+     "sal, con cuidado"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "turmix"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "boil",
+     "at": 0.05,
+     "durFrac": 0.3,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.62,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.72,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Túrmix a la cebolleta, doce minutos más, y el jamón y los huevos, picados. Sal, con cuidado."
+  },
+  {
+   "type": "step",
+   "title": "Film pegado<br>*y a la nevera*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🌙",
+     "unas horas o toda la noche"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "fuente"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "at": 0.35,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Extiéndela, con film pegado para que no haga costra, y a la nevera, unas horas o toda la noche."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Lo que lo cambia todo",
+   "title": "Boleadas,<br>*otra vez a la nevera*",
+   "titleSize": 96,
+   "chips": [
+    [
+     "❄️",
+     "<span class='n'>2–3 h</span>&nbsp;como mínimo"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "bolea"
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "t": 0.05,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "ice",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y ahora, lo que lo cambia todo. Bolea con las manos untadas de aceite, y otra vez a la nevera: dos o tres horas como mínimo, antes de rebozar."
+  },
+  {
+   "type": "step",
+   "title": "Rebozado<br>*finísimo*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "👏",
+     "harina en las manos"
+    ],
+    [
+     "🥚",
+     "huevo escurrido"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "reboza"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "at": 0.15,
+     "gain": 0.2
+    },
+    {
+     "type": "clink",
+     "at": 0.22,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "at": 0.75,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Harina en las manos, dos palmadas y vuelve a bolear: capa finísima. Luego, huevo bien escurrido y pan rallado."
+  },
+  {
+   "type": "step",
+   "title": "Aceite<br>*bien caliente*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🍞",
+     "la miga, de chivato"
+    ],
+    [
+     "✋",
+     "pocas a la vez"
+    ]
+   ],
+   "chipsTop": 548,
+   "illus": {
+    "type": "fritura"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "at": 0.2,
+     "durFrac": 0.75,
+     "gain": 0.32
+    }
+   ],
+   "vo": "Aceite de oliva abundante y bien caliente: si una miga de pan burbujea, ya está. Y pocas a la vez."
+  },
+  {
+   "type": "respuesta",
+   "badge": "La respuesta",
+   "title": "Por eso *se abrían*",
+   "subs": false,
+   "minDur": 5.2,
+   "rows": [
+    [
+     "masa templada",
+     "<span class='n'>2–3 h</span> de nevera"
+    ],
+    [
+     "aceite frío",
+     "miga que burbujea"
+    ],
+    [
+     "muchas de golpe",
+     "pocas a la vez"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.6,
+     "gain": 0.22
+    },
+    {
+     "type": "pop",
+     "t": 1.3,
+     "gain": 0.22
+    },
+    {
+     "type": "pop",
+     "t": 2.0,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Por eso se abrían: masa templada, aceite frío o demasiadas de golpe.",
+   "illus": {
+    "type": "croqueta",
+    "mode": "entera"
+   }
+  },
+  {
+   "type": "cierre",
+   "title": "Crujientes fuera,<br>*cremosas dentro*",
+   "chip": [
+    "📲",
+    "<span>Mándaselo a quien hace<br>las croquetas en tu casa</span>"
+   ],
+   "illus": {
+    "type": "croqueta",
+    "mode": "fin"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.1,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.75,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Crujientes por fuera, cremosas por dentro. Mándaselo a quien hace las croquetas en tu casa."
+  }
+ ]
+}

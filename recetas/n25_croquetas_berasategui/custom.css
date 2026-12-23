@@ -1,0 +1,30 @@
+/* Croquetas de Berasategui — estilo «fritura de casa»: fondo tostado muy oscuro (madera y brasa) para que salten el
+   dorado de la costra y el crema de la bechamel; cursivas en dorado costra, distintivos en rojo jamón, barra verde aceite.
+   Títulos en Fraunces 800 (cursiva 500), cifras en Inter 800. El fondo solo lleva chispas de luz muy tenues. */
+.CQ{background:radial-gradient(115% 70% at 50% 58%,#4a2715 0%,#2a140a 52%,#110704 100%);color:#FFF4E0;--acc:#F4B13E}
+.CQ #snow{display:none}
+.CQ .badge{display:inline-block;background:#B8323A;color:#FFF4E0;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.CQ .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF4E0;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.CQ .title em{font-family:Fraunces;font-style:italic;font-weight:500;color:#F4B13E}
+.CQ .sub{font:700 58px/1.12 Caveat;color:#FFE1A6}
+.CQ .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,244,224,.1);border:2px solid rgba(244,177,62,.65);font:600 38px Inter;color:#FFF4E0;white-space:nowrap}
+.CQ .chip.cta{color:#1c0d05!important;line-height:1.15;text-align:left;padding:18px 34px;font-size:40px!important}
+.CQ .card{background:rgba(255,244,224,.07);border:2px solid rgba(255,244,224,.16);border-radius:40px}
+.CQ .row{font:500 38px/1.2 Inter;padding:6px 0}.CQ .row b{color:#F4B13E;font-weight:800}.CQ .grp{color:#F4B13E;font-size:54px}
+.CQ #progress div{background:rgba(255,244,224,.18)}.CQ #progress i{background:#9BBE3C}
+.CQ #subs span.box{background:rgba(17,7,4,.9);color:#FFF4E0}.CQ #subs b.on{color:#F4B13E}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.CQ .rn{position:absolute;left:54px;top:226px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#110704;background:#FFF4E0;padding:9px 18px;border-radius:999px}
+.CQ .title.hk{font-size:108px;line-height:1.02}
+.CQ .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF4E0}
+.CQ .sub.hk span{display:inline-block;background:#B8323A;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.CQ .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.CQ .title .n{font-size:.9em}
+.CQ .chip .n{letter-spacing:-1px}
+/* la respuesta: causa → arreglo */
+.CQ .rr{display:flex;align-items:center;gap:12px;padding:20px 4px;font:800 40px/1.15 Inter;border-bottom:2px solid rgba(255,244,224,.12)}
+.CQ .rr:last-child{border-bottom:0}
+.CQ .rr .x{flex:1;color:#FFB4A8}.CQ .rr .ok{flex:1.15;color:#D9F08A;text-align:right}.CQ .rr .ar{color:#F4B13E;flex:none}
+.CQ .rr .emo{font-size:36px;margin-right:8px}
+.chispa{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,196,110,.10) 0%,rgba(255,196,110,0) 70%)}

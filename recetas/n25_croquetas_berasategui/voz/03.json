@@ -1,0 +1,127 @@
+{
+ "key": "621f3c350eb1a6e871830ef59c3e3bfce91e0906",
+ "tkey": "d4e0d5e7c78c6e347ea963ed16944ce6146a5b90",
+ "words": [
+  {
+   "w": "Las",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "de",
+   "start": 0.244,
+   "end": 0.302
+  },
+  {
+   "w": "Martín",
+   "start": 0.36,
+   "end": 0.697
+  },
+  {
+   "w": "Berasategui,",
+   "start": 0.755,
+   "end": 1.509
+  },
+  {
+   "w": "con",
+   "start": 1.695,
+   "end": 1.823
+  },
+  {
+   "w": "el",
+   "start": 1.869,
+   "end": 1.916
+  },
+  {
+   "w": "jamón",
+   "start": 1.962,
+   "end": 2.206
+  },
+  {
+   "w": "que",
+   "start": 2.264,
+   "end": 2.345
+  },
+  {
+   "w": "sobra:",
+   "start": 2.392,
+   "end": 2.879
+  },
+  {
+   "w": "trescientos",
+   "start": 3.1,
+   "end": 3.68
+  },
+  {
+   "w": "gramos,",
+   "start": 3.715,
+   "end": 4.226
+  },
+  {
+   "w": "dos",
+   "start": 4.389,
+   "end": 4.586
+  },
+  {
+   "w": "huevos",
+   "start": 4.656,
+   "end": 4.969
+  },
+  {
+   "w": "cocidos,",
+   "start": 5.027,
+   "end": 5.689
+  },
+  {
+   "w": "tres",
+   "start": 5.875,
+   "end": 6.095
+  },
+  {
+   "w": "litros",
+   "start": 6.153,
+   "end": 6.455
+  },
+  {
+   "w": "largos",
+   "start": 6.513,
+   "end": 6.78
+  },
+  {
+   "w": "de",
+   "start": 6.827,
+   "end": 6.873
+  },
+  {
+   "w": "leche",
+   "start": 6.92,
+   "end": 7.21
+  },
+  {
+   "w": "y",
+   "start": 7.465,
+   "end": 7.535
+  },
+  {
+   "w": "doscientos",
+   "start": 7.605,
+   "end": 8.081
+  },
+  {
+   "w": "veinticinco",
+   "start": 8.127,
+   "end": 8.649
+  },
+  {
+   "w": "de",
+   "start": 8.696,
+   "end": 8.742
+  },
+  {
+   "w": "harina.",
+   "start": 8.766,
+   "end": 9.845
+  }
+ ],
+ "chars": 154
+}

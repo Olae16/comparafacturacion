@@ -1,0 +1,77 @@
+{
+ "key": "98cd020397df5a468cf8d9efb16e19179254c1ed",
+ "tkey": "d44f922b6b3fc8e0dea91d345e2f86b0cd42f74b",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "error",
+   "start": 0.221,
+   "end": 0.453
+  },
+  {
+   "w": "típico:",
+   "start": 0.522,
+   "end": 1.045
+  },
+  {
+   "w": "freírlas",
+   "start": 1.231,
+   "end": 1.672
+  },
+  {
+   "w": "recién",
+   "start": 1.73,
+   "end": 1.974
+  },
+  {
+   "w": "boleadas.",
+   "start": 2.009,
+   "end": 2.659
+  },
+  {
+   "w": "Con",
+   "start": 2.949,
+   "end": 3.1
+  },
+  {
+   "w": "la",
+   "start": 3.135,
+   "end": 3.204
+  },
+  {
+   "w": "masa",
+   "start": 3.251,
+   "end": 3.46
+  },
+  {
+   "w": "templada,",
+   "start": 3.506,
+   "end": 4.156
+  },
+  {
+   "w": "la",
+   "start": 4.272,
+   "end": 4.354
+  },
+  {
+   "w": "bechamel",
+   "start": 4.4,
+   "end": 4.83
+  },
+  {
+   "w": "se",
+   "start": 4.899,
+   "end": 4.981
+  },
+  {
+   "w": "escapa.",
+   "start": 5.004,
+   "end": 6.177
+  }
+ ],
+ "chars": 87
+}

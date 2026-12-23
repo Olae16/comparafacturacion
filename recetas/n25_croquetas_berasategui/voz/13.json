@@ -1,0 +1,82 @@
+{
+ "key": "45b8e014ec354f2db479ceeb6bbfb28495e2af98",
+ "tkey": "c28f9abeb84e143cbee4f91a728fae0048755085",
+ "words": [
+  {
+   "w": "Crujientes",
+   "start": 0.0,
+   "end": 0.592
+  },
+  {
+   "w": "por",
+   "start": 0.65,
+   "end": 0.743
+  },
+  {
+   "w": "fuera,",
+   "start": 0.801,
+   "end": 1.184
+  },
+  {
+   "w": "cremosas",
+   "start": 1.242,
+   "end": 1.718
+  },
+  {
+   "w": "por",
+   "start": 1.776,
+   "end": 1.904
+  },
+  {
+   "w": "dentro.",
+   "start": 1.95,
+   "end": 2.38
+  },
+  {
+   "w": "Mándaselo",
+   "start": 2.635,
+   "end": 3.193
+  },
+  {
+   "w": "a",
+   "start": 3.216,
+   "end": 3.239
+  },
+  {
+   "w": "quien",
+   "start": 3.274,
+   "end": 3.413
+  },
+  {
+   "w": "hace",
+   "start": 3.46,
+   "end": 3.599
+  },
+  {
+   "w": "las",
+   "start": 3.646,
+   "end": 3.762
+  },
+  {
+   "w": "croquetas",
+   "start": 3.808,
+   "end": 4.226
+  },
+  {
+   "w": "en",
+   "start": 4.284,
+   "end": 4.342
+  },
+  {
+   "w": "tu",
+   "start": 4.389,
+   "end": 4.458
+  },
+  {
+   "w": "casa.",
+   "start": 4.505,
+   "end": 5.108
+  }
+ ],
+ "chars": 91
+}
