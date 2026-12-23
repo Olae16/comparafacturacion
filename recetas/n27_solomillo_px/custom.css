@@ -1,0 +1,27 @@
+/* Solomillo al Pedro Ximénez (n27, feed corto) — estilo "bodega": verde botella muy oscuro para que el blanco del plato,
+   el dorado del sellado, el rosado del interior y la caoba brillante de la salsa salten. Títulos en Fraunces, cursivas en
+   ámbar, cifras en Inter 800. El fondo solo lleva un resplandor fijo y luces muy tenues, detrás de todo y dentro del cuadro. */
+.PX{background:radial-gradient(115% 70% at 50% 58%,#24413a 0%,#13261f 52%,#060d0b 100%);color:#FFF6EC;--acc:#F2B65A}
+.PX #snow{display:none}
+.PX .badge{display:inline-block;background:#F2B65A;color:#1b0f07;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.PX .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6EC;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.PX .title em{font-style:italic;font-weight:600;color:#F6C477}
+.PX .sub{font:700 58px/1.12 Caveat;color:#E9F3DD}
+.PX .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,246,236,.1);border:2px solid rgba(246,196,119,.65);font:600 38px Inter;color:#FFF6EC;white-space:nowrap}
+.PX .chip.cta{color:#1b0f07!important;background:#F6C477;border-color:#F6C477}
+.PX #progress div{background:rgba(255,246,236,.18)}.PX #progress i{background:#F2B65A}
+.PX #subs span.box{background:rgba(6,13,11,.9);color:#FFF6EC}.PX #subs b.on{color:#F6C477}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.PX .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#060d0b;background:#FFF6EC;padding:9px 18px;border-radius:999px}
+.PX .title.hk{font-size:126px;line-height:1.0}
+.PX .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF6EC}
+.PX .sub.hk span{display:inline-block;background:#7A1E2C;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* petición SEGUIR */
+.PX .sg-line{font:700 46px Inter;color:#FFF6EC;text-align:center}
+.PX .sg-next{font:700 72px/1 Caveat;color:#F6C477;text-align:center}
+.PX .sg-btn{display:inline-flex;align-items:center;gap:16px;background:#F2B65A;color:#1b0f07;font:800 50px Inter;padding:22px 64px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.PX .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.PX .title .n{font-size:.9em}
+.PX .chip .n{letter-spacing:-1px}
+.luz{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(246,196,119,.16),rgba(246,196,119,0) 70%)}

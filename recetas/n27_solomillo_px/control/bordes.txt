@@ -1,0 +1,100 @@
+Luminancia en los 40 px exteriores, un fotograma cada 0,5 s (99 fotogramas). Máximo: 35/255
+t= 0.0s  max_borde= 34.3  claros(>200)=0
+t= 0.5s  max_borde= 34.3  claros(>200)=0
+t= 1.0s  max_borde= 34.7  claros(>200)=0
+t= 1.5s  max_borde= 34.3  claros(>200)=0
+t= 2.0s  max_borde= 34.3  claros(>200)=0
+t= 2.5s  max_borde= 34.3  claros(>200)=0
+t= 3.0s  max_borde= 34.3  claros(>200)=0
+t= 3.5s  max_borde= 34.3  claros(>200)=0
+t= 4.0s  max_borde= 34.3  claros(>200)=0
+t= 4.5s  max_borde= 34.3  claros(>200)=0
+t= 5.0s  max_borde= 34.3  claros(>200)=0
+t= 5.5s  max_borde= 35.3  claros(>200)=0
+t= 6.0s  max_borde= 35.3  claros(>200)=0
+t= 6.5s  max_borde= 35.3  claros(>200)=0
+t= 7.0s  max_borde= 35.3  claros(>200)=0
+t= 7.5s  max_borde= 35.3  claros(>200)=0
+t= 8.0s  max_borde= 35.3  claros(>200)=0
+t= 8.5s  max_borde= 35.3  claros(>200)=0
+t= 9.0s  max_borde= 35.3  claros(>200)=0
+t= 9.5s  max_borde= 35.3  claros(>200)=0
+t=10.0s  max_borde= 35.3  claros(>200)=0
+t=10.5s  max_borde= 35.3  claros(>200)=0
+t=11.0s  max_borde= 35.3  claros(>200)=0
+t=11.5s  max_borde= 35.3  claros(>200)=0
+t=12.0s  max_borde= 35.3  claros(>200)=0
+t=12.5s  max_borde= 35.3  claros(>200)=0
+t=13.0s  max_borde= 35.3  claros(>200)=0
+t=13.5s  max_borde= 34.3  claros(>200)=0
+t=14.0s  max_borde= 34.3  claros(>200)=0
+t=14.5s  max_borde= 34.3  claros(>200)=0
+t=15.0s  max_borde= 34.3  claros(>200)=0
+t=15.5s  max_borde= 34.3  claros(>200)=0
+t=16.0s  max_borde= 34.3  claros(>200)=0
+t=16.5s  max_borde= 34.3  claros(>200)=0
+t=17.0s  max_borde= 34.3  claros(>200)=0
+t=17.5s  max_borde= 34.3  claros(>200)=0
+t=18.0s  max_borde= 34.3  claros(>200)=0
+t=18.5s  max_borde= 34.3  claros(>200)=0
+t=19.0s  max_borde= 34.3  claros(>200)=0
+t=19.5s  max_borde= 34.3  claros(>200)=0
+t=20.0s  max_borde= 34.3  claros(>200)=0
+t=20.5s  max_borde= 34.3  claros(>200)=0
+t=21.0s  max_borde= 34.3  claros(>200)=0
+t=21.5s  max_borde= 34.3  claros(>200)=0
+t=22.0s  max_borde= 34.3  claros(>200)=0
+t=22.5s  max_borde= 34.3  claros(>200)=0
+t=23.0s  max_borde= 34.3  claros(>200)=0
+t=23.5s  max_borde= 34.3  claros(>200)=0
+t=24.0s  max_borde= 34.3  claros(>200)=0
+t=24.5s  max_borde= 34.3  claros(>200)=0
+t=25.0s  max_borde= 35.3  claros(>200)=0
+t=25.5s  max_borde= 34.3  claros(>200)=0
+t=26.0s  max_borde= 34.3  claros(>200)=0
+t=26.5s  max_borde= 34.3  claros(>200)=0
+t=27.0s  max_borde= 34.3  claros(>200)=0
+t=27.5s  max_borde= 34.3  claros(>200)=0
+t=28.0s  max_borde= 34.3  claros(>200)=0
+t=28.5s  max_borde= 34.3  claros(>200)=0
+t=29.0s  max_borde= 34.3  claros(>200)=0
+t=29.5s  max_borde= 34.3  claros(>200)=0
+t=30.0s  max_borde= 34.3  claros(>200)=0
+t=30.5s  max_borde= 34.3  claros(>200)=0
+t=31.0s  max_borde= 34.3  claros(>200)=0
+t=31.5s  max_borde= 34.3  claros(>200)=0
+t=32.0s  max_borde= 34.3  claros(>200)=0
+t=32.5s  max_borde= 34.3  claros(>200)=0
+t=33.0s  max_borde= 34.3  claros(>200)=0
+t=33.5s  max_borde= 34.3  claros(>200)=0
+t=34.0s  max_borde= 34.3  claros(>200)=0
+t=34.5s  max_borde= 34.3  claros(>200)=0
+t=35.0s  max_borde= 34.3  claros(>200)=0
+t=35.5s  max_borde= 34.3  claros(>200)=0
+t=36.0s  max_borde= 34.3  claros(>200)=0
+t=36.5s  max_borde= 34.3  claros(>200)=0
+t=37.0s  max_borde= 34.3  claros(>200)=0
+t=37.5s  max_borde= 34.3  claros(>200)=0
+t=38.0s  max_borde= 34.3  claros(>200)=0
+t=38.5s  max_borde= 34.3  claros(>200)=0
+t=39.0s  max_borde= 34.3  claros(>200)=0
+t=39.5s  max_borde= 34.3  claros(>200)=0
+t=40.0s  max_borde= 34.3  claros(>200)=0
+t=40.5s  max_borde= 34.3  claros(>200)=0
+t=41.0s  max_borde= 34.3  claros(>200)=0
+t=41.5s  max_borde= 34.3  claros(>200)=0
+t=42.0s  max_borde= 35.3  claros(>200)=0
+t=42.5s  max_borde= 35.3  claros(>200)=0
+t=43.0s  max_borde= 35.3  claros(>200)=0
+t=43.5s  max_borde= 35.3  claros(>200)=0
+t=44.0s  max_borde= 35.3  claros(>200)=0
+t=44.5s  max_borde= 35.3  claros(>200)=0
+t=45.0s  max_borde= 35.3  claros(>200)=0
+t=45.5s  max_borde= 35.3  claros(>200)=0
+t=46.0s  max_borde= 35.3  claros(>200)=0
+t=46.5s  max_borde= 35.3  claros(>200)=0
+t=47.0s  max_borde= 35.3  claros(>200)=0
+t=47.5s  max_borde= 35.3  claros(>200)=0
+t=48.0s  max_borde= 35.3  claros(>200)=0
+t=48.5s  max_borde= 35.3  claros(>200)=0
+t=49.0s  max_borde= 35.3  claros(>200)=0
