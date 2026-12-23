@@ -23,15 +23,17 @@ n25_salpicon_pulpo (tiempos, gancho en planos, control).
   en la remezcla). No se usa la bossa de los largos.
 
 ## Arranque y fotograma 0
-- **Fotograma 0** (`miniatura.png`, sin texto): plato blanco en tres cuartos, grande (≈85 % del ancho), con cinco
-  medallones gruesos sellados y napados de salsa caoba brillante que gotea por el canto, uno **partido por la mitad con el
-  interior rosado y jugoso a la vista** entre las dos costras, la salsa en el fondo del plato, una ramita de romero, vapor y
-  una cuchara que ya está vertiendo un hilo de salsa sobre el medallón del centro. Fondo verde botella para que el blanco y
-  el caoba salten. A 150 px (`control/miniatura_150px.png`) se lee «plato de carne en medallones con salsa».
+- **Fotograma 0** (`miniatura.png`, sin texto), versión 2 (retoque pedido por el CEO): plato blanco en tres cuartos, grande
+  (≈85 % del ancho), con **medallones de carne** bajos y anchos: costra sellada irregular de marrón oscuro a dorado, con
+  poros y vetas tostadas, el canto cocido con fibras y solo **un hilo de salsa** por encima. Uno está **partido**: costra
+  fina arriba y abajo e interior rosado con degradado (más claro en el centro, gris tostado hacia el borde), fibras finas
+  y una gota de jugo que resbala. La **salsa PX** caoba y brillante está **en el plato**, alrededor de la carne. Lleva
+  **gajos de patata asada** dorados (guarnición salada), romero, vapor y una cuchara que ya vierte un hilo de salsa. Fondo
+  verde botella. A 150 px (`control/miniatura_150px.png`) se lee «carne en medallones con patatas y salsa».
 - Gancho en tres planos (sin gastar más voz): general 0–0,9 s → **corte a 0,9 s** a plano medio de los medallones →
   **corte a 2,0 s** a primer plano del medallón partido con la salsa cayendo encima. Ambos planos van recortados en un marco
   entre el título y la píldora: nada pasa por encima del texto.
-- Diferencia media de luminancia: 0→1 s **31,1**; 1→2 s **34,7**; 0→2 s **36,3** (`control/arranque_0_1_2s.jpg`,
+- Diferencia media de luminancia: 0→1 s **34,7**; 1→2 s **31,7**; 0→2 s **38,4** (`control/arranque_0_1_2s.jpg`,
   `control/tira_0-5s.jpg`).
 
 ## Escenas (9) y voz
@@ -48,15 +50,16 @@ n25_salpicon_pulpo (tiempos, gancho en planos, control).
 | 9 | cierre | Jugoso… *y brillante* · «Cantidades en la descripción» | Jugoso y brillante. Las cantidades, en la descripción. |
 
 Dibujos (todos propios, SVG en `custom.js`; no se reutiliza ningún plato de otra carpeta, tampoco el solomillo del Wellington
-del día 20): medallón en tres cuartos (cara cruda → sellada, canto, salsa con goterones y reflejos), medallón partido con el
-interior rosado (que en el error pasa a gris y encoge), plato blanco con pozo y salsa, sartén de hierro, llamas, pieza de
+del día 20): medallón de carne en tres cuartos, bajo y ancho (cara cruda → costra sellada irregular con poros y vetas, canto
+con fibras, hilo de salsa), medallón partido con el interior rosado en degradado, fibras y gota de jugo (que en el error pasa
+a gris, encoge y pierde el jugo), gajos de patata asada, plato blanco con pozo y salsa, sartén de hierro, llamas, pieza de
 solomillo con su telilla en la tabla y cuchillo que corta cuatro medallones, regla, plato de espera, vaso de PX que vierte,
 cebolla y ajos, jarra de caldo, batidora, cuchara napada, reloj 0 → 4 min y la rodaja de redondo relleno con su espiral y el
 bramante. Cifras en Inter 800 (título del gancho, chips, título del paso 4, reloj), legibles a 300 px (`control/hoja_300px.jpg`).
 Nada animado pasa por encima de un texto (vapor, cuchara y medallones que saltan quedan por debajo de y≈640).
 - Bordes: 99 fotogramas (uno cada 0,5 s), máximo de luminancia en los 40 px exteriores = **35/255**, ningún píxel claro
   (`control/bordes.txt`, `control/bordes_cada_0.5s.jpg`). En el primer pase el mango de las sartenes llegaba al borde
-  derecho: lo acorté antes del render final.
+  derecho: lo acorté. En el retoque, la cuchara del plano general rozaba el borde a 0,5 s (139/255): la acerqué 45 px.
 
 ## Voz (ElevenLabs)
 - Laura López (`yiWEefwu5z3DQCM79clN`), `eleven_multilingual_v2`, `stability` 0.45, `style` 0.3, `speed` 1.1 (la de los
@@ -130,6 +133,17 @@ solo cambia el nombre del archivo), `remezclar_voz.py` (copia de n25_croquetas),
 (fotograma 0 sin texto), `publicacion.md` (pie de ~1.460 caracteres, 5 hashtags, sin fechas), `comentario.txt`,
 `titulo_youtube.txt`, `control/` (fotogramas 0, 1, 2 y cada 5 s, `arranque_0_1_2s.jpg`, `tira_0-5s.jpg`, miniatura a 150 y
 300 px, hoja a 300 px, bordes cada 0,5 s). No se ha tocado nada fuera de `recetas/n27_solomillo_px/`.
+
+## Retoque (versión 2, devuelto por el CEO por la norma de diseño)
+- Motivo: en el fotograma 0 y a 150 px los medallones parecían pastelitos de chocolate (cúpula lisa con glaseado que gotea)
+  y el corte rosa, una capa de bizcocho.
+- Cambios, sin voz nueva (**0 caracteres**) y sin tocar los tiempos (49,2 s): medallones más bajos y anchos con costra
+  irregular, poros y vetas, sin cúpula ni glaseado. Corte con degradado, fibras finas y gota de jugo. Salsa sobre todo en el
+  plato y en un hilo por encima. Gajos de patata asada en el plato, además del romero. El mismo dibujo vale para todas las
+  escenas con medallones (error, sellado, vuelta a la salsa, gancho y cierre).
+- Remontado, `master.py` (−14,1 LUFS; medir_voz otra vez −7,8 de graves: no cumple) y `remezclar_voz.py . -3 200`:
+  **−14,1 LUFS, −1,9 dBTP**. Salida literal:
+  `n27_solomillo_px.mp4 {"margen_db": 19.4, "graves_db": -11.4, "cumple": true}`. Miniatura y control rehechos.
 
 ## Pendiente
 - Nada del encargo. Detalles menores: el medallón del error, solo en la sartén, se parece algo a un trozo de bizcocho hasta

@@ -32,7 +32,7 @@ const DEFS = `
 <radialGradient id="gGloss" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
 <linearGradient id="gPlate" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B9C2C9"/><stop offset=".3" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#F5F7F8"/><stop offset="1" stop-color="#A5B0B9"/></linearGradient>
 <radialGradient id="gWell" cx=".5" cy=".4" r=".65"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE2E7"/></radialGradient>
-<radialGradient id="gCrust" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#B9733A"/><stop offset=".55" stop-color="#8A4620"/><stop offset="1" stop-color="#5A2A10"/></radialGradient>
+<radialGradient id="gCrust" cx=".45" cy=".42" r=".7"><stop offset="0" stop-color="#C08040"/><stop offset=".35" stop-color="#A0602C"/><stop offset=".75" stop-color="#6E3616"/><stop offset="1" stop-color="#3E1C0A"/></radialGradient>
 <radialGradient id="gRaw" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#F6B9AE"/><stop offset=".6" stop-color="#E58E84"/><stop offset="1" stop-color="#C96E63"/></radialGradient>
 <linearGradient id="gSide" x1="0" x2="1"><stop offset="0" stop-color="#5E3320"/><stop offset=".35" stop-color="#A66A4C"/><stop offset=".6" stop-color="#B57A58"/><stop offset="1" stop-color="#5A301D"/></linearGradient>
 <linearGradient id="gSideRaw" x1="0" x2="1"><stop offset="0" stop-color="#A9534B"/><stop offset=".4" stop-color="#E08A80"/><stop offset="1" stop-color="#9E4A43"/></linearGradient>
@@ -48,6 +48,9 @@ const DEFS = `
 <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9A56B"/><stop offset="1" stop-color="#A9743F"/></linearGradient>
 <linearGradient id="gLog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0A79D"/><stop offset=".45" stop-color="#E08A80"/><stop offset="1" stop-color="#A9534B"/></linearGradient>
 <radialGradient id="gFlame" cx=".5" cy=".8" r=".8"><stop offset="0" stop-color="#FFF3B0"/><stop offset=".4" stop-color="#FFC23A"/><stop offset="1" stop-color="#FF6A10"/></radialGradient>
+<radialGradient id="gPinkR" cx=".5" cy=".5" r=".62"><stop offset="0" stop-color="#FAD7C9"/><stop offset=".45" stop-color="#EFAE9B"/><stop offset=".8" stop-color="#D99583"/><stop offset="1" stop-color="#B98D7C"/></radialGradient>
+<linearGradient id="gToastL" x1="0" x2="1"><stop offset="0" stop-color="#8C6A58"/><stop offset="1" stop-color="#C9A090" stop-opacity="0"/></linearGradient>
+<linearGradient id="gToastR" x1="1" x2="0"><stop offset="0" stop-color="#8C6A58"/><stop offset="1" stop-color="#C9A090" stop-opacity="0"/></linearGradient>
 <radialGradient id="gRoll" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#F1CDB6"/><stop offset=".7" stop-color="#E2AE92"/><stop offset="1" stop-color="#C98B6C"/></radialGradient>`;
 
 // ---- fondo: luces de bodega muy tenues que flotan, siempre dentro del cuadro y detrás de todo ----
@@ -82,68 +85,98 @@ SCENES.seguir = ({ s, add }) => {
 };
 
 // ================= piezas =================
-// MEDALLÓN entero en tres cuartos: cara de arriba (cruda → sellada), canto y, si se pide, salsa brillante por encima.
+// MEDALLÓN de carne en tres cuartos: cilindro bajo y ancho; cara de arriba cruda → costra sellada irregular (de marrón
+// oscuro a dorado, con poros y vetas), canto cocido con fibras y, si se pide, solo un hilo de salsa por encima.
 function medallon(parent, x, y, r, o = {}) {
-  const g = G(parent), ry = r * .42, h = o.h ?? r * .55;
-  mk('ellipse', { cx: f1(x), cy: f1(y + h + ry * .35), rx: f1(r * 1.06), ry: f1(ry * .9), fill: 'rgba(0,0,0,.32)' }, g);
+  const g = G(parent), ry = r * .4, h = o.h ?? r * .36;
+  mk('ellipse', { cx: f1(x), cy: f1(y + h + ry * .3), rx: f1(r * 1.06), ry: f1(ry * .85), fill: 'rgba(0,0,0,.32)' }, g);
   const sideD = `M${f1(x - r)},${f1(y)} L${f1(x - r)},${f1(y + h)} A${f1(r)},${f1(ry)} 0 0 0 ${f1(x + r)},${f1(y + h)} L${f1(x + r)},${f1(y)} A${f1(r)},${f1(ry)} 0 0 1 ${f1(x - r)},${f1(y)}Z`;
   const sideRaw = mk('path', { d: sideD, fill: 'url(#gSideRaw)' }, g);
   const sideCk = mk('path', { d: sideD, fill: 'url(#gSide)' }, g);
-  // fibras del canto
-  const fib = G(g, { opacity: .25 });
-  for (let i = 0; i < 4; i++) mk('path', { d: `M${f1(x - r * .85 + i * r * .5)},${f1(y + ry * .6)} q${f1(r * .05)},${f1(h * .4)} 0,${f1(h * .8)}`, stroke: '#3a1a0c', 'stroke-width': 3, fill: 'none' }, fib);
-  const topRaw = mk('ellipse', { cx: f1(x), cy: f1(y), rx: f1(r), ry: f1(ry), fill: 'url(#gRaw)' }, g);
-  const topCk = mk('ellipse', { cx: f1(x), cy: f1(y), rx: f1(r), ry: f1(ry), fill: 'url(#gCrust)' }, g);
+  const fib = G(g, { opacity: .3 });
+  for (let i = 0; i < 9; i++) { const xx = x - r * .9 + i * r * .225, yb = y + ry * Math.sqrt(Math.max(0, 1 - ((xx - x) / r) ** 2)); mk('path', { d: `M${f1(xx)},${f1(yb + 2)} q${f1(r * .02)},${f1(h * .45)} ${f1(-r * .01)},${f1(h * .9)}`, stroke: '#3a1a0c', 'stroke-width': 2, fill: 'none' }, fib); }
+  // cara de arriba con borde irregular (la carne no es un círculo perfecto)
+  let d = '';
+  for (let i = 0; i <= 24; i++) { const a = i / 24 * Math.PI * 2, w = 1 + .045 * Math.sin(a * 3 + x) + .03 * Math.sin(a * 5 + y); d += `${i ? 'L' : 'M'}${f1(x + Math.cos(a) * r * w)},${f1(y + Math.sin(a) * ry * w)}`; }
+  d += 'Z';
+  const topRaw = mk('path', { d, fill: 'url(#gRaw)' }, g);
+  const topCk = mk('path', { d, fill: 'url(#gCrust)' }, g);
   const tex = G(g);
-  for (let i = 0; i < 14; i++) { const a = rnd() * 6.28, d = Math.sqrt(rnd()) * .8; mk('ellipse', { cx: f1(x + Math.cos(a) * r * d), cy: f1(y + Math.sin(a) * ry * d), rx: f1(4 + rnd() * 7), ry: f1(2 + rnd() * 3), fill: rnd() < .5 ? K.crustDk : K.crustLt, opacity: .7 }, tex); }
-  // salsa por encima: lámina brillante, goterones por el canto y reflejo
+  // vetas tostadas y doradas
+  for (let i = 0; i < 7; i++) { const yy = y - ry * .6 + i * ry * .2, half = r * .8 * Math.sqrt(Math.max(.05, 1 - ((yy - y) / ry) ** 2)); mk('path', { d: `M${f1(x - half)},${f1(yy)} q${f1(half * .5)},${f1((rnd() - .5) * 10)} ${f1(half)},${f1((rnd() - .5) * 6)} t${f1(half)},${f1((rnd() - .5) * 6)}`, stroke: i % 2 ? '#C98543' : '#3E1A08', 'stroke-width': f1(3 + rnd() * 4), fill: 'none', opacity: .55, 'stroke-linecap': 'round' }, tex); }
+  // poros
+  for (let i = 0; i < 34; i++) { const a = rnd() * 6.28, dd = Math.sqrt(rnd()) * .85; mk('circle', { cx: f1(x + Math.cos(a) * r * dd), cy: f1(y + Math.sin(a) * ry * dd), r: f1(1.5 + rnd() * 3.5), fill: rnd() < .7 ? '#2E1205' : '#E0A35C', opacity: .75 }, tex); }
+  // borde de la cara un poco más oscuro (costra)
+  mk('path', { d, fill: 'none', stroke: '#3A1808', 'stroke-width': 5, opacity: .7 }, tex);
+  // salsa: solo un hilo brillante por encima y una gota que cae por el canto
   const sc = G(g);
-  mk('path', { d: `M${f1(x - r * .9)},${f1(y)} C${f1(x - r * .9)},${f1(y - ry * 1.15)} ${f1(x + r * .95)},${f1(y - ry * 1.2)} ${f1(x + r * .92)},${f1(y + ry * .05)} C${f1(x + r * .9)},${f1(y + ry * .9)} ${f1(x + r * .2)},${f1(y + ry * 1.05)} ${f1(x - r * .1)},${f1(y + ry * .95)} C${f1(x - r * .5)},${f1(y + ry * .9)} ${f1(x - r * .9)},${f1(y + ry * .7)} ${f1(x - r * .9)},${f1(y)}Z`, fill: 'url(#gSauce)' }, sc);
-  [[-.45, .55], [.1, .8], [.6, .45]].forEach(([dx, len]) => {
-    const xx = x + dx * r, y0 = y + ry * Math.sqrt(1 - dx * dx) * .9;
-    mk('path', { d: `M${f1(xx - 12)},${f1(y0)} L${f1(xx - 9)},${f1(y0 + h * len)} q9,14 18,0 L${f1(xx + 12)},${f1(y0)}Z`, fill: K.sauce }, sc);
-  });
-  const hi = mk('ellipse', { cx: f1(x - r * .25), cy: f1(y - ry * .3), rx: f1(r * .42), ry: f1(ry * .22), fill: 'url(#gGloss)', opacity: .75 }, sc);
-  const hi2 = mk('ellipse', { cx: f1(x + r * .45), cy: f1(y + ry * .2), rx: f1(r * .12), ry: f1(ry * .1), fill: '#fff', opacity: .7 }, sc);
+  const th = `M${f1(x - r * .7)},${f1(y + ry * .1)} C${f1(x - r * .3)},${f1(y - ry * .5)} ${f1(x + r * .1)},${f1(y + ry * .5)} ${f1(x + r * .65)},${f1(y - ry * .15)}`;
+  mk('path', { d: th, stroke: K.sauce, 'stroke-width': f1(r * .11), fill: 'none', 'stroke-linecap': 'round' }, sc);
+  const hi = mk('path', { d: th, stroke: '#D0703A', 'stroke-width': f1(r * .03), fill: 'none', 'stroke-linecap': 'round', transform: 'translate(-2,-3)' }, sc);
+  mk('path', { d: `M${f1(x + r * .6)},${f1(y + ry * .75)} l2,${f1(h * .55)} q7,11 14,0 l1,${f1(-h * .55)}Z`, fill: K.sauce }, sc);
+  const hi2 = mk('circle', { cx: f1(x - r * .2), cy: f1(y - ry * .15), r: f1(r * .04), fill: '#fff' }, sc);
   const st = { g, top: [x, y], r, ry, h };
   st.cook = k => { vis(topCk, k); vis(sideCk, k); vis(tex, k); vis(topRaw, 1 - k * .999); vis(sideRaw, 1 - k * .999); };
   st.sauce = k => vis(sc, k);
-  st.glint = t => { hi.setAttribute('opacity', f1(.55 + .35 * Math.sin(t * 2.2 + x))); hi2.setAttribute('opacity', f1(.45 + .45 * Math.sin(t * 3.1 + y))); };
+  st.glint = t => { hi.setAttribute('opacity', f1(.5 + .3 * Math.sin(t * 2.2 + x))); hi2.setAttribute('opacity', f1(.35 + .45 * Math.sin(t * 3.1 + y))); };
   st.cook(o.cook ?? 1); st.sauce(o.sauce ?? 0);
   return st;
 }
 
-// MEDALLÓN PARTIDO por la mitad, de frente: el corte enseña la costra arriba y abajo y el interior rosado y jugoso.
-// dry(k): de jugoso (rosado, alto) a seco (gris, encogido).
+// MEDALLÓN PARTIDO, de frente: costra fina e irregular arriba y abajo, interior rosado con degradado (claro en el centro,
+// gris tostado hacia el borde), fibras finas y una gota de jugo. dry(k): de jugoso a seco (gris, encogido, sin jugo).
 function partido(parent, x, y, r, o = {}) {
-  const g = G(parent), ry = r * .42, H = o.h ?? r * .62;
-  const sh = mk('ellipse', { cx: f1(x), cy: f1(y + H + 8), rx: f1(r * 1.05), ry: f1(ry * .5), fill: 'rgba(0,0,0,.35)' }, g);
+  const g = G(parent), ry = r * .4, H = o.h ?? r * .5;
+  mk('ellipse', { cx: f1(x), cy: f1(y + H + 8), rx: f1(r * 1.05), ry: f1(ry * .5), fill: 'rgba(0,0,0,.35)' }, g);
   const back = mk('path', { fill: 'url(#gCrust)' }, g);
-  const sauceTop = mk('path', { fill: 'url(#gSauce)' }, g);
-  const face = mk('rect', { fill: 'url(#gPink)' }, g), faceDry = mk('rect', { fill: 'url(#gGray)', opacity: 0 }, g);
-  const cT = mk('rect', { fill: K.crust }, g), cB = mk('rect', { fill: K.crust }, g);
-  const fib = G(g, { opacity: .1 });
-  const fl = [0, 1, 2].map(() => mk('path', { stroke: '#a24a3c', 'stroke-width': 3, fill: 'none' }, fib));
-  const juice = [0, 1, 2].map(() => mk('ellipse', { fill: '#fff', opacity: .6 }, g));
-  const drip = mk('path', { fill: K.sauce }, g);
+  const backTex = G(g);
+  const pores = [...Array(14)].map(() => ({ el: mk('circle', { r: f1(1.5 + rnd() * 3), fill: rnd() < .7 ? '#2E1205' : '#E0A35C', opacity: .75 }, backTex), a: rnd(), b: rnd() }));
+  const face = mk('rect', { fill: 'url(#gPinkR)' }, g), faceDry = mk('rect', { fill: 'url(#gGray)', opacity: 0 }, g);
+  const edgeL = mk('rect', { fill: 'url(#gToastL)' }, g), edgeR = mk('rect', { fill: 'url(#gToastR)' }, g);
+  const cT = mk('path', { fill: K.crust }, g), cB = mk('path', { fill: K.crust }, g);
+  const fib = G(g, { opacity: .16 });
+  const fl = [...Array(9)].map(() => mk('path', { stroke: '#9c4a3c', 'stroke-width': 2, fill: 'none' }, fib));
+  const juice = mk('path', { fill: 'rgba(255,214,196,.85)' }, g), juiceHi = mk('circle', { fill: '#fff' }, g);
+  const thread = mk('path', { stroke: K.sauce, fill: 'none', 'stroke-linecap': 'round' }, g);
   const st = { g };
   st.dry = (k, t = 0) => {
-    const h = H * lerp(1, .72, k), w = r * lerp(1, .9, k), top = y + (H - h);
+    const h = H * lerp(1, .74, k), w = r * lerp(1, .9, k), top = y + (H - h);
     back.setAttribute('d', `M${f1(x - w)},${f1(top)} A${f1(w)},${f1(ry)} 0 0 1 ${f1(x + w)},${f1(top)}Z`);
-    sauceTop.setAttribute('d', `M${f1(x - w * .92)},${f1(top)} C${f1(x - w * .8)},${f1(top - ry * 1.1)} ${f1(x + w * .85)},${f1(top - ry * 1.1)} ${f1(x + w * .9)},${f1(top)}Z`);
-    vis(sauceTop, o.sauce ? 1 : 0);
-    for (const el of [face, faceDry]) { el.setAttribute('x', f1(x - w)); el.setAttribute('y', f1(top)); el.setAttribute('width', f1(2 * w)); el.setAttribute('height', f1(h)); el.setAttribute('rx', 6); }
-    vis(faceDry, k);
-    const c = h * lerp(.1, .16, k);
-    cT.setAttribute('x', f1(x - w)); cT.setAttribute('y', f1(top)); cT.setAttribute('width', f1(2 * w)); cT.setAttribute('height', f1(c));
-    cB.setAttribute('x', f1(x - w)); cB.setAttribute('y', f1(top + h - c)); cB.setAttribute('width', f1(2 * w)); cB.setAttribute('height', f1(c));
-    fl.forEach((f, i) => { const yy = top + c + (h - 2 * c) * (i + .5) / 3; f.setAttribute('d', `M${f1(x - w * .9)},${f1(yy)} q${f1(w * .45)},${f1(-6)} ${f1(w * .9)},0 t${f1(w * .9)},0`); });
-    juice.forEach((j, i) => { j.setAttribute('cx', f1(x - w * .5 + i * w * .45)); j.setAttribute('cy', f1(top + h * (.4 + .12 * (i % 2)))); j.setAttribute('rx', f1(w * .14)); j.setAttribute('ry', f1(h * .07)); vis(j, (1 - k) * (.45 + .3 * Math.sin(t * 2.5 + i * 2))); });
-    drip.setAttribute('d', `M${f1(x + w * .35)},${f1(top - 2)} L${f1(x + w * .37)},${f1(top + h * .45)} q10,16 20,0 L${f1(x + w * .55)},${f1(top - 2)}Z`);
-    vis(drip, o.sauce ? 1 : 0);
+    pores.forEach(q => { const xx = x - w * .9 + q.a * w * 1.8, lim = ry * Math.sqrt(Math.max(0, 1 - ((xx - x) / w) ** 2)); q.el.setAttribute('cx', f1(xx)); q.el.setAttribute('cy', f1(top - q.b * lim * .9)); });
+    for (const el of [face, faceDry]) { el.setAttribute('x', f1(x - w)); el.setAttribute('y', f1(top)); el.setAttribute('width', f1(2 * w)); el.setAttribute('height', f1(h)); }
+    edgeL.setAttribute('x', f1(x - w)); edgeL.setAttribute('y', f1(top)); edgeL.setAttribute('width', f1(w * .22)); edgeL.setAttribute('height', f1(h));
+    edgeR.setAttribute('x', f1(x + w * .78)); edgeR.setAttribute('y', f1(top)); edgeR.setAttribute('width', f1(w * .22)); edgeR.setAttribute('height', f1(h));
+    vis(faceDry, k); vis(edgeL, 1 - k * .6); vis(edgeR, 1 - k * .6);
+    const c = h * lerp(.09, .14, k);
+    const wav = (yy, dir) => { let d = `M${f1(x - w)},${f1(yy)}`; for (let i = 0; i <= 10; i++) d += ` L${f1(x - w + i * w / 5)},${f1(yy + dir * c * (.6 + .5 * Math.sin(i * 1.7 + x)))}`; return d + ` L${f1(x + w)},${f1(yy)}Z`; };
+    cT.setAttribute('d', wav(top, 1)); cB.setAttribute('d', wav(top + h, -1));
+    fl.forEach((f, i) => { const xx = x - w * .85 + i * w * .21; f.setAttribute('d', `M${f1(xx)},${f1(top + c + 2)} q${f1(4 * Math.sin(i))},${f1((h - 2 * c) * .5)} 0,${f1(h - 2 * c - 4)}`); });
+    // gota de jugo que asoma por el corte y resbala
+    const jk = (t * .35) % 1, jx = x + w * .15, jy = top + h * .45 + jk * h * .35;
+    juice.setAttribute('d', `M${f1(jx)},${f1(jy - 16)} C${f1(jx + 10)},${f1(jy - 4)} ${f1(jx + 11)},${f1(jy + 8)} ${f1(jx)},${f1(jy + 10)} C${f1(jx - 11)},${f1(jy + 8)} ${f1(jx - 10)},${f1(jy - 4)} ${f1(jx)},${f1(jy - 16)}Z`);
+    juiceHi.setAttribute('cx', f1(jx - 3)); juiceHi.setAttribute('cy', f1(jy)); juiceHi.setAttribute('r', 3);
+    vis(juice, 1 - k); vis(juiceHi, (1 - k) * .9);
+    thread.setAttribute('d', `M${f1(x - w * .7)},${f1(top - ry * .3)} C${f1(x - w * .2)},${f1(top - ry * .9)} ${f1(x + w * .2)},${f1(top - ry * .1)} ${f1(x + w * .6)},${f1(top - ry * .55)}`);
+    thread.setAttribute('stroke-width', f1(r * .1)); vis(thread, o.sauce ? 1 : 0);
   };
   st.dry(0);
   return st;
+}
+
+// PATATAS: gajos asados, con la piel tostada, la cara cortada dorada y bordes más oscuros (guarnición salada)
+function patata(parent, x, y, s, rot = 0) {
+  const g = G(parent, { transform: `translate(${f1(x)},${f1(y)}) rotate(${f1(rot)}) scale(${f1(s)})` });
+  mk('ellipse', { cx: 0, cy: 22, rx: 62, ry: 15, fill: 'rgba(0,0,0,.3)' }, g);
+  // lomo con piel
+  mk('path', { d: 'M-60,6 C-56,34 52,36 62,4 L56,-6 C40,10 -40,12 -54,-4Z', fill: '#9A5E22' }, g);
+  // cara cortada (media luna) dorada con borde tostado
+  mk('path', { d: 'M-58,0 C-50,-40 50,-44 60,0 C40,12 -40,14 -58,0Z', fill: '#E3A445' }, g);
+  mk('path', { d: 'M-40,-6 C-30,-30 30,-32 42,-6 C24,2 -22,3 -40,-6Z', fill: '#F6CF72' }, g);
+  mk('path', { d: 'M-58,0 C-50,-40 50,-44 60,0', stroke: '#8A4E18', 'stroke-width': 5, fill: 'none', opacity: .8 }, g);
+  for (let i = 0; i < 6; i++) mk('circle', { cx: f1(-34 + rnd() * 68), cy: f1(-22 + rnd() * 16), r: f1(1.5 + rnd() * 2), fill: rnd() < .5 ? '#8A4E18' : '#fff', opacity: .75 }, g);
+  mk('ellipse', { cx: -10, cy: -20, rx: 14, ry: 4, fill: '#fff', opacity: .45 }, g);
+  mk('circle', { cx: 18, cy: -12, r: 3, fill: K.herb }, g); mk('circle', { cx: -22, cy: -6, r: 2.5, fill: K.herbDk }, g);
+  return g;
 }
 
 // PLATO blanco en tres cuartos, con su pozo y la salsa caoba en el fondo
@@ -156,6 +189,7 @@ function plato(parent, cx, cy, RX, RY) {
   mk('ellipse', { cx, cy: cy + 4, rx: RX * .76, ry: RY * .72, fill: 'none', stroke: 'rgba(120,135,150,.35)', 'stroke-width': 4 }, g);
   const pool = mk('path', { d: `M${cx - RX * .66},${cy + 10} C${cx - RX * .7},${cy - RY * .45} ${cx + RX * .6},${cy - RY * .55} ${cx + RX * .68},${cy + 6} C${cx + RX * .72},${cy + RY * .55} ${cx - RX * .55},${cy + RY * .62} ${cx - RX * .66},${cy + 10}Z`, fill: 'url(#gSauce)' }, g);
   const poolHi = mk('ellipse', { cx: cx + RX * .3, cy: cy + RY * .3, rx: RX * .16, ry: RY * .06, fill: '#fff', opacity: .35 }, g);
+  mk('path', { d: `M${cx - RX * .55},${cy + RY * .35} q${RX * .2},${RY * .14} ${RX * .45},${RY * .1}`, stroke: '#fff', 'stroke-width': 6, fill: 'none', opacity: .3, 'stroke-linecap': 'round' }, g);
   return { g, food: G(g), pool, poolHi };
 }
 
@@ -235,15 +269,17 @@ ILL.plato = (box, o) => {
   const P = plato(zoom, cx, cy, RX, RY);
   romero(P.food, cx - RX * .78, cy - RY * .1, 1.15, -18);
   const sc = hook ? 1 : .95;
+  // patatas detrás a la izquierda y delante a la derecha (guarnición salada: «segundo plato»)
+  [[-310, -55, 1.1, -14], [-300, 10, 1.05, 12]].forEach(([dx, dy, s2, rr]) => patata(P.food, cx + dx * sc, cy + dy * sc, s2 * sc, rr));
   const meds = [
-    medallon(P.food, cx - 205 * sc, cy - 95 * sc, 118 * sc, { sauce: 1 }),
-    medallon(P.food, cx + 10 * sc, cy - 125 * sc, 118 * sc, { sauce: 1 }),
-    medallon(P.food, cx + 215 * sc, cy - 88 * sc, 118 * sc, { sauce: 1 }),
+    medallon(P.food, cx - 120 * sc, cy - 110 * sc, 118 * sc, { sauce: 1 }),
+    medallon(P.food, cx + 120 * sc, cy - 118 * sc, 118 * sc, { sauce: 1 }),
     medallon(P.food, cx - 150 * sc, cy + 30 * sc, 124 * sc, { sauce: 1 })
   ];
-  const cut = partido(P.food, cx + 150 * sc, cy - 30 * sc, 126 * sc, { sauce: true, h: 92 * sc });
+  const cut = partido(P.food, cx + 130 * sc, cy - 20 * sc, 130 * sc, { sauce: true, h: 74 * sc });
+  [[290, 70, 1.15, 10], [340, 5, 1.0, -16]].forEach(([dx, dy, s2, rr]) => patata(P.food, cx + dx * sc, cy + dy * sc, s2 * sc, rr));
   // brillos que parpadean sobre la salsa del plato
-  const spk = [[cx - 300, cy + 60], [cx + 330, cy + 40], [cx + 40, cy + 110]].map(([x, y]) => mk('ellipse', { cx: x, cy: y, rx: 16, ry: 6, fill: '#fff' }, P.food));
+  const spk = [[cx - 290, cy + 70], [cx + 360, cy - 30], [cx - 20, cy + 135]].map(([x, y]) => mk('ellipse', { cx: x, cy: y, rx: 18, ry: 6, fill: '#fff' }, P.food));
   const steam = vapor(zoom, 3);
   // cuchara que napa desde arriba a la derecha (solo en el gancho)
   const pourG = G(zoom), sp = cuchara(G(pourG), 1.1);
@@ -254,19 +290,19 @@ ILL.plato = (box, o) => {
     // gancho en tres planos: general (0–0,9 s) → medio sobre los medallones (0,9–2,0 s) → primer plano del partido (2,0 s+)
     const close = hook && lt >= 2.0, mid = hook && lt >= .9 && !close;
     vis(frame, close || mid ? 1 : 0);
-    if (close) { root.setAttribute('clip-path', `url(#${cpid})`); const zs = lerp(1.72, 1.85, p(lt, 2.0, 3.3)); zoom.setAttribute('transform', `translate(540,1060) scale(${f1(zs * 100) / 100}) translate(${-(cx + 150)},${-(cy - 20)})`); }
-    else if (mid) { root.setAttribute('clip-path', `url(#${cpid})`); const zs = lerp(1.32, 1.4, p(lt, .9, 1.1)); zoom.setAttribute('transform', `translate(540,1080) scale(${f1(zs * 100) / 100}) translate(${-(cx - 90)},${-(cy - 110)})`); }
+    if (close) { root.setAttribute('clip-path', `url(#${cpid})`); const zs = lerp(1.72, 1.85, p(lt, 2.0, 3.3)); zoom.setAttribute('transform', `translate(540,1060) scale(${f1(zs * 100) / 100}) translate(${-(cx + 130)},${-(cy - 5)})`); }
+    else if (mid) { root.setAttribute('clip-path', `url(#${cpid})`); const zs = lerp(1.32, 1.4, p(lt, .9, 1.1)); zoom.setAttribute('transform', `translate(540,1080) scale(${f1(zs * 100) / 100}) translate(${-(cx - 20)},${-(cy - 80)})`); }
     else if (hook) { root.removeAttribute('clip-path'); zoomT(zoom, cx, cy, lerp(.97, 1.04, eInOut(p(lt, 0, .9)))); }
     else { appear(root, lt, false); zoomT(zoom, cx, cy, lerp(1, 1.03, p(lt, 0, D))); }
     meds.forEach(m => m.glint(t)); cut.dry(0, t);
     spk.forEach((s, i) => s.setAttribute('opacity', f1(.25 + .45 * (Math.sin(t * 2.6 + i * 2) + 1) / 2)));
-    vaporDraw(steam, [cx - 200, cx + 20, cx + 230], cy - 190, t, hook ? 260 : 200);
+    vaporDraw(steam, [cx - 130, cx + 120, cx + 160], cy - 180, t, hook ? 260 : 200);
     // cuchara: en el gancho vierte un hilo de salsa sobre el medallón del centro; en el primer plano, sobre el partido
     vis(pourG, hook ? 1 : 0);
     if (hook) {
-      const sx = close ? cx + 250 : cx + 150, sy = close ? cy - 300 : cy - 380;
+      const sx = close ? cx + 240 : cx + 195, sy = close ? cy - 300 : cy - 380;
       sp.g.setAttribute('transform', `translate(${f1(sx + Math.sin(t * 1.5) * 8)},${f1(sy)}) rotate(${f1(28 + Math.sin(t * 2) * 3)})`);
-      const ex = close ? cx + 160 : cx + 20, ey = close ? cy - 58 : cy - 140, w = 13 + 3 * Math.sin(t * 6);
+      const ex = close ? cx + 140 : cx + 110, ey = close ? cy - 45 : cy - 125, w = 13 + 3 * Math.sin(t * 6);
       const d = `M${f1(sx - 40)},${f1(sy + 30)} C${f1(sx - 60)},${f1(sy + 90)} ${f1(ex + 10)},${f1(ey - 120)} ${f1(ex)},${f1(ey)}`;
       ribbon.setAttribute('d', d); ribbon.setAttribute('stroke-width', f1(w)); ribHi.setAttribute('d', d);
       blobs.forEach((b, i) => { const kk = (t * 1.3 + i / 3) % 1; b.setAttribute('cx', f1(ex + Math.cos(i * 2.1) * kk * 40)); b.setAttribute('cy', f1(ey + 6 + kk * 10)); b.setAttribute('rx', f1(10 * (1 - kk) + 4)); b.setAttribute('ry', f1(6 * (1 - kk) + 2)); });
