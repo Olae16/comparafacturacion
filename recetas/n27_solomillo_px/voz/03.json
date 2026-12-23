@@ -1,0 +1,52 @@
+{
+ "key": "d6c4fca57fe6da993f9d06e3ae40f0f31df7c8aa",
+ "tkey": "fca599d8d81f95d5a4ebb46cc554633a887f4f80",
+ "words": [
+  {
+   "w": "Córtalo",
+   "start": 0.0,
+   "end": 0.43
+  },
+  {
+   "w": "en",
+   "start": 0.453,
+   "end": 0.499
+  },
+  {
+   "w": "medallones",
+   "start": 0.546,
+   "end": 1.022
+  },
+  {
+   "w": "gruesos,",
+   "start": 1.068,
+   "end": 1.579
+  },
+  {
+   "w": "de",
+   "start": 1.625,
+   "end": 1.73
+  },
+  {
+   "w": "dos",
+   "start": 1.776,
+   "end": 1.904
+  },
+  {
+   "w": "a",
+   "start": 1.962,
+   "end": 1.985
+  },
+  {
+   "w": "tres",
+   "start": 2.032,
+   "end": 2.218
+  },
+  {
+   "w": "centímetros.",
+   "start": 2.241,
+   "end": 3.344
+  }
+ ],
+ "chars": 57
+}

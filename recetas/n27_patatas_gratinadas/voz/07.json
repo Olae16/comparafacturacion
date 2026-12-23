@@ -1,0 +1,112 @@
+{
+ "key": "36c8a16eb923c6cef0c3302974b209c2f377c73e",
+ "tkey": "befafa6bc873647a7619c5b8ecca00b4485a9bbb",
+ "words": [
+  {
+   "w": "Tapa",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "con",
+   "start": 0.348,
+   "end": 0.464
+  },
+  {
+   "w": "aluminio",
+   "start": 0.522,
+   "end": 1.033
+  },
+  {
+   "w": "y",
+   "start": 1.149,
+   "end": 1.207
+  },
+  {
+   "w": "hornea",
+   "start": 1.242,
+   "end": 1.649
+  },
+  {
+   "w": "a",
+   "start": 1.672,
+   "end": 1.73
+  },
+  {
+   "w": "ciento",
+   "start": 1.765,
+   "end": 2.101
+  },
+  {
+   "w": "ochenta",
+   "start": 2.136,
+   "end": 2.485
+  },
+  {
+   "w": "grados,",
+   "start": 2.508,
+   "end": 3.019
+  },
+  {
+   "w": "hasta",
+   "start": 3.204,
+   "end": 3.471
+  },
+  {
+   "w": "que",
+   "start": 3.518,
+   "end": 3.587
+  },
+  {
+   "w": "un",
+   "start": 3.634,
+   "end": 3.704
+  },
+  {
+   "w": "cuchillo",
+   "start": 3.738,
+   "end": 4.133
+  },
+  {
+   "w": "entre",
+   "start": 4.18,
+   "end": 4.4
+  },
+  {
+   "w": "solo:",
+   "start": 4.435,
+   "end": 4.888
+  },
+  {
+   "w": "se",
+   "start": 5.526,
+   "end": 5.642
+  },
+  {
+   "w": "hacen",
+   "start": 5.689,
+   "end": 5.909
+  },
+  {
+   "w": "por",
+   "start": 5.956,
+   "end": 6.084
+  },
+  {
+   "w": "dentro",
+   "start": 6.142,
+   "end": 6.409
+  },
+  {
+   "w": "sin",
+   "start": 6.444,
+   "end": 6.56
+  },
+  {
+   "w": "quemarse.",
+   "start": 6.606,
+   "end": 7.384
+  }
+ ],
+ "chars": 119
+}

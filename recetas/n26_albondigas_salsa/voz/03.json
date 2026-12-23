@@ -1,0 +1,72 @@
+{
+ "key": "de6a4ef5644e2340cff734c77ee429cf94d0f754",
+ "tkey": "2c44b51250c933cb22e6e14406c556b425dafbd2",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.557
+  },
+  {
+   "w": "la",
+   "start": 0.673,
+   "end": 0.766
+  },
+  {
+   "w": "salsa.",
+   "start": 0.813,
+   "end": 1.277
+  },
+  {
+   "w": "Pocha",
+   "start": 1.683,
+   "end": 1.997
+  },
+  {
+   "w": "despacio",
+   "start": 2.043,
+   "end": 2.531
+  },
+  {
+   "w": "una",
+   "start": 2.589,
+   "end": 2.728
+  },
+  {
+   "w": "cebolla,",
+   "start": 2.775,
+   "end": 3.367
+  },
+  {
+   "w": "una",
+   "start": 3.553,
+   "end": 3.75
+  },
+  {
+   "w": "zanahoria",
+   "start": 3.808,
+   "end": 4.284
+  },
+  {
+   "w": "y",
+   "start": 4.47,
+   "end": 4.551
+  },
+  {
+   "w": "dos",
+   "start": 4.621,
+   "end": 4.737
+  },
+  {
+   "w": "ajos",
+   "start": 4.807,
+   "end": 5.004
+  },
+  {
+   "w": "picados.",
+   "start": 5.062,
+   "end": 5.991
+  }
+ ],
+ "chars": 80
+}

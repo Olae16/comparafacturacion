@@ -1,0 +1,82 @@
+{
+ "key": "44133a54e5693d840034a8c6b79eef42de095e73",
+ "tkey": "c799e2dd00071c27f5b1645806a998c61e71da0e",
+ "words": [
+  {
+   "w": "Una",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "cucharada",
+   "start": 0.302,
+   "end": 0.755
+  },
+  {
+   "w": "de",
+   "start": 0.801,
+   "end": 0.848
+  },
+  {
+   "w": "harina,",
+   "start": 0.871,
+   "end": 1.428
+  },
+  {
+   "w": "cien",
+   "start": 1.649,
+   "end": 1.881
+  },
+  {
+   "w": "mililitros",
+   "start": 1.939,
+   "end": 2.426
+  },
+  {
+   "w": "de",
+   "start": 2.461,
+   "end": 2.508
+  },
+  {
+   "w": "vino",
+   "start": 2.554,
+   "end": 2.74
+  },
+  {
+   "w": "blanco,",
+   "start": 2.763,
+   "end": 3.228
+  },
+  {
+   "w": "y",
+   "start": 3.332,
+   "end": 3.402
+  },
+  {
+   "w": "que",
+   "start": 3.471,
+   "end": 3.553
+  },
+  {
+   "w": "se",
+   "start": 3.599,
+   "end": 3.669
+  },
+  {
+   "w": "evapore",
+   "start": 3.692,
+   "end": 4.133
+  },
+  {
+   "w": "el",
+   "start": 4.156,
+   "end": 4.226
+  },
+  {
+   "w": "alcohol.",
+   "start": 4.284,
+   "end": 5.433
+  }
+ ],
+ "chars": 85
+}

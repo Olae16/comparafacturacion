@@ -1,0 +1,67 @@
+{
+ "key": "bd6d51069cfd49417fb084a4acf94ede63b94b47",
+ "tkey": "f95714a3ed0aeed6922a25d711effd7390a8e2f3",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "cerdo",
+   "start": 0.267,
+   "end": 0.557
+  },
+  {
+   "w": "pone",
+   "start": 0.639,
+   "end": 0.894
+  },
+  {
+   "w": "la",
+   "start": 0.94,
+   "end": 1.01
+  },
+  {
+   "w": "grasa.",
+   "start": 1.045,
+   "end": 1.474
+  },
+  {
+   "w": "Mezcla",
+   "start": 1.823,
+   "end": 2.206
+  },
+  {
+   "w": "lo",
+   "start": 2.252,
+   "end": 2.334
+  },
+  {
+   "w": "justo,",
+   "start": 2.368,
+   "end": 2.856
+  },
+  {
+   "w": "sin",
+   "start": 2.891,
+   "end": 3.042
+  },
+  {
+   "w": "amasar",
+   "start": 3.088,
+   "end": 3.379
+  },
+  {
+   "w": "de",
+   "start": 3.425,
+   "end": 3.483
+  },
+  {
+   "w": "más.",
+   "start": 3.529,
+   "end": 4.272
+  }
+ ],
+ "chars": 59
+}

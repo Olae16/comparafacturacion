@@ -1,0 +1,77 @@
+{
+ "key": "9aaf609bf72bfd3eb9063b07b4542265d1a307f9",
+ "tkey": "e461d9a6cd55dc65a2840ccb3ecc8a2b0d9df776",
+ "words": [
+  {
+   "w": "Tiernas,",
+   "start": 0.0,
+   "end": 0.592
+  },
+  {
+   "w": "como",
+   "start": 0.65,
+   "end": 0.848
+  },
+  {
+   "w": "las",
+   "start": 0.882,
+   "end": 0.987
+  },
+  {
+   "w": "de",
+   "start": 1.022,
+   "end": 1.08
+  },
+  {
+   "w": "casa.",
+   "start": 1.126,
+   "end": 1.556
+  },
+  {
+   "w": "Y",
+   "start": 1.904,
+   "end": 1.974
+  },
+  {
+   "w": "pan",
+   "start": 2.078,
+   "end": 2.218
+  },
+  {
+   "w": "para",
+   "start": 2.276,
+   "end": 2.438
+  },
+  {
+   "w": "mojar.",
+   "start": 2.473,
+   "end": 2.902
+  },
+  {
+   "w": "Las",
+   "start": 3.309,
+   "end": 3.46
+  },
+  {
+   "w": "cantidades,",
+   "start": 3.518,
+   "end": 4.156
+  },
+  {
+   "w": "en",
+   "start": 4.214,
+   "end": 4.307
+  },
+  {
+   "w": "la",
+   "start": 4.354,
+   "end": 4.412
+  },
+  {
+   "w": "descripción.",
+   "start": 4.458,
+   "end": 5.248
+  }
+ ],
+ "chars": 79
+}

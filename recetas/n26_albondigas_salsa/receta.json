@@ -1,0 +1,502 @@
+{
+  "slug": "n26_albondigas_salsa",
+  "extra": true,
+  "name": "Albóndigas en salsa",
+  "theme": "AB",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.15,
+    "hookLead": 0.0,
+    "endTail": 1.4
+  },
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.1
+    }
+  },
+  "music": {
+    "transpose": 0,
+    "bpm": 100,
+    "timbre": "pluck",
+    "bells": 0.2,
+    "pad": 0.5,
+    "volume": 0.2
+  },
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "Tiernas,<br>*como las de casa*",
+      "sub": "albóndigas en salsa",
+      "illus": {
+        "type": "cazuela",
+        "mode": "hook"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "boil",
+          "t": 0.0,
+          "dur": 3.0,
+          "gain": 0.18
+        },
+        {
+          "type": "clink",
+          "t": 0.25,
+          "gain": 0.22
+        },
+        {
+          "type": "whoosh",
+          "t": 1.25,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Albóndigas tiernas, y el paso que casi todos se saltan."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El error",
+      "title": "Apretarlas…<br>*y quedan duras*",
+      "titleSize": 96,
+      "illus": {
+        "type": "piedra"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.45,
+          "gain": 0.35
+        },
+        {
+          "type": "knife",
+          "at": 0.58,
+          "gain": 0.3
+        },
+        {
+          "type": "pop",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "El error: apretar la carne al hacer las bolas. Quedan duras como piedras."
+    },
+    {
+      "type": "step",
+      "title": "Primero,<br>*la salsa*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "🧅",
+          "<span class='n'>1</span>&nbsp;cebolla · <span class='n'>1</span>&nbsp;zanahoria · <span class='n'>2</span>&nbsp;ajos"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "sofrito"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "sizzle",
+          "at": 0.2,
+          "durFrac": 0.75,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Primero, la salsa. Pocha despacio una cebolla, una zanahoria y dos ajos picados."
+    },
+    {
+      "type": "step",
+      "title": "Harina<br>*y vino blanco*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🍷",
+          "<span class='n'>1</span>&nbsp;cucharada · <span class='n'>100</span>&nbsp;ml de vino"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "vino"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.2,
+          "gain": 0.25
+        },
+        {
+          "type": "pour",
+          "at": 0.45,
+          "durFrac": 0.3,
+          "gain": 0.28
+        },
+        {
+          "type": "sizzle",
+          "at": 0.55,
+          "durFrac": 0.4,
+          "gain": 0.22
+        }
+      ],
+      "vo": "Una cucharada de harina, cien mililitros de vino blanco, y que se evapore el alcohol."
+    },
+    {
+      "type": "step",
+      "title": "Caldo<br>*o agua*",
+      "titleSize": 108,
+      "chips": [
+        [
+          "🥄",
+          "fina: por el pasapurés"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "caldo"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pour",
+          "at": 0.1,
+          "durFrac": 0.3,
+          "gain": 0.3
+        },
+        {
+          "type": "boil",
+          "at": 0.4,
+          "durFrac": 0.55,
+          "gain": 0.22
+        }
+      ],
+      "vo": "Moja con caldo o agua y deja que cueza. Si la quieres fina, pásala por el pasapurés."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>600 g</span><br>*de carne picada*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🥩",
+          "mitad ternera · mitad cerdo"
+        ],
+        [
+          "🥚",
+          "<span class='n'>1</span>&nbsp;huevo · ajo · perejil · sal"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "bol"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.25,
+          "gain": 0.25
+        },
+        {
+          "type": "pop",
+          "at": 0.35,
+          "gain": 0.25
+        },
+        {
+          "type": "crunch",
+          "at": 0.55,
+          "gain": 0.2
+        },
+        {
+          "type": "pop",
+          "at": 0.7,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Para la masa: seiscientos gramos de carne picada, mitad ternera y mitad cerdo, un huevo, ajo, perejil y sal."
+    },
+    {
+      "type": "giro",
+      "title": "Y ahora…<br>*lo que lo<br>cambia todo*",
+      "illus": {
+        "type": "cazuela",
+        "mode": "giro"
+      },
+      "subs": false,
+      "minDur": 2.2,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.5
+        },
+        {
+          "type": "ding",
+          "at": 0.6,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Y ahora, lo que lo cambia todo."
+    },
+    {
+      "type": "step",
+      "title": "Pan<br>*mojado en leche*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🍞",
+          "<span class='n'>2</span>&nbsp;rebanadas sin corteza · <span class='n'>2</span>&nbsp;min"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "pan"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pour",
+          "at": 0.1,
+          "durFrac": 0.25,
+          "gain": 0.25
+        },
+        {
+          "type": "splash",
+          "at": 0.4,
+          "gain": 0.25
+        },
+        {
+          "type": "pour",
+          "at": 0.75,
+          "durFrac": 0.15,
+          "gain": 0.15
+        }
+      ],
+      "vo": "Dos rebanadas de pan de molde, sin corteza, mojadas en leche un par de minutos. Escúrrelas y a la masa."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El porqué",
+      "title": "Jugosas<br>*por dentro*",
+      "titleSize": 104,
+      "illus": {
+        "type": "corte"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "knife",
+          "at": 0.25,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.3
+        }
+      ],
+      "vo": "El pan mojado mantiene la masa jugosa y esponjosa: por eso quedan tiernas."
+    },
+    {
+      "type": "step",
+      "title": "Mezcla<br>*lo justo*",
+      "titleSize": 108,
+      "chips": [
+        [
+          "🐖",
+          "el cerdo pone la grasa"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "mezcla"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.3
+        }
+      ],
+      "vo": "El cerdo pone la grasa. Mezcla lo justo, sin amasar de más."
+    },
+    {
+      "type": "step",
+      "title": "Bolas<br>*sin apretar*",
+      "titleSize": 108,
+      "chips": [
+        [
+          "💧",
+          "manos húmedas · tamaño nuez grande"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "bolas"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.2,
+          "gain": 0.22
+        },
+        {
+          "type": "pop",
+          "at": 0.32,
+          "gain": 0.22
+        },
+        {
+          "type": "pop",
+          "at": 0.44,
+          "gain": 0.22
+        },
+        {
+          "type": "whoosh",
+          "at": 0.7,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Haz las bolas con las manos húmedas, del tamaño de una nuez grande, sin apretar. Y pásalas por harina."
+    },
+    {
+      "type": "step",
+      "title": "Doradas<br>*solo por fuera*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🔥",
+          "aceite caliente · <span class='n'>2</span>&nbsp;min"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "sarten"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "sizzle",
+          "at": 0.08,
+          "durFrac": 0.85,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Dóralas en aceite bien caliente, un par de minutos. Solo por fuera: se terminan en la salsa."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>10 min</span><br>*en la salsa*",
+      "titleSize": 108,
+      "chips": [
+        [
+          "🍲",
+          "a fuego suave"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "juntas"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "splash",
+          "at": 0.15,
+          "gain": 0.25
+        },
+        {
+          "type": "boil",
+          "at": 0.3,
+          "durFrac": 0.6,
+          "gain": 0.22
+        },
+        {
+          "type": "ding",
+          "at": 0.85,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Mételas en la salsa, y diez minutos a fuego suave, para que no se sequen."
+    },
+    {
+      "type": "cierre",
+      "title": "Tiernas…<br>*y pan para mojar*",
+      "chip": [
+        "🔖",
+        "Cantidades en la descripción"
+      ],
+      "illus": {
+        "type": "cazuela",
+        "mode": "fin"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "boil",
+          "t": 0,
+          "dur": 3.0,
+          "gain": 0.15
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Tiernas, como las de casa. Y pan para mojar. Las cantidades, en la descripción."
+    }
+  ]
+}

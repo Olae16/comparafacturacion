@@ -1,0 +1,57 @@
+{
+ "key": "39a230fcd49c804ba3bf8c3bae3c2a290003bd0b",
+ "tkey": "655c46645421f6cea7c5a5f3a5cd335d9ab2772b",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "error:",
+   "start": 0.244,
+   "end": 0.673
+  },
+  {
+   "w": "hacerlo",
+   "start": 0.836,
+   "end": 1.242
+  },
+  {
+   "w": "entero",
+   "start": 1.265,
+   "end": 1.672
+  },
+  {
+   "w": "en",
+   "start": 1.707,
+   "end": 1.753
+  },
+  {
+   "w": "la",
+   "start": 1.811,
+   "end": 1.869
+  },
+  {
+   "w": "sartén.",
+   "start": 1.916,
+   "end": 2.403
+  },
+  {
+   "w": "Se",
+   "start": 2.81,
+   "end": 2.926
+  },
+  {
+   "w": "queda",
+   "start": 2.972,
+   "end": 3.158
+  },
+  {
+   "w": "seco.",
+   "start": 3.216,
+   "end": 3.994
+  }
+ ],
+ "chars": 53
+}

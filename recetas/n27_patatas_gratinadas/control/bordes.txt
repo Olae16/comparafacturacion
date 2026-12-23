@@ -1,0 +1,100 @@
+Luminancia máxima (0–255) en los 40 px exteriores, un fotograma cada 0,5 s
+t= 0.0s borde_max=43
+t= 0.5s borde_max=43
+t= 1.0s borde_max=43
+t= 1.5s borde_max=56
+t= 2.0s borde_max=43
+t= 2.5s borde_max=43
+t= 3.0s borde_max=43
+t= 3.5s borde_max=43
+t= 4.0s borde_max=43
+t= 4.5s borde_max=43
+t= 5.0s borde_max=43
+t= 5.5s borde_max=43
+t= 6.0s borde_max=43
+t= 6.5s borde_max=43
+t= 7.0s borde_max=43
+t= 7.5s borde_max=43
+t= 8.0s borde_max=43
+t= 8.5s borde_max=42
+t= 9.0s borde_max=42
+t= 9.5s borde_max=42
+t=10.0s borde_max=42
+t=10.5s borde_max=42
+t=11.0s borde_max=42
+t=11.5s borde_max=42
+t=12.0s borde_max=42
+t=12.5s borde_max=42
+t=13.0s borde_max=42
+t=13.5s borde_max=42
+t=14.0s borde_max=42
+t=14.5s borde_max=42
+t=15.0s borde_max=42
+t=15.5s borde_max=42
+t=16.0s borde_max=42
+t=16.5s borde_max=42
+t=17.0s borde_max=42
+t=17.5s borde_max=42
+t=18.0s borde_max=42
+t=18.5s borde_max=42
+t=19.0s borde_max=42
+t=19.5s borde_max=42
+t=20.0s borde_max=42
+t=20.5s borde_max=42
+t=21.0s borde_max=42
+t=21.5s borde_max=42
+t=22.0s borde_max=42
+t=22.5s borde_max=42
+t=23.0s borde_max=42
+t=23.5s borde_max=42
+t=24.0s borde_max=42
+t=24.5s borde_max=42
+t=25.0s borde_max=42
+t=25.5s borde_max=42
+t=26.0s borde_max=42
+t=26.5s borde_max=42
+t=27.0s borde_max=42
+t=27.5s borde_max=42
+t=28.0s borde_max=42
+t=28.5s borde_max=42
+t=29.0s borde_max=42
+t=29.5s borde_max=42
+t=30.0s borde_max=42
+t=30.5s borde_max=42
+t=31.0s borde_max=42
+t=31.5s borde_max=42
+t=32.0s borde_max=42
+t=32.5s borde_max=42
+t=33.0s borde_max=42
+t=33.5s borde_max=42
+t=34.0s borde_max=42
+t=34.5s borde_max=42
+t=35.0s borde_max=42
+t=35.5s borde_max=42
+t=36.0s borde_max=42
+t=36.5s borde_max=42
+t=37.0s borde_max=42
+t=37.5s borde_max=42
+t=38.0s borde_max=42
+t=38.5s borde_max=42
+t=39.0s borde_max=42
+t=39.5s borde_max=42
+t=40.0s borde_max=42
+t=40.5s borde_max=42
+t=41.0s borde_max=42
+t=41.5s borde_max=42
+t=42.0s borde_max=42
+t=42.5s borde_max=42
+t=43.0s borde_max=42
+t=43.5s borde_max=42
+t=44.0s borde_max=42
+t=44.5s borde_max=42
+t=45.0s borde_max=42
+t=45.5s borde_max=42
+t=46.0s borde_max=42
+t=46.5s borde_max=42
+t=47.0s borde_max=42
+t=47.5s borde_max=42
+t=48.0s borde_max=42
+t=48.5s borde_max=42
+fotogramas=98 maximo=56

@@ -1,0 +1,97 @@
+{
+ "key": "74405c9ee51d9edc7c8d0b4794a7983fe2dc3e3d",
+ "tkey": "810695559a6fa2f7807f03faa08916c60974e15a",
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "kilo",
+   "start": 0.221,
+   "end": 0.418
+  },
+  {
+   "w": "para",
+   "start": 0.464,
+   "end": 0.615
+  },
+  {
+   "w": "cuatro,",
+   "start": 0.673,
+   "end": 1.103
+  },
+  {
+   "w": "en",
+   "start": 1.184,
+   "end": 1.289
+  },
+  {
+   "w": "láminas",
+   "start": 1.358,
+   "end": 1.73
+  },
+  {
+   "w": "de",
+   "start": 1.776,
+   "end": 1.834
+  },
+  {
+   "w": "dos",
+   "start": 1.892,
+   "end": 2.043
+  },
+  {
+   "w": "o",
+   "start": 2.113,
+   "end": 2.136
+  },
+  {
+   "w": "tres",
+   "start": 2.194,
+   "end": 2.38
+  },
+  {
+   "w": "milímetros.",
+   "start": 2.438,
+   "end": 3.158
+  },
+  {
+   "w": "Sin",
+   "start": 3.413,
+   "end": 3.564
+  },
+  {
+   "w": "lavarlas:",
+   "start": 3.611,
+   "end": 4.203
+  },
+  {
+   "w": "su",
+   "start": 4.493,
+   "end": 4.621
+  },
+  {
+   "w": "almidón",
+   "start": 4.679,
+   "end": 5.05
+  },
+  {
+   "w": "da",
+   "start": 5.108,
+   "end": 5.19
+  },
+  {
+   "w": "la",
+   "start": 5.236,
+   "end": 5.306
+  },
+  {
+   "w": "cremosidad.",
+   "start": 5.341,
+   "end": 6.409
+  }
+ ],
+ "chars": 100
+}

@@ -1,0 +1,328 @@
+{
+  "slug": "n27_solomillo_px",
+  "extra": true,
+  "name": "Solomillo al Pedro Ximénez",
+  "theme": "PX",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.15,
+    "hookLead": 0.0,
+    "endTail": 1.4
+  },
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.1
+    }
+  },
+  "music": {
+    "transpose": -1,
+    "bpm": 100,
+    "timbre": "marimba",
+    "bells": 0.15,
+    "pad": 0.5,
+    "volume": 0.2
+  },
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "En <span class='n'>30</span> minutos<br>*y jugoso*",
+      "sub": "solomillo al Pedro Ximénez",
+      "illus": {
+        "type": "plato",
+        "mode": "hook"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "sizzle",
+          "t": 0.0,
+          "dur": 2.4,
+          "gain": 0.12
+        },
+        {
+          "type": "pour",
+          "t": 0.2,
+          "dur": 1.6,
+          "gain": 0.14
+        },
+        {
+          "type": "pop",
+          "t": 2.6,
+          "gain": 0.22
+        }
+      ],
+      "vo": "Solomillo al Pedro Ximénez en treinta minutos: jugoso y con la salsa brillante."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El error",
+      "title": "Todo en la sartén…<br>*y se queda seco*",
+      "titleSize": 90,
+      "illus": {
+        "type": "seco"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "sizzle",
+          "at": 0.1,
+          "durFrac": 0.6,
+          "gain": 0.25
+        },
+        {
+          "type": "pop",
+          "at": 0.75,
+          "gain": 0.35
+        }
+      ],
+      "vo": "El error: hacerlo entero en la sartén. Se queda seco."
+    },
+    {
+      "type": "step",
+      "title": "Medallones<br>*gruesos*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "📏",
+          "de <span class='n'>2</span> a <span class='n'>3</span>&nbsp;cm"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "tabla"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "knife",
+          "at": 0.25,
+          "gain": 0.3
+        },
+        {
+          "type": "knife",
+          "at": 0.42,
+          "gain": 0.3
+        },
+        {
+          "type": "knife",
+          "at": 0.59,
+          "gain": 0.3
+        },
+        {
+          "type": "knife",
+          "at": 0.76,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Córtalo en medallones gruesos, de dos a tres centímetros."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "El truco",
+      "title": "Fuego fuerte<br>*y fuera al dorar*",
+      "titleSize": 96,
+      "chips": [
+        [
+          "🔥",
+          "se terminan en la salsa"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "sellar"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "sizzle",
+          "at": 0.05,
+          "durFrac": 0.7,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.8,
+          "gain": 0.3
+        }
+      ],
+      "vo": "El truco: fuego fuerte, y fuera en cuanto se doren. Se terminan en la salsa, y quedan jugosos."
+    },
+    {
+      "type": "seguir",
+      "title": "Cada día, una receta<br>*que sale bien*",
+      "line": "Síguenos para la de mañana:",
+      "next": "el redondo relleno",
+      "illus": {
+        "type": "seguir"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.3
+        },
+        {
+          "type": "pop",
+          "at": 0.45,
+          "gain": 0.35
+        },
+        {
+          "type": "ding",
+          "at": 0.6,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Cada día, una receta que sale bien. Síguenos para la de mañana: el redondo relleno."
+    },
+    {
+      "type": "step",
+      "title": "La misma sartén<br>*y Pedro Ximénez*",
+      "titleSize": 92,
+      "chips": [
+        [
+          "🍷",
+          "<span class='n'>1</span>&nbsp;vaso · <span class='n'>200</span>&nbsp;ml"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "vino"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "sizzle",
+          "at": 0.1,
+          "durFrac": 0.3,
+          "gain": 0.2
+        },
+        {
+          "type": "pour",
+          "at": 0.5,
+          "durFrac": 0.35,
+          "gain": 0.3
+        }
+      ],
+      "vo": "En la misma sartén, cebolla y dos ajos. Después, un vaso de Pedro Ximénez: unos doscientos mililitros."
+    },
+    {
+      "type": "step",
+      "title": "Reduce<br>*hasta que espese*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🥄",
+          "<span class='n'>1</span>&nbsp;vaso de caldo · maicena"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "reducir"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "boil",
+          "at": 0.1,
+          "durFrac": 0.75,
+          "gain": 0.22
+        },
+        {
+          "type": "pour",
+          "at": 0.3,
+          "durFrac": 0.2,
+          "gain": 0.22
+        }
+      ],
+      "vo": "Fuego fuerte hasta que se vaya el alcohol; luego, un vaso de caldo y una cucharadita de maicena. Tritura y reduce hasta que espese."
+    },
+    {
+      "type": "step",
+      "title": "<span class='n'>3–4 min</span><br>*en la salsa*",
+      "titleSize": 108,
+      "chips": [
+        [
+          "⏱️",
+          "a fuego medio"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "vuelta"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "boil",
+          "at": 0.2,
+          "durFrac": 0.6,
+          "gain": 0.18
+        },
+        {
+          "type": "ding",
+          "at": 0.85,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Vuelve la carne a la salsa: tres o cuatro minutos."
+    },
+    {
+      "type": "cierre",
+      "title": "Jugoso…<br>*y brillante*",
+      "chip": [
+        "🔖",
+        "Cantidades en la descripción"
+      ],
+      "illus": {
+        "type": "plato",
+        "mode": "fin"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "clink",
+          "t": 0.3,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Jugoso y brillante. Las cantidades, en la descripción."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "key": "1a0f80bb731b13442e5d5378f4c406f2b10e5388",
+ "tkey": "8a628e6305a6d6baaa7a3f8925974e6ad89c44c6",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "error:",
+   "start": 0.244,
+   "end": 0.673
+  },
+  {
+   "w": "apretar",
+   "start": 0.964,
+   "end": 1.347
+  },
+  {
+   "w": "la",
+   "start": 1.393,
+   "end": 1.474
+  },
+  {
+   "w": "carne",
+   "start": 1.521,
+   "end": 1.765
+  },
+  {
+   "w": "al",
+   "start": 1.788,
+   "end": 1.846
+  },
+  {
+   "w": "hacer",
+   "start": 1.881,
+   "end": 2.078
+  },
+  {
+   "w": "las",
+   "start": 2.125,
+   "end": 2.229
+  },
+  {
+   "w": "bolas.",
+   "start": 2.276,
+   "end": 2.752
+  },
+  {
+   "w": "Quedan",
+   "start": 2.914,
+   "end": 3.228
+  },
+  {
+   "w": "duras",
+   "start": 3.286,
+   "end": 3.553
+  },
+  {
+   "w": "como",
+   "start": 3.611,
+   "end": 3.796
+  },
+  {
+   "w": "piedras.",
+   "start": 3.843,
+   "end": 4.551
+  }
+ ],
+ "chars": 73
+}

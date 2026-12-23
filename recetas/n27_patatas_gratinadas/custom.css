@@ -1,0 +1,23 @@
+/* Patatas gratinadas (n27, variación 2: mano en el fotograma 0) — estilo «mesa de invierno»: azul pizarra profundo para que
+   el dorado del gratinado, el crema de la nata y el rojo de la fuente de barro esmaltado salten. Títulos en Fraunces,
+   cursivas en ámbar, cifras en Inter 800. */
+.PG{background:radial-gradient(115% 70% at 50% 60%,#25465a 0%,#132a39 52%,#07121a 100%);color:#FFF7E8;--acc:#FFC24A}
+.PG #snow{display:none}
+.PG .badge{display:inline-block;background:#B8452A;color:#FFF7E8;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.PG .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF7E8;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.PG .title em{font-style:italic;font-weight:600;color:#FFC24A}
+.PG .sub{font:700 58px/1.12 Caveat;color:#FFE2A8}
+.PG .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,247,232,.1);border:2px solid rgba(255,194,74,.6);font:600 38px Inter;color:#FFF7E8;white-space:nowrap}
+.PG .chip.cta{background:#FFC24A;border-color:#FFC24A;color:#1b1206!important;font-weight:800}
+.PG #progress{display:none}
+.PG #subs span.box{background:rgba(7,18,26,.9);color:#FFF7E8}.PG #subs b.on{color:#FFC24A}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.PG .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#07121a;background:#FFF7E8;padding:9px 18px;border-radius:999px}
+.PG .title.hk{font-size:104px;line-height:1.0}
+.PG .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF7E8}
+.PG .sub.hk span{display:inline-block;background:#B8452A;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.PG .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.PG .title .n{font-size:.9em}
+.PG .chip .n{letter-spacing:-1px}
+.mota{position:absolute;border-radius:50%;background:rgba(255,194,74,.07)}

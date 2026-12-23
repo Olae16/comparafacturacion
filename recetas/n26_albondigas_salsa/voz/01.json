@@ -1,0 +1,57 @@
+{
+ "key": "e73f023afaa516a33057c15025e0708119c03d49",
+ "tkey": "d665a3d5efaf507075f33f7e6c324c3efb13fd91",
+ "words": [
+  {
+   "w": "Albóndigas",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "w": "tiernas,",
+   "start": 0.639,
+   "end": 1.184
+  },
+  {
+   "w": "y",
+   "start": 1.405,
+   "end": 1.463
+  },
+  {
+   "w": "el",
+   "start": 1.521,
+   "end": 1.591
+  },
+  {
+   "w": "paso",
+   "start": 1.66,
+   "end": 1.916
+  },
+  {
+   "w": "que",
+   "start": 1.962,
+   "end": 2.043
+  },
+  {
+   "w": "casi",
+   "start": 2.09,
+   "end": 2.31
+  },
+  {
+   "w": "todos",
+   "start": 2.368,
+   "end": 2.635
+  },
+  {
+   "w": "se",
+   "start": 2.659,
+   "end": 2.728
+  },
+  {
+   "w": "saltan.",
+   "start": 2.775,
+   "end": 3.529
+  }
+ ],
+ "chars": 55
+}

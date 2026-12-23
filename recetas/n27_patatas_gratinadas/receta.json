@@ -1,0 +1,325 @@
+{
+ "slug": "n27_patatas_gratinadas",
+ "extra": true,
+ "name": "Patatas gratinadas",
+ "theme": "PG",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -2,
+  "bpm": 100,
+  "timbre": "marimba",
+  "bells": 0.15,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "La guarnición<br>*que se roba el plato*",
+   "sub": "patatas gratinadas",
+   "illus": {
+    "type": "fuente",
+    "mode": "hook"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.05,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "t": 1.7,
+     "dur": 1.1,
+     "gain": 0.16
+    }
+   ],
+   "vo": "Patatas gratinadas: la guarnición que se roba el plato."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El secreto",
+   "title": "Láminas finas<br>*y tapada al principio*",
+   "titleSize": 90,
+   "illus": {
+    "type": "fuente",
+    "mode": "done"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "durFrac": 0.7,
+     "gain": 0.14
+    },
+    {
+     "type": "ding",
+     "at": 0.82,
+     "gain": 0.3
+    }
+   ],
+   "vo": "El secreto: láminas finas, todas iguales, y tapar al principio."
+  },
+  {
+   "type": "step",
+   "title": "Láminas<br>*de <span class='n'>2</span> o <span class='n'>3</span> mm*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "🥔",
+     "<span class='n'>1</span>&nbsp;kg para <span class='n'>4</span> · sin lavarlas"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "corte"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.2,
+     "gain": 0.28
+    },
+    {
+     "type": "knife",
+     "at": 0.32,
+     "gain": 0.28
+    },
+    {
+     "type": "knife",
+     "at": 0.44,
+     "gain": 0.28
+    },
+    {
+     "type": "knife",
+     "at": 0.56,
+     "gain": 0.28
+    },
+    {
+     "type": "knife",
+     "at": 0.68,
+     "gain": 0.28
+    }
+   ],
+   "vo": "Un kilo para cuatro, en láminas de dos o tres milímetros. Sin lavarlas: su almidón da la cremosidad."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El porqué",
+   "title": "Mismo grosor,<br>*mismo punto*",
+   "titleSize": 100,
+   "illus": {
+    "type": "grosor"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.35,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.78,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Si todas miden lo mismo, se hacen a la vez: ninguna queda cruda."
+  },
+  {
+   "type": "step",
+   "title": "Ajo<br>*y nuez moscada*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🧄",
+     "frota la fuente · sal y pimienta"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "capas"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.2,
+     "gain": 0.18
+    },
+    {
+     "type": "pop",
+     "at": 0.6,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Frota la fuente con ajo y monta las capas con sal, pimienta y nuez moscada."
+  },
+  {
+   "type": "step",
+   "title": "Nata<br>*y leche*",
+   "titleSize": 112,
+   "chips": [
+    [
+     "🥛",
+     "<span class='n'>250</span>&nbsp;ml de cada"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "nata"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.15,
+     "durFrac": 0.35,
+     "gain": 0.28
+    },
+    {
+     "type": "pour",
+     "at": 0.55,
+     "durFrac": 0.3,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cúbrelas con doscientos cincuenta mililitros de nata y otros doscientos cincuenta de leche."
+  },
+  {
+   "type": "step",
+   "title": "<span class='n'>180</span>&nbsp;°C<br>*y tapada*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🔪",
+     "hasta que el cuchillo entre solo"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "horno"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.15,
+     "durFrac": 0.6,
+     "gain": 0.14
+    },
+    {
+     "type": "ding",
+     "at": 0.84,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Tapa con aluminio y hornea a ciento ochenta grados, hasta que un cuchillo entre solo: se hacen por dentro sin quemarse."
+  },
+  {
+   "type": "step",
+   "title": "<span class='n'>100</span>&nbsp;g de queso<br>*y a dorar*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "🧀",
+     "destapada, hasta que se dore"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "queso"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.1,
+     "durFrac": 0.3,
+     "gain": 0.14
+    },
+    {
+     "type": "sizzle",
+     "at": 0.45,
+     "durFrac": 0.45,
+     "gain": 0.16
+    }
+   ],
+   "vo": "Destapa, echa cien gramos de queso rallado por encima y gratina hasta que se dore."
+  },
+  {
+   "type": "cierre",
+   "title": "Guárdalo<br>*para Nochevieja*",
+   "chip": [
+    "🔖",
+    "Las cantidades están abajo"
+   ],
+   "illus": {
+    "type": "fuente",
+    "mode": "fin"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Guárdalo para Nochevieja: las cantidades están abajo."
+  }
+ ]
+}

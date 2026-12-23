@@ -1,0 +1,72 @@
+{
+ "key": "b799ac228a4cd9876d9d4260b19e7a5f062d5f78",
+ "tkey": "85f351f6b7e877bb2232ad5404ccf207a99b5b41",
+ "words": [
+  {
+   "w": "Solomillo",
+   "start": 0.0,
+   "end": 0.685
+  },
+  {
+   "w": "al",
+   "start": 0.789,
+   "end": 0.929
+  },
+  {
+   "w": "Pedro",
+   "start": 1.01,
+   "end": 1.265
+  },
+  {
+   "w": "Ximénez",
+   "start": 1.312,
+   "end": 1.683
+  },
+  {
+   "w": "en",
+   "start": 1.741,
+   "end": 1.8
+  },
+  {
+   "w": "treinta",
+   "start": 1.858,
+   "end": 2.171
+  },
+  {
+   "w": "minutos:",
+   "start": 2.218,
+   "end": 2.798
+  },
+  {
+   "w": "jugoso",
+   "start": 2.868,
+   "end": 3.495
+  },
+  {
+   "w": "y",
+   "start": 3.541,
+   "end": 3.576
+  },
+  {
+   "w": "con",
+   "start": 3.634,
+   "end": 3.762
+  },
+  {
+   "w": "la",
+   "start": 3.808,
+   "end": 3.878
+  },
+  {
+   "w": "salsa",
+   "start": 3.924,
+   "end": 4.214
+  },
+  {
+   "w": "brillante.",
+   "start": 4.249,
+   "end": 5.155
+  }
+ ],
+ "chars": 79
+}

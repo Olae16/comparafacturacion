@@ -1,0 +1,47 @@
+{
+ "key": "7c72866561aeb87d91f2122fdec92b376a09e04b",
+ "tkey": "e8e5910f3aac130e6c21e766aef5ccd24680f5a2",
+ "words": [
+  {
+   "w": "Jugoso",
+   "start": 0.0,
+   "end": 0.569
+  },
+  {
+   "w": "y",
+   "start": 0.615,
+   "end": 0.639
+  },
+  {
+   "w": "brillante.",
+   "start": 0.685,
+   "end": 1.289
+  },
+  {
+   "w": "Las",
+   "start": 1.579,
+   "end": 1.718
+  },
+  {
+   "w": "cantidades,",
+   "start": 1.776,
+   "end": 2.357
+  },
+  {
+   "w": "en",
+   "start": 2.38,
+   "end": 2.438
+  },
+  {
+   "w": "la",
+   "start": 2.485,
+   "end": 2.543
+  },
+  {
+   "w": "descripción.",
+   "start": 2.589,
+   "end": 3.437
+  }
+ ],
+ "chars": 54
+}
