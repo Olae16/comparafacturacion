@@ -1,0 +1,52 @@
+{
+ "key": "bc28317c7ff21636f23a50b40aca850afc9024ff",
+ "tkey": "4336ee8a46648bdd8d1b207047f671b173f29bf9",
+ "words": [
+  {
+   "w": "Salpicón",
+   "start": 0.0,
+   "end": 0.522
+  },
+  {
+   "w": "de",
+   "start": 0.569,
+   "end": 0.627
+  },
+  {
+   "w": "pulpo:",
+   "start": 0.685,
+   "end": 1.161
+  },
+  {
+   "w": "fresco",
+   "start": 1.416,
+   "end": 1.985
+  },
+  {
+   "w": "y",
+   "start": 2.101,
+   "end": 2.171
+  },
+  {
+   "w": "sin",
+   "start": 2.229,
+   "end": 2.357
+  },
+  {
+   "w": "encender",
+   "start": 2.403,
+   "end": 2.775
+  },
+  {
+   "w": "el",
+   "start": 2.81,
+   "end": 2.856
+  },
+  {
+   "w": "fuego.",
+   "start": 2.902,
+   "end": 3.669
+  }
+ ],
+ "chars": 50
+}

@@ -1,0 +1,87 @@
+{
+ "key": "c7f450a7b38cb973bc0177a20364cdceefe8cf93",
+ "tkey": "3c0c5898bdd1dee266bfc09f1e38223843c7483d",
+ "words": [
+  {
+   "w": "Sal,",
+   "start": 0.0,
+   "end": 0.499
+  },
+  {
+   "w": "y",
+   "start": 0.685,
+   "end": 0.731
+  },
+  {
+   "w": "aliña",
+   "start": 0.789,
+   "end": 1.057
+  },
+  {
+   "w": "con",
+   "start": 1.091,
+   "end": 1.207
+  },
+  {
+   "w": "tiempo:",
+   "start": 1.254,
+   "end": 1.753
+  },
+  {
+   "w": "media",
+   "start": 1.916,
+   "end": 2.183
+  },
+  {
+   "w": "hora",
+   "start": 2.241,
+   "end": 2.438
+  },
+  {
+   "w": "en",
+   "start": 2.461,
+   "end": 2.508
+  },
+  {
+   "w": "la",
+   "start": 2.566,
+   "end": 2.635
+  },
+  {
+   "w": "nevera,",
+   "start": 2.694,
+   "end": 3.1
+  },
+  {
+   "w": "para",
+   "start": 3.135,
+   "end": 3.32
+  },
+  {
+   "w": "que",
+   "start": 3.355,
+   "end": 3.425
+  },
+  {
+   "w": "la",
+   "start": 3.46,
+   "end": 3.518
+  },
+  {
+   "w": "vinagreta",
+   "start": 3.553,
+   "end": 4.005
+  },
+  {
+   "w": "lo",
+   "start": 4.052,
+   "end": 4.098
+  },
+  {
+   "w": "empape.",
+   "start": 4.122,
+   "end": 4.923
+  }
+ ],
+ "chars": 82
+}

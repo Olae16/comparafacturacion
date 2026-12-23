@@ -1,0 +1,72 @@
+{
+ "key": "8ff87c54414d9d606298bc7b8a5240c2cbca1081",
+ "tkey": "4f563d96de19dba5ca3644bd45a20d81cc9ccd88",
+ "words": [
+  {
+   "w": "Así",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "la",
+   "start": 0.302,
+   "end": 0.36
+  },
+  {
+   "w": "vinagreta",
+   "start": 0.406,
+   "end": 0.848
+  },
+  {
+   "w": "se",
+   "start": 0.882,
+   "end": 0.952
+  },
+  {
+   "w": "reparte",
+   "start": 1.01,
+   "end": 1.37
+  },
+  {
+   "w": "por",
+   "start": 1.416,
+   "end": 1.544
+  },
+  {
+   "w": "igual",
+   "start": 1.579,
+   "end": 1.858
+  },
+  {
+   "w": "y",
+   "start": 2.02,
+   "end": 2.101
+  },
+  {
+   "w": "cada",
+   "start": 2.183,
+   "end": 2.368
+  },
+  {
+   "w": "bocado",
+   "start": 2.415,
+   "end": 2.74
+  },
+  {
+   "w": "lleva",
+   "start": 2.763,
+   "end": 3.007
+  },
+  {
+   "w": "de",
+   "start": 3.053,
+   "end": 3.123
+  },
+  {
+   "w": "todo.",
+   "start": 3.181,
+   "end": 3.901
+  }
+ ],
+ "chars": 66
+}

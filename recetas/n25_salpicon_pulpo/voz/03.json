@@ -1,0 +1,82 @@
+{
+ "key": "80641ec215eb86ec0d36fa11a291aba6955d0f75",
+ "tkey": "73d53fa0d2ac8d87f74f9fae14ca91adb8484f1a",
+ "words": [
+  {
+   "w": "Compra",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "w": "el",
+   "start": 0.348,
+   "end": 0.406
+  },
+  {
+   "w": "pulpo",
+   "start": 0.476,
+   "end": 0.766
+  },
+  {
+   "w": "ya",
+   "start": 0.824,
+   "end": 0.917
+  },
+  {
+   "w": "cocido,",
+   "start": 0.964,
+   "end": 1.463
+  },
+  {
+   "w": "de",
+   "start": 1.567,
+   "end": 1.649
+  },
+  {
+   "w": "pescadería",
+   "start": 1.707,
+   "end": 2.334
+  },
+  {
+   "w": "o",
+   "start": 2.403,
+   "end": 2.426
+  },
+  {
+   "w": "envasado.",
+   "start": 2.473,
+   "end": 3.042
+  },
+  {
+   "w": "Unos",
+   "start": 3.506,
+   "end": 3.75
+  },
+  {
+   "w": "setecientos",
+   "start": 3.785,
+   "end": 4.4
+  },
+  {
+   "w": "cincuenta",
+   "start": 4.423,
+   "end": 4.841
+  },
+  {
+   "w": "gramos",
+   "start": 4.876,
+   "end": 5.166
+  },
+  {
+   "w": "para",
+   "start": 5.224,
+   "end": 5.399
+  },
+  {
+   "w": "cuatro.",
+   "start": 5.445,
+   "end": 6.13
+  }
+ ],
+ "chars": 99
+}

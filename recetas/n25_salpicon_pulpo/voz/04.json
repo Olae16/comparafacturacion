@@ -1,0 +1,92 @@
+{
+ "key": "e09853263add84ad454fff837aab8f8ee0155905",
+ "tkey": "e10932bb9d51be2e7b86b4ce5ddce8c5633f82fc",
+ "words": [
+  {
+   "w": "Córtalo",
+   "start": 0.0,
+   "end": 0.395
+  },
+  {
+   "w": "en",
+   "start": 0.418,
+   "end": 0.464
+  },
+  {
+   "w": "rodajas",
+   "start": 0.522,
+   "end": 0.882
+  },
+  {
+   "w": "finas.",
+   "start": 0.929,
+   "end": 1.37
+  },
+  {
+   "w": "Pica",
+   "start": 1.591,
+   "end": 1.869
+  },
+  {
+   "w": "medio",
+   "start": 1.927,
+   "end": 2.159
+  },
+  {
+   "w": "pimiento",
+   "start": 2.206,
+   "end": 2.554
+  },
+  {
+   "w": "rojo,",
+   "start": 2.624,
+   "end": 3.135
+  },
+  {
+   "w": "medio",
+   "start": 3.193,
+   "end": 3.46
+  },
+  {
+   "w": "verde",
+   "start": 3.483,
+   "end": 3.866
+  },
+  {
+   "w": "y",
+   "start": 4.156,
+   "end": 4.214
+  },
+  {
+   "w": "una",
+   "start": 4.272,
+   "end": 4.412
+  },
+  {
+   "w": "cebolleta,",
+   "start": 4.447,
+   "end": 5.085
+  },
+  {
+   "w": "todo",
+   "start": 5.19,
+   "end": 5.457
+  },
+  {
+   "w": "del",
+   "start": 5.503,
+   "end": 5.608
+  },
+  {
+   "w": "mismo",
+   "start": 5.654,
+   "end": 5.898
+  },
+  {
+   "w": "tamaño.",
+   "start": 5.933,
+   "end": 7.059
+  }
+ ],
+ "chars": 103
+}

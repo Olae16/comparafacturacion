@@ -1,0 +1,57 @@
+{
+ "key": "c99d2cb3c139897e403aaa5ed53a25dba94d4ea3",
+ "tkey": "f4d1b9f019450575c771d394faa1d89995025f1c",
+ "words": [
+  {
+   "w": "Fresco",
+   "start": 0.0,
+   "end": 0.488
+  },
+  {
+   "w": "y",
+   "start": 0.546,
+   "end": 0.569
+  },
+  {
+   "w": "a",
+   "start": 0.604,
+   "end": 0.627
+  },
+  {
+   "w": "la",
+   "start": 0.662,
+   "end": 0.731
+  },
+  {
+   "w": "mesa.",
+   "start": 0.789,
+   "end": 1.219
+  },
+  {
+   "w": "Las",
+   "start": 1.405,
+   "end": 1.544
+  },
+  {
+   "w": "cantidades,",
+   "start": 1.602,
+   "end": 2.299
+  },
+  {
+   "w": "en",
+   "start": 2.403,
+   "end": 2.496
+  },
+  {
+   "w": "la",
+   "start": 2.543,
+   "end": 2.601
+  },
+  {
+   "w": "descripción.",
+   "start": 2.647,
+   "end": 3.529
+  }
+ ],
+ "chars": 54
+}
