@@ -9,8 +9,8 @@ número. Sin «Día N», sin «mañana», sin la línea «de 24 recetas», sin f
 Modelos seguidos: extra20 (puré), libre_gambones_horno y extra23 (estructura corta, voz, `timing`, máster).
 
 ## Resultado
-- `n25_salpicon_pulpo.mp4`: **42,53 s**, 1080×1920, 30 fps, H.264 + AAC 192k.
-- **107 palabras** de voz, 8 escenas. Voz desde **0,0 s**.
+- `n25_salpicon_pulpo.mp4` (tras el retoque): **40,93 s**, 1080×1920, 30 fps, H.264 + AAC 192k.
+- **104 palabras** de voz (107 antes del retoque), 8 escenas. Voz desde **0,0 s**.
 - Audio (`master.py` del día 19, copiado; solo cambia el nombre del archivo): **−14,1 LUFS** integrados, **pico real −1,9 dBTP**
   (la mezcla de `build.py` daba −14,5 LUFS y −1,4 dBTP).
 - Música: `plantilla/music.py` (marimba, 106 bpm, `transpose` +2, cascabeles 0,2, pad 0,5), **volumen 0,22**. No se usa la
@@ -43,8 +43,8 @@ Modelos seguidos: extra20 (puré), libre_gambones_horno y extra23 (estructura co
 | 3 | Paso 1 | Pulpo ya cocido · «750 g para 4» | Compra el pulpo ya cocido, de pescadería o envasado. Unos setecientos cincuenta gramos para cuatro. |
 | 4 | Paso 2 | Todo del mismo tamaño · «½ rojo · ½ verde · 1 cebolleta» | Córtalo en rodajas finas. Pica medio pimiento rojo, medio verde y una cebolleta, todo del mismo tamaño. |
 | 5 | El porqué | Se aliña por igual | Así la vinagreta se reparte por igual y cada bocado lleva de todo. |
-| 6 | Paso 3 | 3 de aceite por 1 de vinagre · «6 cucharadas · 2 de vinagre de vino» | La vinagreta, tres a uno: seis cucharadas de aceite de oliva y dos de vinagre de vino. |
-| 7 | Paso 4 | 30 min en la nevera · «sal y perejil picado» | Sal, y aliña con tiempo: media hora en la nevera, para que la vinagreta lo empape. |
+| 6 | Paso 3 | 6 cucharadas de aceite y 2 de vinagre · «aceite de oliva · vinagre de vino» | La vinagreta: seis cucharadas de aceite de oliva y dos de vinagre de vino. |
+| 7 | Paso 4 | Media hora en la nevera · «sal y perejil picado» | Sal, y aliña con tiempo: media hora en la nevera, para que la vinagreta lo empape. |
 | 8 | cierre | Fresco… y a la mesa · «Cantidades en la descripción» | Fresco y a la mesa. Las cantidades, en la descripción. |
 
 Dibujos (todos propios, SVG en `custom.js`; no se reutiliza el pulpo de `extra13_pulpo_gallega` ni ningún plato de otra
@@ -133,3 +133,34 @@ No se ha tocado nada fuera de `recetas/n25_salpicon_pulpo/`.
 ## Pendiente
 - Nada del encargo. Detalle menor: el paquete de pulpo de la escena 3 es el dibujo más flojo (se entiende como «pulpo
   envasado», pero la pata enroscada dentro queda pequeña).
+
+## Retoque (23-12, por decisión del dueño)
+Motivo: en la escena de la vinagreta la voz decía «seis cucharadas… y dos de vinagre» y la pantalla «3 de aceite por 1 de
+vinagre». Norma nueva: en cada escena, rótulo, píldoras, subtítulos y voz dicen las mismas cifras y en la misma unidad,
+sin mezclar proporciones con cantidades.
+- **Escena 6**: rótulo «**6** cucharadas de aceite / *y **2** de vinagre*» (cifras en Inter 800); píldora solo «aceite de oliva ·
+  vinagre de vino»; voz regenerada **solo esa toma**: «La vinagreta: seis cucharadas de aceite de oliva y dos de vinagre de
+  vino.» (misma voz y mismos ajustes); los subtítulos salen de esa toma. El vaso medidor tiene ahora una raya por cucharada:
+  el aceite sube 6 rayas con la cifra «6» y el vinagre 2 con la cifra «2» (antes «3» y «1»).
+- **Escena 7** (se vio al repasar): el rótulo decía «30 min» y la voz «media hora». Sin tocar la voz: el rótulo pasa a
+  «Media hora en la nevera» y el reloj ya no lleva cifra de minutos (solo la aguja y el sector que se llena).
+- **Pie**: el paso 3 dice «6 cucharadas de aceite y 2 de vinagre» (sin «tres a uno»); ingredientes: 6 cucharadas de AOVE y
+  2 de vinagre de vino. Ningún «3 a 1» en el pie ni en el vídeo.
+- ElevenLabs: `--voz-seca` antes = 1 toma, **74 caracteres**; gastados **74**. Total del reel: 594 + 74 = 668.
+- Resultado: **40,93 s** (la frase nueva es más corta), **104 palabras**; **−14,1 LUFS**, **pico real −1,9 dBTP**;
+  `medir_voz.py`: `n25_salpicon_pulpo.mp4 {"margen_db": 14.9, "graves_db": -8.2, "cumple": true}` → **cumple**, sin remezclar.
+  Bordes: 82 fotogramas, máximo 37/255, ningún píxel claro. Fotograma 0 y arranque sin cambios (diferencias 11,0 / 16,1 / 21,5).
+  `control/` rehecho entero (más `vinagreta_28.5s.png`).
+
+### Cifras por escena (pantalla frente a voz)
+| # | Pantalla | Voz |
+|---|---|---|
+| 1 gancho | — | — |
+| 2 El error | — | — |
+| 3 Paso 1 | píldora «750 g para 4»; báscula 0 → «750 g» | «setecientos cincuenta gramos para cuatro» |
+| 4 Paso 2 | píldora «½ rojo · ½ verde · 1 cebolleta» | «medio pimiento rojo, medio verde y una cebolleta» |
+| 5 El porqué | — | — |
+| 6 Paso 3 | «6 cucharadas de aceite y 2 de vinagre»; vaso «6» y «2» | «seis cucharadas de aceite… y dos de vinagre de vino» |
+| 7 Paso 4 | «Media hora en la nevera» (reloj sin cifra) | «media hora en la nevera» |
+| 8 cierre | — | — |
+(«Paso N de 4» es la numeración de pasos, no una cantidad.)

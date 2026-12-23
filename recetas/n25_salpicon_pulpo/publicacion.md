@@ -20,7 +20,7 @@ Con pulpo ya cocido, todo cortado del mismo tamaño y aliñado con tiempo, para 
 👩‍🍳 PASO A PASO
 1. Corta el pulpo en rodajas finas (con tijera es muy fácil).
 2. Pica los pimientos, la cebolleta y el ajo en dados pequeños, todos del mismo tamaño.
-3. Mezcla la vinagreta: 6 cucharadas de aceite por 2 de vinagre (tres a uno), y el pimentón si lo usas.
+3. Mezcla la vinagreta: 6 cucharadas de aceite y 2 de vinagre, y el pimentón si lo usas.
 4. Junta todo en una ensaladera, aliña, añade perejil y sal al gusto.
 5. Déjalo media hora en la nevera antes de servir.
 

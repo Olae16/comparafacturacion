@@ -32,12 +32,28 @@
       "badge": "Recetas de Navidad",
       "title": "Fresco<br>*y sin fuego*",
       "sub": "salpicón de pulpo",
-      "illus": {"type": "cuenco", "mode": "hook"},
+      "illus": {
+        "type": "cuenco",
+        "mode": "hook"
+      },
       "subs": false,
       "sfx": [
-        {"type": "clink", "t": 0.05, "gain": 0.25},
-        {"type": "pour", "t": 0.5, "dur": 1.2, "gain": 0.16},
-        {"type": "pop", "t": 1.6, "gain": 0.22}
+        {
+          "type": "clink",
+          "t": 0.05,
+          "gain": 0.25
+        },
+        {
+          "type": "pour",
+          "t": 0.5,
+          "dur": 1.2,
+          "gain": 0.16
+        },
+        {
+          "type": "pop",
+          "t": 1.6,
+          "gain": 0.22
+        }
       ],
       "vo": "Salpicón de pulpo: fresco y sin encender el fuego."
     },
@@ -47,11 +63,26 @@
       "badge": "El error",
       "title": "Mucho vinagre…<br>*y tapa el pulpo*",
       "titleSize": 92,
-      "illus": {"type": "ahogado"},
+      "illus": {
+        "type": "ahogado"
+      },
       "sfx": [
-        {"type": "whoosh", "t": 0, "gain": 0.4},
-        {"type": "pour", "at": 0.2, "durFrac": 0.5, "gain": 0.3},
-        {"type": "pop", "at": 0.8, "gain": 0.35}
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "pour",
+          "at": 0.2,
+          "durFrac": 0.5,
+          "gain": 0.3
+        },
+        {
+          "type": "pop",
+          "at": 0.8,
+          "gain": 0.35
+        }
       ],
       "vo": "El error: pasarse de vinagre. Tapa el sabor del pulpo."
     },
@@ -59,13 +90,32 @@
       "type": "step",
       "title": "Pulpo<br>*ya cocido*",
       "titleSize": 104,
-      "chips": [["🐙", "<span class='n'>750</span>&nbsp;g para <span class='n'>4</span>"]],
+      "chips": [
+        [
+          "🐙",
+          "<span class='n'>750</span>&nbsp;g para <span class='n'>4</span>"
+        ]
+      ],
       "chipsTop": 560,
-      "illus": {"type": "bascula"},
+      "illus": {
+        "type": "bascula"
+      },
       "sfx": [
-        {"type": "whoosh", "t": 0, "gain": 0.35},
-        {"type": "clink", "at": 0.3, "gain": 0.3},
-        {"type": "ding", "at": 0.75, "gain": 0.3}
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "clink",
+          "at": 0.3,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.75,
+          "gain": 0.3
+        }
       ],
       "vo": "Compra el pulpo ya cocido, de pescadería o envasado. Unos setecientos cincuenta gramos para cuatro."
     },
@@ -73,16 +123,47 @@
       "type": "step",
       "title": "Todo<br>*del mismo tamaño*",
       "titleSize": 96,
-      "chips": [["🫑", "<span class='n'>½</span>&nbsp;rojo · <span class='n'>½</span>&nbsp;verde · <span class='n'>1</span>&nbsp;cebolleta"]],
+      "chips": [
+        [
+          "🫑",
+          "<span class='n'>½</span>&nbsp;rojo · <span class='n'>½</span>&nbsp;verde · <span class='n'>1</span>&nbsp;cebolleta"
+        ]
+      ],
       "chipsTop": 560,
-      "illus": {"type": "tabla"},
+      "illus": {
+        "type": "tabla"
+      },
       "sfx": [
-        {"type": "whoosh", "t": 0, "gain": 0.35},
-        {"type": "knife", "at": 0.15, "gain": 0.3},
-        {"type": "knife", "at": 0.25, "gain": 0.3},
-        {"type": "knife", "at": 0.35, "gain": 0.3},
-        {"type": "knife", "at": 0.6, "gain": 0.25},
-        {"type": "knife", "at": 0.7, "gain": 0.25}
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "knife",
+          "at": 0.15,
+          "gain": 0.3
+        },
+        {
+          "type": "knife",
+          "at": 0.25,
+          "gain": 0.3
+        },
+        {
+          "type": "knife",
+          "at": 0.35,
+          "gain": 0.3
+        },
+        {
+          "type": "knife",
+          "at": 0.6,
+          "gain": 0.25
+        },
+        {
+          "type": "knife",
+          "at": 0.7,
+          "gain": 0.25
+        }
       ],
       "vo": "Córtalo en rodajas finas. Pica medio pimiento rojo, medio verde y una cebolleta, todo del mismo tamaño."
     },
@@ -92,53 +173,130 @@
       "badge": "El porqué",
       "title": "Se aliña<br>*por igual*",
       "titleSize": 100,
-      "illus": {"type": "cucharas"},
+      "illus": {
+        "type": "cucharas"
+      },
       "sfx": [
-        {"type": "whoosh", "t": 0, "gain": 0.4},
-        {"type": "pour", "at": 0.3, "durFrac": 0.35, "gain": 0.2},
-        {"type": "ding", "at": 0.8, "gain": 0.3}
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "pour",
+          "at": 0.3,
+          "durFrac": 0.35,
+          "gain": 0.2
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.3
+        }
       ],
       "vo": "Así la vinagreta se reparte por igual y cada bocado lleva de todo."
     },
     {
       "type": "step",
-      "title": "<span class='n'>3</span> de aceite<br>*por <span class='n'>1</span> de vinagre*",
-      "titleSize": 96,
-      "chips": [["🫒", "<span class='n'>6</span>&nbsp;cucharadas · <span class='n'>2</span>&nbsp;de vinagre de vino"]],
-      "chipsTop": 560,
-      "illus": {"type": "vaso"},
-      "sfx": [
-        {"type": "whoosh", "t": 0, "gain": 0.35},
-        {"type": "pour", "at": 0.12, "durFrac": 0.35, "gain": 0.28},
-        {"type": "pour", "at": 0.5, "durFrac": 0.15, "gain": 0.25},
-        {"type": "clink", "at": 0.75, "gain": 0.25},
-        {"type": "clink", "at": 0.82, "gain": 0.25}
+      "title": "<span class='n'>6</span> cucharadas de aceite<br>*y <span class='n'>2</span> de vinagre*",
+      "titleSize": 80,
+      "chips": [
+        [
+          "🫒",
+          "aceite de oliva · vinagre de vino"
+        ]
       ],
-      "vo": "La vinagreta, tres a uno: seis cucharadas de aceite de oliva y dos de vinagre de vino."
+      "chipsTop": 560,
+      "illus": {
+        "type": "vaso"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pour",
+          "at": 0.12,
+          "durFrac": 0.35,
+          "gain": 0.28
+        },
+        {
+          "type": "pour",
+          "at": 0.5,
+          "durFrac": 0.15,
+          "gain": 0.25
+        },
+        {
+          "type": "clink",
+          "at": 0.75,
+          "gain": 0.25
+        },
+        {
+          "type": "clink",
+          "at": 0.82,
+          "gain": 0.25
+        }
+      ],
+      "vo": "La vinagreta: seis cucharadas de aceite de oliva y dos de vinagre de vino."
     },
     {
       "type": "step",
-      "title": "<span class='n'>30 min</span><br>*en la nevera*",
-      "titleSize": 108,
-      "chips": [["🧂", "sal y perejil picado"]],
+      "title": "Media hora<br>*en la nevera*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "🧂",
+          "sal y perejil picado"
+        ]
+      ],
       "chipsTop": 560,
-      "illus": {"type": "nevera"},
+      "illus": {
+        "type": "nevera"
+      },
       "sfx": [
-        {"type": "whoosh", "t": 0, "gain": 0.35},
-        {"type": "ice", "at": 0.25, "gain": 0.25},
-        {"type": "ding", "at": 0.85, "gain": 0.35}
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "ice",
+          "at": 0.25,
+          "gain": 0.25
+        },
+        {
+          "type": "ding",
+          "at": 0.85,
+          "gain": 0.35
+        }
       ],
       "vo": "Sal, y aliña con tiempo: media hora en la nevera, para que la vinagreta lo empape."
     },
     {
       "type": "cierre",
       "title": "Fresco…<br>*y a la mesa*",
-      "chip": ["🔖", "Cantidades en la descripción"],
-      "illus": {"type": "cuenco", "mode": "fin"},
+      "chip": [
+        "🔖",
+        "Cantidades en la descripción"
+      ],
+      "illus": {
+        "type": "cuenco",
+        "mode": "fin"
+      },
       "subs": false,
       "sfx": [
-        {"type": "clink", "t": 0.3, "gain": 0.3},
-        {"type": "ding", "at": 0.8, "gain": 0.35}
+        {
+          "type": "clink",
+          "t": 0.3,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.35
+        }
       ],
       "vo": "Fresco y a la mesa. Las cantidades, en la descripción."
     }

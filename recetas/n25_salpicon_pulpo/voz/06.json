@@ -1,92 +1,77 @@
 {
- "key": "50c0ae449f8dafc692f899209be5806f80863f6e",
- "tkey": "8fcb62a5a94102ed99d1eaaf82b49f23686a1a1c",
+ "key": "210c645fdc3f19987a469bf613c944c18d6f1a28",
+ "tkey": "92c1ccaec9c60d9e74ac2bb49bd37527d6d94c58",
  "words": [
   {
    "w": "La",
    "start": 0.0,
-   "end": 0.139
+   "end": 0.116
   },
   {
-   "w": "vinagreta,",
-   "start": 0.186,
-   "end": 0.836
-  },
-  {
-   "w": "tres",
-   "start": 0.94,
-   "end": 1.173
-  },
-  {
-   "w": "a",
-   "start": 1.242,
-   "end": 1.265
-  },
-  {
-   "w": "uno:",
-   "start": 1.37,
-   "end": 1.8
+   "w": "vinagreta:",
+   "start": 0.163,
+   "end": 0.801
   },
   {
    "w": "seis",
-   "start": 2.206,
-   "end": 2.392
+   "start": 0.906,
+   "end": 1.103
   },
   {
    "w": "cucharadas",
-   "start": 2.438,
-   "end": 2.902
+   "start": 1.149,
+   "end": 1.649
   },
   {
    "w": "de",
-   "start": 2.937,
-   "end": 2.984
+   "start": 1.695,
+   "end": 1.741
   },
   {
    "w": "aceite",
-   "start": 3.019,
-   "end": 3.332
+   "start": 1.765,
+   "end": 2.055
   },
   {
    "w": "de",
-   "start": 3.379,
-   "end": 3.425
+   "start": 2.113,
+   "end": 2.159
   },
   {
    "w": "oliva",
-   "start": 3.448,
-   "end": 3.796
+   "start": 2.194,
+   "end": 2.508
   },
   {
    "w": "y",
-   "start": 4.145,
-   "end": 4.226
+   "start": 2.589,
+   "end": 2.659
   },
   {
    "w": "dos",
-   "start": 4.296,
-   "end": 4.412
+   "start": 2.74,
+   "end": 2.868
   },
   {
    "w": "de",
-   "start": 4.458,
-   "end": 4.516
+   "start": 2.914,
+   "end": 2.961
   },
   {
    "w": "vinagre",
-   "start": 4.551,
-   "end": 4.888
+   "start": 3.007,
+   "end": 3.355
   },
   {
    "w": "de",
-   "start": 4.923,
-   "end": 4.981
+   "start": 3.39,
+   "end": 3.46
   },
   {
    "w": "vino.",
-   "start": 5.027,
-   "end": 5.805
+   "start": 3.506,
+   "end": 4.226
   }
  ],
- "chars": 86
+ "chars": 74
 }

@@ -356,7 +356,7 @@ ILL.cucharas = (box, o) => {
   };
 };
 
-// VINAGRETA 3 a 1: vaso medidor; el aceite sube 3 rayas, el vinagre 1 y el tenedor lo bate
+// VINAGRETA: vaso medidor con una raya por cucharada; el aceite sube 6 rayas, el vinagre 2 y el tenedor lo bate
 ILL.vaso = (box, o) => {
   const svg = page(box, DEFS), root = G(svg);
   const cx = 540, top = 760, bot = 1330, w = 230;
@@ -367,10 +367,10 @@ ILL.vaso = (box, o) => {
   const surf = mk('ellipse', { cx, rx: w - 8, ry: 22, fill: '#F3D274' }, root);
   mk('path', { d: `M${cx - w},${top} L${cx - w},${bot - 20} Q${cx - w},${bot} ${cx - w + 20},${bot} L${cx + w - 20},${bot} Q${cx + w},${bot} ${cx + w},${bot - 20} L${cx + w},${top}`, fill: 'url(#gGlass)', stroke: 'rgba(255,255,255,.75)', 'stroke-width': 7 }, root);
   mk('ellipse', { cx, cy: top, rx: w, ry: 24, fill: 'none', stroke: 'rgba(255,255,255,.75)', 'stroke-width': 6 }, root);
-  const step = 120; // una "parte"
-  for (let i = 1; i <= 4; i++) mk('path', { d: `M${cx + w - 70},${bot - 20 - i * step} L${cx + w - 10},${bot - 20 - i * step}`, stroke: '#fff', 'stroke-width': 6, opacity: .8 }, root);
-  const n3 = mk('text', { x: cx - w - 70, y: bot - 20 - 1.5 * step + 30, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 110, fill: '#F3D274' }, root); n3.textContent = '3';
-  const n1 = mk('text', { x: cx - w - 70, y: bot - 20 - 3.5 * step + 30, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 110, fill: K.vinLt }, root); n1.textContent = '1';
+  const step = 60; // una cucharada
+  for (let i = 1; i <= 8; i++) mk('path', { d: `M${cx + w - 70},${bot - 20 - i * step} L${cx + w - 10},${bot - 20 - i * step}`, stroke: '#fff', 'stroke-width': 6, opacity: .8 }, root);
+  const n3 = mk('text', { x: cx - w - 70, y: bot - 20 - 3 * step + 38, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 110, fill: '#F3D274' }, root); n3.textContent = '6';
+  const n1 = mk('text', { x: cx - w - 70, y: bot - 20 - 7 * step + 38, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 110, fill: K.vinLt }, root); n1.textContent = '2';
   const aceG = G(root), ace = aceitera(G(aceG)), vinG = G(root), vb = aceitera(G(vinG), 'url(#gVin)');
   const sA = mk('path', { stroke: K.oil, 'stroke-width': 14, 'stroke-linecap': 'round', fill: 'none' }, root);
   const sV = mk('path', { stroke: K.vin, 'stroke-width': 12, 'stroke-linecap': 'round', fill: 'none' }, root);
@@ -378,7 +378,7 @@ ILL.vaso = (box, o) => {
   return (lt, D, t) => {
     appear(root, lt, false);
     const kA = eInOut(p(lt, D * .1, D * .35)), kV = eInOut(p(lt, D * .5, D * .14)), kM = p(lt, D * .7, D * .2);
-    const hA = 3 * step * kA, hV = step * kV, base = bot - 14;
+    const hA = 6 * step * kA, hV = 2 * step * kV, base = bot - 14;
     oil.setAttribute('y', f1(base - hA)); oil.setAttribute('height', f1(hA)); vis(oil, kA > 0 ? 1 : 0);
     vin.setAttribute('y', f1(base - hA - hV)); vin.setAttribute('height', f1(hV)); vis(vin, kV > 0 ? 1 - kM : 0);
     mix.setAttribute('y', f1(base - hA - hV)); mix.setAttribute('height', f1(hA + hV)); vis(mix, kM);
@@ -414,7 +414,7 @@ ILL.nevera = (box, o) => {
   const R = reloj(root, 860, 980, 120);
   return (lt, D, t) => {
     appear(root, lt, false); mon.glint(t * (1 + p(lt, D * .3, D * .5)));
-    const k = eInOut(p(lt, D * .15, D * .65)); R.set(k, `${Math.round(30 * k)} min`);
+    const k = eInOut(p(lt, D * .15, D * .65)); R.set(k, '');
     frost.forEach(q => { const kk = (Math.sin(t * 2 + q.ph) + 1) / 2; q.e.setAttribute('transform', `translate(${f1(q.x)},${f1(q.y)}) scale(${f1(.25 + kk * .35)})`); q.e.setAttribute('opacity', f1(.25 + kk * .5)); });
     vis(film, 1);
   };
