@@ -1,72 +1,72 @@
 {
- "key": "7f826c14861b2b9564da77e017916d1d72150273",
- "tkey": "8e4733c42994df76aa725654bbff604a693f1b80",
+ "key": "d6185ec4f987296d6656704dd2ce75a3630e8b5d",
+ "tkey": "419cbeaa59aa01c54dff215d7f26c446589f4936",
  "words": [
   {
-   "w": "Pélala",
+   "w": "Pínchala",
    "start": 0.0,
-   "end": 0.546
+   "end": 0.453
   },
   {
-   "w": "y",
-   "start": 0.615,
-   "end": 0.685
+   "w": "con",
+   "start": 0.499,
+   "end": 0.604
   },
   {
-   "w": "mézclala",
-   "start": 0.789,
-   "end": 1.242
+   "w": "un",
+   "start": 0.65,
+   "end": 0.697
   },
   {
-   "w": "templada,",
-   "start": 1.289,
-   "end": 1.765
+   "w": "cuchillo:",
+   "start": 0.743,
+   "end": 1.277
   },
   {
-   "w": "nunca",
-   "start": 1.823,
-   "end": 2.09
+   "w": "tiene",
+   "start": 1.382,
+   "end": 1.602
   },
   {
-   "w": "caliente:",
-   "start": 2.125,
-   "end": 2.752
+   "w": "que",
+   "start": 1.649,
+   "end": 1.718
+  },
+  {
+   "w": "entrar,",
+   "start": 1.741,
+   "end": 2.229
+  },
+  {
+   "w": "pero",
+   "start": 2.392,
+   "end": 2.577
   },
   {
    "w": "la",
-   "start": 2.937,
-   "end": 3.019
+   "start": 2.612,
+   "end": 2.67
   },
   {
    "w": "patata",
-   "start": 3.065,
-   "end": 3.402
+   "start": 2.717,
+   "end": 3.03
+  },
+  {
+   "w": "no",
+   "start": 3.088,
+   "end": 3.158
   },
   {
    "w": "se",
-   "start": 3.448,
-   "end": 3.506
+   "start": 3.204,
+   "end": 3.274
   },
   {
-   "w": "empapa",
-   "start": 3.529,
-   "end": 3.855
-  },
-  {
-   "w": "y",
-   "start": 3.889,
-   "end": 3.913
-  },
-  {
-   "w": "queda",
-   "start": 3.971,
-   "end": 4.156
-  },
-  {
-   "w": "cremosa.",
-   "start": 4.191,
-   "end": 5.433
+   "w": "rompe.",
+   "start": 3.332,
+   "end": 4.365
   }
  ],
- "chars": 80
+ "chars": 71
 }

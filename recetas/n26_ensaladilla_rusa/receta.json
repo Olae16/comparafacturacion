@@ -120,10 +120,10 @@
       "type": "step",
       "trick": true,
       "badge": "Error <span class='n'>2</span>",
-      "title": "Mezclarla<br>*ya fría*",
-      "titleSize": 104,
+      "title": "Cocerla<br>*de más*",
+      "titleSize": 108,
       "illus": {
-        "type": "fria"
+        "type": "pure"
       },
       "sfx": [
         {
@@ -132,9 +132,10 @@
           "gain": 0.4
         },
         {
-          "type": "ice",
-          "at": 0.25,
-          "gain": 0.25
+          "type": "boil",
+          "at": 0.05,
+          "durFrac": 0.6,
+          "gain": 0.2
         },
         {
           "type": "pop",
@@ -142,23 +143,23 @@
           "gain": 0.35
         }
       ],
-      "vo": "Dos: mezclar la patata ya fría. Fría, absorbe peor la mayonesa."
+      "vo": "Dos: cocerla de más. Se deshace y la ensaladilla queda un puré."
     },
     {
       "type": "step",
       "trick": true,
       "badge": "Así no falla",
-      "title": "Templada,<br>*nunca caliente*",
-      "titleSize": 100,
+      "title": "Pínchala:<br>*entra, pero no se rompe*",
+      "titleSize": 92,
       "chips": [
         [
-          "🌡️",
-          "ni de la nevera ni recién cocida"
+          "🔪",
+          "ni dura ni deshecha"
         ]
       ],
       "chipsTop": 560,
       "illus": {
-        "type": "templada"
+        "type": "pincha"
       },
       "sfx": [
         {
@@ -167,18 +168,17 @@
           "gain": 0.35
         },
         {
-          "type": "pour",
-          "at": 0.3,
-          "durFrac": 0.3,
-          "gain": 0.2
+          "type": "knife",
+          "at": 0.35,
+          "gain": 0.3
         },
         {
           "type": "ding",
-          "at": 0.82,
+          "at": 0.8,
           "gain": 0.3
         }
       ],
-      "vo": "Pélala y mézclala templada, nunca caliente: la patata se empapa y queda cremosa."
+      "vo": "Pínchala con un cuchillo: tiene que entrar, pero la patata no se rompe."
     },
     {
       "type": "step",

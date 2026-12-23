@@ -35,6 +35,7 @@ const DEFS = `
 <linearGradient id="gWater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFE2F6" stop-opacity=".95"/><stop offset="1" stop-color="#6FA9CF" stop-opacity=".9"/></linearGradient>
 <linearGradient id="gJar" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".25" stop-color="#fff" stop-opacity=".08"/><stop offset=".8" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>
 <linearGradient id="gBowl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B98A5A"/><stop offset=".35" stop-color="#E3B27A"/><stop offset=".6" stop-color="#D49F66"/><stop offset="1" stop-color="#9C6B3E"/></linearGradient>
+<linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9A56B"/><stop offset="1" stop-color="#A9743F"/></linearGradient>
 <linearGradient id="gCan" x1="0" x2="1"><stop offset="0" stop-color="#8a9198"/><stop offset=".35" stop-color="#e9edf0"/><stop offset="1" stop-color="#7a8188"/></linearGradient>`;
 
 // ---- fondo: motas cálidas muy tenues que flotan, siempre dentro del cuadro y detrás de todo ----
@@ -211,18 +212,6 @@ function zanahoria(parent, x, y, s, rot = 0) {
   mk('path', { d: 'M-134,-6 l-40,-30 M-134,-2 l-46,0 M-134,2 l-40,26', stroke: '#4E9A2E', 'stroke-width': 10, 'stroke-linecap': 'round' }, g);
   return g;
 }
-// TERMÓMETRO horizontal fría · templada · caliente (la aguja va a la zona que toca)
-function termometro(parent, x, y, w) {
-  const g = G(parent);
-  const zones = [['#5AA7E0', 'fría'], ['#F2B33D', 'templada'], ['#E2402F', 'caliente']];
-  zones.forEach(([c, l], i) => {
-    mk('rect', { x: x + i * w / 3 + 4, y, width: w / 3 - 8, height: 46, rx: 23, fill: c }, g);
-    const tx = mk('text', { x: x + i * w / 3 + w / 6, y: y + 104, 'text-anchor': 'middle', 'font-family': 'Inter', 'font-weight': 800, 'font-size': 40, fill: '#FFF6E6' }, g); tx.textContent = l;
-  });
-  const nd = G(g); mk('path', { d: 'M0,-34 L-20,-66 L20,-66Z', fill: '#FFF6E6' }, nd); mk('rect', { x: -5, y: -36, width: 10, height: 92, rx: 5, fill: '#FFF6E6' }, nd);
-  return { g, set: k => nd.setAttribute('transform', `translate(${f1(x + w * k)},${y})`) };
-}
-const copo = (parent, x, y, s) => { const g = G(parent, { transform: `translate(${x},${y}) scale(${s})` }); for (let i = 0; i < 3; i++) mk('path', { d: 'M0,-40 L0,40 M-10,-30 L0,-20 L10,-30 M-10,30 L0,20 L10,30', stroke: '#CFE8FF', 'stroke-width': 7, 'stroke-linecap': 'round', fill: 'none', transform: `rotate(${i * 60})` }, g); return g; };
 // GOTA de mayonesa (cucharada que cae)
 const pegote = (parent, s) => { const g = G(parent); mk('path', { d: `M${-40 * s},0 C${-44 * s},${-34 * s} ${-14 * s},${-50 * s} 0,${-60 * s} C${14 * s},${-50 * s} ${44 * s},${-34 * s} ${40 * s},0 C${30 * s},${22 * s} ${-30 * s},${22 * s} ${-40 * s},0Z`, fill: K.mayoLt, stroke: K.mayoDk, 'stroke-width': 3 }, g); mk('ellipse', { cx: -14 * s, cy: -24 * s, rx: 10 * s, ry: 6 * s, fill: '#fff', opacity: .85 }, g); return g; };
 
@@ -308,52 +297,6 @@ ILL.olla = (box, o) => {
   };
 };
 
-// ERROR 2: dados de patata fríos (azulados, con escarcha); el pegote de mayonesa se queda encima sin integrarse
-ILL.fria = (box, o) => {
-  const svg = page(box, DEFS), root = G(svg);
-  const cx = 540, cy = 1040, RX = 390, RY = 130, Hh = 240;
-  const B = cuenco(root, cx, cy, RX, RY, Hh);
-  mezcla(B.food, cx, cy + 20, RX - 70, RY - 40, 40, 1.1, .9, { cold: true, dry: true, noPeas: true });
-  const blob = G(B.food); const bl = pegote(blob, 2.2);
-  const spoon = cuchara(G(root), .8);
-  const flakes = [[180, 820, .9], [900, 860, .7], [230, 1250, .6], [880, 1230, .8]].map(([x, y, s]) => ({ g: copo(root, x, y, s), x, y, s }));
-  const x = marca(G(root), 540, 800, false);
-  return (lt, D, t) => {
-    appear(root, lt);
-    const kf = eBack(p(lt, D * .12, D * .25));
-    blob.setAttribute('transform', `translate(${cx},${f1(lerp(760, cy - 10, kf))})`); vis(blob, p(lt, D * .1, .2));
-    // la cuchara intenta mezclar y el pegote solo se tambalea
-    const km = p(lt, D * .4, D * .35), on = p(lt, D * .38, .2) * (1 - p(lt, D * .78, .2));
-    spoon.g.setAttribute('transform', `translate(${f1(cx + 120 + Math.sin(t * 6) * 70 * km)},${f1(cy - 40 + Math.cos(t * 6) * 18 * km)}) rotate(-20)`); vis(spoon.g, on);
-    bl.setAttribute('transform', `rotate(${f1(Math.sin(t * 6) * 6 * km)}) scale(${f1(1 + Math.sin(t * 12) * .03 * km)})`);
-    flakes.forEach((q, i) => q.g.setAttribute('transform', `translate(${q.x},${q.y}) rotate(${f1(t * 20 + i * 30)}) scale(${q.s})`));
-    showMarca(x, 540, 800, lt, D * .74);
-  };
-};
-
-// ASÍ NO FALLA 2: termómetro en «templada»; la mayonesa se funde con los dados y todo queda brillante y ligado
-ILL.templada = (box, o) => {
-  const svg = page(box, DEFS), root = G(svg);
-  const cx = 540, cy = 1110, RX = 390, RY = 130, Hh = 220;
-  const T = termometro(root, 150, 740, 780);
-  const B = cuenco(root, cx, cy, RX, RY, Hh);
-  const dry = G(B.food), wet = G(B.food);
-  mezcla(dry, cx, cy + 20, RX - 70, RY - 40, 40, 1.1, .9, { dry: true });
-  const W = mezcla(wet, cx, cy + 10, RX - 70, RY - 40, 60, 1.1, 1);
-  const blob = G(B.food); pegote(blob, 2);
-  const steam = [0, 1].map(() => mk('path', { fill: 'none', stroke: 'rgba(255,255,255,.35)', 'stroke-width': 10, 'stroke-linecap': 'round' }, root));
-  const ok = marca(G(root), 900, 1010, true);
-  return (lt, D, t) => {
-    appear(root, lt);
-    T.set(lerp(.12, .5, eInOut(p(lt, D * .08, D * .3))));
-    const kb = eBack(p(lt, D * .3, D * .15)), km = eInOut(p(lt, D * .45, D * .3));
-    blob.setAttribute('transform', `translate(${cx},${f1(lerp(900, cy - 10, kb))}) scale(${f1(lerp(1, .2, km))})`); vis(blob, p(lt, D * .28, .15) * (1 - km));
-    vis(dry, 1 - km); vis(wet, km); W.glint(t);
-    steam.forEach((e, i) => { const kk = (t * .45 + i / 2) % 1, x0 = cx - 90 + i * 180; e.setAttribute('d', `M${x0},${f1(cy - 50 - kk * 60)} q24,-26 0,-52`); vis(e, Math.sin(kk * Math.PI) * .6); });
-    showMarca(ok, 900, 1010, lt, D * .72);
-  };
-};
-
 // ERROR 3: el tarro de mayonesa entero cae de golpe; el cuenco se inunda y los dados flotan
 ILL.golpe = (box, o) => {
   const svg = page(box, DEFS), root = G(svg);
@@ -419,5 +362,76 @@ ILL.poco = (box, o) => {
     fork.setAttribute('transform', `translate(870,${f1(1210 + Math.abs(Math.sin(kfk * Math.PI * 3)) * 26)}) rotate(14)`); vis(fork, on);
     oil.forEach((d, i) => { const kk = (t * 1.3 + i / 3) % 1; d.setAttribute('cx', f1(970 - i * 6)); d.setAttribute('cy', f1(1290 + kk * 70)); vis(d, kfk > 0 && kfk < 1 ? 1 - kk : 0); });
     showMarca(ok, 860, 950, lt, D * .82);
+  };
+};
+
+// ================= RETOQUE (error 2 nuevo: cocerla de más) =================
+// PATATA cocida pelada (entera), con brillo y motas
+function pelada(parent, x, y, s) {
+  const g = G(parent, { transform: `translate(${f1(x)},${f1(y)}) scale(${f1(s)})` });
+  mk('ellipse', { cx: 0, cy: 12, rx: 92, ry: 62, fill: K.potDk }, g);
+  mk('ellipse', { cx: 0, cy: 0, rx: 92, ry: 62, fill: K.pot }, g);
+  mk('ellipse', { cx: -26, cy: -22, rx: 44, ry: 18, fill: K.potLt, opacity: .9 }, g);
+  [[-40, 14], [24, -14], [46, 22], [0, 30], [-60, -6]].forEach(([a, b]) => mk('circle', { cx: a, cy: b, r: 3.5, fill: K.potDk, opacity: .6 }, g));
+  mk('ellipse', { cx: -40, cy: -30, rx: 16, ry: 6, fill: '#fff', opacity: .6 }, g);
+  return g;
+}
+// PURÉ: montón deshecho, grumoso, con surcos
+function pure(parent, x, y, s) {
+  const g = G(parent, { transform: `translate(${f1(x)},${f1(y)}) scale(${f1(s)})` });
+  mk('ellipse', { cx: 0, cy: 26, rx: 130, ry: 30, fill: 'rgba(0,0,0,.25)' }, g);
+  mk('path', { d: 'M-130,24 C-140,-6 -100,-20 -80,-30 C-70,-56 -30,-60 -10,-50 C10,-70 50,-60 62,-38 C96,-40 128,-14 126,18 C90,40 -90,42 -130,24Z', fill: '#EED48A' }, g);
+  ['M-90,0 C-60,-16 -30,-14 -6,-4', 'M10,-24 C34,-34 56,-26 70,-12', 'M-40,18 C-10,8 30,10 60,20'].forEach(d => mk('path', { d, stroke: '#D7B866', 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round' }, g));
+  mk('ellipse', { cx: -40, cy: -34, rx: 26, ry: 8, fill: '#fff', opacity: .5 }, g);
+  return g;
+}
+// ERROR 2: la olla sigue hirviendo; las patatas (con piel) revientan, se deshacen en trozos y enturbian el agua
+ILL.pure = (box, o) => {
+  const svg = page(box, DEFS), root = G(svg);
+  const cx = 540, cy = 990, RX = 380, RY = 120, Hh = 300;
+  const P = olla(root, cx, cy, RX, RY, Hh);
+  const cloud = mk('ellipse', { cx, cy: cy + 30, rx: RX - 16, ry: RY - 10, fill: '#F4EBD0' }, P.water);
+  const pts = [[cx - 220, cy + 20, .9], [cx + 10, cy + 40, 1], [cx + 230, cy + 18, .9]];
+  const whole = pts.map(a => ({ g: patata(G(P.food), a[0], a[1], a[2]), a }));
+  const cracks = pts.map(([x, y, s]) => mk('path', { d: `M${x - 50 * s},${y - 20 * s} L${x - 10 * s},${y + 4 * s} L${x + 14 * s},${y - 16 * s} L${x + 50 * s},${y + 10 * s}`, stroke: K.potLt, 'stroke-width': 14, fill: 'none', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, P.food));
+  const mush = pts.map(([x, y, s]) => pure(G(P.food), x, y + 10, s * .8));
+  const bits = [...Array(18)].map(() => ({ e: mk('circle', { r: 6 + rnd() * 8, fill: '#F2DC8C' }, P.food), x: cx + (rnd() * 2 - 1) * 300, y: cy + 10 + rnd() * 70, ph: rnd() * 6 }));
+  const x = marca(G(root), 870, 840, false);
+  return (lt, D, t) => {
+    appear(root, lt); P.boil(t);
+    const kc = p(lt, D * .15, D * .2), kd = eInOut(p(lt, D * .35, D * .3));
+    whole.forEach((q, i) => { q.g.setAttribute('transform', `translate(${f1(q.a[0])},${f1(q.a[1] + Math.sin(t * 3 + i) * 4)}) scale(${f1(q.a[2] * (1 + .06 * kc))},${f1(q.a[2] * (1 - .25 * kd))})`); vis(q.g, 1 - kd); });
+    cracks.forEach(c => vis(c, kc * (1 - kd)));
+    mush.forEach(m => vis(m, kd));
+    bits.forEach((b, i) => { const k = p(lt, D * (.3 + i * .015), .5); b.e.setAttribute('cx', f1(b.x + Math.sin(t * 2 + b.ph) * 8)); b.e.setAttribute('cy', f1(b.y + Math.cos(t * 2 + b.ph) * 4)); vis(b.e, k); });
+    vis(cloud, kd * .75);
+    showMarca(x, 870, 840, lt, D * .72);
+  };
+};
+// ASÍ NO FALLA 2: a la izquierda la patata pasada, deshecha (✗); a la derecha la patata en su punto: el cuchillo entra
+// hasta la mitad y sale, y la patata sigue entera (✓)
+ILL.pincha = (box, o) => {
+  const svg = page(box, DEFS), root = G(svg);
+  const cy = 1180;
+  mk('ellipse', { cx: 540, cy: cy + 150, rx: 470, ry: 40, fill: 'rgba(0,0,0,.4)' }, root);
+  mk('rect', { x: 70, y: cy - 110, width: 940, height: 250, rx: 40, fill: 'url(#gWood)' }, root);
+  mk('rect', { x: 70, y: cy + 110, width: 940, height: 36, rx: 18, fill: '#9A6A38' }, root);
+  const mal = G(root); pure(mal, 260, cy - 20, 1.05);
+  const bien = G(root); pelada(bien, 720, cy - 30, 1.7);
+  const cut = mk('path', { d: `M720,${cy - 110} L720,${cy - 40}`, stroke: K.potDk, 'stroke-width': 6, 'stroke-linecap': 'round' }, root);
+  const knife = G(root);
+  knife.innerHTML = `<rect x="-14" y="-300" width="28" height="110" rx="12" fill="#2a2a2a"/><path d="M-10,-192 L-10,0 L8,-30 L14,-192Z" fill="url(#gSteel)" stroke="#6f767d" stroke-width="3"/>`;
+  const cpk = 'pk' + (++uid), cpe = mk('clipPath', { id: cpk }, svg.querySelector('defs'));
+  mk('rect', { x: 540, y: cy - 30, width: 400, height: 140 }, cpe);
+  const front = G(root, { 'clip-path': `url(#${cpk})` }); pelada(front, 720, cy - 30, 1.7);
+  const xm = marca(G(root), 260, 880, false), ok = marca(G(root), 900, 860, true);
+  return (lt, D, t) => {
+    appear(root, lt);
+    const kin = eInOut(p(lt, D * .2, D * .2)), kout = eInOut(p(lt, D * .55, D * .15));
+    const depth = 95 * kin * (1 - kout);
+    knife.setAttribute('transform', `translate(720,${f1(cy - 130 + depth)})`); vis(knife, p(lt, D * .12, .2));
+    vis(cut, kin > .9 ? 1 : 0);
+    showMarca(xm, 260, 900, lt, D * .45);
+    showMarca(ok, 900, 900, lt, D * .74);
   };
 };

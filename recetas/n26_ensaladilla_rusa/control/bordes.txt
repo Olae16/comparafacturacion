@@ -1,13 +1,13 @@
-Bordes: 40 px exteriores, un fotograma cada 0,5 s (90 fotogramas). Máximo de luminancia 35/255; fotogramas con píxeles claros (>200): 0
-t= 0.0s  max= 35  claros(>200)=0
-t= 0.5s  max= 35  claros(>200)=0
-t= 1.0s  max= 35  claros(>200)=0
-t= 1.5s  max= 35  claros(>200)=0
-t= 2.0s  max= 35  claros(>200)=0
-t= 2.5s  max= 35  claros(>200)=0
-t= 3.0s  max= 35  claros(>200)=0
-t= 3.5s  max= 35  claros(>200)=0
-t= 4.0s  max= 35  claros(>200)=0
+Bordes: 40 px exteriores, un fotograma cada 0,5 s (87 fotogramas). Máximo de luminancia 35/255; fotogramas con píxeles claros (>200): 0
+t= 0.0s  max= 33  claros(>200)=0
+t= 0.5s  max= 33  claros(>200)=0
+t= 1.0s  max= 33  claros(>200)=0
+t= 1.5s  max= 33  claros(>200)=0
+t= 2.0s  max= 33  claros(>200)=0
+t= 2.5s  max= 33  claros(>200)=0
+t= 3.0s  max= 33  claros(>200)=0
+t= 3.5s  max= 33  claros(>200)=0
+t= 4.0s  max= 33  claros(>200)=0
 t= 4.5s  max= 35  claros(>200)=0
 t= 5.0s  max= 35  claros(>200)=0
 t= 5.5s  max= 35  claros(>200)=0
@@ -63,29 +63,26 @@ t=30.0s  max= 35  claros(>200)=0
 t=30.5s  max= 35  claros(>200)=0
 t=31.0s  max= 35  claros(>200)=0
 t=31.5s  max= 35  claros(>200)=0
-t=32.0s  max= 35  claros(>200)=0
-t=32.5s  max= 33  claros(>200)=0
-t=33.0s  max= 33  claros(>200)=0
-t=33.5s  max= 33  claros(>200)=0
-t=34.0s  max= 33  claros(>200)=0
-t=34.5s  max= 33  claros(>200)=0
-t=35.0s  max= 33  claros(>200)=0
-t=35.5s  max= 33  claros(>200)=0
-t=36.0s  max= 33  claros(>200)=0
-t=36.5s  max= 33  claros(>200)=0
-t=37.0s  max= 33  claros(>200)=0
-t=37.5s  max= 33  claros(>200)=0
-t=38.0s  max= 33  claros(>200)=0
-t=38.5s  max= 33  claros(>200)=0
-t=39.0s  max= 33  claros(>200)=0
-t=39.5s  max= 33  claros(>200)=0
-t=40.0s  max= 33  claros(>200)=0
+t=32.0s  max= 33  claros(>200)=0
+t=32.5s  max= 35  claros(>200)=0
+t=33.0s  max= 35  claros(>200)=0
+t=33.5s  max= 35  claros(>200)=0
+t=34.0s  max= 35  claros(>200)=0
+t=34.5s  max= 35  claros(>200)=0
+t=35.0s  max= 35  claros(>200)=0
+t=35.5s  max= 35  claros(>200)=0
+t=36.0s  max= 35  claros(>200)=0
+t=36.5s  max= 35  claros(>200)=0
+t=37.0s  max= 35  claros(>200)=0
+t=37.5s  max= 35  claros(>200)=0
+t=38.0s  max= 35  claros(>200)=0
+t=38.5s  max= 35  claros(>200)=0
+t=39.0s  max= 35  claros(>200)=0
+t=39.5s  max= 35  claros(>200)=0
+t=40.0s  max= 35  claros(>200)=0
 t=40.5s  max= 35  claros(>200)=0
 t=41.0s  max= 35  claros(>200)=0
 t=41.5s  max= 35  claros(>200)=0
 t=42.0s  max= 35  claros(>200)=0
 t=42.5s  max= 35  claros(>200)=0
 t=43.0s  max= 35  claros(>200)=0
-t=43.5s  max= 35  claros(>200)=0
-t=44.0s  max= 35  claros(>200)=0
-t=44.5s  max= 35  claros(>200)=0
