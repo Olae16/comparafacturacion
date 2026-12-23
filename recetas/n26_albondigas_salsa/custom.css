@@ -1,0 +1,25 @@
+/* Albóndigas en salsa (n26, clásico) — estilo "cocina de pueblo de noche": verde azulado muy oscuro para que el barro
+   de la cazuela, el dorado de las albóndigas y el ámbar de la salsa salten. Títulos en DM Serif Display, cursivas en
+   azafrán claro, cifras en Inter 800. El fondo solo lleva un resplandor fijo y motas de vapor muy tenues, detrás de todo
+   y dentro del cuadro. */
+.AB{background:radial-gradient(115% 70% at 50% 60%,#1f4540 0%,#12302c 50%,#071512 100%);color:#FFF3E3;--acc:#F2B44B}
+.AB #snow{display:none}
+.AB .badge{display:inline-block;background:#C2551F;color:#FFF3E3;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.AB .title{font:400 100px/1.04 'DM Serif Display';letter-spacing:-.5px;color:#FFF3E3;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.AB .title em{font-style:italic;color:#F7C25E}
+.AB .sub{font:700 58px/1.12 Caveat;color:#FBDDB0}
+.AB .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,243,227,.1);border:2px solid rgba(247,194,94,.6);font:600 38px Inter;color:#FFF3E3;white-space:nowrap}
+.AB .chip.cta{color:#1d100a!important}
+.AB #progress div{background:rgba(255,243,227,.18)}.AB #progress i{background:#F2B44B}
+.AB #subs span.box{background:rgba(7,21,18,.9);color:#FFF3E3}.AB #subs b.on{color:#F7C25E}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.AB .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#071512;background:#FFF3E3;padding:9px 18px;border-radius:999px}
+.AB .title.hk{font-size:126px;line-height:1.0}
+.AB .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF3E3}
+.AB .sub.hk span{display:inline-block;background:#B4471A;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+.AB .title.gr{font-size:132px;line-height:1.0}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.AB .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.AB .title .n{font-size:.9em}
+.AB .chip .n{letter-spacing:-1px}
+.mota{position:absolute;border-radius:50%;background:rgba(255,236,210,.07);filter:blur(6px)}

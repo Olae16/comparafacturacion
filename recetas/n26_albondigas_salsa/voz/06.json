@@ -1,0 +1,102 @@
+{
+ "key": "87dcf85a3bb1669af43023b6acb7de5858e54016",
+ "tkey": "b59cb81919b6998ccac7ffd3362e0663bc7ad202",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "la",
+   "start": 0.255,
+   "end": 0.325
+  },
+  {
+   "w": "masa:",
+   "start": 0.372,
+   "end": 0.801
+  },
+  {
+   "w": "seiscientos",
+   "start": 0.964,
+   "end": 1.521
+  },
+  {
+   "w": "gramos",
+   "start": 1.556,
+   "end": 1.846
+  },
+  {
+   "w": "de",
+   "start": 1.892,
+   "end": 1.95
+  },
+  {
+   "w": "carne",
+   "start": 1.997,
+   "end": 2.264
+  },
+  {
+   "w": "picada,",
+   "start": 2.31,
+   "end": 2.891
+  },
+  {
+   "w": "mitad",
+   "start": 3.03,
+   "end": 3.344
+  },
+  {
+   "w": "ternera",
+   "start": 3.379,
+   "end": 3.843
+  },
+  {
+   "w": "y",
+   "start": 3.947,
+   "end": 4.005
+  },
+  {
+   "w": "mitad",
+   "start": 4.063,
+   "end": 4.354
+  },
+  {
+   "w": "cerdo,",
+   "start": 4.377,
+   "end": 4.923
+  },
+  {
+   "w": "un",
+   "start": 5.085,
+   "end": 5.201
+  },
+  {
+   "w": "huevo,",
+   "start": 5.236,
+   "end": 5.677
+  },
+  {
+   "w": "ajo,",
+   "start": 5.782,
+   "end": 6.118
+  },
+  {
+   "w": "perejil",
+   "start": 6.153,
+   "end": 6.571
+  },
+  {
+   "w": "y",
+   "start": 6.618,
+   "end": 6.641
+  },
+  {
+   "w": "sal.",
+   "start": 6.687,
+   "end": 7.338
+  }
+ ],
+ "chars": 108
+}

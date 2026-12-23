@@ -1,0 +1,42 @@
+{
+ "key": "42c0e7400726845f1fa7cf34add3e2e6868b3403",
+ "tkey": "bb5a4f1ccd6cf0bdb9091a4ee89bec219170b8b9",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "ahora,",
+   "start": 0.139,
+   "end": 0.43
+  },
+  {
+   "w": "lo",
+   "start": 0.453,
+   "end": 0.534
+  },
+  {
+   "w": "que",
+   "start": 0.58,
+   "end": 0.65
+  },
+  {
+   "w": "lo",
+   "start": 0.685,
+   "end": 0.755
+  },
+  {
+   "w": "cambia",
+   "start": 0.789,
+   "end": 1.08
+  },
+  {
+   "w": "todo.",
+   "start": 1.126,
+   "end": 1.858
+  }
+ ],
+ "chars": 31
+}

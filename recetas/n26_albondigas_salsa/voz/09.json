@@ -1,0 +1,72 @@
+{
+ "key": "79b9497b5dee74d0de9bb6e11fac703511ef6550",
+ "tkey": "4bdda8a92f64eda99b6c8bf1b87e03468168815f",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "pan",
+   "start": 0.232,
+   "end": 0.36
+  },
+  {
+   "w": "mojado",
+   "start": 0.418,
+   "end": 0.72
+  },
+  {
+   "w": "mantiene",
+   "start": 0.766,
+   "end": 1.161
+  },
+  {
+   "w": "la",
+   "start": 1.196,
+   "end": 1.265
+  },
+  {
+   "w": "masa",
+   "start": 1.312,
+   "end": 1.509
+  },
+  {
+   "w": "jugosa",
+   "start": 1.567,
+   "end": 1.939
+  },
+  {
+   "w": "y",
+   "start": 1.997,
+   "end": 2.02
+  },
+  {
+   "w": "esponjosa:",
+   "start": 2.055,
+   "end": 2.786
+  },
+  {
+   "w": "por",
+   "start": 3.077,
+   "end": 3.228
+  },
+  {
+   "w": "eso",
+   "start": 3.286,
+   "end": 3.425
+  },
+  {
+   "w": "quedan",
+   "start": 3.471,
+   "end": 3.68
+  },
+  {
+   "w": "tiernas.",
+   "start": 3.727,
+   "end": 4.598
+  }
+ ],
+ "chars": 74
+}
