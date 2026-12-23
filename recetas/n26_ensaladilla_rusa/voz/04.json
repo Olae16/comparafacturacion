@@ -1,0 +1,62 @@
+{
+ "key": "4782dc31fdc3fad778d259f842efc5b9e4a23e50",
+ "tkey": "b35bad1bb87d91e271603b59d7ec53c445ce9f80",
+ "words": [
+  {
+   "w": "Dos:",
+   "start": 0.0,
+   "end": 0.476
+  },
+  {
+   "w": "mezclar",
+   "start": 0.824,
+   "end": 1.254
+  },
+  {
+   "w": "la",
+   "start": 1.324,
+   "end": 1.393
+  },
+  {
+   "w": "patata",
+   "start": 1.451,
+   "end": 1.811
+  },
+  {
+   "w": "ya",
+   "start": 1.869,
+   "end": 1.95
+  },
+  {
+   "w": "fría.",
+   "start": 2.009,
+   "end": 2.473
+  },
+  {
+   "w": "Fría,",
+   "start": 2.879,
+   "end": 3.32
+  },
+  {
+   "w": "absorbe",
+   "start": 3.39,
+   "end": 3.82
+  },
+  {
+   "w": "peor",
+   "start": 3.878,
+   "end": 4.11
+  },
+  {
+   "w": "la",
+   "start": 4.168,
+   "end": 4.214
+  },
+  {
+   "w": "mayonesa.",
+   "start": 4.261,
+   "end": 5.294
+  }
+ ],
+ "chars": 63
+}

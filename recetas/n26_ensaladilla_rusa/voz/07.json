@@ -1,0 +1,82 @@
+{
+ "key": "59ed5d7bd76f096cc40ac1b118d96d211e0b2610",
+ "tkey": "f3f29d3bdffcf82d2abf8e8dfaca3ec14307e96a",
+ "words": [
+  {
+   "w": "Ponla",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "poco",
+   "start": 0.337,
+   "end": 0.534
+  },
+  {
+   "w": "a",
+   "start": 0.557,
+   "end": 0.58
+  },
+  {
+   "w": "poco,",
+   "start": 0.615,
+   "end": 0.987
+  },
+  {
+   "w": "unos",
+   "start": 1.068,
+   "end": 1.265
+  },
+  {
+   "w": "ciento",
+   "start": 1.289,
+   "end": 1.556
+  },
+  {
+   "w": "cincuenta",
+   "start": 1.591,
+   "end": 1.997
+  },
+  {
+   "w": "gramos",
+   "start": 2.043,
+   "end": 2.322
+  },
+  {
+   "w": "para",
+   "start": 2.368,
+   "end": 2.531
+  },
+  {
+   "w": "cuatro,",
+   "start": 2.577,
+   "end": 3.053
+  },
+  {
+   "w": "y",
+   "start": 3.402,
+   "end": 3.46
+  },
+  {
+   "w": "escurre",
+   "start": 3.518,
+   "end": 3.878
+  },
+  {
+   "w": "bien",
+   "start": 3.924,
+   "end": 4.075
+  },
+  {
+   "w": "el",
+   "start": 4.122,
+   "end": 4.18
+  },
+  {
+   "w": "atún.",
+   "start": 4.238,
+   "end": 5.062
+  }
+ ],
+ "chars": 84
+}

@@ -1,0 +1,77 @@
+{
+ "key": "efad00b99d968ee5c6e270f09d1a09a21407e402",
+ "tkey": "bf6ad2bc0ad70f60b4e3978ce3c0153393d3d786",
+ "words": [
+  {
+   "w": "Uno:",
+   "start": 0.0,
+   "end": 0.488
+  },
+  {
+   "w": "pelar",
+   "start": 0.673,
+   "end": 0.975
+  },
+  {
+   "w": "y",
+   "start": 1.022,
+   "end": 1.045
+  },
+  {
+   "w": "trocear",
+   "start": 1.091,
+   "end": 1.428
+  },
+  {
+   "w": "la",
+   "start": 1.486,
+   "end": 1.556
+  },
+  {
+   "w": "patata",
+   "start": 1.602,
+   "end": 1.962
+  },
+  {
+   "w": "antes",
+   "start": 2.032,
+   "end": 2.334
+  },
+  {
+   "w": "de",
+   "start": 2.368,
+   "end": 2.415
+  },
+  {
+   "w": "cocerla.",
+   "start": 2.473,
+   "end": 2.984
+  },
+  {
+   "w": "Chupa",
+   "start": 3.17,
+   "end": 3.564
+  },
+  {
+   "w": "agua",
+   "start": 3.587,
+   "end": 3.901
+  },
+  {
+   "w": "y",
+   "start": 3.971,
+   "end": 4.052
+  },
+  {
+   "w": "queda",
+   "start": 4.156,
+   "end": 4.377
+  },
+  {
+   "w": "aguada.",
+   "start": 4.4,
+   "end": 5.155
+  }
+ ],
+ "chars": 75
+}

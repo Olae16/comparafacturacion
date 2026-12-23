@@ -1,0 +1,283 @@
+{
+  "slug": "n26_ensaladilla_rusa",
+  "extra": true,
+  "name": "Ensaladilla rusa",
+  "theme": "ER",
+  "timing": {
+    "lead": 0.1,
+    "tail": 0.15,
+    "hookLead": 0.0,
+    "endTail": 1.4
+  },
+  "voice": {
+    "id": "yiWEefwu5z3DQCM79clN",
+    "name": "Laura López",
+    "settings": {
+      "stability": 0.45,
+      "style": 0.3,
+      "speed": 1.1
+    }
+  },
+  "music": {
+    "transpose": 0,
+    "bpm": 104,
+    "timbre": "marimba",
+    "bells": 0.15,
+    "pad": 0.5,
+    "volume": 0.2
+  },
+  "scenes": [
+    {
+      "type": "gancho",
+      "badge": "Recetas de Navidad",
+      "title": "<span class='n'>3</span> errores<br>*que la estropean*",
+      "sub": "ensaladilla rusa",
+      "illus": {
+        "type": "fuente",
+        "mode": "hook"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "clink",
+          "t": 0.05,
+          "gain": 0.25
+        },
+        {
+          "type": "pop",
+          "t": 1.2,
+          "gain": 0.2
+        }
+      ],
+      "vo": "Ensaladilla rusa cremosa, como la de bar: tres errores que la estropean."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Error <span class='n'>1</span>",
+      "title": "Pelarla<br>*antes de cocerla*",
+      "titleSize": 96,
+      "illus": {
+        "type": "aguada"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "boil",
+          "at": 0.1,
+          "durFrac": 0.7,
+          "gain": 0.22
+        },
+        {
+          "type": "pop",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Uno: pelar y trocear la patata antes de cocerla. Chupa agua y queda aguada."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Así no falla",
+      "title": "Entera<br>*y con piel*",
+      "titleSize": 104,
+      "chips": [
+        [
+          "🥔",
+          "<span class='n'>3</span>&nbsp;patatas · <span class='n'>2</span>&nbsp;zanahorias · para <span class='n'>4</span>"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "olla"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "boil",
+          "at": 0.05,
+          "durFrac": 0.85,
+          "gain": 0.2
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Cuécela entera y con piel, junto a la zanahoria, hasta que un palillo entre sin esfuerzo."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Error <span class='n'>2</span>",
+      "title": "Mezclarla<br>*ya fría*",
+      "titleSize": 104,
+      "illus": {
+        "type": "fria"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "ice",
+          "at": 0.25,
+          "gain": 0.25
+        },
+        {
+          "type": "pop",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Dos: mezclar la patata ya fría. Fría, absorbe peor la mayonesa."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Así no falla",
+      "title": "Templada,<br>*nunca caliente*",
+      "titleSize": 100,
+      "chips": [
+        [
+          "🌡️",
+          "ni de la nevera ni recién cocida"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "templada"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pour",
+          "at": 0.3,
+          "durFrac": 0.3,
+          "gain": 0.2
+        },
+        {
+          "type": "ding",
+          "at": 0.82,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Pélala y mézclala templada, nunca caliente: la patata se empapa y queda cremosa."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Error <span class='n'>3</span>",
+      "title": "Toda la mayonesa<br>*de golpe*",
+      "titleSize": 92,
+      "illus": {
+        "type": "golpe"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.4
+        },
+        {
+          "type": "splash",
+          "at": 0.3,
+          "gain": 0.3
+        },
+        {
+          "type": "pop",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Tres: echar toda la mayonesa de golpe. Acaba flotando en salsa y tapa todo lo demás."
+    },
+    {
+      "type": "step",
+      "trick": true,
+      "badge": "Así no falla",
+      "title": "Poco<br>*a poco*",
+      "titleSize": 108,
+      "chips": [
+        [
+          "🥄",
+          "<span class='n'>150</span>&nbsp;g para <span class='n'>4</span> · atún escurrido"
+        ]
+      ],
+      "chipsTop": 560,
+      "illus": {
+        "type": "poco"
+      },
+      "sfx": [
+        {
+          "type": "whoosh",
+          "t": 0,
+          "gain": 0.35
+        },
+        {
+          "type": "pop",
+          "at": 0.2,
+          "gain": 0.22
+        },
+        {
+          "type": "pop",
+          "at": 0.38,
+          "gain": 0.22
+        },
+        {
+          "type": "pop",
+          "at": 0.56,
+          "gain": 0.22
+        },
+        {
+          "type": "ding",
+          "at": 0.85,
+          "gain": 0.3
+        }
+      ],
+      "vo": "Ponla poco a poco, unos ciento cincuenta gramos para cuatro, y escurre bien el atún."
+    },
+    {
+      "type": "cierre",
+      "title": "¿Con guisantes<br>*o sin guisantes?*",
+      "chip": [
+        "🔖",
+        "Cantidades en la descripción"
+      ],
+      "illus": {
+        "type": "fuente",
+        "mode": "fin"
+      },
+      "subs": false,
+      "sfx": [
+        {
+          "type": "clink",
+          "t": 0.3,
+          "gain": 0.3
+        },
+        {
+          "type": "ding",
+          "at": 0.8,
+          "gain": 0.35
+        }
+      ],
+      "vo": "Y tú, ¿con guisantes o sin guisantes? Las cantidades, en la descripción."
+    }
+  ]
+}

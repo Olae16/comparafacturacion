@@ -1,0 +1,67 @@
+{
+ "key": "7729646da01d2a0de658593cb363d497ef88ded9",
+ "tkey": "f019e65ff550c210dc49298c492a56fd5e7383c7",
+ "words": [
+  {
+   "w": "Ensaladilla",
+   "start": 0.0,
+   "end": 0.662
+  },
+  {
+   "w": "rusa",
+   "start": 0.72,
+   "end": 0.94
+  },
+  {
+   "w": "cremosa,",
+   "start": 0.975,
+   "end": 1.486
+  },
+  {
+   "w": "como",
+   "start": 1.521,
+   "end": 1.718
+  },
+  {
+   "w": "la",
+   "start": 1.753,
+   "end": 1.823
+  },
+  {
+   "w": "de",
+   "start": 1.869,
+   "end": 1.927
+  },
+  {
+   "w": "bar:",
+   "start": 1.974,
+   "end": 2.322
+  },
+  {
+   "w": "tres",
+   "start": 2.577,
+   "end": 2.798
+  },
+  {
+   "w": "errores",
+   "start": 2.856,
+   "end": 3.17
+  },
+  {
+   "w": "que",
+   "start": 3.216,
+   "end": 3.286
+  },
+  {
+   "w": "la",
+   "start": 3.32,
+   "end": 3.39
+  },
+  {
+   "w": "estropean.",
+   "start": 3.413,
+   "end": 4.319
+  }
+ ],
+ "chars": 72
+}
