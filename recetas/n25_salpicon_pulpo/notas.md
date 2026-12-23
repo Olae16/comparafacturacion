@@ -55,7 +55,7 @@ dados iguales, dos cucharadas comparadas (trozos desiguales ✕ / todo igual ✓
 1 de vinagre y un tenedor que lo bate, nevera con el cuenco tapado y reloj 0 → 30 min. Cifras en Inter 800 (títulos,
 chips, báscula, «3» y «1» del vaso, reloj), legibles a 300 px (`control/hoja_300px.jpg`). Nada animado pasa por encima de
 un texto.
-- Bordes: 86 fotogramas (uno cada 0,5 s), máximo de luminancia en los 40 px exteriores = **38/255**, ningún píxel claro
+- Bordes: 85 fotogramas (uno cada 0,5 s), máximo de luminancia en los 40 px exteriores = **38/255**, ningún píxel claro
   (`control/bordes.txt`, `control/bordes_cada_0.5s.jpg`). En el primer pase el mango de la cuchara del gancho llegaba a
   x≈1044: acorté el mango antes del render final.
 
