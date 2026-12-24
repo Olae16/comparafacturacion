@@ -1,0 +1,62 @@
+{
+ "key": "ce8f39252f6afcbd5fae8f3ed75e264a75a92c4f",
+ "tkey": "3411d468e6cc692ce07a58f64be10f8befd8fc5d",
+ "words": [
+  {
+   "w": "Pide",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "mil",
+   "start": 0.36,
+   "end": 0.511
+  },
+  {
+   "w": "doscientos",
+   "start": 0.569,
+   "end": 1.033
+  },
+  {
+   "w": "gramos",
+   "start": 1.068,
+   "end": 1.358
+  },
+  {
+   "w": "de",
+   "start": 1.405,
+   "end": 1.463
+  },
+  {
+   "w": "redondo,",
+   "start": 1.521,
+   "end": 2.101
+  },
+  {
+   "w": "abierto",
+   "start": 2.287,
+   "end": 2.694
+  },
+  {
+   "w": "en",
+   "start": 2.717,
+   "end": 2.763
+  },
+  {
+   "w": "una",
+   "start": 2.821,
+   "end": 2.937
+  },
+  {
+   "w": "sola",
+   "start": 2.995,
+   "end": 3.204
+  },
+  {
+   "w": "pieza.",
+   "start": 3.251,
+   "end": 4.133
+  }
+ ],
+ "chars": 65
+}

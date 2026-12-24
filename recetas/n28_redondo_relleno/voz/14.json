@@ -1,0 +1,62 @@
+{
+ "key": "dfdc2e138afd42344c6df9bfaa11fb8d30db79d1",
+ "tkey": "d291963348e2d2feb0b2ccef22ec195a41aa753d",
+ "words": [
+  {
+   "w": "Quita",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "el",
+   "start": 0.325,
+   "end": 0.383
+  },
+  {
+   "w": "hilo",
+   "start": 0.43,
+   "end": 0.697
+  },
+  {
+   "w": "y",
+   "start": 0.836,
+   "end": 0.906
+  },
+  {
+   "w": "corta",
+   "start": 0.975,
+   "end": 1.207
+  },
+  {
+   "w": "rodajas",
+   "start": 1.254,
+   "end": 1.637
+  },
+  {
+   "w": "de",
+   "start": 1.683,
+   "end": 1.73
+  },
+  {
+   "w": "un",
+   "start": 1.788,
+   "end": 1.858
+  },
+  {
+   "w": "dedo",
+   "start": 1.916,
+   "end": 2.101
+  },
+  {
+   "w": "de",
+   "start": 2.148,
+   "end": 2.206
+  },
+  {
+   "w": "grosor.",
+   "start": 2.241,
+   "end": 3.065
+  }
+ ],
+ "chars": 51
+}

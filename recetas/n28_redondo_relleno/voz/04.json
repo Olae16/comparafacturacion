@@ -1,0 +1,67 @@
+{
+ "key": "ea3615f21c8602a5ae3069faaf9094bf132f8403",
+ "tkey": "8ab65f33d9e42ca4be2bc54eaff2c09d677084b1",
+ "words": [
+  {
+   "w": "Cúbrelo",
+   "start": 0.0,
+   "end": 0.453
+  },
+  {
+   "w": "con",
+   "start": 0.499,
+   "end": 0.639
+  },
+  {
+   "w": "cien",
+   "start": 0.685,
+   "end": 0.882
+  },
+  {
+   "w": "gramos",
+   "start": 0.929,
+   "end": 1.231
+  },
+  {
+   "w": "de",
+   "start": 1.277,
+   "end": 1.335
+  },
+  {
+   "w": "jamón",
+   "start": 1.37,
+   "end": 1.614
+  },
+  {
+   "w": "serrano,",
+   "start": 1.66,
+   "end": 2.183
+  },
+  {
+   "w": "piquillos",
+   "start": 2.206,
+   "end": 2.775
+  },
+  {
+   "w": "y",
+   "start": 2.879,
+   "end": 2.914
+  },
+  {
+   "w": "dos",
+   "start": 2.972,
+   "end": 3.1
+  },
+  {
+   "w": "huevos",
+   "start": 3.146,
+   "end": 3.413
+  },
+  {
+   "w": "cocidos.",
+   "start": 3.471,
+   "end": 4.272
+  }
+ ],
+ "chars": 73
+}

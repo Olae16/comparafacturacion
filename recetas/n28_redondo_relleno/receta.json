@@ -1,0 +1,581 @@
+{
+ "slug": "n28_redondo_relleno",
+ "extra": true,
+ "name": "Redondo de ternera relleno",
+ "theme": "RR",
+ "timing": {
+  "lead": 0.15,
+  "tail": 0.4,
+  "hookLead": 0.0,
+  "endTail": 0.6
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -2,
+  "bpm": 96,
+  "timbre": "pluck",
+  "bells": 0.2,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Redondo relleno,<br>*jugoso de verdad*",
+   "sub": "el truco no está en el relleno",
+   "illus": {
+    "type": "plato",
+    "mode": "hook"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0.0,
+     "dur": 3.2,
+     "gain": 0.14
+    },
+    {
+     "type": "pour",
+     "t": 0.15,
+     "dur": 1.1,
+     "gain": 0.2
+    },
+    {
+     "type": "whoosh",
+     "t": 1.25,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "t": 1.45,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Redondo de ternera relleno, jugoso de verdad. Y el truco no está en el relleno."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El error",
+   "title": "Alargar el horno…<br>*y queda seco*",
+   "titleSize": 92,
+   "illus": {
+    "type": "seco"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "ding",
+     "at": 0.35,
+     "gain": 0.25
+    },
+    {
+     "type": "knife",
+     "at": 0.62,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.35
+    }
+   ],
+   "vo": "El error: alargar el horno para que se dore. El redondo es magro y se seca."
+  },
+  {
+   "type": "step",
+   "title": "La carne,<br>*abierta*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🥩",
+     "<span class='n'>1.200</span>&nbsp;g de redondo · en una pieza"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "abierta"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "at": 0.45,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Pide mil doscientos gramos de redondo, abierto en una sola pieza."
+  },
+  {
+   "type": "step",
+   "title": "El relleno",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🍖",
+     "<span class='n'>100</span>&nbsp;g de jamón serrano"
+    ],
+    [
+     "🥚",
+     "piquillos · <span class='n'>2</span>&nbsp;huevos cocidos"
+    ]
+   ],
+   "chipsTop": 540,
+   "illus": {
+    "type": "relleno"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "type": "pop",
+     "at": 0.32,
+     "gain": 0.22
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.22
+    },
+    {
+     "type": "pop",
+     "at": 0.62,
+     "gain": 0.22
+    },
+    {
+     "type": "pop",
+     "at": 0.74,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Cúbrelo con cien gramos de jamón serrano, piquillos y dos huevos cocidos."
+  },
+  {
+   "type": "step",
+   "title": "Enrollar<br>*y atar*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🧵",
+     "firme, sin que se salga"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "atar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "at": 0.25,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.55,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.65,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.75,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Enróllalo firme, sin que se salga el relleno, y átalo con hilo de cocina."
+  },
+  {
+   "type": "step",
+   "title": "Dorar<br>*en la cazuela*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🔥",
+     "por todos lados"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "dorar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.08,
+     "durFrac": 0.85,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Dóralo bien en la cazuela, por todos lados: el dorado se hace aquí, no en el horno."
+  },
+  {
+   "type": "step",
+   "title": "La base<br>*de la salsa*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "🧅",
+     "<span class='n'>1</span>&nbsp;cebolla · <span class='n'>1</span>&nbsp;zanahoria · <span class='n'>2</span>&nbsp;ajos"
+    ],
+    [
+     "🍷",
+     "<span class='n'>100</span>&nbsp;ml de vino · <span class='n'>250</span>&nbsp;ml de caldo"
+    ]
+   ],
+   "chipsTop": 540,
+   "illus": {
+    "type": "base"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "durFrac": 0.35,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "at": 0.5,
+     "durFrac": 0.18,
+     "gain": 0.28
+    },
+    {
+     "type": "pour",
+     "at": 0.72,
+     "durFrac": 0.18,
+     "gain": 0.25
+    }
+   ],
+   "vo": "En la misma cazuela, una cebolla, una zanahoria y dos ajos. Cien mililitros de vino blanco y doscientos cincuenta mililitros de caldo."
+  },
+  {
+   "type": "giro",
+   "title": "Y ahora…<br>*lo que lo<br>deja jugoso*",
+   "illus": {
+    "type": "plato",
+    "mode": "giro"
+   },
+   "subs": false,
+   "minDur": 2.2,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y ahora, lo que lo deja jugoso."
+  },
+  {
+   "type": "step",
+   "title": "<span class='n'>180 °C</span><br>*y tapado*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "⏱️",
+     "<span class='n'>1</span>&nbsp;h, más o menos · caldo en el fondo"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "horno"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Al horno, a ciento ochenta grados, tapado, con el caldo solo en el fondo. Una hora, más o menos."
+  },
+  {
+   "type": "step",
+   "title": "<span class='n'>74 °C</span><br>*en el centro*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🌡️",
+     "termómetro hasta el relleno"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "termo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.3,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.82,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Sin alargarlo. Pincha el termómetro hasta el centro del relleno: a setenta y cuatro grados, está."
+  },
+  {
+   "type": "step",
+   "title": "<span class='n'>10 min</span><br>*de reposo*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🧻",
+     "tapado · con el hilo puesto"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "reposo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "at": 0.25,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y antes de cortar, diez minutos de reposo, tapado y con el hilo puesto: así no se desmonta."
+  },
+  {
+   "type": "compartir",
+   "title": "Mándaselo a quien<br>*cocina en Nochevieja<br>en tu casa*",
+   "illus": {
+    "type": "compartir"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Mándaselo a quien cocina en Nochevieja en tu casa."
+  },
+  {
+   "type": "step",
+   "title": "La salsa",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🥄",
+     "verduras y jugo, triturados"
+    ]
+   ],
+   "chipsTop": 540,
+   "illus": {
+    "type": "salsa"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.15,
+     "durFrac": 0.7,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Tritura las verduras con el jugo: esa es la salsa."
+  },
+  {
+   "type": "step",
+   "title": "Rodajas<br>*de un dedo*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🔪",
+     "quita el hilo antes"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "corte"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.35,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "at": 0.6,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "at": 0.82,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Quita el hilo y corta rodajas de un dedo de grosor."
+  },
+  {
+   "type": "cierre",
+   "title": "Jugoso…<br>*hasta el centro*",
+   "illus": {
+    "type": "plato",
+    "mode": "fin"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0.2,
+     "dur": 1.2,
+     "gain": 0.18
+    },
+    {
+     "type": "ding",
+     "at": 0.75,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Jugoso hasta el centro, y con salsa para mojar pan."
+  },
+  {
+   "type": "captura",
+   "title": "Haz captura",
+   "items": [
+    [
+     "🥩",
+     "<span class='n'>1.200</span>&nbsp;g de redondo, abierto"
+    ],
+    [
+     "🍖",
+     "<span class='n'>100</span>&nbsp;g de jamón serrano"
+    ],
+    [
+     "🥚",
+     "<span class='n'>2</span>&nbsp;huevos cocidos · piquillos"
+    ],
+    [
+     "🧅",
+     "<span class='n'>1</span>&nbsp;cebolla · <span class='n'>1</span>&nbsp;zanahoria · <span class='n'>2</span>&nbsp;ajos"
+    ],
+    [
+     "🍷",
+     "<span class='n'>100</span>&nbsp;ml de vino blanco"
+    ],
+    [
+     "🥣",
+     "<span class='n'>250</span>&nbsp;ml de caldo"
+    ]
+   ],
+   "foot": "Horno <span class='n'>180 °C</span>, tapado · <span class='n'>1</span>&nbsp;h · <span class='n'>74 °C</span> dentro · <span class='n'>10 min</span> de reposo",
+   "subs": false,
+   "minDur": 3.6,
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.05,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Haz captura: aquí tienes todo."
+  }
+ ]
+}

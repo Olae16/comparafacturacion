@@ -1,0 +1,57 @@
+{
+ "key": "9ff831cbce7026e929ccf69015781129be071cb9",
+ "tkey": "35637dbe1bbaaedc4319188819df949a57efdc7a",
+ "words": [
+  {
+   "w": "Jugoso",
+   "start": 0.0,
+   "end": 0.511
+  },
+  {
+   "w": "hasta",
+   "start": 0.546,
+   "end": 0.755
+  },
+  {
+   "w": "el",
+   "start": 0.778,
+   "end": 0.836
+  },
+  {
+   "w": "centro,",
+   "start": 0.882,
+   "end": 1.44
+  },
+  {
+   "w": "y",
+   "start": 1.602,
+   "end": 1.66
+  },
+  {
+   "w": "con",
+   "start": 1.741,
+   "end": 1.858
+  },
+  {
+   "w": "salsa",
+   "start": 1.916,
+   "end": 2.171
+  },
+  {
+   "w": "para",
+   "start": 2.218,
+   "end": 2.357
+  },
+  {
+   "w": "mojar",
+   "start": 2.403,
+   "end": 2.635
+  },
+  {
+   "w": "pan.",
+   "start": 2.694,
+   "end": 3.529
+  }
+ ],
+ "chars": 51
+}
