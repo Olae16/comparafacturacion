@@ -1,0 +1,24 @@
+/* Pastel de atún frío (n29, clásico) — estilo «mesa de domingo»: azul tinta profundo para que el blanco de la mayonesa,
+   el rosa del relleno de atún con tomate, el rojo del pimiento y el verde de la lechuga salten. Títulos en Fraunces,
+   cursivas en amarillo yema, cifras en Inter 800. */
+.PA{background:radial-gradient(115% 70% at 50% 60%,#24406a 0%,#142a4a 50%,#081427 100%);color:#FFF8EC;--acc:#FFCB4C}
+.PA #snow{display:none}
+.PA .badge{display:inline-block;background:#C8372B;color:#FFF8EC;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.PA .badge.ok{background:#2E8B57}
+.PA .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.PA .title em{font-style:italic;font-weight:600;color:#FFCB4C}
+.PA .sub{font:700 58px/1.12 Caveat;color:#FFE2A8}
+.PA .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,248,236,.1);border:2px solid rgba(255,203,76,.6);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.PA .chip.cta{background:#FFCB4C;border-color:#FFCB4C;color:#1b1206!important;font-weight:800}
+.PA #progress{display:none}
+.PA #subs span.box{background:rgba(8,20,39,.9);color:#FFF8EC}.PA #subs b.on{color:#FFCB4C}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.PA .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#081427;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.PA .title.hk{font-size:104px;line-height:1.0}
+.PA .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF8EC}
+.PA .sub.hk span{display:inline-block;background:#C8372B;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.PA .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.PA .title .n{font-size:.9em}
+.PA .chip .n{letter-spacing:-1px}
+.mota{position:absolute;border-radius:50%;background:rgba(255,203,76,.06)}

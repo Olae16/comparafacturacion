@@ -1,0 +1,32 @@
+{
+ "key": "b10d17b07f6dd41b14e48e527275bcd7649f47a8",
+ "tkey": "db8f4c8d5a181cc9229e0135b1131223b16f986d",
+ "words": [
+  {
+   "w": "Las",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "cantidades,",
+   "start": 0.197,
+   "end": 0.848
+  },
+  {
+   "w": "en",
+   "start": 0.917,
+   "end": 0.998
+  },
+  {
+   "w": "la",
+   "start": 1.045,
+   "end": 1.103
+  },
+  {
+   "w": "descripción.",
+   "start": 1.149,
+   "end": 1.997
+  }
+ ],
+ "chars": 34
+}

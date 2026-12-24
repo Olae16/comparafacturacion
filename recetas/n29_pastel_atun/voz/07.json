@@ -1,0 +1,72 @@
+{
+ "key": "16f41f41e46865506a82ee5ea10270ea96dea4bc",
+ "tkey": "1fcee41d8b150994a4feb8fcfd2e64a9cec2189b",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "como",
+   "start": 0.151,
+   "end": 0.325
+  },
+  {
+   "w": "lleva",
+   "start": 0.36,
+   "end": 0.546
+  },
+  {
+   "w": "mayonesa,",
+   "start": 0.604,
+   "end": 1.265
+  },
+  {
+   "w": "siempre",
+   "start": 1.451,
+   "end": 1.776
+  },
+  {
+   "w": "a",
+   "start": 1.8,
+   "end": 1.823
+  },
+  {
+   "w": "la",
+   "start": 1.858,
+   "end": 1.927
+  },
+  {
+   "w": "nevera",
+   "start": 1.974,
+   "end": 2.322
+  },
+  {
+   "w": "hasta",
+   "start": 2.426,
+   "end": 2.67
+  },
+  {
+   "w": "el",
+   "start": 2.694,
+   "end": 2.74
+  },
+  {
+   "w": "momento",
+   "start": 2.798,
+   "end": 3.135
+  },
+  {
+   "w": "de",
+   "start": 3.181,
+   "end": 3.228
+  },
+  {
+   "w": "servir.",
+   "start": 3.274,
+   "end": 4.133
+  }
+ ],
+ "chars": 70
+}

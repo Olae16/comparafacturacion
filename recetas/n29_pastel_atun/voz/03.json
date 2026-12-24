@@ -1,0 +1,62 @@
+{
+ "key": "c9d590ad2348b439ee669a20c18f335ade9fadbe",
+ "tkey": "7ed3033cbde57f81fc1a1e9dcc16719757765d02",
+ "words": [
+  {
+   "w": "Mézclalo",
+   "start": 0.0,
+   "end": 0.476
+  },
+  {
+   "w": "con",
+   "start": 0.511,
+   "end": 0.615
+  },
+  {
+   "w": "tomate",
+   "start": 0.662,
+   "end": 0.94
+  },
+  {
+   "w": "frito,",
+   "start": 0.987,
+   "end": 1.533
+  },
+  {
+   "w": "dos",
+   "start": 1.695,
+   "end": 1.846
+  },
+  {
+   "w": "huevos",
+   "start": 1.904,
+   "end": 2.183
+  },
+  {
+   "w": "cocidos",
+   "start": 2.241,
+   "end": 2.589
+  },
+  {
+   "w": "picados",
+   "start": 2.647,
+   "end": 3.042
+  },
+  {
+   "w": "y",
+   "start": 3.1,
+   "end": 3.123
+  },
+  {
+   "w": "unas",
+   "start": 3.17,
+   "end": 3.332
+  },
+  {
+   "w": "aceitunas.",
+   "start": 3.39,
+   "end": 4.737
+  }
+ ],
+ "chars": 71
+}

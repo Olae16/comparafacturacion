@@ -1,0 +1,62 @@
+{
+ "key": "48195ac689030fdf8f1bb670d822c30a8f266d37",
+ "tkey": "af95280a490154310581d56dbcf465c11e13a716",
+ "words": [
+  {
+   "w": "Desmolda,",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "w": "cúbrelo",
+   "start": 0.789,
+   "end": 1.207
+  },
+  {
+   "w": "de",
+   "start": 1.254,
+   "end": 1.312
+  },
+  {
+   "w": "mayonesa",
+   "start": 1.358,
+   "end": 1.95
+  },
+  {
+   "w": "y",
+   "start": 2.206,
+   "end": 2.276
+  },
+  {
+   "w": "decora",
+   "start": 2.345,
+   "end": 2.682
+  },
+  {
+   "w": "con",
+   "start": 2.728,
+   "end": 2.856
+  },
+  {
+   "w": "huevo,",
+   "start": 2.914,
+   "end": 3.355
+  },
+  {
+   "w": "pimiento",
+   "start": 3.46,
+   "end": 4.098
+  },
+  {
+   "w": "y",
+   "start": 4.238,
+   "end": 4.284
+  },
+  {
+   "w": "aceitunas.",
+   "start": 4.342,
+   "end": 5.526
+  }
+ ],
+ "chars": 71
+}
