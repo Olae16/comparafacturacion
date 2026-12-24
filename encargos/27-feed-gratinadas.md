@@ -2,7 +2,7 @@
 
 variación: 2 · manos en el fotograma 0 · petición: GUARDAR
 
-Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España, el 64 % mayor de 55 años): **Patatas gratinadas de guarnición**, formato corto. Sale el 2026-12-27 a las 13:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n27_patatas_gratinadas/`.
+Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España): **Patatas gratinadas de guarnición**, formato corto. Sale el 2026-12-27 a las 13:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n27_patatas_gratinadas/`.
 
 FORMATO
 - CORTO: de 40 a 50 s, con 100–125 palabras.

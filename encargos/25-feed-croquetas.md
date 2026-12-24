@@ -2,7 +2,7 @@
 
 variación: 4 · pregunta de gancho · petición: COMPARTIR
 
-Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España, el 64 % mayor de 55 años): **Croquetas de Martín Berasategui con el jamón que sobra**, formato LARGO. Sale el 2026-12-25 a las 20:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n25_croquetas_berasategui/`.
+Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España): **Croquetas de Martín Berasategui con el jamón que sobra**, formato LARGO. Sale el 2026-12-25 a las 20:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n25_croquetas_berasategui/`.
 
 FORMATO
 - LARGO (orden del dueño, 22 dic 22:22Z: 8 largos en la tanda).

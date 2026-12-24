@@ -2,7 +2,7 @@
 
 variación: clásico · petición: ninguna (clásico)
 
-Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España, el 64 % mayor de 55 años): **Albóndigas en salsa**, formato LARGO. Sale el 2026-12-26 a las 13:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n26_albondigas_salsa/`.
+Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España): **Albóndigas en salsa**, formato LARGO. Sale el 2026-12-26 a las 13:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n26_albondigas_salsa/`.
 
 FORMATO
 - LARGO: 75–95 s si la receta lo permite (máximo 120), sin relleno.

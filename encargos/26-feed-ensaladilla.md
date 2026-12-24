@@ -2,7 +2,7 @@
 
 variación: 1 · 3 errores · petición: COMENTAR
 
-Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España, el 64 % mayor de 55 años): **Ensaladilla rusa**, formato corto. Sale el 2026-12-26 a las 20:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n26_ensaladilla_rusa/`.
+Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España): **Ensaladilla rusa**, formato corto. Sale el 2026-12-26 a las 20:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n26_ensaladilla_rusa/`.
 
 FORMATO
 - CORTO: de 40 a 50 s, con 100–125 palabras.

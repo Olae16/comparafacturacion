@@ -2,7 +2,7 @@
 
 variación: clásico · petición: ninguna (clásico)
 
-Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España, el 64 % mayor de 55 años): **Salpicón de pulpo**, formato corto. Sale el 2026-12-25 a las 13:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n25_salpicon_pulpo/`.
+Produce un reel del FEED de la cuenta de recetas «La receta buena» (cocina española de siempre, público de España): **Salpicón de pulpo**, formato corto. Sale el 2026-12-25 a las 13:30, si el dueño lo aprueba (lo revisa el CEO a las 05:50 y después el dueño, uno a uno). Carpeta de salida NUEVA: `recetas/n25_salpicon_pulpo/`.
 
 FORMATO
 - CORTO: de 40 a 50 s, con 100–125 palabras.
