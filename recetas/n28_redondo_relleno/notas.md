@@ -47,6 +47,23 @@ Dos propuestas dibujadas antes de animar nada, renderizadas a tamaño completo y
 - Comparado con los arranques de `extra20_pure_robuchon/`, `n25_croquetas_berasategui/` y `libre_gambones_horno/`: mismo
   nivel de acabado (volumen, brillo, fondo oscuro que separa). No se reutiliza ningún dibujo de otra carpeta.
 
+
+**Segunda vuelta al plato (pedida por el publicador tras e5e30ed; solo dibujo, mismas tomas de voz, 0 caracteres, mismo
+audio):**
+1. El corte parecía una diana o un embutido. Ahora hay UNA espiral irregular de 1,5 vueltas: la carne es más ancha y
+   rosada-parda, con fibras largas que siguen la vuelta y una juntura más oscura entre capas. El jamón y el piquillo tienen
+   grosor variable y asoman a trozos. El huevo cocido es más grande (≈ un tercio del diámetro), irregular y algo descentrado.
+2. La salsa parecía chocolate. Ahora es jugo de asado pardo rojizo y translúcido (degradado con transparencia), con brillo
+   y contornos redondeados (curvas suaves). Los goterones de la loncha y de la cara tienen la punta redonda, sin picos.
+3. El extremo izquierdo de la pieza era liso como un tronco. La textura de costra va recortada al contorno del cuerpo y
+   llega hasta el borde, con motas, grietas, pimienta y brillos de jugo. El hilo se ve hundido: surco oscuro y carne que
+   abomba con luz a los dos lados.
+4. La fuente pasa a ≈ 85 % del ancho. Las patatas están más doradas, con zonas tostadas.
+5. La loncha del error (seca) ya no se confunde con la buena: carne gris, canto pardo grisáceo, jamón y piquillo apagados,
+   grietas, sin jugo ni brillos.
+`control/plato_a.png` y `plato_b.png` están renderizados de nuevo con estas piezas. A 150 px y al lado de
+`n28_bunuelos_bacalao/arranque.png` llega al mismo nivel: se lee como carne asada rellena, con el huevo bien visible.
+
 Lista de comprobación (fotograma 0 y cierre, que son el mismo plato):
 - **Volumen y sombras; tres cuartos, nunca plano**: cilindro con luz de arriba, sombra en la fuente, fuente oval con canto y
   sombra; vista en tres cuartos. ✔
@@ -57,7 +74,7 @@ Lista de comprobación (fotograma 0 y cierre, que son el mismo plato):
 - **Vapor o goteo (caliente)**: vapor difuminado saliendo del corte, chorro de salsa desde la cuchara y gotas que caen. ✔
 - **Contraste**: costra parda y carne asada contra la fuente blanca con filo dorado; patatas doradas, zanahoria naranja y
   tomillo verde alrededor; fondo azul petróleo muy oscuro. ✔
-- **Ancho ≈ 80–85 %**: la fuente ocupa ≈ 80 % del ancho en el fotograma 0 (escala 0,86) y ≈ 85 % a 1,3 s; se reconoce a
+- **Ancho ≈ 85 %**: la fuente ocupa ≈ 84 % del ancho en el fotograma 0 (escala 0,91) y ≈ 90 % a 1,3 s; se reconoce a
   tamaño completo y a 150 px (`arranque_150.png`, `control/miniatura_150px.png`). ✔
 - «¿Me lo comería?»: sí; se lee como carne asada con relleno, no como bizcocho ni brazo de gitano (costra parda irregular,
   fibras, hilo de cocina, huevo).
@@ -67,10 +84,10 @@ Lista de comprobación (fotograma 0 y cierre, que son el mismo plato):
 - **Fotograma 0** (`arranque.png`, `miniatura.png` sin texto): fuente blanca en tres cuartos con el redondo atado, ya
   cortado; una loncha gruesa se separa hacia la derecha con el relleno a la vista (espiral de jamón y piquillo, huevo cocido
   en el centro); una cuchara echa un chorro de salsa brillante sobre la loncha; vapor; patatas, zanahoria y tomillo.
-- **Acercamiento** al plato de 0 a 1,3 s (escala 0,86 → 0,95) mientras la loncha se separa y cae la salsa.
+- **Acercamiento** al plato de 0 a 1,3 s (escala 0,91 → 0,97) mientras la loncha se separa y cae la salsa.
 - **Primer corte a 1,3 s**: primer plano enmarcado de la loncha (la salsa baja por la cara del corte). **Segundo corte a 3,4
   s**: otro ángulo, también enmarcado, de la pieza atada con su hilo. Cambio de escena a 6,0 s.
-- Fotogramas 0, 1 y 2 claramente distintos: diferencia media de luminancia 20,2 (0→1), 22,2 (1→2) y 30,4 (0→2) (`control/arranque_0_1_2s.jpg`, `control/tira_0-5s.jpg`).
+- Fotogramas 0, 1 y 2 claramente distintos: diferencia media de luminancia 19,2 (0→1), 23,4 (1→2) y 31,3 (0→2) (`control/arranque_0_1_2s.jpg`, `control/tira_0-5s.jpg`).
 - Gancho: promesa «jugoso de verdad» (voz 0,0–2,8 s y título desde el fotograma 0) + incógnita «el truco no está en el
   relleno» (píldora en pantalla desde el fotograma 0; dicha de 3,2 a 5,6 s).
 - **Error típico** de 6,0 a 11,4 s: «alargar el horno para que se dore: el redondo es magro y se seca».
@@ -113,7 +130,7 @@ que se llena y marca verde; papel de aluminio que tapa el rollo y reloj «10 min
 batidora en la cazuela, los tropezones desaparecen y la salsa queda lisa; tijera fuera el hilo, cuchillo y dos rodajas con
 la marca del grosor. Cifras en Inter 800. Los números de los dibujos (100 ml, 250 ml, 180 °C, 1 h, 74 °C, 10 min) coinciden
 con títulos, píldoras, voz y pie (comprobados a ojo). Nada animado pasa por encima de un texto.
-- Bordes: 171 fotogramas (uno cada 0,5 s), máximo de luminancia en los 40 px exteriores = **52/255** (fondo y motas), ningún objeto en el borde (`control/bordes.txt`, `control/bordes_cada_0.5s.jpg`). En el primer pase el título de la pantalla
+- Bordes: 171 fotogramas (uno cada 0,5 s), máximo de luminancia en los 40 px exteriores = **52/255** (fondo y motas; peor a 53,5 s), ningún objeto en el borde (`control/bordes.txt`, `control/bordes_cada_0.5s.jpg`). En el primer pase el título de la pantalla
   de captura («Redondo de ternera relleno», a 90 px) llegaba a los lados (250/255): bajado a 76 px. En otro pase el plato del
   gancho, ampliado a 1,1–1,3, se salía por los lados: ahora el plano general va a escala 0,86–0,95 y los planos cercanos van
   enmarcados.

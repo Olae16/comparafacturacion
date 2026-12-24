@@ -28,7 +28,7 @@ const K = {
   meat: '#C98A70', meatLt: '#E2AE96', meatDk: '#9A573C', fiber: '#7A3A22',
   jamon: '#8E2634', jamonFat: '#F3C9C2', piq: '#C93A22', piqLt: '#E8603C',
   clara: '#FBF7EC', claraDk: '#DDD6C4', yema: '#F2B227', yemaLt: '#F9D261',
-  salsa: '#7E3A12', salsaLt: '#C9803E', salsaDk: '#4A1D06',
+  salsa: '#8C3C16', salsaLt: '#C9803E', salsaDk: '#4A1D06',
   plato: '#F5F1E8', platoDk: '#D9D2C2', oro: '#C9A04A',
   papa: '#E3A548', papaDk: '#B06E22', papaLt: '#F6CD78', zan: '#EE7A22', zanDk: '#B8520E',
   verde: '#3F8B2C', verdeDk: '#2A6A1E', hilo: '#F1E6CC', hiloDk: '#BCA97E',
@@ -36,64 +36,101 @@ const K = {
 };
 const DEFS = `
 <radialGradient id="gGloss" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<radialGradient id="gMeatF" cx=".46" cy=".44" r=".58"><stop offset="0" stop-color="#DDAE92"/><stop offset=".5" stop-color="#C68C6C"/><stop offset=".84" stop-color="#A2664A"/><stop offset="1" stop-color="#7A3F25"/></radialGradient>
-<radialGradient id="gDryF" cx=".46" cy=".44" r=".58"><stop offset="0" stop-color="#BFA391"/><stop offset="1" stop-color="#8E6E5C"/></radialGradient><radialGradient id="gRawF" cx=".46" cy=".44" r=".58"><stop offset="0" stop-color="#EBA29B"/><stop offset="1" stop-color="#C45F59"/></radialGradient>
+<radialGradient id="gMeatF" cx=".46" cy=".44" r=".58"><stop offset="0" stop-color="#E0A894"/><stop offset=".5" stop-color="#CB8C73"/><stop offset=".84" stop-color="#A86A4E"/><stop offset="1" stop-color="#7C4027"/></radialGradient>
+<radialGradient id="gDryF" cx=".46" cy=".44" r=".58"><stop offset="0" stop-color="#BFA391"/><stop offset="1" stop-color="#8E6E5C"/></radialGradient><linearGradient id="gDrySide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E4234"/><stop offset=".3" stop-color="#7A5A48"/><stop offset="1" stop-color="#2E2018"/></linearGradient><radialGradient id="gRawF" cx=".46" cy=".44" r=".58"><stop offset="0" stop-color="#EBA29B"/><stop offset="1" stop-color="#C45F59"/></radialGradient>
 <linearGradient id="gCrustSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E3112"/><stop offset=".2" stop-color="#A9592A"/><stop offset=".34" stop-color="#8A431B"/><stop offset=".7" stop-color="#4C1F09"/><stop offset="1" stop-color="#220B02"/></linearGradient>
 <linearGradient id="gRawSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C86560"/><stop offset=".25" stop-color="#E59A93"/><stop offset=".7" stop-color="#B85550"/><stop offset="1" stop-color="#7E3330"/></linearGradient>
 <radialGradient id="gSalsaP" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#B0652C"/><stop offset=".55" stop-color="#83401A"/><stop offset="1" stop-color="#4E1F08"/></radialGradient>
 <radialGradient id="gPlato" cx=".5" cy=".38" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".7" stop-color="#F1ECE2"/><stop offset="1" stop-color="#CFC7B6"/></radialGradient>
-<radialGradient id="gPapa" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#F8D486"/><stop offset=".6" stop-color="#E0A042"/><stop offset="1" stop-color="#9C5C18"/></radialGradient>
+<radialGradient id="gPapa" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#F7C766"/><stop offset=".55" stop-color="#DB8C2A"/><stop offset="1" stop-color="#8E4A10"/></radialGradient>
 <linearGradient id="gZan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9A055"/><stop offset=".5" stop-color="#EE7A22"/><stop offset="1" stop-color="#B04E0C"/></linearGradient>
 <linearGradient id="gSteel" x1="0" x2="1"><stop offset="0" stop-color="#6f767d"/><stop offset=".3" stop-color="#c9cfd5"/><stop offset=".55" stop-color="#f2f4f6"/><stop offset="1" stop-color="#7d848b"/></linearGradient>
 <radialGradient id="gSpoon" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#cfd5db"/><stop offset="1" stop-color="#7d848b"/></radialGradient>
 <linearGradient id="gWood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9A56B"/><stop offset="1" stop-color="#A9743F"/></linearGradient>
 <linearGradient id="gGlass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".2" stop-color="#fff" stop-opacity=".08"/><stop offset=".8" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/></linearGradient>
 <radialGradient id="gCazuela" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#5a5f66"/><stop offset="1" stop-color="#1f2328"/></radialGradient>
-<filter id="fBlur" x="-50%" y="-20%" width="200%" height="140%"><feGaussianBlur stdDeviation="5"/></filter><radialGradient id="gEgg" cx=".42" cy=".38" r=".6"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".8" stop-color="#F7F2E6"/><stop offset="1" stop-color="#DCD3BF"/></radialGradient>`;
+<filter id="fBlur" x="-50%" y="-20%" width="200%" height="140%"><feGaussianBlur stdDeviation="5"/></filter><radialGradient id="gJugo" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#C0642C" stop-opacity=".78"/><stop offset=".6" stop-color="#93401A" stop-opacity=".8"/><stop offset="1" stop-color="#62270C" stop-opacity=".9"/></radialGradient><radialGradient id="gEgg" cx=".42" cy=".38" r=".6"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".8" stop-color="#F7F2E6"/><stop offset="1" stop-color="#DCD3BF"/></radialGradient>`;
 
 // ================= piezas del plato =================
+// curva suave (Catmull-Rom → Bézier) por una lista de puntos; cerrada si closed
+function suave(pts, closed = true) {
+  const n = pts.length, P = i => pts[closed ? (i + n) % n : Math.max(0, Math.min(n - 1, i))];
+  let d = `M${f1(pts[0][0])},${f1(pts[0][1])}`;
+  for (let i = 0; i < (closed ? n : n - 1); i++) {
+    const p0 = P(i - 1), p1 = P(i), p2 = P(i + 1), p3 = P(i + 2);
+    d += ` C${f1(p1[0] + (p2[0] - p0[0]) / 6)},${f1(p1[1] + (p2[1] - p0[1]) / 6)} ${f1(p2[0] - (p3[0] - p1[0]) / 6)},${f1(p2[1] - (p3[1] - p1[1]) / 6)} ${f1(p2[0])},${f1(p2[1])}`;
+  }
+  return d + (closed ? 'Z' : '');
+}
+// capa fina de jugo que sigue el borde de arriba de una cara elíptica, con goterones de punta redonda
+function capaJugo(cx, cy, rx, ry, drips, g0 = 1) {
+  const a0 = Math.PI * 1.1, a1 = Math.PI * 1.9, n = 90, pts = [];
+  for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n; pts.push([cx + Math.cos(a) * rx * 1.015, cy + Math.sin(a) * ry * 1.015]); }
+  for (let i = n; i >= 0; i--) {
+    const u = i / n, a = a0 + (a1 - a0) * u; let k2 = .9 - .03 * Math.sin(u * 9);
+    drips.forEach(([du, len, w]) => { const q = Math.abs(u - du) / (w || .045); if (q < 1) k2 -= Math.pow(1 - Math.pow(q, 4), .5) * (len * g0) / ry; });
+    pts.push([cx + Math.cos(a) * rx * k2, cy + Math.sin(a) * ry * k2]);
+  }
+  return suave(pts, true);
+}
+
 // CARA DEL CORTE en coordenadas unitarias (radio 100): costra tostada irregular, carne asada con fibras que siguen la
 // espiral del enrollado, la loncha de jamón (con su veta de grasa) y el piquillo en espiral, y el huevo cocido en el centro.
 // o.raw: carne cruda (pasos de antes del horno); o.seed: variación; o.egg: radio del huevo.
 function cara100(parent, o = {}) {
   const g = G(parent), R = semilla(o.seed || 7);
   const ring = (r0, amp, n = 56) => { let d = ''; for (let i = 0; i <= n; i++) { const a = i / n * 6.2832, r = r0 + (R() - .5) * amp; d += (i ? 'L' : 'M') + f1(Math.cos(a) * r) + ',' + f1(Math.sin(a) * r); } return d + 'Z'; };
-  // costra tostada fina, con borde irregular, y debajo una franja más cocida
+  // costra tostada fina, con borde irregular, y debajo una franja más hecha
   mk('path', { d: ring(100, 4), fill: o.raw ? K.rawDk : K.char }, g);
-  mk('path', { d: ring(95.5, 3), fill: o.raw ? K.rawDk : K.crustDk }, g);
-  mk('path', { d: ring(92, 2.5), fill: o.raw ? K.rawDk : '#8C4A2C' }, g);
-  mk('circle', { r: 89, fill: o.raw ? 'url(#gRawF)' : o.dry ? 'url(#gDryF)' : 'url(#gMeatF)' }, g);
-  const E = o.egg ?? 27, a0 = E + 6, a1 = 84, turns = 1.75, b = (a1 - a0) / (turns * 6.2832);
-  const wob = [...Array(8)].map(() => R() * 6.28);
-  const sp = (off, f0 = 0, f1_ = 1) => { let s = ''; const n = 140; for (let i = 0; i <= n; i++) { const th = (f0 + (f1_ - f0) * i / n) * turns * 6.2832, r = a0 + b * th + off + Math.sin(th * 3 + wob[0]) * 1.6 + Math.sin(th * 7 + wob[1]) * .8; s += (i ? 'L' : 'M') + f1(Math.cos(th + wob[2]) * r) + ',' + f1(Math.sin(th + wob[2]) * r); } return s; };
-  // vetas de cocción más oscuras entre vueltas (se ve que es carne enrollada sobre sí misma)
-  mk('path', { d: sp(-b * 3.1), fill: 'none', stroke: o.raw ? K.rawDk : '#9C5A40', 'stroke-width': 3, opacity: .55 }, g);
-  // fibras de la carne: trazos que siguen la vuelta (se lee "carne", no bizcocho)
-  for (let k = 0; k < 120; k++) {
-    const th = R() * turns * 6.2832, r = a0 + b * th - 2 - R() * 22, len = .12 + R() * .3;
-    if (r < E + 3 || r > 88) continue;
-    let s = ''; for (let j = 0; j <= 5; j++) { const t2 = th + j / 5 * len, rr = r + Math.sin(j * 1.3) * .7; s += (j ? 'L' : 'M') + f1(Math.cos(t2 + wob[2]) * rr) + ',' + f1(Math.sin(t2 + wob[2]) * rr); }
-    mk('path', { d: s, fill: 'none', stroke: o.raw ? K.rawDk : (R() < .75 ? K.fiber : '#F0C2AC'), 'stroke-width': f1(.7 + R() * 1.1), 'stroke-linecap': 'round', opacity: f1(.22 + R() * .35) }, g);
+  mk('path', { d: ring(96, 3), fill: o.raw ? K.rawDk : K.crustDk }, g);
+  mk('path', { d: ring(93, 2.5), fill: o.raw ? K.rawDk : '#94523A' }, g);
+  mk('circle', { r: 90.5, fill: o.raw ? 'url(#gRawF)' : o.dry ? 'url(#gDryF)' : 'url(#gMeatF)' }, g);
+  // huevo cocido grande (≈ un tercio del diámetro) y algo descentrado; la espiral se enrolla alrededor
+  const E = o.egg ?? 31, ex = 9 + (R() - .5) * 6, ey = -7 + (R() - .5) * 6;
+  const a0 = E + 4, a1 = 76, turns = 1.55, b = (a1 - a0) / (turns * 6.2832), ph0 = R() * 6.28;
+  const w1 = R() * 6.28, w2 = R() * 6.28, w3 = R() * 6.28;
+  const rad = th => a0 + b * th + Math.sin(th * 2.2 + w1) * 2.6 + Math.sin(th * 5.3 + w2) * 1.1;
+  const at = (th, off) => { const r = rad(th) + off; return [ex + Math.cos(th + ph0) * r * 1.04, ey + Math.sin(th + ph0) * r]; };
+  const band = (f0, f1_, wIn, wOut) => { // banda de grosor variable entre dos curvas de la espiral
+    const n = 70, A = [], B = [];
+    for (let i = 0; i <= n; i++) { const th = (f0 + (f1_ - f0) * i / n) * turns * 6.2832; A.push(at(th, wIn(th))); B.push(at(th, wOut(th))); }
+    return suave(A.concat(B.reverse()), true);
+  };
+  const T = turns * 6.2832, cJ = o.dry ? '#6E3E44' : K.jamon, cP = o.dry ? '#9A5A4C' : K.piq;
+  // fibras de la carne: trazos largos que siguen la vuelta (se lee carne asada, no bizcocho ni embutido)
+  for (let k = 0; k < 150; k++) {
+    const th = R() * T, off = -2 - R() * (2 * Math.PI * b - 6), len = .15 + R() * .35;
+    const pts = []; for (let j = 0; j <= 4; j++) pts.push(at(th + j / 4 * len, off + Math.sin(j * 1.4) * .8));
+    if (Math.hypot(pts[0][0], pts[0][1]) > 87) continue;
+    if (Math.hypot(pts[0][0] - ex, pts[0][1] - ey) < E + 2) continue;
+    mk('path', { d: suave(pts, false), fill: 'none', stroke: o.raw ? K.rawDk : (R() < .72 ? K.fiber : '#F2C6B0'), 'stroke-width': f1(.7 + R() * 1.2), 'stroke-linecap': 'round', opacity: f1(.2 + R() * .35) }, g);
   }
-  // relleno enrollado: loncha de jamón (rojo oscuro con su veta de grasa) y piquillo a trozos (rojo vivo)
-  mk('path', { d: sp(0), fill: 'none', stroke: K.jamon, 'stroke-width': 5, 'stroke-linecap': 'round' }, g);
-  mk('path', { d: sp(-2.2), fill: 'none', stroke: K.jamonFat, 'stroke-width': 1, 'stroke-linecap': 'round', opacity: .35 }, g);
-  [[.02, .3], [.38, .62], [.7, .97]].forEach(([u, v]) => mk('path', { d: sp(4, u, v), fill: 'none', stroke: K.piq, 'stroke-width': 3.6, 'stroke-linecap': 'round' }, g));
-  // huevo cocido en el centro
+  // fibras rectas por fuera de la última vuelta (la carne de la última capa, ancha)
+  for (let k = 0; k < 40; k++) { const a = R() * 6.28, r = 80 + R() * 8; mk('path', { d: `M${f1(Math.cos(a) * r)},${f1(Math.sin(a) * r)} l${f1(-Math.sin(a) * 9)},${f1(Math.cos(a) * 9)}`, stroke: o.raw ? K.rawDk : K.fiber, 'stroke-width': 1, opacity: .3, 'stroke-linecap': 'round' }, g); }
+  // juntura de la carne enrollada (línea fina más oscura, es donde se tocan las capas)
+  mk('path', { d: band(.04, .98, th => 2 * Math.PI * b * .55 - 1, th => 2 * Math.PI * b * .55 + .6), fill: o.raw ? K.rawDk : '#8E4E34', opacity: .45 }, g);
+  // jamón: banda roja oscura de grosor variable, con su veta de grasa a ratos
+  mk('path', { d: band(.02, 1, th => -2 - 2 * (1 + Math.sin(th * 1.7 + w3)), th => 2 + 2.2 * (1 + Math.sin(th * 2.3 + w1))), fill: cJ }, g);
+  mk('path', { d: band(.15, .45, th => -2.4, th => -1.6), fill: K.jamonFat, opacity: .55 }, g);
+  mk('path', { d: band(.6, .85, th => -2.6, th => -1.9), fill: K.jamonFat, opacity: .45 }, g);
+  // piquillo: asoma a trozos, de grosor variable, pegado al jamón
+  [[.05, .3], [.42, .58], [.7, .95]].forEach(([u, v]) => mk('path', { d: band(u, v, th => 4 + 2 * (1 + Math.sin(th * 2.3 + w1)) - 1.5, th => 4 + 2 * (1 + Math.sin(th * 2.3 + w1)) - 1.5 + 6.5 * Math.max(.2, Math.sin(Math.PI * ((th / T - u) / (v - u))))), fill: cP }, g));
+  // huevo cocido
   if (E > 0) {
-    mk('ellipse', { rx: E + 3, ry: E + 1, fill: K.jamon }, g);
-    mk('path', { d: `M${-E},0 C${-E},${-E * .95} ${E * .95},${-E} ${E},${-E * .1} C${E * 1.02},${E * .9} ${-E * .9},${E} ${-E},0Z`, fill: 'url(#gEgg)' }, g);
-    mk('path', { d: `M${-E * .5},${E * .05} C${-E * .52},${-E * .5} ${E * .48},${-E * .55} ${E * .52},0 C${E * .5},${E * .52} ${-E * .45},${E * .5} ${-E * .5},${E * .05}Z`, fill: K.yema }, g);
-    mk('circle', { cx: f1(-E * .12), cy: f1(-E * .12), r: f1(E * .22), fill: K.yemaLt, opacity: .9 }, g);
+    const eg = G(g, { transform: `translate(${f1(ex)},${f1(ey)}) rotate(${f1(R() * 30 - 15)})` });
+    mk('path', { d: suave([[-E - 3, 0], [-E * .7, -E * .95], [E * .3, -E * 1.05], [E * 1.05, -E * .2], [E * .75, E * .85], [-E * .3, E * 1.02]], true), fill: K.jamon }, eg);
+    mk('path', { d: suave([[-E, 0], [-E * .66, -E * .88], [E * .28, -E * .96], [E * .95, -E * .18], [E * .68, E * .78], [-E * .28, E * .92]], true), fill: 'url(#gEgg)' }, eg);
+    mk('path', { d: suave([[-E * .48, E * .05], [-E * .3, -E * .44], [E * .2, -E * .5], [E * .5, -E * .05], [E * .3, E * .42], [-E * .2, E * .48]], true), fill: K.yema }, eg);
+    mk('circle', { cx: f1(-E * .1), cy: f1(-E * .14), r: f1(E * .2), fill: K.yemaLt, opacity: .9 }, eg);
+    mk('ellipse', { cx: f1(-E * .45), cy: f1(-E * .55), rx: f1(E * .22), ry: f1(E * .08), fill: '#fff', opacity: .8, transform: `rotate(-30 ${f1(-E * .45)} ${f1(-E * .55)})` }, eg);
   }
+  if (o.dry) for (let i = 0; i < 9; i++) { const a = R() * 6.28, r = 40 + R() * 40; mk('path', { d: `M${f1(Math.cos(a) * r)},${f1(Math.sin(a) * r)} l${f1((R() - .5) * 26)},${f1((R() - .5) * 26)} l${f1((R() - .5) * 18)},${f1((R() - .5) * 18)}`, fill: 'none', stroke: '#6E4A38', 'stroke-width': 2.2, 'stroke-linecap': 'round' }, g); }
   // jugo: brillo húmedo y gotas que brillan
-  if (o.dry) for (let i = 0; i < 9; i++) { const a = R() * 6.28, r = 30 + R() * 50; mk('path', { d: `M${f1(Math.cos(a) * r)},${f1(Math.sin(a) * r)} l${f1((R() - .5) * 26)},${f1((R() - .5) * 26)} l${f1((R() - .5) * 18)},${f1((R() - .5) * 18)}`, fill: 'none', stroke: '#6E4A38', 'stroke-width': 2.2, 'stroke-linecap': 'round' }, g); }
   if (!o.raw && !o.dry) {
-    mk('ellipse', { cx: -30, cy: -48, rx: 32, ry: 10, fill: '#fff', opacity: .26, transform: 'rotate(-24 -30 -48)' }, g);
-    mk('ellipse', { cx: 44, cy: 40, rx: 14, ry: 5, fill: '#fff', opacity: .16, transform: 'rotate(-40 44 40)' }, g);
-    [[40, 28], [-50, 20], [18, -60], [60, -22], [-20, 62]].forEach(([x, y]) => { mk('ellipse', { cx: x, cy: y, rx: 3.6, ry: 4.6, fill: '#F6CFA8', opacity: .95 }, g); mk('circle', { cx: x - 1.1, cy: y - 1.5, r: 1.5, fill: '#fff' }, g); });
+    mk('ellipse', { cx: -34, cy: -50, rx: 30, ry: 9, fill: '#fff', opacity: .24, transform: 'rotate(-26 -34 -50)' }, g);
+    mk('ellipse', { cx: 46, cy: 44, rx: 13, ry: 4.5, fill: '#fff', opacity: .15, transform: 'rotate(-40 46 44)' }, g);
+    [[48, 30], [-56, 24], [-14, 66], [62, -30], [-40, -20]].forEach(([x, y]) => { mk('ellipse', { cx: x, cy: y, rx: 3.6, ry: 4.6, fill: '#F6CFA8', opacity: .95 }, g); mk('circle', { cx: x - 1.1, cy: y - 1.5, r: 1.5, fill: '#fff' }, g); });
   }
-  // motas tostadas en la costra
   for (let i = 0; i < 34; i++) { const a = R() * 6.2832, r = 94 + R() * 6; mk('circle', { cx: f1(Math.cos(a) * r), cy: f1(Math.sin(a) * r), r: f1(1 + R() * 2.2), fill: i % 3 ? '#1A0902' : K.crustLt, opacity: .85 }, g); }
   return g;
 }
@@ -102,7 +139,7 @@ function cara100(parent, o = {}) {
 // Devuelve el grupo. La cara del corte (x = L) mira al espectador. o.ties: posiciones (0–1) del hilo de cocina.
 function cilindro(parent, L, r, k, o = {}) {
   const g = G(parent), R = semilla(o.seed || 3), rx = r * k;
-  const side = o.raw ? 'url(#gRawSide)' : 'url(#gCrustSide)';
+  const side = o.raw ? 'url(#gRawSide)' : o.dry ? 'url(#gDrySide)' : 'url(#gCrustSide)';
   // sombra en el plato
   if (!o.noShadow) mk('ellipse', { cx: f1(L * .5), cy: f1(r * .92), rx: f1(L * .5 + rx + 10), ry: f1(r * .25), fill: 'rgba(30,10,0,.38)' }, g);
   // cuerpo: lateral + extremo de atrás redondeado
@@ -111,12 +148,23 @@ function cilindro(parent, L, r, k, o = {}) {
   let top = '', bot = '';
   for (let i = 0; i <= 30; i++) { const x = L - i / 30 * L; top += `L${f1(x)},${f1(-r * (1 + bump(x)))} `; }
   for (let i = 0; i <= 30; i++) { const x = i / 30 * L; bot += `L${f1(x)},${f1(r * (1 + bump(x) * .6))} `; }
-  mk('path', { d: `M${f1(L)},${f1(-r)} ${top} A${f1(rx)},${f1(r)} 0 0 0 0,${f1(r)} ${bot} Z`, fill: side }, g);
+  const bodyD = `M${f1(L)},${f1(-r)} ${top} A${f1(rx)},${f1(r)} 0 0 0 0,${f1(r)} ${bot} Z`;
+  mk('path', { d: bodyD, fill: side }, g);
+  const bcid = 'cb' + (++uidR), bcp = mk('clipPath', { id: bcid }, g); mk('path', { d: bodyD }, bcp);
+  const tex = G(g, { 'clip-path': `url(#${bcid})` });
+  if (!o.raw && !o.dry && L > 40) { // el extremo de atrás también tostado: motas, grietas, pimienta y brillos de jugo
+    for (let i = 0; i < 140; i++) { const ph = Math.PI * (.5 + R()), x = rx * Math.cos(ph) * R(), y = r * Math.sin(ph) * .98, q = R(); mk('ellipse', { cx: f1(x), cy: f1(y), rx: f1(2 + R() * 7), ry: f1(1.5 + R() * 4), fill: q < .55 ? '#1E0A02' : q < .85 ? '#C77B3E' : '#E9A862', opacity: f1(.25 + R() * .4), transform: `rotate(${f1(R() * 180)} ${f1(x)} ${f1(y)})` }, tex); }
+    for (let i = 0; i < 40; i++) { const ph = Math.PI * (.5 + R()), x = rx * Math.cos(ph) * R(), y = r * Math.sin(ph) * .95; mk('circle', { cx: f1(x), cy: f1(y), r: f1(.8 + R() * 1.4), fill: '#120500', opacity: .7 }, tex); }
+    for (let i = 0; i < 8; i++) { const ph = Math.PI * (.6 + R() * .8), x = rx * Math.cos(ph) * (.4 + R() * .5), y = r * Math.sin(ph) * .8, w = 8 + R() * 14; mk('path', { d: `M${f1(x)},${f1(y)} q${f1(-3)},${f1(w * .5)} ${f1(R() * 4 - 2)},${f1(w)}`, fill: 'none', stroke: '#1E0A02', 'stroke-width': 2, opacity: .5, 'stroke-linecap': 'round' }, tex); }
+    mk('path', { d: `M${f1(-rx * .55)},${f1(-r * .7)} C${f1(-rx * .85)},${f1(-r * .3)} ${f1(-rx * .85)},${f1(r * .1)} ${f1(-rx * .7)},${f1(r * .3)}`, fill: 'none', stroke: '#FFD9AE', 'stroke-width': 7, opacity: .3, 'stroke-linecap': 'round' }, tex);
+    [[-.5, -.55], [-.75, -.15], [-.35, -.8]].forEach(([u, v]) => mk('ellipse', { cx: f1(rx * u), cy: f1(r * v), rx: 6, ry: 3.5, fill: '#fff', opacity: .55 }, tex));
+    mk('path', { d: `M${f1(-rx * .9)},${f1(-r * .2)} A${f1(rx)},${f1(r)} 0 0 0 ${f1(-rx * .1)},${f1(r * .98)}`, fill: 'none', stroke: '#140600', 'stroke-width': 18, opacity: .35 }, tex);
+  }
   if (!o.raw && L > 40) for (let i = 0; i < Math.round(L * .08); i++) { // grietas tostadas
     const x = R() * L * .95, y = (R() * 1.4 - .8) * r, w = 8 + R() * 18;
     mk('path', { d: `M${f1(x)},${f1(y)} q${f1(w * .5)},${f1(-3 - R() * 4)} ${f1(w)},${f1(R() * 4 - 2)}`, fill: 'none', stroke: '#1E0A02', 'stroke-width': f1(1.5 + R() * 2), 'stroke-linecap': 'round', opacity: .55 }, g);
   }
-  if (!o.raw && !o.dry && L <= 40) for (let i = 0; i < 60; i++) { const ph = Math.PI * (.55 + R() * .9), u = R(), x = rx * Math.cos(ph) + L * u, y = r * Math.sin(ph) * .97; mk('ellipse', { cx: f1(x), cy: f1(y), rx: f1(1.5 + R() * 4), ry: f1(2 + R() * 6), fill: R() < .6 ? '#1E0A02' : '#C77B3E', opacity: f1(.3 + R() * .4) }, g); }
+  if (!o.raw && L <= 40) for (let i = 0; i < 60; i++) { const ph = Math.PI * (.55 + R() * .9), u = R(), x = rx * Math.cos(ph) + L * u, y = r * Math.sin(ph) * .97; mk('ellipse', { cx: f1(x), cy: f1(y), rx: f1(1.5 + R() * 4), ry: f1(2 + R() * 6), fill: R() < .6 ? '#1E0A02' : '#C77B3E', opacity: f1(.3 + R() * .4) }, g); }
   if (!o.raw && L > 40) {
     // tostado moteado y vetas de costra
     for (let i = 0; i < Math.round(L * 1.3); i++) { const x = R() * L, y = (R() * 1.8 - .9) * r * .97, q = R(); mk('ellipse', { cx: f1(x), cy: f1(y), rx: f1(2 + R() * 9), ry: f1(1.5 + R() * 4), fill: q < .55 ? '#1E0A02' : q < .85 ? '#C77B3E' : '#E9A862', opacity: f1(q < .55 ? .2 + R() * .35 : .25 + R() * .4), transform: `rotate(${f1(R() * 60 - 30)} ${f1(x)} ${f1(y)})` }, g); }
@@ -130,7 +178,9 @@ function cilindro(parent, L, r, k, o = {}) {
   // hilo de cocina: arcos de la mitad visible, con la carne que abomba un poco entre lazos
   (o.ties || []).forEach(tx => {
     const x = tx * L;
-    mk('path', { d: `M${f1(x)},${f1(-r * 1.0)} A${f1(rx)},${f1(r)} 0 0 1 ${f1(x)},${f1(r * 1.0)}`, fill: 'none', stroke: 'rgba(40,15,0,.45)', 'stroke-width': 9 }, g);
+    // surco: la carne se hunde bajo el hilo (sombra a los lados y un poco de luz en la carne que abomba)
+    mk('path', { d: `M${f1(x)},${f1(-r * 1.0)} A${f1(rx)},${f1(r)} 0 0 1 ${f1(x)},${f1(r * 1.0)}`, fill: 'none', stroke: 'rgba(20,6,0,.6)', 'stroke-width': 15 }, tex);
+    if (!o.raw) { mk('path', { d: `M${f1(x - 11)},${f1(-r * .97)} A${f1(rx)},${f1(r)} 0 0 1 ${f1(x - 11)},${f1(r * .1)}`, fill: 'none', stroke: '#D88A4A', 'stroke-width': 3, opacity: .45 }, tex); mk('path', { d: `M${f1(x + 11)},${f1(-r * .97)} A${f1(rx)},${f1(r)} 0 0 1 ${f1(x + 11)},${f1(r * .1)}`, fill: 'none', stroke: '#D88A4A', 'stroke-width': 3, opacity: .35 }, tex); }
     mk('path', { d: `M${f1(x)},${f1(-r * 1.0)} A${f1(rx)},${f1(r)} 0 0 1 ${f1(x)},${f1(r * 1.0)}`, fill: 'none', stroke: K.hiloDk, 'stroke-width': 6 }, g);
     mk('path', { d: `M${f1(x - 1)},${f1(-r * .98)} A${f1(rx)},${f1(r)} 0 0 1 ${f1(x - 1)},${f1(r * .2)}`, fill: 'none', stroke: K.hilo, 'stroke-width': 2.6 }, g);
   });
@@ -139,7 +189,7 @@ function cilindro(parent, L, r, k, o = {}) {
   const face = G(g, { transform: `translate(${f1(L)},0) scale(${f1(rx / 100 * 1000) / 1000},${f1(r / 100 * 1000) / 1000})` });
   if (o.face !== false) cara100(face, { seed: o.seed, raw: o.raw, egg: o.egg, dry: o.dry });
   // salsa que cae por el borde superior de la cara
-  if (!o.raw && !o.dry && o.drip !== false) mk('path', { d: `M${f1(L - rx * .6)},${f1(-r * .8)} C${f1(L - rx * .3)},${f1(-r * 1.02)} ${f1(L + rx * .4)},${f1(-r * 1.02)} ${f1(L + rx * .7)},${f1(-r * .72)} C${f1(L + rx * .5)},${f1(-r * .74)} ${f1(L + rx * .45)},${f1(-r * .55)} ${f1(L + rx * .36)},${f1(-r * .58)} C${f1(L + rx * .3)},${f1(-r * .62)} ${f1(L + rx * .2)},${f1(-r * .84)} ${f1(L - rx * .1)},${f1(-r * .86)} C${f1(L - rx * .3)},${f1(-r * .86)} ${f1(L - rx * .4)},${f1(-r * .72)} ${f1(L - rx * .6)},${f1(-r * .8)}Z`, fill: K.salsa, opacity: .92 }, g);
+  if (!o.raw && !o.dry && o.drip !== false) { mk('path', { d: capaJugo(L, 0, rx, r, [[.3, r * .14, .05], [.62, r * .24, .045]], 1), fill: K.salsa, opacity: .72 }, g); mk('path', { d: `M${f1(L + Math.cos(Math.PI * 1.3) * rx * .97)},${f1(Math.sin(Math.PI * 1.3) * r * .97)} A${f1(rx * .97)},${f1(r * .97)} 0 0 1 ${f1(L + Math.cos(Math.PI * 1.62) * rx * .97)},${f1(Math.sin(Math.PI * 1.62) * r * .97)}`, fill: 'none', stroke: '#F2C08A', 'stroke-width': 3, opacity: .5, 'stroke-linecap': 'round' }, g); }
   return g;
 }
 
@@ -148,8 +198,8 @@ function papa(parent, x, y, s, rot = 0) {
   const g = G(parent, { transform: `translate(${f1(x)},${f1(y)}) rotate(${f1(rot)}) scale(${f1(s)})` });
   mk('ellipse', { cx: 2, cy: 20, rx: 40, ry: 10, fill: 'rgba(30,10,0,.3)' }, g);
   mk('path', { d: 'M-40,4 C-42,-22 -14,-30 6,-28 C30,-26 44,-12 40,6 C36,22 12,26 -6,24 C-26,22 -38,18 -40,4Z', fill: 'url(#gPapa)' }, g);
-  mk('path', { d: 'M-30,-6 C-28,-24 26,-26 32,-6 C26,6 -24,8 -30,-6Z', fill: '#F7DC9A' }, g); mk('path', { d: 'M-30,-6 C-24,8 26,6 32,-6', fill: 'none', stroke: '#B8741E', 'stroke-width': 3 }, g);
-  [[-18, 6], [10, 10], [22, -6], [-4, -12]].forEach(([a, b2]) => mk('circle', { cx: a, cy: b2, r: 2.4, fill: K.papaDk, opacity: .7 }, g));
+  mk('path', { d: 'M-30,-6 C-28,-24 26,-26 32,-6 C26,6 -24,8 -30,-6Z', fill: '#F3CB72' }, g); mk('path', { d: 'M-22,-10 C-12,-20 14,-20 22,-10', fill: 'none', stroke: '#C7801E', 'stroke-width': 3, opacity: .5 }, g); mk('path', { d: 'M-30,-6 C-24,8 26,6 32,-6', fill: 'none', stroke: '#B8741E', 'stroke-width': 3 }, g);
+  [[-26, 10, 9], [18, 14, 7], [30, 0, 5], [-34, -2, 5]].forEach(([a, b2, rr]) => mk('ellipse', { cx: a, cy: b2, rx: rr, ry: rr * .6, fill: '#9A4E10', opacity: .55 }, g));
   mk('ellipse', { cx: -12, cy: -14, rx: 9, ry: 4, fill: '#fff', opacity: .55 }, g);
   return g;
 }
@@ -176,12 +226,14 @@ function fuente(parent, cx, cy, RX, RY) {
   mk('ellipse', { cx, cy: cy + 9, rx: RX * .76, ry: RY * .71, fill: '#F3EEE5' }, g);
   return g;
 }
-function charco(parent, cx, cy, rx, ry, seed = 5) { // salsa en el plato: forma irregular, brillo
-  const g = G(parent), R = semilla(seed);
-  let d = ''; for (let i = 0; i <= 36; i++) { const a = i / 36 * 6.2832, k2 = 1 + (R() - .5) * .16; d += (i ? 'L' : 'M') + f1(cx + Math.cos(a) * rx * k2) + ',' + f1(cy + Math.sin(a) * ry * k2); }
-  mk('path', { d: d + 'Z', fill: 'url(#gSalsaP)' }, g);
-  mk('ellipse', { cx: f1(cx - rx * .3), cy: f1(cy - ry * .35), rx: f1(rx * .35), ry: f1(ry * .14), fill: '#fff', opacity: .32 }, g);
-  mk('ellipse', { cx: f1(cx + rx * .35), cy: f1(cy + ry * .1), rx: f1(rx * .12), ry: f1(ry * .07), fill: '#fff', opacity: .25 }, g);
+function charco(parent, cx, cy, rx, ry, seed = 5) { // jugo de asado en el plato: pardo rojizo, translúcido, contorno redondeado
+  const g = G(parent), R = semilla(seed), pts = [];
+  for (let i = 0; i < 11; i++) { const a = i / 11 * 6.2832, k2 = 1 + (R() - .5) * .14; pts.push([cx + Math.cos(a) * rx * k2, cy + Math.sin(a) * ry * k2]); }
+  mk('path', { d: suave(pts), fill: '#5A220A', opacity: .55, transform: 'translate(0,4)' }, g);
+  mk('path', { d: suave(pts), fill: 'url(#gJugo)' }, g);
+  mk('path', { d: suave(pts.map(([x, y]) => [cx + (x - cx) * .93, cy + (y - cy) * .9 - 2])), fill: 'none', stroke: '#D08A4E', 'stroke-width': 2.5, opacity: .35 }, g);
+  mk('path', { d: suave([[cx - rx * .62, cy - ry * .32], [cx - rx * .25, cy - ry * .55], [cx + rx * .15, cy - ry * .5]], false), fill: 'none', stroke: '#fff', 'stroke-width': 7, 'stroke-linecap': 'round', opacity: .4 }, g);
+  mk('ellipse', { cx: f1(cx + rx * .38), cy: f1(cy + ry * .12), rx: f1(rx * .1), ry: f1(ry * .06), fill: '#fff', opacity: .3 }, g);
   return g;
 }
 function vapor(parent, xs, base, h = 260, w0 = 14) {
@@ -238,19 +290,13 @@ function platoB(parent, o = {}) {
   papa(back, 800, 1030, 1.45, 10); papa(back, 900, 1105, 1.3, -14); zanahoria(back, 690, 1040, 1.15, -8); ramita(back, 960, 1050, 1.5, 25); ramita(back, 270, 985, 1.4, -30);
   const piece = G(root, { transform: 'translate(190,1075) rotate(-12)' });
   cilindro(piece, 240, 196, .6, { ties: [.12, .5, .88], seed: 23 });
-  const fall = G(root); const fg = G(fall); cilindro(fg, 40, 196, .8, { seed: 61 });
+  const fall = G(root); const fg = G(fall); cilindro(fg, 40, 196, .8, { seed: 61, drip: false });
   // velo de salsa recién echada sobre la loncha (crece con el chorro)
   const glaze = mk('path', { d: '', fill: K.salsa, opacity: .9 }, fg);
   const glazeHi = mk('path', { d: '', fill: 'none', stroke: '#F2C08A', 'stroke-width': 5, 'stroke-linecap': 'round', opacity: 0 }, fg);
   const FX = 40, FRX = 157, FRY = 196;
   const rimPt = (a, k2) => [FX + Math.cos(a) * FRX * k2, Math.sin(a) * FRY * k2];
-  const glazeD = g0 => { // capa fina que sigue el borde de arriba, con tres goterones que bajan por la cara
-    const a0 = Math.PI * 1.08, a1 = Math.PI * 1.92, n = 24; let d = '';
-    for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n, [x, y] = rimPt(a, 1.02); d += (i ? 'L' : 'M') + f1(x) + ',' + f1(y); }
-    const drips = [[.22, 70], [.5, 120], [.78, 55]];
-    for (let i = n; i >= 0; i--) { const u = i / n, a = a0 + (a1 - a0) * u; let k2 = .88; drips.forEach(([du, len]) => { const q = Math.abs(u - du) / .05; if (q < 1) k2 -= Math.sqrt(1 - q * q) * (len * g0) / FRY; }); const [x, y] = rimPt(a, k2); d += 'L' + f1(x) + ',' + f1(y); }
-    return d + 'Z';
-  };
+  const glazeD = g0 => capaJugo(FX, 0, FRX, FRY, [[.25, 55, .05], [.52, 95, .045], [.78, 45, .05]], g0);
   const front = G(root);
   papa(front, 240, 1300, 1.5, -8); papa(front, 860, 1290, 1.4, 6); zanahoria(front, 640, 1345, 1.2, 4); zanahoria(front, 410, 1350, 1.1, -6); ramita(front, 140, 1235, 1.5, -50); ramita(front, 930, 1215, 1.3, 40); ramita(front, 520, 1330, 1.2, -80);
   const steam = G(root), st = vapor(steam, [380, 470, 560], 860, o.steamH || 200, 14);
@@ -268,7 +314,7 @@ function platoB(parent, o = {}) {
     const g0 = clamp(m.glaze ?? pour);
     glaze.setAttribute('d', glazeD(g0));
     { let d = ''; for (let i = 0; i <= 12; i++) { const a = Math.PI * (1.25 + .4 * i / 12), [x, y] = rimPt(a, .97); d += (i ? 'L' : 'M') + f1(x) + ',' + f1(y); } glazeHi.setAttribute('d', d); }
-    glaze.setAttribute('opacity', f1(.3 + .55 * g0)); glazeHi.setAttribute('opacity', f1(.55 * g0));
+    glaze.setAttribute('opacity', f1(.3 + .45 * g0)); glazeHi.setAttribute('opacity', f1(.55 * g0));
     vis(spG, pour > 0 ? 1 : 0); vis(stream, pour > 0 ? 1 : 0); vis(streamHi, pour > 0 ? .9 : 0);
     if (pour > 0) {
       const sx = fx + 95, sy = fy - 330 + Math.sin(t * 2) * 4;
@@ -400,8 +446,8 @@ ILL.plato = (box, o) => {
       const zs = lerp(1.3, 1.38, p(lt, 3.4, D - 3.4));
       zoom.setAttribute('transform', `translate(540,1080) scale(${f1(zs * 100) / 100}) translate(-470,-1110)`);
     }
-    else if (fin) { root.removeAttribute('clip-path'); appear(root, lt, false); zoomT(zoom, 540, 1150, lerp(.88, .92, p(lt, 0, D))); }
-    else { root.removeAttribute('clip-path'); zoomT(zoom, 540, 1150, lerp(.86, .95, eInOut(p(lt, 0, 1.3)))); }
+    else if (fin) { root.removeAttribute('clip-path'); appear(root, lt, false); zoomT(zoom, 540, 1150, lerp(.92, .95, p(lt, 0, D))); }
+    else { root.removeAttribute('clip-path'); zoomT(zoom, 540, 1150, lerp(.91, .97, eInOut(p(lt, 0, 1.3)))); }
     let sep, pour, glaze;
     if (hook) { sep = eInOut(clamp(.25 + lt / 2.2)); pour = lt < 3.4 ? 1 : 0; glaze = clamp(.35 + lt / 2); }
     else if (giro) { sep = 1; pour = 0; glaze = 1; }
