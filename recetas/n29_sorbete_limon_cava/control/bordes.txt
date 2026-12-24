@@ -1,15 +1,15 @@
-  0.0 s  máx. luminancia en los 40 px exteriores: 52
-  0.5 s  máx. luminancia en los 40 px exteriores: 52
+  0.0 s  máx. luminancia en los 40 px exteriores: 51
+  0.5 s  máx. luminancia en los 40 px exteriores: 51
   1.0 s  máx. luminancia en los 40 px exteriores: 30
-  1.5 s  máx. luminancia en los 40 px exteriores: 51
-  2.0 s  máx. luminancia en los 40 px exteriores: 51
-  2.5 s  máx. luminancia en los 40 px exteriores: 52
-  3.0 s  máx. luminancia en los 40 px exteriores: 52
-  3.5 s  máx. luminancia en los 40 px exteriores: 30
+  1.5 s  máx. luminancia en los 40 px exteriores: 50
+  2.0 s  máx. luminancia en los 40 px exteriores: 50
+  2.5 s  máx. luminancia en los 40 px exteriores: 50
+  3.0 s  máx. luminancia en los 40 px exteriores: 49
+  3.5 s  máx. luminancia en los 40 px exteriores: 29
   4.0 s  máx. luminancia en los 40 px exteriores: 31
   4.5 s  máx. luminancia en los 40 px exteriores: 34
   5.0 s  máx. luminancia en los 40 px exteriores: 38
-  5.5 s  máx. luminancia en los 40 px exteriores: 41
+  5.5 s  máx. luminancia en los 40 px exteriores: 40
   6.0 s  máx. luminancia en los 40 px exteriores: 44
   6.5 s  máx. luminancia en los 40 px exteriores: 52
   7.0 s  máx. luminancia en los 40 px exteriores: 52
@@ -24,23 +24,23 @@
  11.5 s  máx. luminancia en los 40 px exteriores: 53
  12.0 s  máx. luminancia en los 40 px exteriores: 53
  12.5 s  máx. luminancia en los 40 px exteriores: 42
- 13.0 s  máx. luminancia en los 40 px exteriores: 57
+ 13.0 s  máx. luminancia en los 40 px exteriores: 56
  13.5 s  máx. luminancia en los 40 px exteriores: 57
- 14.0 s  máx. luminancia en los 40 px exteriores: 56
- 14.5 s  máx. luminancia en los 40 px exteriores: 56
- 15.0 s  máx. luminancia en los 40 px exteriores: 56
+ 14.0 s  máx. luminancia en los 40 px exteriores: 57
+ 14.5 s  máx. luminancia en los 40 px exteriores: 55
+ 15.0 s  máx. luminancia en los 40 px exteriores: 55
  15.5 s  máx. luminancia en los 40 px exteriores: 56
  16.0 s  máx. luminancia en los 40 px exteriores: 55
- 16.5 s  máx. luminancia en los 40 px exteriores: 57
- 17.0 s  máx. luminancia en los 40 px exteriores: 57
+ 16.5 s  máx. luminancia en los 40 px exteriores: 56
+ 17.0 s  máx. luminancia en los 40 px exteriores: 56
  17.5 s  máx. luminancia en los 40 px exteriores: 57
- 18.0 s  máx. luminancia en los 40 px exteriores: 58
+ 18.0 s  máx. luminancia en los 40 px exteriores: 57
  18.5 s  máx. luminancia en los 40 px exteriores: 58
  19.0 s  máx. luminancia en los 40 px exteriores: 58
  19.5 s  máx. luminancia en los 40 px exteriores: 59
- 20.0 s  máx. luminancia en los 40 px exteriores: 58
- 20.5 s  máx. luminancia en los 40 px exteriores: 58
- 21.0 s  máx. luminancia en los 40 px exteriores: 58
+ 20.0 s  máx. luminancia en los 40 px exteriores: 59
+ 20.5 s  máx. luminancia en los 40 px exteriores: 57
+ 21.0 s  máx. luminancia en los 40 px exteriores: 57
  21.5 s  máx. luminancia en los 40 px exteriores: 56
  22.0 s  máx. luminancia en los 40 px exteriores: 56
  22.5 s  máx. luminancia en los 40 px exteriores: 56
@@ -56,21 +56,21 @@
  27.5 s  máx. luminancia en los 40 px exteriores: 51
  28.0 s  máx. luminancia en los 40 px exteriores: 51
  28.5 s  máx. luminancia en los 40 px exteriores: 51
- 29.0 s  máx. luminancia en los 40 px exteriores: 51
- 29.5 s  máx. luminancia en los 40 px exteriores: 51
- 30.0 s  máx. luminancia en los 40 px exteriores: 51
- 30.5 s  máx. luminancia en los 40 px exteriores: 51
- 31.0 s  máx. luminancia en los 40 px exteriores: 51
- 31.5 s  máx. luminancia en los 40 px exteriores: 51
- 32.0 s  máx. luminancia en los 40 px exteriores: 51
- 32.5 s  máx. luminancia en los 40 px exteriores: 51
- 33.0 s  máx. luminancia en los 40 px exteriores: 51
- 33.5 s  máx. luminancia en los 40 px exteriores: 51
+ 29.0 s  máx. luminancia en los 40 px exteriores: 53
+ 29.5 s  máx. luminancia en los 40 px exteriores: 52
+ 30.0 s  máx. luminancia en los 40 px exteriores: 52
+ 30.5 s  máx. luminancia en los 40 px exteriores: 52
+ 31.0 s  máx. luminancia en los 40 px exteriores: 52
+ 31.5 s  máx. luminancia en los 40 px exteriores: 52
+ 32.0 s  máx. luminancia en los 40 px exteriores: 52
+ 32.5 s  máx. luminancia en los 40 px exteriores: 52
+ 33.0 s  máx. luminancia en los 40 px exteriores: 52
+ 33.5 s  máx. luminancia en los 40 px exteriores: 52
  34.0 s  máx. luminancia en los 40 px exteriores: 52
  34.5 s  máx. luminancia en los 40 px exteriores: 54
  35.0 s  máx. luminancia en los 40 px exteriores: 54
  35.5 s  máx. luminancia en los 40 px exteriores: 56
- 36.0 s  máx. luminancia en los 40 px exteriores: 54
+ 36.0 s  máx. luminancia en los 40 px exteriores: 53
  36.5 s  máx. luminancia en los 40 px exteriores: 54
  37.0 s  máx. luminancia en los 40 px exteriores: 54
  37.5 s  máx. luminancia en los 40 px exteriores: 54
@@ -78,5 +78,5 @@
  38.5 s  máx. luminancia en los 40 px exteriores: 54
  39.0 s  máx. luminancia en los 40 px exteriores: 53
  39.5 s  máx. luminancia en los 40 px exteriores: 52
- 40.0 s  máx. luminancia en los 40 px exteriores: 52
+ 40.0 s  máx. luminancia en los 40 px exteriores: 51
 MÁXIMO: 59/255 en 81 fotogramas (uno cada 0,5 s)

@@ -79,7 +79,7 @@ Dos propuestas dibujadas y renderizadas antes de animar (`control/plato_a.png`, 
 - **Cambios de plano por corte, sin zoom**: 0,85 s → primer plano del chorro entrando en la espuma (tarjeta con marco); 1,67 s (voz «con
   solo tres») → la copa sola desde más abajo, con vaho frío por el pie; 3,32 s (voz «cremoso») → primer plano de la espuma con la ralladura
   cayendo. Cortes 2.º y 3.º calculados con las marcas de tiempo de la voz.
-- Fotogramas 0, 1 y 2 s: diferencia media de luminancia **47,6** (0→1), **35,1** (1→2), **25,8** (0→2): claramente distintos
+- Fotogramas 0, 1 y 2 s: diferencia media de luminancia **48,0** (0→1), **37,1** (1→2), **19,2** (0→2): claramente distintos
   (`control/arranque_0_1_2s.jpg`, `control/tira_0-5s.jpg`). En un primer pase el primer corte iba a 1,0 s y el fotograma de 1 s era igual
   que el 0: lo adelanté a 0,85 s.
 
@@ -156,3 +156,19 @@ los primeros planos van ahora en una tarjeta con marco, la botella se funde ante
 `comentario.txt` (pregunta de dos bandos), `titulo_youtube.txt` (93 caracteres), `control/` (dos propuestas de la copa a tamaño completo y a
 150 px, fotogramas 0, 1, 2 y uno cada 5 s, `arranque_0_1_2s.jpg`, `tira_0-5s.jpg`, `bordes.txt`, `bordes_cada_0.5s.jpg`, `hoja_300px.jpg`,
 `arranque_300.png`, `miniatura_150px.png`), `remezclar_voz.py` y `master.py` (copias locales), `voz/` (tomas y marcas de tiempo).
+
+## Retoque (petición del publicador, solo dibujo y colocación)
+Mismo guion, mismas tomas de voz (**0 caracteres nuevos**), misma mezcla.
+1. **«Sírvelo al momento»**: la copa sube y se reduce (borde en y = 800, ×0,72; el pie acaba en y ≈ 1330), así que queda entera por encima
+   del subtítulo. La jarra es más pequeña y vierte desde más arriba, sin tocar la píldora.
+2. **Boca de la botella** (fotograma 0, cierre y primer plano del chorro): había un cuadrito oscuro donde nacía el chorro, porque el chorro
+   arrancaba en contra del cuello y se retorcía. Ahora sale por la boca en la dirección del cuello y se dibuja debajo de la botella, así que
+   el cava sale limpio. La botella baja 33 px para separarse de la píldora.
+3. **Tarrina**: el rótulo va en dos líneas, «HELADO» / «DE LIMÓN», más pequeño y dentro de la banda.
+4. **Gancho**: distintivo en y = 236–284 (como en los demás reels), título desde y = 300 y píldora en y = 540. La copa del plano general baja
+   a y = 950 y pasa a ×1,0. Los primeros planos (tarjeta con marco) bajan a y = 620–1580 y la copa desde abajo, a y = 900 (×1,15).
+5. **Cuerpo de la copa más «helado»**: de 60 a 16 burbujas sueltas, más finas y tenues; grano helado más marcado; 120 cristalitos de hielo y
+   grumos cremosos.
+Medidas del vídeo retocado: **40,7 s**, **−14,1 LUFS**, **−1,8 dBTP**; `medir_voz` → `{"margen_db": 16.4, "graves_db": -8.4, "cumple": true}`;
+`control_cifras` → cumple (igual que arriba); bordes, máximo **59/255**; fotogramas 0, 1 y 2 s: 48,0 / 37,1 / 19,2. Renovados `arranque.png`,
+`arranque_150.png`, `miniatura.png` y `control/`.

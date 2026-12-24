@@ -97,12 +97,18 @@ function copa(parent, cx, rimY, s = 1, o = {}) {
     mk('ellipse', { cx: f1(x), cy: f1(y), rx: f1(w * .7), ry: f1(16 + rnd2() * 18), fill: '#FFF8DA', opacity: f1(.25 + rnd2() * .25), filter: 'url(#fSoft)' }, inner);
   }
   // burbujas finas que suben (vivas)
-  const bub = [...Array(o.bubbles ?? 60)].map(() => {
-    const r = 1 + rnd2() * 2.4;
-    const e = mk('circle', { r: f1(r), fill: 'rgba(255,255,255,.55)', stroke: 'rgba(170,130,30,.35)', 'stroke-width': .8 }, inner);
+  const bub = [...Array(o.bubbles ?? 16)].map(() => {
+    const r = .9 + rnd2() * 1.6;
+    const e = mk('circle', { r: f1(r), fill: 'rgba(255,255,255,.45)', stroke: 'rgba(170,130,30,.25)', 'stroke-width': .7 }, inner);
     return { e, x0: (rnd2() - .5) * 1.6, v: 40 + rnd2() * 50, ph: rnd2() * 600, wob: rnd2() * 6 };
   });
-  mk('rect', { x: -R * 1.2, y: -10, width: R * 2.4, height: H + 20, filter: 'url(#fIce)', opacity: .55 }, inner);
+  mk('rect', { x: -R * 1.2, y: -10, width: R * 2.4, height: H + 20, filter: 'url(#fIce)', opacity: .85 }, inner);
+  // cristalitos de hielo y grumos cremosos del granizado
+  for (let i = 0; i < 120; i++) {
+    const y = 20 + rnd2() * (H - 60), w = halfW(y, R, H) * .9, x = (rnd2() * 2 - 1) * w;
+    if (rnd2() < .55) mk('circle', { cx: f1(x), cy: f1(y), r: f1(1 + rnd2() * 1.8), fill: '#FFFDF2', opacity: f1(.55 + rnd2() * .4) }, inner);
+    else mk('ellipse', { cx: f1(x), cy: f1(y), rx: f1(6 + rnd2() * 10), ry: f1(4 + rnd2() * 6), fill: '#FFF6D2', opacity: f1(.3 + rnd2() * .3), filter: 'url(#fSoft2)' }, inner);
+  }
   mk('rect', { x: -R * 1.2, y: -10, width: R * 2.4, height: H + 20, fill: 'url(#gCyl)' }, inner);
   // cristal empañado: velo blanco con grano helado (más denso abajo), y vetas limpias donde ha resbalado una gota
   mk('rect', { x: -R * 1.2, y: 8, width: R * 2.4, height: H, fill: '#EAF3FF', opacity: .22 }, inner);
@@ -245,14 +251,14 @@ function botella(parent, len = 1200) {
   return g;
 }
 // chorro de cava de la boca (x0,y0) al punto (x1,y1); devuelve live(t)
-function chorro(parent, x0, y0, x1, y1, w = 16) {
+function chorro(parent, x0, y0, x1, y1, w = 16, dir = null) {
   const g = G(parent);
   const body = mk('path', { fill: 'url(#gCava)' }, g);
   const hi = mk('path', { stroke: 'rgba(255,255,255,.8)', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }, g);
   const bb = [...Array(10)].map(() => mk('circle', { r: f1(1.5 + rnd() * 2.5), fill: 'rgba(255,255,255,.85)' }, g));
   const spl = [...Array(9)].map(() => ({ e: mk('circle', { fill: '#FFF6D0' }, g), a: -Math.PI * (.15 + rnd() * .7), v: 60 + rnd() * 80, ph: rnd() }));
   const pt = (k, t) => {
-    const cx = lerp(x0, x1, .15) + 30, cy = y0 - 10;
+    const cx = dir ? x0 + dir[0] * 70 : lerp(x0, x1, .15) + 30, cy = dir ? y0 + dir[1] * 70 : y0 - 10;
     const u = 1 - k, x = u * u * x0 + 2 * u * k * cx + k * k * x1, y = u * u * y0 + 2 * u * k * cy + k * k * y1;
     return [x + Math.sin(t * 9 + k * 7) * 2.2 * k, y];
   };
@@ -311,8 +317,8 @@ SCENES.gancho = ({ s, add }) => {
     if (z > 0 && a > z && b > a) s.illus.cuts = [Math.min(.85, s.words[z].start - s.start - .05), s.words[a].start - s.start - .05, s.words[b].start - s.start - .05];
   }
   add(s.badge, 'rn', '', { instant: true });
-  add(md(s.title), 'c title hk', 'top:205px;padding:0 30px', { instant: true });
-  add(`<span>${s.sub}</span>`, 'c sub hk', 'top:452px', { instant: true });
+  add(md(s.title), 'c title hk', 'top:300px;padding:0 30px', { instant: true });
+  add(`<span>${s.sub}</span>`, 'c sub hk', 'top:540px', { instant: true });
 };
 SCENES.cierre = ({ s, add, anims }) => {
   add(md(s.title), 'c title', 'top:205px;padding:0 40px;font-size:104px', { at: .05, dy: 60 });
@@ -341,7 +347,7 @@ function tarrina(parent, x, y, s = 1) {
   mk('ellipse', { cx: 8, cy: 230, rx: 170, ry: 30, fill: 'rgba(0,0,0,.4)', filter: 'url(#fSoft)' }, g);
   mk('path', { d: 'M-160,0 L-135,220 A135,28 0 0 0 135,220 L160,0 Z', fill: '#F7F3EA' }, g);
   mk('path', { d: 'M-152,70 L-142,160 A142,28 0 0 0 142,160 L152,70 A152,30 0 0 1 -152,70 Z', fill: '#F2C21A' }, g);
-  svgText(g, 0, 140, 'HELADO DE LIMÓN', 30, { fill: '#5A4300', ls: 1 });
+  svgText(g, 0, 112, 'HELADO', 30, { fill: '#5A4300', ls: 1 }); svgText(g, 0, 146, 'DE LIMÓN', 26, { fill: '#5A4300', ls: 1 });
   mk('path', { d: 'M-160,0 L-135,220', stroke: 'rgba(255,255,255,.9)', 'stroke-width': 8 }, g);
   mk('ellipse', { cx: 0, cy: 0, rx: 160, ry: 36, fill: '#EDE6D6' }, g);
   mk('ellipse', { cx: 0, cy: 4, rx: 146, ry: 30, fill: 'url(#gSorb)' }, g);
@@ -431,35 +437,36 @@ ILL.copa = (box, o) => {
   const lives = [];
   // plano 1: general
   const P1 = G(svg);
-  const rim = hook ? 900 : 930;
+  const rim = hook ? 950 : 930;
   mesa(P1, rim + 540);
   mk('ellipse', { cx: 520, cy: rim + 180, rx: 420, ry: 520, fill: 'url(#gGlow)' }, P1);
   limonEntero(P1, 190, rim + 620, 88, -10); limonMitad(P1, 885, rim + 640, 104, 6);
-  const C1 = copa(P1, 520, rim, 1.06, { stem: 150, foot: 150 });
-  const bgm = G(P1, { mask: 'url(#mEdgeR)' }), bg = G(bgm); tr(bg, 735, rim - 258, -24); botella(bg);
-  const ch1 = chorro(P1, 737, rim - 246, 602, rim - 80, 34);
+  const C1 = copa(P1, 520, rim, hook ? 1.0 : 1.06, { stem: 150, foot: 150 });
+  // el chorro sale por la boca, en la dirección del cuello, y la boca de la botella lo tapa por encima
+  const ch1 = chorro(P1, 728, rim - 221, 602, rim - 80, 30, [-.91, .41]);
+  const bgm = G(P1, { mask: 'url(#mEdgeR)' }), bg = G(bgm); tr(bg, 735, rim - 225, -24); botella(bg);
   let frameR = null, P2 = null, P3 = null, P4 = null, C2, C3, C4, ch2, ch4, zest = [];
   if (hook) {
     // plano 1b: primer plano del chorro cayendo en la espuma (la propuesta B)
-    const card = clip(svg, c => mk('rect', { x: 60, y: 560, width: 960, height: 1010, rx: 48 }, c));
+    const card = clip(svg, c => mk('rect', { x: 60, y: 620, width: 960, height: 960, rx: 48 }, c));
     P4 = G(svg, { 'clip-path': card });
-    mk('rect', { x: 60, y: 560, width: 960, height: 1010, fill: '#101c3c' }, P4);
+    mk('rect', { x: 60, y: 620, width: 960, height: 960, fill: '#101c3c' }, P4);
     mk('ellipse', { cx: 540, cy: 1000, rx: 520, ry: 600, fill: 'url(#gGlow)' }, P4);
-    C4 = copa(P4, 560, 950, 2.05, { stem: 170, foot: 150, drops: 70, noShadow: true, seed: 3 });
-    const bg4 = G(P4); tr(bg4, 330, 690, -150); botella(bg4);
-    ch4 = chorro(P4, 326, 702, 490, 812, 40);
+    C4 = copa(P4, 560, 1010, 2.05, { stem: 170, foot: 150, drops: 70, noShadow: true, seed: 3 });
+    ch4 = chorro(P4, 337, 804, 490, 900, 34, [.87, .5]);
+    const bg4 = G(P4); tr(bg4, 330, 800, -150); botella(bg4);
     // plano 2: primer plano de la espuma, la ralladura cae
     P2 = G(svg, { 'clip-path': card });
-    mk('rect', { x: 60, y: 560, width: 960, height: 1010, fill: '#101c3c' }, P2);
+    mk('rect', { x: 60, y: 620, width: 960, height: 960, fill: '#101c3c' }, P2);
     mk('ellipse', { cx: 540, cy: 1050, rx: 520, ry: 600, fill: 'url(#gGlow)' }, P2);
-    C2 = copa(P2, 560, 1010, 2.0, { stem: 170, foot: 150, drops: 70, noShadow: true, zest: 90 });
+    C2 = copa(P2, 560, 1070, 2.0, { stem: 170, foot: 150, drops: 70, noShadow: true, zest: 90 });
     zest = [...Array(36)].map(() => ({ e: mk('path', { stroke: '#F8D21C', 'stroke-width': 5, 'stroke-linecap': 'round', fill: 'none' }, P2), x: 330 + rnd() * 420, ph: rnd(), v: .7 + rnd() * .5, r: rnd() * 6 }));
-    frameR = mk('rect', { x: 60, y: 560, width: 960, height: 1010, rx: 48, fill: 'none', stroke: 'rgba(255,249,234,.85)', 'stroke-width': 6 }, svg);
+    frameR = mk('rect', { x: 60, y: 620, width: 960, height: 960, rx: 48, fill: 'none', stroke: 'rgba(255,249,234,.85)', 'stroke-width': 6 }, svg);
     // plano 3: la copa sola, más cerca y desde abajo, con vaho frío
     P3 = G(svg);
-    mesa(P3, 1640);
+    mesa(P3, 1710);
     mk('ellipse', { cx: 540, cy: 1150, rx: 470, ry: 560, fill: 'url(#gGlow)' }, P3);
-    C3 = copa(P3, 540, 830, 1.32, { stem: 120, foot: 150, seed: 11 });
+    C3 = copa(P3, 540, 900, 1.15, { stem: 120, foot: 150, seed: 11 });
     ch2 = vaho(P3, 3, 30);
   }
   return (lt, D, t) => {
@@ -472,9 +479,9 @@ ILL.copa = (box, o) => {
       if (ph === 1) { C4.live(t); ch4(t); }
       if (ph === 3) {
         C2.live(t);
-        zest.forEach(z => { const k = (t * z.v + z.ph) % 1, y = lerp(560, 960, k), x = z.x + Math.sin(t * 2 + z.ph * 9) * 14; z.e.setAttribute('d', `M${f1(x)},${f1(y)} q6,-4 12,${f1(z.r - 3)}`); z.e.setAttribute('opacity', f1(k < .85 ? 1 : (1 - k) * 6)); });
+        zest.forEach(z => { const k = (t * z.v + z.ph) % 1, y = lerp(630, 1020, k), x = z.x + Math.sin(t * 2 + z.ph * 9) * 14; z.e.setAttribute('d', `M${f1(x)},${f1(y)} q6,-4 12,${f1(z.r - 3)}`); z.e.setAttribute('opacity', f1(k < .85 ? 1 : (1 - k) * 6)); });
       }
-      if (ph === 2) { C3.live(t); moverVaho(ch2, [380, 540, 700], 1580, t, 170); }
+      if (ph === 2) { C3.live(t); moverVaho(ch2, [390, 540, 690], 1660, t, 150); }
     }
   };
 };
@@ -535,11 +542,11 @@ ILL.bate = (box, o) => {
 // PASO 4 · sírvelo al momento: la jarra llena la copa, sube la espuma y cae la ralladura
 ILL.sirve = (box, o) => {
   const svg = page(box, DEFS), root = G(svg);
-  mesa(root, 1500);
-  const C = copa(root, 640, 960, .92, { stem: 150, foot: 140, seed: 5 });
-  const jg = G(root); const J = batidora(G(jg), 0, 0, .5, true);
+  mesa(root, 1330);
+  const C = copa(root, 640, 800, .72, { stem: 130, foot: 140, seed: 5 });
+  const jg = G(root); const J = batidora(G(jg), 0, 0, .42, true);
   const pour = mk('path', { fill: 'url(#gSorb)' }, root);
-  const zest = [...Array(26)].map(() => ({ e: mk('path', { stroke: '#F8D21C', 'stroke-width': 4.5, 'stroke-linecap': 'round', fill: 'none' }, root), x: 540 + rnd() * 200, ph: rnd(), v: .8 + rnd() * .4 }));
+  const zest = [...Array(26)].map(() => ({ e: mk('path', { stroke: '#F8D21C', 'stroke-width': 4.5, 'stroke-linecap': 'round', fill: 'none' }, root), x: 560 + rnd() * 160, ph: rnd(), v: .8 + rnd() * .4 }));
   const m = marca(root, true);
   return (lt, D, t) => {
     appear(root, lt);
@@ -547,12 +554,12 @@ ILL.sirve = (box, o) => {
     C.level(k, f); C.live(t);
     J.set(t, 0, .75 - k * .55);
     // la jarra (sin el motor) entra inclinada por la izquierda y vierte; luego se va
-    const out = p(lt, D * .55, .5), jx = 330 - out * 120, jy = 800 - out * 40, th = 62 - out * 30;
+    const out = p(lt, D * .55, .5), jx = 400 - out * 120, jy = 720 - out * 40, th = 62 - out * 30;
     jg.setAttribute('transform', `translate(${f1(jx)},${f1(jy)}) rotate(${f1(th)})`); vis(jg, 1 - out * 1.4);
-    const a = th * Math.PI / 180, sx = jx + 85 * Math.cos(a) + 90 * Math.sin(a), sy = jy + 85 * Math.sin(a) - 90 * Math.cos(a);
-    const on = k > 0 && k < .98 && !out, ly = 960 + 520 * .92 * (1 - k);
+    const a = th * Math.PI / 180, sx = jx + 71 * Math.cos(a) + 76 * Math.sin(a), sy = jy + 71 * Math.sin(a) - 76 * Math.cos(a);
+    const on = k > 0 && k < .98 && !out, ly = 800 + 520 * .72 * (1 - k);
     pour.setAttribute('d', on ? `M${f1(sx - 2)},${f1(sy - 12)} C${f1(sx + 50)},${f1(sy - 14)} 636,${f1(sy + 10)} 632,${f1(sy + 90)} L630,${f1(ly)} L650,${f1(ly)} L650,${f1(sy + 90)} C652,${f1(sy - 10)} ${f1(sx + 40)},${f1(sy + 12)} ${f1(sx + 2)},${f1(sy + 10)} Z` : '');
-    zest.forEach(z => { const kk = (t * z.v + z.ph) % 1, y = lerp(690, 880, kk); vis(z.e, f > .6 ? (kk < .85 ? 1 : (1 - kk) * 6) : 0); z.e.setAttribute('d', `M${f1(z.x)},${f1(y)} q5,-3 10,2`); });
-    showMarca(m, 920, 1250, lt, D * .8);
+    zest.forEach(z => { const kk = (t * z.v + z.ph) % 1, y = lerp(660, 740, kk); vis(z.e, f > .6 ? (kk < .85 ? 1 : (1 - kk) * 6) : 0); z.e.setAttribute('d', `M${f1(z.x)},${f1(y)} q5,-3 10,2`); });
+    showMarca(m, 900, 1100, lt, D * .8);
   };
 };

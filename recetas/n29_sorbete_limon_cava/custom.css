@@ -12,7 +12,7 @@
 .SL #progress{display:none}
 .SL #subs span.box{background:rgba(5,10,24,.9);color:#FFF9EA}.SL #subs b.on{color:#FFE266}
 /* gancho: distintivo pequeño, sin número */
-.SL .rn{position:absolute;left:54px;top:150px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#050a18;background:#FFF9EA;padding:9px 18px;border-radius:999px}
+.SL .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#050a18;background:#FFF9EA;padding:9px 18px;border-radius:999px}
 .SL .title.hk{font-size:108px;line-height:1.0}
 .SL .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#14100a}
 .SL .sub.hk span{display:inline-block;background:#FFE266;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
