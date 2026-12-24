@@ -1,0 +1,57 @@
+{
+ "key": "e5ca0523389e1625a00589db43373a6b807c24cd",
+ "tkey": "896bb4fcc2a9d58e3e9a600108b369cdc6d73373",
+ "words": [
+  {
+   "w": "Ya",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "frío,",
+   "start": 0.232,
+   "end": 0.639
+  },
+  {
+   "w": "dale",
+   "start": 0.743,
+   "end": 0.952
+  },
+  {
+   "w": "golpecitos",
+   "start": 0.987,
+   "end": 1.579
+  },
+  {
+   "w": "y",
+   "start": 1.683,
+   "end": 1.753
+  },
+  {
+   "w": "hazlo",
+   "start": 1.811,
+   "end": 2.009
+  },
+  {
+   "w": "rodar",
+   "start": 2.067,
+   "end": 2.31
+  },
+  {
+   "w": "sobre",
+   "start": 2.368,
+   "end": 2.566
+  },
+  {
+   "w": "la",
+   "start": 2.601,
+   "end": 2.659
+  },
+  {
+   "w": "encimera.",
+   "start": 2.682,
+   "end": 3.901
+  }
+ ],
+ "chars": 57
+}

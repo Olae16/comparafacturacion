@@ -1,0 +1,18 @@
+/* Huevo duro que no se rompe (idea I1 · truco) — estilo "azulejo de noche": fondo azul petróleo muy oscuro para que el
+   blanco del huevo y el amarillo de la yema salten; cursivas amarillo yema, crema y un azul hielo. Títulos en DM Serif
+   Display, textos de apoyo en Inter. Sin distintivo de la serie: es un reel de prueba. */
+.HT{background:radial-gradient(115% 70% at 50% 58%,#24465a 0%,#132836 52%,#070f15 100%);color:#FFF6E6;--acc:#FFC414}
+.HT #snow{display:none}
+.HT .badge{display:inline-block;background:#FFC414;color:#132836;font:800 30px Inter;letter-spacing:4px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.HT .badge.mal{background:#D6402A;color:#FFF6E6}
+.HT .title{font:400 104px/1.04 'DM Serif Display';color:#FFF6E6;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.HT .title em{font-style:italic;color:#FFC93A}
+.HT .sub{font:700 58px/1.12 Caveat;color:#CFEFFF}
+.HT .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 30px;border-radius:999px;background:rgba(255,246,230,.1);border:2px solid rgba(255,201,58,.6);font:600 40px Inter;color:#FFF6E6;white-space:nowrap}
+.HT #progress{display:none}
+.HT #subs span.box{background:rgba(7,15,21,.9);color:#FFF6E6}.HT #subs b.on{color:#FFC93A}
+.HT .title.hk{font-size:120px;line-height:1.0}
+.HT .sub.hk{font:800 44px Inter;letter-spacing:1px;color:#132836}
+.HT .sub.hk span{display:inline-block;background:#FFC414;padding:12px 36px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+.HT .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.burb{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(170,220,255,.10) 0%,rgba(170,220,255,0) 70%)}
