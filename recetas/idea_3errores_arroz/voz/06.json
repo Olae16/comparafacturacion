@@ -1,0 +1,47 @@
+{
+ "key": "b2e3d25677304e3138ef76630c50eb3d9f5046dc",
+ "tkey": "b0594d75bc6603e9ad423faad37e84ffa5733824",
+ "words": [
+  {
+   "w": "Error",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "w": "tres:",
+   "start": 0.395,
+   "end": 0.813
+  },
+  {
+   "w": "servirlo",
+   "start": 0.998,
+   "end": 1.474
+  },
+  {
+   "w": "nada",
+   "start": 1.533,
+   "end": 1.695
+  },
+  {
+   "w": "más",
+   "start": 1.741,
+   "end": 1.869
+  },
+  {
+   "w": "apagar",
+   "start": 1.927,
+   "end": 2.206
+  },
+  {
+   "w": "el",
+   "start": 2.241,
+   "end": 2.287
+  },
+  {
+   "w": "fuego.",
+   "start": 2.322,
+   "end": 3.019
+  }
+ ],
+ "chars": 46
+}

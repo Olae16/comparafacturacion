@@ -1,0 +1,42 @@
+{
+ "key": "4cd81bb16ff0ade8e00ad7425867917aef875a53",
+ "tkey": "fdab3691dba81fc850b489ddd69b05930b803797",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.128
+  },
+  {
+   "w": "te",
+   "start": 0.197,
+   "end": 0.255
+  },
+  {
+   "w": "sale",
+   "start": 0.302,
+   "end": 0.488
+  },
+  {
+   "w": "suelto,",
+   "start": 0.522,
+   "end": 1.01
+  },
+  {
+   "w": "grano",
+   "start": 1.173,
+   "end": 1.44
+  },
+  {
+   "w": "a",
+   "start": 1.474,
+   "end": 1.498
+  },
+  {
+   "w": "grano.",
+   "start": 1.521,
+   "end": 2.136
+  }
+ ],
+ "chars": 32
+}

@@ -1,0 +1,47 @@
+{
+ "key": "339e90ffea25bf5aa6b895cbbb2d2d0799520cf9",
+ "tkey": "10bc8ff07427f7b79f6883de5a6b0e91c5eab317",
+ "words": [
+  {
+   "w": "Mejor:",
+   "start": 0.0,
+   "end": 0.499
+  },
+  {
+   "w": "fuego",
+   "start": 0.789,
+   "end": 1.068
+  },
+  {
+   "w": "al",
+   "start": 1.103,
+   "end": 1.161
+  },
+  {
+   "w": "mínimo",
+   "start": 1.207,
+   "end": 1.625
+  },
+  {
+   "w": "y",
+   "start": 1.707,
+   "end": 1.776
+  },
+  {
+   "w": "ni",
+   "start": 1.834,
+   "end": 1.916
+  },
+  {
+   "w": "lo",
+   "start": 1.962,
+   "end": 2.043
+  },
+  {
+   "w": "toques.",
+   "start": 2.09,
+   "end": 3.344
+  }
+ ],
+ "chars": 38
+}

@@ -1,0 +1,17 @@
+/* 3 errores con el arroz blanco (idea I2 · prueba) — estilo «mesa de madera de noche»: fondo marrón tostado muy oscuro
+   para que el blanco del arroz y el azul cobalto del cuenco salten. Rojo para los errores, verde para la solución.
+   Títulos en DM Serif Display, números y píldoras en Inter 800. Sin distintivo de la serie: es un reel de prueba. */
+.AR{background:radial-gradient(110% 70% at 50% 55%,#4a2f1c 0%,#2a190e 52%,#0e0804 100%);color:#FFF5E4;--acc:#FFC233}
+.AR #snow{display:none}
+.AR .badge{display:inline-block;background:#FFC233;color:#2a190e;font:800 34px Inter;letter-spacing:3px;padding:12px 30px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.AR .badge.mal{background:#D6402A;color:#FFF5E4}
+.AR .badge.bien{background:#3E9A4A;color:#FFF5E4}
+.AR .badge .n{font:800 40px Inter;letter-spacing:0}
+.AR .title{font:400 100px/1.04 'DM Serif Display';color:#FFF5E4;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.AR .title em{font-style:italic;color:#FFC94A}
+.AR .title .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-2px}
+.AR #progress{display:none}
+.AR #subs span.box{background:rgba(14,8,4,.9);color:#FFF5E4}.AR #subs b.on{color:#FFC94A}
+.AR .title.hk{font-size:112px;line-height:1.0}
+.AR .sub.hk{font:800 46px Inter;letter-spacing:1px;color:#2a190e}
+.AR .sub.hk span{display:inline-block;background:#FFC233;padding:12px 36px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}

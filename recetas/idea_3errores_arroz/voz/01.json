@@ -1,0 +1,52 @@
+{
+ "key": "a32101a2d20b200e8ed61806701bc589387f2c79",
+ "tkey": "85a82da14a5dbdabfce3ee0d60dccc97157c32bb",
+ "words": [
+  {
+   "w": "¿El",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "w": "arroz",
+   "start": 0.267,
+   "end": 0.476
+  },
+  {
+   "w": "blanco",
+   "start": 0.499,
+   "end": 0.813
+  },
+  {
+   "w": "te",
+   "start": 0.871,
+   "end": 0.94
+  },
+  {
+   "w": "sale",
+   "start": 0.987,
+   "end": 1.231
+  },
+  {
+   "w": "pegado?",
+   "start": 1.277,
+   "end": 1.788
+  },
+  {
+   "w": "Son",
+   "start": 1.974,
+   "end": 2.171
+  },
+  {
+   "w": "tres",
+   "start": 2.229,
+   "end": 2.426
+  },
+  {
+   "w": "errores.",
+   "start": 2.473,
+   "end": 3.065
+  }
+ ],
+ "chars": 50
+}
