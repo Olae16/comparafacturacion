@@ -130,3 +130,6 @@ Lista de comprobación (plato A):
 día 19; su salida la sustituyó la remezcla), `remezclar_voz.py` (copia de `n25_croquetas_berasategui/`), `miniatura.png`
 (fotograma 0 sin texto), `arranque.png`, `arranque_150.png`, `publicacion.md`, `pie.txt`, `comentario.txt`,
 `titulo_youtube.txt`, `voz/` y `control/` (plato_a/b y a 150 px, fotogramas 0, 1, 2, 5, 10, 15, 20 y 21 s, bordes y tira 0–5 s).
+
+- Retoque de la sesión publicadora: los agujeros del huevo del fallo eran marrones y parecía pasado; ahora son claros, con la yema asomando. Mismo audio.
+- `miniatura.png` y `control/` son de antes de ese retoque (solo cambia el color de los agujeros).

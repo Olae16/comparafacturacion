@@ -64,8 +64,8 @@ function eggWhole(parent, x, y, opt = {}) {
   const broken = G(g);
   if (opt.broken) {
     [[-.35, .1, .3, .2], [.3, -.25, .24, .17], [.1, .5, .26, .16], [-.1, -.6, .17, .12]].forEach(([cx, cy, rx, ry]) => {
-      mk('path', { d: `M${f1(cx * a - rx * a)},${f1(cy * b)} q${f1(rx * a * .3)},${f1(-ry * a * 1.4)} ${f1(rx * a)},${f1(-ry * a * .8)} q${f1(rx * a * .8)},${f1(ry * a * .2)} ${f1(rx * a)},${f1(ry * a * .9)} q${f1(-rx * a * .4)},${f1(ry * a * 1.3)} ${f1(-rx * a * 1.1)},${f1(ry * a)} q${f1(-rx * a * .6)},${f1(-ry * a * .4)} ${f1(-rx * a * .9)},${f1(-ry * a * 1.1)}Z`, fill: '#CDB894', stroke: '#8E7854', 'stroke-width': 4 }, broken);
-      mk('ellipse', { cx: f1(cx * a + rx * a * .15), cy: f1(cy * b + ry * a * .2), rx: f1(rx * a * .5), ry: f1(ry * a * .45), fill: '#A89068' }, broken);
+      mk('path', { d: `M${f1(cx * a - rx * a)},${f1(cy * b)} q${f1(rx * a * .3)},${f1(-ry * a * 1.4)} ${f1(rx * a)},${f1(-ry * a * .8)} q${f1(rx * a * .8)},${f1(ry * a * .2)} ${f1(rx * a)},${f1(ry * a * .9)} q${f1(-rx * a * .4)},${f1(ry * a * 1.3)} ${f1(-rx * a * 1.1)},${f1(ry * a)} q${f1(-rx * a * .6)},${f1(-ry * a * .4)} ${f1(-rx * a * .9)},${f1(-ry * a * 1.1)}Z`, fill: '#DDD3C2', stroke: '#B9AA90', 'stroke-width': 4 }, broken);
+      mk('ellipse', { cx: f1(cx * a + rx * a * .15), cy: f1(cy * b + ry * a * .2), rx: f1(rx * a * .5), ry: f1(ry * a * .45), fill: '#F2BE45' }, broken);
     });
     [[.42, .35, 20], [-.5, -.3, -30], [.05, -.15, 50], [-.2, .75, 10]].forEach(([cx, cy, r]) => {
       mk('path', { d: `M0,0 l${f1(a * .2)},${f1(-a * .06)} l${f1(a * .05)},${f1(a * .14)} l${f1(-a * .17)},${f1(a * .08)}Z`, fill: 'url(#gShell)', stroke: K.shellDark, 'stroke-width': 3, transform: `translate(${f1(cx * a)},${f1(cy * b)}) rotate(${r})` }, broken);
