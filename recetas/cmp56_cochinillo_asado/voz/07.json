@@ -1,0 +1,128 @@
+{
+ "key": "65e10109cd9d8ccb06bd18fc9f66a418d770c500",
+ "words": [
+  {
+   "w": "Saca",
+   "start": 0.0,
+   "end": 0.252
+  },
+  {
+   "w": "la",
+   "start": 0.293,
+   "end": 0.343
+  },
+  {
+   "w": "fuente",
+   "start": 0.394,
+   "end": 0.657
+  },
+  {
+   "w": "con",
+   "start": 0.697,
+   "end": 0.797
+  },
+  {
+   "w": "cuidado,",
+   "start": 0.838,
+   "end": 1.353
+  },
+  {
+   "w": "que",
+   "start": 1.494,
+   "end": 1.595
+  },
+  {
+   "w": "el",
+   "start": 1.616,
+   "end": 1.656
+  },
+  {
+   "w": "agua",
+   "start": 1.726,
+   "end": 1.929
+  },
+  {
+   "w": "quema,",
+   "start": 1.979,
+   "end": 2.363
+  },
+  {
+   "w": "y",
+   "start": 2.453,
+   "end": 2.523
+  },
+  {
+   "w": "dale",
+   "start": 2.595,
+   "end": 2.757
+  },
+  {
+   "w": "la",
+   "start": 2.797,
+   "end": 2.857
+  },
+  {
+   "w": "vuelta:",
+   "start": 2.897,
+   "end": 3.412
+  },
+  {
+   "w": "ahora,",
+   "start": 3.635,
+   "end": 4.078
+  },
+  {
+   "w": "la",
+   "start": 4.22,
+   "end": 4.321
+  },
+  {
+   "w": "piel",
+   "start": 4.371,
+   "end": 4.563
+  },
+  {
+   "w": "hacia",
+   "start": 4.614,
+   "end": 4.796
+  },
+  {
+   "w": "arriba.",
+   "start": 4.816,
+   "end": 5.381
+  },
+  {
+   "w": "Si",
+   "start": 6.592,
+   "end": 6.723
+  },
+  {
+   "w": "queda",
+   "start": 6.764,
+   "end": 6.936
+  },
+  {
+   "w": "poca",
+   "start": 6.976,
+   "end": 7.188
+  },
+  {
+   "w": "agua,",
+   "start": 7.249,
+   "end": 7.582
+  },
+  {
+   "w": "añade",
+   "start": 7.703,
+   "end": 8.037
+  },
+  {
+   "w": "más.",
+   "start": 8.087,
+   "end": 8.803
+  }
+ ],
+ "chars": 124,
+ "vo": "Saca la fuente con cuidado, que el agua quema, y dale la vuelta: ahora, la piel hacia arriba. Si queda poca agua, añade más.",
+ "tempo": 1.15
+}

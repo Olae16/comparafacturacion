@@ -1,0 +1,148 @@
+{
+ "key": "964159439299f732d7fed95827b13277d8c1f08a",
+ "words": [
+  {
+   "w": "Llévalo",
+   "start": 0.0,
+   "end": 0.374
+  },
+  {
+   "w": "a",
+   "start": 0.403,
+   "end": 0.424
+  },
+  {
+   "w": "la",
+   "start": 0.454,
+   "end": 0.515
+  },
+  {
+   "w": "mesa",
+   "start": 0.565,
+   "end": 0.808
+  },
+  {
+   "w": "y",
+   "start": 0.848,
+   "end": 0.868
+  },
+  {
+   "w": "córtalo",
+   "start": 0.929,
+   "end": 1.303
+  },
+  {
+   "w": "con",
+   "start": 1.343,
+   "end": 1.443
+  },
+  {
+   "w": "el",
+   "start": 1.494,
+   "end": 1.555
+  },
+  {
+   "w": "borde",
+   "start": 1.605,
+   "end": 1.837
+  },
+  {
+   "w": "de",
+   "start": 1.888,
+   "end": 1.929
+  },
+  {
+   "w": "un",
+   "start": 1.958,
+   "end": 1.999
+  },
+  {
+   "w": "plato,",
+   "start": 2.039,
+   "end": 2.494
+  },
+  {
+   "w": "como",
+   "start": 2.635,
+   "end": 2.837
+  },
+  {
+   "w": "es",
+   "start": 2.887,
+   "end": 2.948
+  },
+  {
+   "w": "tradición",
+   "start": 2.989,
+   "end": 3.443
+  },
+  {
+   "w": "en",
+   "start": 3.493,
+   "end": 3.533
+  },
+  {
+   "w": "Segovia.",
+   "start": 3.574,
+   "end": 4.139
+  },
+  {
+   "w": "El",
+   "start": 4.492,
+   "end": 4.614
+  },
+  {
+   "w": "jugo,",
+   "start": 4.664,
+   "end": 5.129
+  },
+  {
+   "w": "en",
+   "start": 5.27,
+   "end": 5.361
+  },
+  {
+   "w": "una",
+   "start": 5.422,
+   "end": 5.543
+  },
+  {
+   "w": "salsera",
+   "start": 5.583,
+   "end": 5.946
+  },
+  {
+   "w": "aparte:",
+   "start": 5.977,
+   "end": 6.532
+  },
+  {
+   "w": "por",
+   "start": 6.795,
+   "end": 6.936
+  },
+  {
+   "w": "encima,",
+   "start": 6.976,
+   "end": 7.31
+  },
+  {
+   "w": "ablandaría",
+   "start": 7.339,
+   "end": 7.794
+  },
+  {
+   "w": "la",
+   "start": 7.844,
+   "end": 7.905
+  },
+  {
+   "w": "piel.",
+   "start": 7.956,
+   "end": 8.561
+  }
+ ],
+ "chars": 147,
+ "vo": "Llévalo a la mesa y córtalo con el borde de un plato, como es tradición en Segovia. El jugo, en una salsera aparte: por encima, ablandaría la piel.",
+ "tempo": 1.15
+}

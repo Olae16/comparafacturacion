@@ -1,0 +1,21 @@
+/* Día 21 · Cochinillo asado · estilo "Segovia a mediodía": piedra clara, barro y granate, con el acueducto al fondo.
+   Cifras siempre en Inter 800. Ninguna animación pasa por encima de un texto: todo vive en la caja de la ilustración. */
+.SG{background:linear-gradient(180deg,#FBF3E2 0%,#F6E7C9 55%,#EFD6A6 100%);color:#2E1A12;--acc:#9B2A22}
+.SG #snow{display:none}
+.SG .badge{display:inline-block;background:#9B2A22;color:#FFF6E6;font:800 28px Inter;letter-spacing:3px;padding:12px 26px;border-radius:999px;text-transform:uppercase}
+.SG .title{font:800 98px/1.04 Fraunces;letter-spacing:-2px;color:#2E1A12}
+.SG .title em{font-style:normal;color:#9B2A22}
+.SG .sub{font:700 74px/1.05 Caveat;color:#6B3A12}
+.SG .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 26px;border-radius:999px;background:#FFFBF2;border:3px solid #C98B4A;font:600 38px Inter;color:#2E1A12;white-space:nowrap}
+.SG .chip b{font-weight:800;color:#9B2A22}
+.SG .chip.cta{color:#FFF6E6!important}
+.SG .card{background:rgba(255,251,242,.94);border:3px solid #C98B4A;border-radius:36px;box-shadow:0 16px 40px rgba(110,60,20,.18)}
+.SG .row{font-size:38px;color:#2E1A12}.SG .row b{font-weight:800;color:#9B2A22}.SG .grp{color:#6B3A12}
+.SG .tl{color:#2E1A12;font-size:36px;gap:22px;padding:12px 0}
+.SG .tl .tt{font:800 40px Inter;color:#9B2A22;width:200px;letter-spacing:-.5px}
+.SG .tl .dot{background:#9B2A22;box-shadow:0 0 0 6px #FFFBF2,0 0 0 9px #C98B4A}
+.SG .tl b{font-weight:800;color:#9B2A22}
+.SG .tlwrap:before{left:232px;background:#C98B4A}
+.SG #progress div{background:rgba(46,26,18,.16)}.SG #progress i{background:#9B2A22}
+.SG #subs span.box{background:#2E1A12;color:#FFF6E6}.SG #subs b.on{color:#FFC46B}
+.tagsg{position:absolute;font:800 38px Inter;white-space:nowrap;padding:10px 26px;border-radius:999px;background:#9B2A22;color:#FFF6E6}

@@ -1,0 +1,78 @@
+{
+ "key": "c7d560a77704f5ab63c3886e173eb4a481bfbe61",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "w": "a",
+   "start": 0.525,
+   "end": 0.545
+  },
+  {
+   "w": "quien",
+   "start": 0.606,
+   "end": 0.737
+  },
+  {
+   "w": "trincha",
+   "start": 0.797,
+   "end": 1.1
+  },
+  {
+   "w": "en",
+   "start": 1.13,
+   "end": 1.181
+  },
+  {
+   "w": "tu",
+   "start": 1.231,
+   "end": 1.303
+  },
+  {
+   "w": "casa.",
+   "start": 1.343,
+   "end": 1.737
+  },
+  {
+   "w": "Y",
+   "start": 1.999,
+   "end": 2.059
+  },
+  {
+   "w": "síguenos:",
+   "start": 2.15,
+   "end": 2.625
+  },
+  {
+   "w": "quedan",
+   "start": 2.766,
+   "end": 3.029
+  },
+  {
+   "w": "tres",
+   "start": 3.099,
+   "end": 3.423
+  },
+  {
+   "w": "recetas",
+   "start": 3.513,
+   "end": 3.917
+  },
+  {
+   "w": "de",
+   "start": 3.957,
+   "end": 4.018
+  },
+  {
+   "w": "Navidad.",
+   "start": 4.069,
+   "end": 4.724
+  }
+ ],
+ "chars": 81,
+ "vo": "Mándaselo a quien trincha en tu casa. Y síguenos: quedan tres recetas de Navidad.",
+ "tempo": 1.15
+}

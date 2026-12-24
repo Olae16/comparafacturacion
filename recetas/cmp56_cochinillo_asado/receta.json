@@ -1,0 +1,523 @@
+{
+ "slug": "cmp56_cochinillo_asado",
+ "name": "Día 21 · Cochinillo asado (formato largo)",
+ "theme": "SG",
+ "voice": {
+  "id": "XJPGNjKfwXiN0kGtutbV",
+  "name": "Gonzalo Varela - Vivid & Natural",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.35,
+   "speed": 1.08
+  }
+ },
+ "music": {
+  "bpm": 92,
+  "volume": 0.28
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "badge": "Día 21 · 24 recetas de Navidad",
+   "title": "Cochinillo asado<br>*piel de cristal*",
+   "titleSize": 112,
+   "sub": "se corta con un plato",
+   "subTop": 580,
+   "illus": {
+    "type": "plato",
+    "instant": true,
+    "top": 740,
+    "sc": 0
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0.05,
+     "gain": 0.5
+    },
+    {
+     "type": "crunch",
+     "t": 1.0,
+     "gain": 0.8
+    },
+    {
+     "type": "clink",
+     "t": 1.0,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Cochinillo asado con la piel de cristal: tan crujiente que se corta con el borde de un plato. Y sale en el horno de tu casa."
+  },
+  {
+   "type": "ingredients",
+   "badge": "Para 4 personas",
+   "title": "Ingredientes",
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 7,
+   "groups": [
+    {
+     "name": "El cochinillo",
+     "items": [
+      [
+       "🐖",
+       "<b>½</b> cochinillo lechal, limpio (unos <b>2 kg</b>)"
+      ],
+      [
+       "🧂",
+       "Sal gorda"
+      ],
+      [
+       "🧈",
+       "<b>50 g</b> de manteca de cerdo"
+      ]
+     ]
+    },
+    {
+     "name": "Para la fuente",
+     "items": [
+      [
+       "💧",
+       "Agua: <b>1 dedo</b>"
+      ],
+      [
+       "🌿",
+       "Unas hojas de laurel (opcional)"
+      ]
+     ]
+    },
+    {
+     "name": "Ten a mano",
+     "items": [
+      [
+       "🍽️",
+       "Fuente honda, rejilla y un plato"
+      ],
+      [
+       "⏱️",
+       "<b>2 horas</b> de horno"
+      ]
+     ]
+    }
+   ],
+   "vo": "Para cuatro personas, medio cochinillo de unos dos kilos, ya limpio. Guarda el vídeo: las cantidades, en la descripción."
+  },
+  {
+   "type": "step",
+   "title": "La piel, *al final*",
+   "chips": [
+    [
+     "1️⃣",
+     "piel abajo: se hace la carne"
+    ],
+    [
+     "2️⃣",
+     "piel arriba: se tuesta"
+    ]
+   ],
+   "illus": {
+    "type": "truco",
+    "top": 740,
+    "sc": 2
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.2
+    },
+    {
+     "type": "whoosh",
+     "at": 0.36,
+     "gain": 0.4
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Primero, el truco: la piel empieza abajo y termina arriba. Primero se hace la carne; al final, se tuesta la piel. Nos inspiramos en la receta del Mesón de Cándido, en Segovia.",
+   "trick": true,
+   "badge": "Primero, el truco"
+  },
+  {
+   "type": "step",
+   "title": "Solo *sal gorda*",
+   "chips": [
+    [
+     "🔥",
+     "<span>horno a <b>180 °C</b></span>"
+    ],
+    [
+     "🧂",
+     "por dentro y por fuera"
+    ]
+   ],
+   "illus": {
+    "type": "sal",
+    "top": 740,
+    "sc": 3
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.15,
+     "gain": 0.4
+    },
+    {
+     "type": "pour",
+     "at": 0.42,
+     "dur": 1.4,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Precalienta el horno a ciento ochenta grados. Mientras, sala el cochinillo con sal gorda, por dentro y por fuera. Sin especias."
+  },
+  {
+   "type": "step",
+   "title": "Agua *y rejilla*",
+   "chips": [
+    [
+     "💧",
+     "<span><b>1 dedo</b> de agua</span>"
+    ],
+    [
+     "🚫",
+     "sin tocar el agua"
+    ]
+   ],
+   "illus": {
+    "type": "agua",
+    "top": 740,
+    "sc": 4
+   },
+   "sfx": [
+    {
+     "type": "pour",
+     "at": 0.12,
+     "dur": 1.8,
+     "gain": 0.45
+    },
+    {
+     "type": "clink",
+     "at": 0.5,
+     "gain": 0.4
+    }
+   ],
+   "vo": "En una fuente honda, un dedo de agua: el vapor mantiene la carne jugosa. Encima, una rejilla. Si el cochinillo toca el agua, se cuece en vez de asarse."
+  },
+  {
+   "type": "step",
+   "title": "Piel *hacia abajo*",
+   "chips": [
+    [
+     "⏱️",
+     "<span><b>1 hora</b> a <b>180 °C</b></span>"
+    ],
+    [
+     "👀",
+     "hasta que la carne esté blanca"
+    ]
+   ],
+   "illus": {
+    "type": "horno1",
+    "top": 775,
+    "sc": 5
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "at": 0.1,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.3,
+     "durFrac": 0.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Ponlo con la piel hacia abajo y la carne a la vista. Una hora, hasta que la carne se vea blanca."
+  },
+  {
+   "type": "step",
+   "title": "Dale *la vuelta*",
+   "chips": [
+    [
+     "🔄",
+     "ahora, piel arriba"
+    ],
+    [
+     "💧",
+     "más agua, si falta"
+    ]
+   ],
+   "illus": {
+    "type": "vuelta",
+    "top": 740,
+    "sc": 6
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.32,
+     "gain": 0.5
+    },
+    {
+     "type": "pour",
+     "at": 0.82,
+     "dur": 1.2,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Saca la fuente con cuidado, que el agua quema, y dale la vuelta: ahora, la piel hacia arriba. Si queda poca agua, añade más."
+  },
+  {
+   "type": "step",
+   "title": "Pincha *la piel*",
+   "chips": [
+    [
+     "🍴",
+     "con un tenedor, suave"
+    ],
+    [
+     "🫧",
+     "así no hace burbujas"
+    ]
+   ],
+   "illus": {
+    "type": "pincha",
+    "top": 740,
+    "sc": 7
+   },
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0.136,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.216,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.296,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.376,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.456,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.535,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Pincha la piel con un tenedor, suave y por varios sitios. Así no se forman burbujas de aire y queda lisa."
+  },
+  {
+   "type": "step",
+   "title": "Manteca *y aluminio*",
+   "chips": [
+    [
+     "🖌️",
+     "<span><b>50 g</b> de manteca</span>"
+    ],
+    [
+     "⏱️",
+     "<span><b>45 min</b> a <b>180 °C</b></span>"
+    ]
+   ],
+   "illus": {
+    "type": "manteca",
+    "top": 740,
+    "sc": 8
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.08,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "at": 0.2,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.42,
+     "gain": 0.4
+    },
+    {
+     "type": "sizzle",
+     "at": 0.65,
+     "durFrac": 0.3,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Píntala con manteca y tapa la oreja y el rabo con papel de aluminio, para que no se quemen. Cuarenta y cinco minutos más, a ciento ochenta."
+  },
+  {
+   "type": "step",
+   "title": "El golpe *final*",
+   "chips": [
+    [
+     "🔥",
+     "<span>sube a <b>200 °C</b></span>"
+    ],
+    [
+     "⏱️",
+     "<span>unos <b>15 min</b>, vigilando</span>"
+    ]
+   ],
+   "illus": {
+    "type": "horno2",
+    "top": 740,
+    "sc": 9
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "durFrac": 0.85,
+     "gain": 0.4
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.45
+    }
+   ],
+   "vo": "Y el golpe final: sube el horno a doscientos grados, unos quince minutos, hasta que la piel cruja. No te vayas, que se quema enseguida."
+  },
+  {
+   "type": "step",
+   "title": "Córtalo *con un plato*",
+   "chips": [
+    [
+     "🍽️",
+     "con el borde, de golpe"
+    ],
+    [
+     "🥣",
+     "la salsa, aparte"
+    ]
+   ],
+   "illus": {
+    "type": "corte",
+    "top": 740,
+    "sc": 10
+   },
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.24,
+     "gain": 0.9
+    },
+    {
+     "type": "clink",
+     "at": 0.25,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.385,
+     "gain": 0.8
+    },
+    {
+     "type": "pour",
+     "at": 0.52,
+     "dur": 1.0,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Llévalo a la mesa y córtalo con el borde de un plato, como es tradición en Segovia. El jugo, en una salsera aparte: por encima, ablandaría la piel."
+  },
+  {
+   "type": "timeline",
+   "badge": "Resumen · guarda el vídeo",
+   "title": "Todo en *una pantalla*",
+   "titleSize": 86,
+   "cardTop": 440,
+   "subs": false,
+   "minDur": 8,
+   "items": [
+    [
+     "180 °C",
+     "Horno caliente y sal gorda"
+    ],
+    [
+     "1 dedo",
+     "De agua, y rejilla encima"
+    ],
+    [
+     "1 hora",
+     "Piel <b>abajo</b>, a 180 °C"
+    ],
+    [
+     "Vuelta",
+     "Piel <b>arriba</b>"
+    ],
+    [
+     "Tenedor",
+     "Pincha la piel"
+    ],
+    [
+     "50 g",
+     "Manteca; aluminio en oreja y rabo"
+    ],
+    [
+     "45 min",
+     "Más, a 180 °C"
+    ],
+    [
+     "15 min",
+     "A <b>200 °C</b>, vigilando"
+    ],
+    [
+     "Plato",
+     "Corta; la salsa, aparte"
+    ]
+   ],
+   "vo": "Aquí lo tienes todo. Guarda el vídeo para la cena de Navidad."
+  },
+  {
+   "type": "outro",
+   "title": "¡A *la mesa*!",
+   "titleSize": 140,
+   "sub": "Mándaselo a quien<br>trincha en tu casa",
+   "subTop": 870,
+   "chips": [
+    [
+     "🔔",
+     "Síguenos · 24 recetas de Navidad"
+    ]
+   ],
+   "chipsTop": 1070,
+   "illus": {
+    "type": "cierre",
+    "top": 250,
+    "sc": 12
+   },
+   "sfx": [
+    {
+     "type": "ding",
+     "at": 0.1,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Mándaselo a quien trincha en tu casa. Y síguenos: quedan tres recetas de Navidad."
+  }
+ ]
+}

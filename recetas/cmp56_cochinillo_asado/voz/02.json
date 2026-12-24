@@ -1,0 +1,103 @@
+{
+ "key": "957b9a02ec7da38a4b125c7d3dfb17430e17e939",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.192
+  },
+  {
+   "w": "cuatro",
+   "start": 0.232,
+   "end": 0.454
+  },
+  {
+   "w": "personas,",
+   "start": 0.484,
+   "end": 1.01
+  },
+  {
+   "w": "medio",
+   "start": 1.151,
+   "end": 1.393
+  },
+  {
+   "w": "cochinillo",
+   "start": 1.434,
+   "end": 1.898
+  },
+  {
+   "w": "de",
+   "start": 1.949,
+   "end": 1.989
+  },
+  {
+   "w": "unos",
+   "start": 2.019,
+   "end": 2.19
+  },
+  {
+   "w": "dos",
+   "start": 2.241,
+   "end": 2.352
+  },
+  {
+   "w": "kilos,",
+   "start": 2.403,
+   "end": 2.777
+  },
+  {
+   "w": "ya",
+   "start": 2.968,
+   "end": 3.079
+  },
+  {
+   "w": "limpio.",
+   "start": 3.119,
+   "end": 3.664
+  },
+  {
+   "w": "Guarda",
+   "start": 4.15,
+   "end": 4.463
+  },
+  {
+   "w": "el",
+   "start": 4.513,
+   "end": 4.603
+  },
+  {
+   "w": "vídeo:",
+   "start": 4.664,
+   "end": 5.19
+  },
+  {
+   "w": "las",
+   "start": 5.411,
+   "end": 5.543
+  },
+  {
+   "w": "cantidades,",
+   "start": 5.583,
+   "end": 6.219
+  },
+  {
+   "w": "en",
+   "start": 6.31,
+   "end": 6.431
+  },
+  {
+   "w": "la",
+   "start": 6.471,
+   "end": 6.522
+  },
+  {
+   "w": "descripción.",
+   "start": 6.572,
+   "end": 7.713
+  }
+ ],
+ "chars": 120,
+ "vo": "Para cuatro personas, medio cochinillo de unos dos kilos, ya limpio. Guarda el vídeo: las cantidades, en la descripción.",
+ "tempo": 1.15
+}

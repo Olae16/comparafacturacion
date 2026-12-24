@@ -1,0 +1,113 @@
+{
+ "key": "b1d02be40a7fb269022e9be5883f3d2caffee104",
+ "words": [
+  {
+   "w": "Pincha",
+   "start": 0.0,
+   "end": 0.303
+  },
+  {
+   "w": "la",
+   "start": 0.343,
+   "end": 0.403
+  },
+  {
+   "w": "piel",
+   "start": 0.444,
+   "end": 0.626
+  },
+  {
+   "w": "con",
+   "start": 0.677,
+   "end": 0.788
+  },
+  {
+   "w": "un",
+   "start": 0.848,
+   "end": 0.898
+  },
+  {
+   "w": "tenedor,",
+   "start": 0.959,
+   "end": 1.504
+  },
+  {
+   "w": "suave",
+   "start": 1.726,
+   "end": 2.039
+  },
+  {
+   "w": "y",
+   "start": 2.08,
+   "end": 2.12
+  },
+  {
+   "w": "por",
+   "start": 2.181,
+   "end": 2.302
+  },
+  {
+   "w": "varios",
+   "start": 2.363,
+   "end": 2.655
+  },
+  {
+   "w": "sitios.",
+   "start": 2.676,
+   "end": 3.261
+  },
+  {
+   "w": "Así",
+   "start": 3.675,
+   "end": 3.937
+  },
+  {
+   "w": "no",
+   "start": 4.008,
+   "end": 4.099
+  },
+  {
+   "w": "se",
+   "start": 4.139,
+   "end": 4.21
+  },
+  {
+   "w": "forman",
+   "start": 4.25,
+   "end": 4.513
+  },
+  {
+   "w": "burbujas",
+   "start": 4.553,
+   "end": 4.957
+  },
+  {
+   "w": "de",
+   "start": 5.008,
+   "end": 5.068
+  },
+  {
+   "w": "aire",
+   "start": 5.118,
+   "end": 5.361
+  },
+  {
+   "w": "y",
+   "start": 5.502,
+   "end": 5.593
+  },
+  {
+   "w": "queda",
+   "start": 5.683,
+   "end": 5.886
+  },
+  {
+   "w": "lisa.",
+   "start": 5.937,
+   "end": 7.027
+  }
+ ],
+ "chars": 105,
+ "vo": "Pincha la piel con un tenedor, suave y por varios sitios. Así no se forman burbujas de aire y queda lisa.",
+ "tempo": 1.15
+}

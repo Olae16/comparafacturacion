@@ -1,0 +1,113 @@
+{
+ "key": "0a96ee35cb6985b2216d25ff452b15f00bf72724",
+ "words": [
+  {
+   "w": "Ponlo",
+   "start": 0.0,
+   "end": 0.343
+  },
+  {
+   "w": "con",
+   "start": 0.383,
+   "end": 0.495
+  },
+  {
+   "w": "la",
+   "start": 0.545,
+   "end": 0.606
+  },
+  {
+   "w": "piel",
+   "start": 0.646,
+   "end": 0.838
+  },
+  {
+   "w": "hacia",
+   "start": 0.889,
+   "end": 1.08
+  },
+  {
+   "w": "abajo",
+   "start": 1.1,
+   "end": 1.393
+  },
+  {
+   "w": "y",
+   "start": 1.413,
+   "end": 1.443
+  },
+  {
+   "w": "la",
+   "start": 1.504,
+   "end": 1.575
+  },
+  {
+   "w": "carne",
+   "start": 1.636,
+   "end": 1.918
+  },
+  {
+   "w": "a",
+   "start": 1.949,
+   "end": 1.969
+  },
+  {
+   "w": "la",
+   "start": 2.009,
+   "end": 2.07
+  },
+  {
+   "w": "vista.",
+   "start": 2.11,
+   "end": 2.655
+  },
+  {
+   "w": "Una",
+   "start": 3.221,
+   "end": 3.423
+  },
+  {
+   "w": "hora,",
+   "start": 3.463,
+   "end": 3.927
+  },
+  {
+   "w": "hasta",
+   "start": 4.15,
+   "end": 4.362
+  },
+  {
+   "w": "que",
+   "start": 4.402,
+   "end": 4.463
+  },
+  {
+   "w": "la",
+   "start": 4.503,
+   "end": 4.553
+  },
+  {
+   "w": "carne",
+   "start": 4.603,
+   "end": 4.886
+  },
+  {
+   "w": "se",
+   "start": 4.927,
+   "end": 5.008
+  },
+  {
+   "w": "vea",
+   "start": 5.048,
+   "end": 5.169
+  },
+  {
+   "w": "blanca.",
+   "start": 5.199,
+   "end": 6.381
+  }
+ ],
+ "chars": 96,
+ "vo": "Ponlo con la piel hacia abajo y la carne a la vista. Una hora, hasta que la carne se vea blanca.",
+ "tempo": 1.15
+}

@@ -1,0 +1,153 @@
+{
+ "key": "c17a9d4742c15ba2b7e953ad361a34084707e30b",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.121
+  },
+  {
+   "w": "una",
+   "start": 0.182,
+   "end": 0.293
+  },
+  {
+   "w": "fuente",
+   "start": 0.343,
+   "end": 0.626
+  },
+  {
+   "w": "honda,",
+   "start": 0.657,
+   "end": 0.889
+  },
+  {
+   "w": "un",
+   "start": 0.929,
+   "end": 1.01
+  },
+  {
+   "w": "dedo",
+   "start": 1.06,
+   "end": 1.282
+  },
+  {
+   "w": "de",
+   "start": 1.333,
+   "end": 1.413
+  },
+  {
+   "w": "agua:",
+   "start": 1.463,
+   "end": 1.898
+  },
+  {
+   "w": "el",
+   "start": 2.09,
+   "end": 2.211
+  },
+  {
+   "w": "vapor",
+   "start": 2.271,
+   "end": 2.534
+  },
+  {
+   "w": "mantiene",
+   "start": 2.595,
+   "end": 2.989
+  },
+  {
+   "w": "la",
+   "start": 3.029,
+   "end": 3.09
+  },
+  {
+   "w": "carne",
+   "start": 3.13,
+   "end": 3.372
+  },
+  {
+   "w": "jugosa.",
+   "start": 3.412,
+   "end": 4.069
+  },
+  {
+   "w": "Encima,",
+   "start": 4.21,
+   "end": 4.654
+  },
+  {
+   "w": "una",
+   "start": 4.695,
+   "end": 4.846
+  },
+  {
+   "w": "rejilla.",
+   "start": 4.917,
+   "end": 5.451
+  },
+  {
+   "w": "Si",
+   "start": 5.714,
+   "end": 5.836
+  },
+  {
+   "w": "el",
+   "start": 5.865,
+   "end": 5.916
+  },
+  {
+   "w": "cochinillo",
+   "start": 5.966,
+   "end": 6.431
+  },
+  {
+   "w": "toca",
+   "start": 6.482,
+   "end": 6.683
+  },
+  {
+   "w": "el",
+   "start": 6.714,
+   "end": 6.784
+  },
+  {
+   "w": "agua,",
+   "start": 6.855,
+   "end": 7.238
+  },
+  {
+   "w": "se",
+   "start": 7.36,
+   "end": 7.481
+  },
+  {
+   "w": "cuece",
+   "start": 7.531,
+   "end": 7.804
+  },
+  {
+   "w": "en",
+   "start": 7.834,
+   "end": 7.884
+  },
+  {
+   "w": "vez",
+   "start": 7.935,
+   "end": 8.057
+  },
+  {
+   "w": "de",
+   "start": 8.107,
+   "end": 8.177
+  },
+  {
+   "w": "asarse.",
+   "start": 8.218,
+   "end": 9.086
+  }
+ ],
+ "chars": 151,
+ "vo": "En una fuente honda, un dedo de agua: el vapor mantiene la carne jugosa. Encima, una rejilla. Si el cochinillo toca el agua, se cuece en vez de asarse.",
+ "tempo": 1.15
+}

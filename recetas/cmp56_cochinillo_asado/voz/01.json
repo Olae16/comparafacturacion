@@ -1,0 +1,138 @@
+{
+ "key": "35c93db61698d7aa0dc0fa22f88c963477a77559",
+ "words": [
+  {
+   "w": "Cochinillo",
+   "start": 0.0,
+   "end": 0.545
+  },
+  {
+   "w": "asado",
+   "start": 0.585,
+   "end": 0.858
+  },
+  {
+   "w": "con",
+   "start": 0.909,
+   "end": 0.999
+  },
+  {
+   "w": "la",
+   "start": 1.04,
+   "end": 1.09
+  },
+  {
+   "w": "piel",
+   "start": 1.13,
+   "end": 1.292
+  },
+  {
+   "w": "de",
+   "start": 1.353,
+   "end": 1.403
+  },
+  {
+   "w": "cristal:",
+   "start": 1.443,
+   "end": 1.969
+  },
+  {
+   "w": "tan",
+   "start": 2.11,
+   "end": 2.262
+  },
+  {
+   "w": "crujiente",
+   "start": 2.302,
+   "end": 2.746
+  },
+  {
+   "w": "que",
+   "start": 2.797,
+   "end": 2.867
+  },
+  {
+   "w": "se",
+   "start": 2.908,
+   "end": 2.978
+  },
+  {
+   "w": "corta",
+   "start": 3.029,
+   "end": 3.261
+  },
+  {
+   "w": "con",
+   "start": 3.301,
+   "end": 3.392
+  },
+  {
+   "w": "el",
+   "start": 3.443,
+   "end": 3.493
+  },
+  {
+   "w": "borde",
+   "start": 3.554,
+   "end": 3.786
+  },
+  {
+   "w": "de",
+   "start": 3.837,
+   "end": 3.877
+  },
+  {
+   "w": "un",
+   "start": 3.917,
+   "end": 3.957
+  },
+  {
+   "w": "plato.",
+   "start": 4.008,
+   "end": 4.483
+  },
+  {
+   "w": "Y",
+   "start": 4.796,
+   "end": 4.856
+  },
+  {
+   "w": "sale",
+   "start": 4.947,
+   "end": 5.19
+  },
+  {
+   "w": "en",
+   "start": 5.24,
+   "end": 5.3
+  },
+  {
+   "w": "el",
+   "start": 5.361,
+   "end": 5.431
+  },
+  {
+   "w": "horno",
+   "start": 5.482,
+   "end": 5.704
+  },
+  {
+   "w": "de",
+   "start": 5.744,
+   "end": 5.805
+  },
+  {
+   "w": "tu",
+   "start": 5.845,
+   "end": 5.926
+  },
+  {
+   "w": "casa.",
+   "start": 5.977,
+   "end": 6.583
+  }
+ ],
+ "chars": 124,
+ "vo": "Cochinillo asado con la piel de cristal: tan crujiente que se corta con el borde de un plato. Y sale en el horno de tu casa.",
+ "tempo": 1.15
+}

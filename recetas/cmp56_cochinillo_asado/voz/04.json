@@ -1,0 +1,113 @@
+{
+ "key": "111a06a4d374ca19b7cb90bc4a14e45fa7a13201",
+ "words": [
+  {
+   "w": "Precalienta",
+   "start": 0.0,
+   "end": 0.556
+  },
+  {
+   "w": "el",
+   "start": 0.576,
+   "end": 0.626
+  },
+  {
+   "w": "horno",
+   "start": 0.677,
+   "end": 0.878
+  },
+  {
+   "w": "a",
+   "start": 0.909,
+   "end": 0.929
+  },
+  {
+   "w": "ciento",
+   "start": 0.959,
+   "end": 1.242
+  },
+  {
+   "w": "ochenta",
+   "start": 1.272,
+   "end": 1.616
+  },
+  {
+   "w": "grados.",
+   "start": 1.656,
+   "end": 2.12
+  },
+  {
+   "w": "Mientras,",
+   "start": 2.262,
+   "end": 2.917
+  },
+  {
+   "w": "sala",
+   "start": 3.09,
+   "end": 3.382
+  },
+  {
+   "w": "el",
+   "start": 3.423,
+   "end": 3.523
+  },
+  {
+   "w": "cochinillo",
+   "start": 3.614,
+   "end": 4.119
+  },
+  {
+   "w": "con",
+   "start": 4.17,
+   "end": 4.281
+  },
+  {
+   "w": "sal",
+   "start": 4.331,
+   "end": 4.483
+  },
+  {
+   "w": "gorda,",
+   "start": 4.543,
+   "end": 4.836
+  },
+  {
+   "w": "por",
+   "start": 4.866,
+   "end": 5.017
+  },
+  {
+   "w": "dentro",
+   "start": 5.078,
+   "end": 5.35
+  },
+  {
+   "w": "y",
+   "start": 5.371,
+   "end": 5.391
+  },
+  {
+   "w": "por",
+   "start": 5.451,
+   "end": 5.583
+  },
+  {
+   "w": "fuera.",
+   "start": 5.643,
+   "end": 6.057
+  },
+  {
+   "w": "Sin",
+   "start": 6.32,
+   "end": 6.502
+  },
+  {
+   "w": "especias.",
+   "start": 6.552,
+   "end": 7.551
+  }
+ ],
+ "chars": 127,
+ "vo": "Precalienta el horno a ciento ochenta grados. Mientras, sala el cochinillo con sal gorda, por dentro y por fuera. Sin especias.",
+ "tempo": 1.15
+}

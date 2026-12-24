@@ -1,0 +1,133 @@
+{
+ "key": "ceeb5d1558c7b41b4f22f9592ea76cdc4ea9cd42",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.121
+  },
+  {
+   "w": "el",
+   "start": 0.182,
+   "end": 0.243
+  },
+  {
+   "w": "golpe",
+   "start": 0.303,
+   "end": 0.565
+  },
+  {
+   "w": "final:",
+   "start": 0.606,
+   "end": 1.02
+  },
+  {
+   "w": "sube",
+   "start": 1.242,
+   "end": 1.474
+  },
+  {
+   "w": "el",
+   "start": 1.494,
+   "end": 1.555
+  },
+  {
+   "w": "horno",
+   "start": 1.605,
+   "end": 1.807
+  },
+  {
+   "w": "a",
+   "start": 1.827,
+   "end": 1.848
+  },
+  {
+   "w": "doscientos",
+   "start": 1.888,
+   "end": 2.352
+  },
+  {
+   "w": "grados,",
+   "start": 2.403,
+   "end": 2.797
+  },
+  {
+   "w": "unos",
+   "start": 2.938,
+   "end": 3.15
+  },
+  {
+   "w": "quince",
+   "start": 3.2,
+   "end": 3.473
+  },
+  {
+   "w": "minutos,",
+   "start": 3.513,
+   "end": 4.018
+  },
+  {
+   "w": "hasta",
+   "start": 4.078,
+   "end": 4.331
+  },
+  {
+   "w": "que",
+   "start": 4.362,
+   "end": 4.422
+  },
+  {
+   "w": "la",
+   "start": 4.463,
+   "end": 4.523
+  },
+  {
+   "w": "piel",
+   "start": 4.563,
+   "end": 4.745
+  },
+  {
+   "w": "cruja.",
+   "start": 4.805,
+   "end": 5.3
+  },
+  {
+   "w": "No",
+   "start": 5.613,
+   "end": 5.724
+  },
+  {
+   "w": "te",
+   "start": 5.764,
+   "end": 5.825
+  },
+  {
+   "w": "vayas,",
+   "start": 5.865,
+   "end": 6.31
+  },
+  {
+   "w": "que",
+   "start": 6.451,
+   "end": 6.552
+  },
+  {
+   "w": "se",
+   "start": 6.603,
+   "end": 6.673
+  },
+  {
+   "w": "quema",
+   "start": 6.714,
+   "end": 6.896
+  },
+  {
+   "w": "enseguida.",
+   "start": 6.916,
+   "end": 7.834
+  }
+ ],
+ "chars": 135,
+ "vo": "Y el golpe final: sube el horno a doscientos grados, unos quince minutos, hasta que la piel cruja. No te vayas, que se quema enseguida.",
+ "tempo": 1.15
+}
