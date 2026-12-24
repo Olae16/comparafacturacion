@@ -1,0 +1,42 @@
+{
+ "key": "24bd86efccea10edb9f47413528963a854a4cb9c",
+ "tkey": "4ea8d78a2960f2722503dfe03eac06dcf5055b9c",
+ "words": [
+  {
+   "w": "Guárdalo",
+   "start": 0.0,
+   "end": 0.43
+  },
+  {
+   "w": "para",
+   "start": 0.464,
+   "end": 0.615
+  },
+  {
+   "w": "Nochevieja:",
+   "start": 0.673,
+   "end": 1.37
+  },
+  {
+   "w": "las",
+   "start": 1.66,
+   "end": 1.8
+  },
+  {
+   "w": "cantidades",
+   "start": 1.846,
+   "end": 2.357
+  },
+  {
+   "w": "están",
+   "start": 2.415,
+   "end": 2.647
+  },
+  {
+   "w": "abajo.",
+   "start": 2.705,
+   "end": 3.39
+  }
+ ],
+ "chars": 53
+}

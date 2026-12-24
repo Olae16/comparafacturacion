@@ -1,0 +1,67 @@
+{
+ "key": "787cf4d48d95829c70385b201d3bc32ab580f517",
+ "tkey": "308654f12728c30b01ff1added387e89cf41849e",
+ "words": [
+  {
+   "w": "Fríe",
+   "start": 0.0,
+   "end": 0.395
+  },
+  {
+   "w": "a",
+   "start": 0.476,
+   "end": 0.58
+  },
+  {
+   "w": "ciento",
+   "start": 0.627,
+   "end": 0.964
+  },
+  {
+   "w": "ochenta",
+   "start": 0.987,
+   "end": 1.312
+  },
+  {
+   "w": "grados,",
+   "start": 1.358,
+   "end": 1.916
+  },
+  {
+   "w": "con",
+   "start": 2.078,
+   "end": 2.206
+  },
+  {
+   "w": "dos",
+   "start": 2.264,
+   "end": 2.368
+  },
+  {
+   "w": "cucharillas",
+   "start": 2.426,
+   "end": 3.03
+  },
+  {
+   "w": "y",
+   "start": 3.17,
+   "end": 3.228
+  },
+  {
+   "w": "en",
+   "start": 3.286,
+   "end": 3.344
+  },
+  {
+   "w": "tandas",
+   "start": 3.402,
+   "end": 3.68
+  },
+  {
+   "w": "pequeñas.",
+   "start": 3.738,
+   "end": 4.644
+  }
+ ],
+ "chars": 71
+}

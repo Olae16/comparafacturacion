@@ -1,0 +1,25 @@
+/* Buñuelos de bacalao (n28, variación 3 «así no, así sí») — estilo «taberna de puerto»: azul petróleo profundo para que el
+   dorado de la fritura, el blanco del bacalao y el verde del perejil salten. Títulos en Fraunces, cursivas en ámbar, cifras
+   en Inter 800. Píldoras: roja para «así no», verde para «así sí». */
+.BB{background:radial-gradient(115% 70% at 50% 58%,#1f4f5c 0%,#10303a 52%,#06161c 100%);color:#FFF8EC;--acc:#FFC24A}
+.BB #snow{display:none}
+.BB .badge{display:inline-block;background:#2E8B57;color:#FFF8EC;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.BB .badge.no{background:#C8372B}
+.BB .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.BB .title em{font-style:italic;font-weight:600;color:#FFC24A}
+.BB .sub{font:700 58px/1.12 Caveat;color:#FFE2A8}
+.BB .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,248,236,.1);border:2px solid rgba(255,194,74,.6);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.BB .chip.cta{background:#FFC24A;border-color:#FFC24A;color:#1b1206!important;font-weight:800}
+.BB #progress{display:none}
+.BB #subs span.box{background:rgba(6,22,28,.9);color:#FFF8EC}.BB #subs b.on{color:#FFC24A}
+/* gancho: distintivo pequeño en la esquina, sin número */
+.BB .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#06161c;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.BB .title.hk{font-size:104px;line-height:1.0}
+.BB .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF8EC}
+.BB .sub.hk span{display:inline-block;background:#B8452A;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+/* cifras: Inter 800, sólidas y legibles en pequeño */
+.BB .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.BB .title .n{font-size:.9em}
+.BB .chip .n{letter-spacing:-1px}
+.mota{position:absolute;border-radius:50%;background:rgba(255,194,74,.07)}
+.BB .badge:has(.no){background:#C8372B}

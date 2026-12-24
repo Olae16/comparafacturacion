@@ -1,0 +1,77 @@
+{
+ "key": "4743984ad4adc45872cd32cb14612312bcf6f98c",
+ "tkey": "493ab7ff85a92a0dd5c5950bca0cee8676bf10d8",
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.128
+  },
+  {
+   "w": "levadura",
+   "start": 0.186,
+   "end": 0.592
+  },
+  {
+   "w": "lo",
+   "start": 0.65,
+   "end": 0.731
+  },
+  {
+   "w": "infla:",
+   "start": 0.789,
+   "end": 1.254
+  },
+  {
+   "w": "cuando",
+   "start": 1.602,
+   "end": 1.916
+  },
+  {
+   "w": "flote",
+   "start": 1.974,
+   "end": 2.403
+  },
+  {
+   "w": "y",
+   "start": 2.566,
+   "end": 2.635
+  },
+  {
+   "w": "esté",
+   "start": 2.694,
+   "end": 2.902
+  },
+  {
+   "w": "dorado,",
+   "start": 2.961,
+   "end": 3.437
+  },
+  {
+   "w": "sácalo",
+   "start": 3.495,
+   "end": 4.087
+  },
+  {
+   "w": "y",
+   "start": 4.191,
+   "end": 4.249
+  },
+  {
+   "w": "escúrrelo",
+   "start": 4.319,
+   "end": 4.841
+  },
+  {
+   "w": "en",
+   "start": 4.865,
+   "end": 4.911
+  },
+  {
+   "w": "papel.",
+   "start": 4.969,
+   "end": 5.805
+  }
+ ],
+ "chars": 78
+}

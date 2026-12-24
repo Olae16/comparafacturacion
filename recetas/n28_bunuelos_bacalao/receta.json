@@ -1,0 +1,306 @@
+{
+ "slug": "n28_bunuelos_bacalao",
+ "extra": true,
+ "name": "Buñuelos de bacalao",
+ "theme": "BB",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 1,
+  "bpm": 102,
+  "timbre": "marimba",
+  "bells": 0.15,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Ni planos<br>*ni aceitosos*",
+   "sub": "buñuelos de bacalao",
+   "illus": {
+    "type": "plato",
+    "mode": "hook"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0.0,
+     "dur": 1.5,
+     "gain": 0.16
+    },
+    {
+     "type": "whoosh",
+     "t": 1.55,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "t": 3.75,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Buñuelos de bacalao. Así no: planos y aceitosos. Así sí: inflados y crujientes."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<span class='no'>Así no</span>",
+   "title": "Aceite frío:<br>*se hunde y chupa grasa*",
+   "titleSize": 90,
+   "illus": {
+    "type": "frio"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "splash",
+     "t": 0.9,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.75,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Si el aceite está frío, la masa se va al fondo y chupa grasa."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<span class='no'>Así no</span>",
+   "title": "Demasiados<br>*a la vez*",
+   "titleSize": 104,
+   "illus": {
+    "type": "muchos"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.4
+    },
+    {
+     "type": "splash",
+     "at": 0.15,
+     "gain": 0.18
+    },
+    {
+     "type": "splash",
+     "at": 0.35,
+     "gain": 0.18
+    },
+    {
+     "type": "pop",
+     "at": 0.75,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Y si echas demasiados a la vez, el aceite se enfría."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Así sí",
+   "title": "Agua, mantequilla<br>*y harina de golpe*",
+   "titleSize": 88,
+   "chips": [
+    [
+     "💧",
+     "<span class='n'>300</span>&nbsp;ml de agua · <span class='n'>150</span>&nbsp;g de mantequilla"
+    ],
+    [
+     "🌾",
+     "<span class='n'>200</span>&nbsp;g de harina con levadura"
+    ]
+   ],
+   "chipsTop": 540,
+   "illus": {
+    "type": "masa"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.1,
+     "durFrac": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "at": 0.63,
+     "durFrac": 0.08,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Así sí: hierve trescientos mililitros de agua con ciento cincuenta gramos de mantequilla y echa de golpe doscientos gramos de harina con la levadura."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Así sí",
+   "title": "<span class='n'>3</span> huevos,<br>*de uno en uno*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "🐟",
+     "<span class='n'>400</span>&nbsp;g de bacalao desalado"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "huevos"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "t": 2.5,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 3.15,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 3.8,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.86,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Remueve hasta que se despegue, añade tres huevos de uno en uno y cuatrocientos gramos de bacalao desmigado."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Así sí",
+   "title": "<span class='n'>180</span>&nbsp;°C<br>*y en tandas*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "🥄",
+     "con dos cucharillas · pocos a la vez"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "tandas"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "durFrac": 0.8,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Fríe a ciento ochenta grados, con dos cucharillas y en tandas pequeñas."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El porqué",
+   "title": "La levadura<br>*lo infla*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "✨",
+     "flota y se dora · escúrrelo en papel"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "infla"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.05,
+     "durFrac": 0.6,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "La levadura lo infla: cuando flote y esté dorado, sácalo y escúrrelo en papel."
+  },
+  {
+   "type": "cierre",
+   "title": "Guárdalo<br>*para Nochevieja*",
+   "chip": [
+    "🔖",
+    "Las cantidades están abajo"
+   ],
+   "illus": {
+    "type": "plato",
+    "mode": "fin"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Guárdalo para Nochevieja: las cantidades están abajo."
+  }
+ ]
+}
