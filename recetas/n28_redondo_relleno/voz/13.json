@@ -1,0 +1,57 @@
+{
+ "key": "6ebc9da1f49fb7bc38668c82d1e2a2b05f5cc1c7",
+ "tkey": "05f7f88a8156bc17a05f1cda551f3792fccd1b72",
+ "words": [
+  {
+   "w": "Tritura",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "las",
+   "start": 0.488,
+   "end": 0.604
+  },
+  {
+   "w": "verduras",
+   "start": 0.639,
+   "end": 1.033
+  },
+  {
+   "w": "con",
+   "start": 1.08,
+   "end": 1.184
+  },
+  {
+   "w": "el",
+   "start": 1.231,
+   "end": 1.289
+  },
+  {
+   "w": "jugo:",
+   "start": 1.347,
+   "end": 1.8
+  },
+  {
+   "w": "esa",
+   "start": 2.02,
+   "end": 2.218
+  },
+  {
+   "w": "es",
+   "start": 2.241,
+   "end": 2.287
+  },
+  {
+   "w": "la",
+   "start": 2.345,
+   "end": 2.415
+  },
+  {
+   "w": "salsa.",
+   "start": 2.461,
+   "end": 3.251
+  }
+ ],
+ "chars": 50
+}

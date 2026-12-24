@@ -1,0 +1,35 @@
+/* Redondo relleno (n28) — estilo "comedor de fiesta de noche": azul petróleo muy oscuro para que el tostado de la costra,
+   el rosado de la carne, el rojo del relleno y el blanco de la fuente salten. Títulos en DM Serif Display, cursivas en oro
+   claro, cifras en Inter 800. */
+.RR{background:radial-gradient(115% 70% at 50% 60%,#1d3a44 0%,#11262e 50%,#060f13 100%);color:#FFF4E6;--acc:#F2B44B}
+.RR #snow{display:none}
+.RR .badge{display:inline-block;background:#B8451E;color:#FFF4E6;font:800 28px Inter;letter-spacing:4px;padding:12px 26px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.RR .title{font:400 100px/1.04 'DM Serif Display';letter-spacing:-.5px;color:#FFF4E6;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.RR .title em{font-style:italic;color:#F6C35F}
+.RR .sub{font:700 58px/1.12 Caveat;color:#FBDDB0}
+.RR .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,244,230,.1);border:2px solid rgba(246,195,95,.6);font:600 38px Inter;color:#FFF4E6;white-space:nowrap}
+.RR .chip.cta{color:#1d100a!important}
+.RR #progress div{background:rgba(255,244,230,.18)}.RR #progress i{background:#F2B44B}
+.RR #subs span.box{background:rgba(6,15,19,.9);color:#FFF4E6}.RR #subs b.on{color:#F6C35F}
+.RR .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#060f13;background:#FFF4E6;padding:9px 18px;border-radius:999px}
+.RR .title.hk{font-size:122px;line-height:1.0}
+.RR .sub.hk{font:800 42px Inter;letter-spacing:.5px;color:#FFF4E6}
+.RR .sub.hk span{display:inline-block;background:#B8451E;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+.RR .title.gr{font-size:132px;line-height:1.0}
+.RR .title.cp{font-size:98px;line-height:1.04}
+.RR .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.RR .title .n{font-size:.9em}
+.RR .chip .n{letter-spacing:-1px}
+.mota{position:absolute;border-radius:50%;background:rgba(255,236,210,.07);filter:blur(6px)}
+/* pantalla para capturar: quieta, limpia, legible */
+.capbg{background:radial-gradient(120% 80% at 50% 45%,#1d3a44 0%,#11262e 55%,#060f13 100%)}
+.capbadge{display:inline-block;background:#F2B44B;color:#11262e;font:800 64px Inter;padding:20px 54px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+.captit{font:400 76px/1.05 'DM Serif Display';color:#FFF4E6}.captit em{color:#F6C35F}
+.capsub{font:600 40px Inter;color:#FBDDB0;margin-top:14px;letter-spacing:1px}
+.capcard{background:#FFF7EC;border-radius:40px;padding:26px 44px 30px;box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.caprow{display:flex;gap:24px;align-items:center;font:600 50px/1.2 Inter;color:#1d2a2e;padding:24px 0;border-bottom:2px solid #EADBC4}
+.caprow .ce{font-size:54px;width:66px;text-align:center}
+.caprow .n{letter-spacing:-1px;color:#9A3A14}
+.capfoot{font:700 40px/1.35 Inter;color:#5a3a22;padding-top:22px;text-align:center}
+.capfoot .n{letter-spacing:-1px;color:#9A3A14}
+.capfoot .n,.caprow .n{white-space:nowrap}

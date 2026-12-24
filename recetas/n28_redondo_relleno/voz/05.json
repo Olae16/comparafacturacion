@@ -1,0 +1,77 @@
+{
+ "key": "0f7c8d16699ada5f9a1c962f97c9ef453e7f3be9",
+ "tkey": "3fd02ad78e08e82045c05ce5e0b872608b035bf5",
+ "words": [
+  {
+   "w": "Enróllalo",
+   "start": 0.0,
+   "end": 0.534
+  },
+  {
+   "w": "firme,",
+   "start": 0.592,
+   "end": 0.964
+  },
+  {
+   "w": "sin",
+   "start": 1.01,
+   "end": 1.149
+  },
+  {
+   "w": "que",
+   "start": 1.184,
+   "end": 1.254
+  },
+  {
+   "w": "se",
+   "start": 1.289,
+   "end": 1.358
+  },
+  {
+   "w": "salga",
+   "start": 1.393,
+   "end": 1.614
+  },
+  {
+   "w": "el",
+   "start": 1.637,
+   "end": 1.683
+  },
+  {
+   "w": "relleno,",
+   "start": 1.753,
+   "end": 2.299
+  },
+  {
+   "w": "y",
+   "start": 2.519,
+   "end": 2.577
+  },
+  {
+   "w": "átalo",
+   "start": 2.659,
+   "end": 2.949
+  },
+  {
+   "w": "con",
+   "start": 2.995,
+   "end": 3.111
+  },
+  {
+   "w": "hilo",
+   "start": 3.146,
+   "end": 3.297
+  },
+  {
+   "w": "de",
+   "start": 3.344,
+   "end": 3.402
+  },
+  {
+   "w": "cocina.",
+   "start": 3.448,
+   "end": 4.458
+  }
+ ],
+ "chars": 73
+}
