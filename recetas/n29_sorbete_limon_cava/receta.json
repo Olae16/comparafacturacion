@@ -1,0 +1,247 @@
+{
+ "slug": "n29_sorbete_limon_cava",
+ "extra": true,
+ "name": "Sorbete de limón al cava",
+ "theme": "SL",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 3,
+  "bpm": 100,
+  "timbre": "musicbox",
+  "bells": 0.2,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Solo <span class='n'>3</span><br>*ingredientes*",
+   "sub": "sorbete de limón al cava",
+   "illus": {
+    "type": "copa",
+    "mode": "hook"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0.0,
+     "dur": 1.6,
+     "gain": 0.22
+    },
+    {
+     "type": "whoosh",
+     "t": 0.98,
+     "gain": 0.22
+    },
+    {
+     "type": "whoosh",
+     "t": 1.65,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 3.3,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Sorbete de limón al cava, con solo tres ingredientes: cremoso, helado y listo en un momento."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Solo esto",
+   "title": "Helado, cava<br>*y limón*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "🍋",
+     "<span class='n'>1</span>&nbsp;litro de helado de limón"
+    ],
+    [
+     "🍾",
+     "<span class='n'>750</span>&nbsp;ml de cava"
+    ],
+    [
+     "✨",
+     "ralladura de limón"
+    ]
+   ],
+   "chipsTop": 540,
+   "illus": {
+    "type": "ingred"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Un litro de helado de limón, una botella de cava de setecientos cincuenta mililitros y un limón."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El porqué",
+   "title": "Todo<br>*muy frío*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "❄️",
+     "si el cava está templado, deshace el helado"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "frio"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "ice",
+     "at": 0.15,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.72,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Todo muy frío: el helado, recién sacado del congelador, y el cava, de la nevera. Si el cava está templado, deshace el helado."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El porqué",
+   "title": "Bate<br>*lo justo*",
+   "titleSize": 108,
+   "chips": [
+    [
+     "⚡",
+     "si te pasas, queda líquido"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "bate"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.2,
+     "durFrac": 0.35,
+     "gain": 0.22
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Échalo todo en el vaso de la batidora y bate poco, lo justo para mezclar. Si te pasas, se queda líquido."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al servir",
+   "title": "Sírvelo<br>*al momento*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "⏱️",
+     "si espera, se separa"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "sirve"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.1,
+     "durFrac": 0.45,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Sírvelo al momento en copas altas, porque si espera, se separa. Y por encima, ralladura de limón."
+  },
+  {
+   "type": "cierre",
+   "title": "¿Con cava<br>*o sin alcohol?*",
+   "chip": [
+    "💬",
+    "Cuéntamelo en comentarios"
+   ],
+   "illus": {
+    "type": "copa",
+    "mode": "fin"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.35
+    }
+   ],
+   "vo": "¿Tú lo prefieres con cava o sin alcohol? Cuéntamelo en los comentarios."
+  }
+ ]
+}

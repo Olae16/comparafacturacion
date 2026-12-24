@@ -1,0 +1,87 @@
+{
+ "key": "9eb7af94fdb3bff69e001b704286921185394c55",
+ "tkey": "e56991456af2d8b7a0bc81af4b495a5447a27aad",
+ "words": [
+  {
+   "w": "Sorbete",
+   "start": 0.0,
+   "end": 0.511
+  },
+  {
+   "w": "de",
+   "start": 0.557,
+   "end": 0.627
+  },
+  {
+   "w": "limón",
+   "start": 0.662,
+   "end": 0.952
+  },
+  {
+   "w": "al",
+   "start": 1.057,
+   "end": 1.196
+  },
+  {
+   "w": "cava,",
+   "start": 1.254,
+   "end": 1.66
+  },
+  {
+   "w": "con",
+   "start": 1.718,
+   "end": 1.869
+  },
+  {
+   "w": "solo",
+   "start": 1.927,
+   "end": 2.171
+  },
+  {
+   "w": "tres",
+   "start": 2.218,
+   "end": 2.38
+  },
+  {
+   "w": "ingredientes:",
+   "start": 2.438,
+   "end": 3.228
+  },
+  {
+   "w": "cremoso,",
+   "start": 3.367,
+   "end": 4.156
+  },
+  {
+   "w": "helado",
+   "start": 4.191,
+   "end": 4.656
+  },
+  {
+   "w": "y",
+   "start": 4.818,
+   "end": 4.888
+  },
+  {
+   "w": "listo",
+   "start": 4.992,
+   "end": 5.259
+  },
+  {
+   "w": "en",
+   "start": 5.283,
+   "end": 5.329
+  },
+  {
+   "w": "un",
+   "start": 5.387,
+   "end": 5.433
+  },
+  {
+   "w": "momento.",
+   "start": 5.457,
+   "end": 6.177
+  }
+ ],
+ "chars": 92
+}

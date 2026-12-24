@@ -1,0 +1,92 @@
+{
+ "key": "3da778b6726392f87f6daad00c766d4e5fe2c9fd",
+ "tkey": "f73c94f97da46c88fca799e04994294a73dcfbe8",
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "litro",
+   "start": 0.244,
+   "end": 0.499
+  },
+  {
+   "w": "de",
+   "start": 0.546,
+   "end": 0.592
+  },
+  {
+   "w": "helado",
+   "start": 0.627,
+   "end": 0.94
+  },
+  {
+   "w": "de",
+   "start": 0.987,
+   "end": 1.057
+  },
+  {
+   "w": "limón,",
+   "start": 1.103,
+   "end": 1.579
+  },
+  {
+   "w": "una",
+   "start": 1.927,
+   "end": 2.101
+  },
+  {
+   "w": "botella",
+   "start": 2.148,
+   "end": 2.508
+  },
+  {
+   "w": "de",
+   "start": 2.566,
+   "end": 2.647
+  },
+  {
+   "w": "cava",
+   "start": 2.705,
+   "end": 2.972
+  },
+  {
+   "w": "de",
+   "start": 3.03,
+   "end": 3.1
+  },
+  {
+   "w": "setecientos",
+   "start": 3.158,
+   "end": 3.75
+  },
+  {
+   "w": "cincuenta",
+   "start": 3.773,
+   "end": 4.203
+  },
+  {
+   "w": "mililitros",
+   "start": 4.261,
+   "end": 4.841
+  },
+  {
+   "w": "y",
+   "start": 4.957,
+   "end": 5.016
+  },
+  {
+   "w": "un",
+   "start": 5.12,
+   "end": 5.19
+  },
+  {
+   "w": "limón.",
+   "start": 5.236,
+   "end": 5.991
+  }
+ ],
+ "chars": 96
+}
