@@ -26,6 +26,5 @@ El de casa de toda la vida: pan de molde, relleno de atún con tomate frito y un
 📌 Para cortarlo, un cuchillo bien afilado y limpio entre corte y corte.
 📌 Admite cambios: lechuga picada, palitos de cangrejo, pimiento en el relleno…
 
-🔖 Guárdalo para la próxima comida en familia.
 
 #pastelfrio #pasteldeatun #recetasfaciles #recetasdenavidad #cocinaespañola

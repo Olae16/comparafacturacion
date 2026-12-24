@@ -23,14 +23,14 @@ const svgOf = el => el.ownerSVGElement || el;
 // ---- colores ----
 const K = {
   bread: '#F7E7C1', breadDk: '#DCBC7E', breadLt: '#FFF6DE', fill: '#D06A3C', fillDk: '#9E4424', fillLt: '#E9A877',
-  mayo: '#FFF7E2', mayoDk: '#E9D6A8', red: '#CF2B1F', redLt: '#F26B50', redDk: '#8E1A12', olive: '#231E1C', oliveG: '#869636',
+  mayo: '#FFFAEE', mayoDk: '#D9CDB3', red: '#CF2B1F', redLt: '#F26B50', redDk: '#8E1A12', olive: '#231E1C', oliveG: '#869636',
   egg: '#FFFDF6', yolk: '#F7B52A', yolkLt: '#FFD86A', lettuce: '#78BE43', lettuceDk: '#3F7F25', plate: '#FBF8F2', plateEdge: '#D6D0C4',
   parsley: '#3E9437', parsleyDk: '#24631F', tom: '#E0402E', ink: '#FFF8EC', steel: '#CBD3DA', steelDk: '#8C98A3'
 };
 const DEFS = `
-<linearGradient id="gMayo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBEE"/><stop offset=".55" stop-color="#FFF3D6"/><stop offset="1" stop-color="#EAD6A6"/></linearGradient>
-<linearGradient id="gMayoTop" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFF9E8"/><stop offset="1" stop-color="#F6E7C2"/></linearGradient>
-<linearGradient id="gMayoSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F1DFB3"/><stop offset="1" stop-color="#DCC48E"/></linearGradient>
+<linearGradient id="gMayo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFEF8"/><stop offset=".6" stop-color="#FBF5E8"/><stop offset="1" stop-color="#E4DAC5"/></linearGradient>
+<linearGradient id="gMayoTop" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFFEFA"/><stop offset="1" stop-color="#F3ECDD"/></linearGradient>
+<linearGradient id="gMayoSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9E1CF"/><stop offset=".7" stop-color="#F3EDE0"/><stop offset="1" stop-color="#FBF7EE"/></linearGradient>
 <linearGradient id="gPlateSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9E4DA"/><stop offset="1" stop-color="#B9B2A5"/></linearGradient>
 <radialGradient id="gPlate" cx=".45" cy=".35" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EDE8DE"/></radialGradient>
 <radialGradient id="gTom" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FF7A5E"/><stop offset=".7" stop-color="#E0402E"/><stop offset="1" stop-color="#A8241A"/></radialGradient>
@@ -77,7 +77,7 @@ function blob(parent, cx, cy, r, R, fill, n = 6, attrs = {}, sq = .8) {
 
 // cara cortada: las siete capas con su textura (miga con poros, relleno con hebras de atún, tomate, aceituna y huevo)
 function corte(parent, F, sd = 1, o = {}) {
-  const g = G(parent), R = RNG(sd * 7919 + 13), N = 30, scale = o.scale || 1, LAY = o.lay || LAYS;
+  const g = G(parent), R = RNG(sd * 7919 + 13), N = 44, scale = o.scale || 1, LAY = o.lay || LAYS;
   const len = Math.hypot(F.U[0], F.U[1]), hgt = Math.hypot(F.V[0], F.V[1]);
   // límites ondulados entre capas
   const tot = LAY.reduce((s, l) => s + l[1], 0);
@@ -85,7 +85,7 @@ function corte(parent, F, sd = 1, o = {}) {
   LAY.forEach(([, f], k) => {
     acc += f / tot;
     const ph = R() * 6, last = k === LAY.length - 1, wv = o.flat ? 0 : 1;
-    lim.push([...Array(N + 1)].map((_, i) => last ? 1 : acc + wv * (.011 * Math.sin(i / N * 9 + ph) + (R() - .5) * .008)));
+    lim.push([...Array(N + 1)].map((_, i) => last ? 1 : acc + wv * (.014 * Math.sin(i / N * 7 + ph) + .007 * Math.sin(i / N * 23 + ph * 2) + (R() - .5) * .012)));
   });
   const line = (arr, rev) => { const idx = [...Array(N + 1).keys()]; if (rev) idx.reverse(); return idx.map(i => P2(at(F, i / N, arr[i]))).join(' L'); };
   const svg = svgOf(parent);
@@ -121,12 +121,27 @@ function corte(parent, F, sd = 1, o = {}) {
         else if (r < .8) { blob(tx, q[0], q[1], 7 * scale, R, K.egg, 6); if (R() < .6) blob(tx, q[0] + 2, q[1] + 1, 3.6 * scale, R, K.yolk, 5); }
         else blob(tx, q[0], q[1], 6 * scale, R, K.red, 5);
       }
+      // jugo: zonas más oscuras y húmedas
+      for (let i = 0; i < Math.round(len / 30); i++) {
+        const a = R(), i0 = Math.min(N, Math.round(a * N)), b = lerp(lo[i0], hi[i0], .2 + R() * .6), q = at(F, a, b);
+        blob(tx, q[0], q[1], (5 + R() * 7) * scale, R, '#9C3A1E', 6, { opacity: .45 }, .55);
+      }
+      // hebras de atún (trazos finos y claros, en varias direcciones)
+      for (let i = 0; i < Math.round(len / 20); i++) {
+        const a = R(), i0 = Math.min(N, Math.round(a * N)), b = lerp(lo[i0], hi[i0], .1 + R() * .8), q = at(F, a, b), L = (8 + R() * 12) * scale, an = (R() - .5) * 1.2;
+        mk('path', { d: `M${f1(q[0])},${f1(q[1])} q${f1(Math.cos(an) * L * .5)},${f1(Math.sin(an) * L * .5 - 3 * scale)} ${f1(Math.cos(an) * L)},${f1(Math.sin(an) * L)}`, stroke: R() < .5 ? '#F2BE95' : '#E9A877', 'stroke-width': f1((1.4 + R() * 1.4) * scale), fill: 'none', 'stroke-linecap': 'round', opacity: .8 }, tx);
+      }
       // relleno cremoso: luz suave en la mitad de arriba de la capa
       mk('path', { d: `M${line(lo.map((v, i) => v + (hi[i] - v) * .55))} L${line(hi.map((v, i) => v - (hi[i] - lo[i]) * .08), true)}Z`, fill: '#FFDCC0', opacity: .2 }, tx);
       // brillo cremoso
       for (let i = 0; i < Math.round(len / 40); i++) {
         const a = R(), i0 = Math.min(N, Math.round(a * N)), b = lerp(lo[i0], hi[i0], .6 + R() * .3), q = at(F, a, b);
-        mk('ellipse', { cx: f1(q[0]), cy: f1(q[1]), rx: f1((5 + R() * 6) * scale), ry: f1(2.2 * scale), fill: '#FFE9DA', opacity: .55 }, tx);
+        mk('ellipse', { cx: f1(q[0]), cy: f1(q[1]), rx: f1((5 + R() * 6) * scale), ry: f1(2.2 * scale), fill: '#FFF1E6', opacity: .75 }, tx);
+      }
+      // hebras que asoman hacia el pan por arriba y por abajo
+      for (let i = 0; i < Math.round(len / 45); i++) {
+        const a = .05 + R() * .9, i0 = Math.round(a * N), up = R() < .5, q = at(F, a, up ? hi[i0] : lo[i0]), L = (6 + R() * 7) * scale;
+        blob(band, q[0], q[1] + (up ? -L * .25 : L * .25), L * .55, R, R() < .5 ? K.fill : '#E19066', 5, {}, .5);
       }
     } else {
       mk('path', { d, fill: K.mayo }, band);
@@ -144,30 +159,69 @@ function corte(parent, F, sd = 1, o = {}) {
   mk('path', { d: quad(F), fill: 'url(#gCutSide)' }, g);
   // capa fina de mayonesa en los bordes del corte (la cobertura)
   mk('path', { d: quad(F), fill: 'none', stroke: K.mayo, 'stroke-width': f1(7 * scale), 'stroke-linejoin': 'round' }, g);
+  // el relleno asoma un poco por los dos lados del corte (jugoso, irregular)
+  if (o.noJut) return g;
+  const ux = F.U[0] / len, uy = F.U[1] / len;
+  LAY.forEach(([kind], k) => {
+    if (kind !== 'rel') return;
+    [0, 1].forEach(side => {
+      const i0 = side * N, dir = side ? 1 : -1;
+      for (let j = 0; j < 3; j++) {
+        const b = lerp(lim[k][i0], lim[k + 1][i0], .2 + j * .3 + (R() - .5) * .1), q = at(F, side, b), off = (1 + R() * 3) * scale;
+        blob(g, q[0] + ux * off * dir, q[1] + uy * off * dir, (5 + R() * 4) * scale, R, j % 2 ? K.fill : '#DA7A4E', 6, {}, .6);
+      }
+    });
+  });
   return g;
 }
 
 // cara cubierta de mayonesa: lisa y brillante, con las pasadas de la espátula
 function cubierta(parent, F, sd = 1, o = {}) {
-  const g = G(parent), R = RNG(sd * 104729 + 7);
+  const g = G(parent), R = RNG(sd * 104729 + 7), svg = svgOf(parent);
   mk('path', { d: quad(F), fill: o.fill || 'url(#gMayo)' }, g);
-  const cp = clipD(svgOf(parent), quad(F)), tx = G(g, { 'clip-path': cp });
-  for (let i = 0; i < (o.strokes ?? 4); i++) {
-    const b = .2 + R() * .65, a0 = R() * .3, a1 = a0 + .3 + R() * .4, q0 = at(F, a0, b), q1 = at(F, a1, b + .06), qm = at(F, (a0 + a1) / 2, b + .14);
-    mk('path', { d: `M${P2(q0)} Q${P2(qm)} ${P2(q1)}`, stroke: '#FFFFFF', 'stroke-width': 7, fill: 'none', opacity: .6, 'stroke-linecap': 'round' }, tx);
-    mk('path', { d: `M${P2(q0)} Q${P2(qm)} ${P2(q1)}`, stroke: K.mayoDk, 'stroke-width': 3, fill: 'none', opacity: .5, transform: 'translate(0,7)', 'stroke-linecap': 'round' }, tx);
+  const cp = clipD(svg, quad(F)), tx = G(g, { 'clip-path': cp });
+  const L = Math.hypot(F.U[0], F.U[1]), sw = Math.max(10, Math.min(24, L / 18));
+  // pasadas de espátula: cresta con luz arriba y sombra suave debajo
+  for (let i = 0; i < (o.strokes ?? 6); i++) {
+    const b = .12 + R() * .78, a0 = -.05 + R() * .45, a1 = a0 + .35 + R() * .45, bend = .08 + R() * .1;
+    const q0 = at(F, a0, b), q1 = at(F, a1, b + (R() - .5) * .08), qm = at(F, (a0 + a1) / 2, b + bend);
+    const d = `M${P2(q0)} Q${P2(qm)} ${P2(q1)}`;
+    mk('path', { d, stroke: '#CDBF9F', 'stroke-width': f1(sw * 1.3), fill: 'none', opacity: .22, transform: `translate(2,${f1(sw * .75)})`, 'stroke-linecap': 'round', filter: 'url(#fSoft)' }, tx);
+    mk('path', { d, stroke: '#FFFFFF', 'stroke-width': f1(sw), fill: 'none', opacity: .9, 'stroke-linecap': 'round', filter: 'url(#fSoft)' }, tx);
   }
-  if (o.shine !== false) { const q0 = at(F, .08, .8), q1 = at(F, .55, .86); mk('path', { d: `M${P2(q0)} L${P2(q1)}`, stroke: '#fff', 'stroke-width': 10, 'stroke-linecap': 'round', opacity: .85 }, tx); }
+  // sombra suave hacia la base (volumen) y brillo largo
+  mk('path', { d: quad(F, 0, 1, 0, .22), fill: '#BBAE92', opacity: .18, filter: 'url(#fSoft)' }, tx);
+  if (o.shine !== false) { const q0 = at(F, .06, .82), q1 = at(F, .5, .9); mk('path', { d: `M${P2(q0)} L${P2(q1)}`, stroke: '#fff', 'stroke-width': f1(sw * 1.2), 'stroke-linecap': 'round', opacity: .9, filter: 'url(#fSoft)' }, tx); }
+  // gotas de mayonesa que caen desde el canto de arriba
+  for (let i = 0; i < (o.drips ?? 2); i++) {
+    const a = .15 + R() * .7, len = .07 + R() * .07, top = at(F, a, 1), bot = at(F, a, 1 - len), w = sw * .75;
+    mk('ellipse', { cx: f1(bot[0] + 2), cy: f1(bot[1] + w * .7), rx: f1(w * .8), ry: f1(w * .35), fill: '#BFB194', opacity: .35, filter: 'url(#fSoft)' }, g);
+    mk('path', { d: `M${f1(top[0] - w)},${f1(top[1])} L${f1(bot[0] - w * .6)},${f1(bot[1] - w * .4)} Q${f1(bot[0])},${f1(bot[1] + w * 1.2)} ${f1(bot[0] + w * .6)},${f1(bot[1] - w * .4)} L${f1(top[0] + w)},${f1(top[1])}Z`, fill: '#FFFEF8' }, g);
+    mk('path', { d: `M${f1(bot[0] - w * .55)},${f1(bot[1] - w * .2)} Q${f1(bot[0])},${f1(bot[1] + w * 1.15)} ${f1(bot[0] + w * .55)},${f1(bot[1] - w * .2)}`, stroke: '#D4C7AA', 'stroke-width': 2.5, fill: 'none', opacity: .8 }, g);
+    mk('ellipse', { cx: f1(bot[0] - w * .25), cy: f1(bot[1] - w * .1), rx: f1(w * .22), ry: f1(w * .35), fill: '#fff' }, g);
+  }
+  // exceso que se queda en la base, sobre la bandeja
+  if (o.foot !== false) {
+    const n = 5;
+    for (let i = 0; i < n; i++) {
+      const a = (i + .3 + R() * .4) / n, q = at(F, a, 0), w = L / n * (.35 + R() * .25);
+      mk('ellipse', { cx: f1(q[0]), cy: f1(q[1] + 2), rx: f1(w), ry: f1(sw * .55), fill: '#F7F1E3', stroke: '#D9CDB3', 'stroke-width': 2 }, g);
+      mk('ellipse', { cx: f1(q[0] - w * .3), cy: f1(q[1] - 1), rx: f1(w * .3), ry: f1(sw * .15), fill: '#fff' }, g);
+    }
+  }
   return g;
 }
 
 // rodaja de huevo duro, aceituna negra, aceituna verde rellena y tira de pimiento rojo (vistos sobre la cara de arriba)
 function huevo(parent, x, y, r, k = .5) {
-  const g = G(parent);
-  mk('ellipse', { cx: x + 2, cy: y + r * k * .5, rx: r * 1.02, ry: r * k, fill: 'rgba(90,60,20,.25)' }, g);
-  mk('ellipse', { cx: x, cy: y, rx: r, ry: r * k, fill: K.egg, stroke: '#E5DDC8', 'stroke-width': 2 }, g);
-  mk('ellipse', { cx: x + r * .04, cy: y + r * k * .06, rx: r * .5, ry: r * k * .52, fill: 'url(#gYolk)' }, g);
+  const g = G(parent), th = r * .2;
+  mk('ellipse', { cx: x + r * .08, cy: y + th + r * k * .35, rx: r * 1.06, ry: r * k * 1.02, fill: 'rgba(70,50,20,.3)', filter: 'url(#fSoft)' }, g);
+  mk('path', { d: `M${f1(x - r)},${f1(y)} L${f1(x - r)},${f1(y + th)} A${f1(r)},${f1(r * k)} 0 0 0 ${f1(x + r)},${f1(y + th)} L${f1(x + r)},${f1(y)}Z`, fill: '#E6DDC6' }, g);
+  mk('ellipse', { cx: x, cy: y, rx: r, ry: r * k, fill: K.egg, stroke: '#E1D8C2', 'stroke-width': 2 }, g);
+  mk('ellipse', { cx: x + r * .04, cy: y + r * k * .06, rx: r * .52, ry: r * k * .54, fill: '#E3A019' }, g);
+  mk('ellipse', { cx: x + r * .02, cy: y + r * k * .02, rx: r * .47, ry: r * k * .47, fill: 'url(#gYolk)' }, g);
   mk('ellipse', { cx: x - r * .16, cy: y - r * k * .2, rx: r * .16, ry: r * k * .14, fill: '#FFF2B8', opacity: .9 }, g);
+  mk('path', { d: `M${f1(x - r * .7)},${f1(y - r * k * .55)} Q${f1(x)},${f1(y - r * k * 1.02)} ${f1(x + r * .6)},${f1(y - r * k * .65)}`, stroke: '#fff', 'stroke-width': f1(r * .08), fill: 'none', 'stroke-linecap': 'round' }, g);
   return g;
 }
 function aceituna(parent, x, y, r, k = .55, verde = false) {
@@ -207,11 +261,20 @@ function hojita(parent, x, y, s = 1, rot = 0) {
 // decoración de la cara de arriba: rejilla de tiras de pimiento, rodajas de huevo, aceitunas, rosetas y perejil
 function decoTop(parent, F, sd = 1, o = {}) {
   const g = G(parent), R = RNG(sd * 31 + 5), sc = o.scale || 1;
-  const cp = o.clip !== false ? clipD(svgOf(parent), quad(F, -.02, 1.02, -.1, 1.05)) : null;
-  const gg = G(g, cp ? { 'clip-path': cp } : {});
-  const step = o.step || .5;
-  if (o.strips !== false) for (let c = -1; c < 2; c += step) tira(gg, [at(F, c, 0), at(F, c + .5 * (o.skew || .55), .5), at(F, c + (o.skew || .55), 1)], 11 * sc);
-  if (o.strips !== false) for (let c = -1; c < 2; c += step) tira(gg, [at(F, c + (o.skew || .55), 0), at(F, c + .5 * (o.skew || .55), .5), at(F, c, 1)], 11 * sc);
+  const gg = G(g);
+  const step = o.step || .5, sk = o.skew || .55, ma = o.ma ?? .06, mb = o.mb ?? .12;
+  // cada tira es un segmento en la cara de arriba, recortado para que acabe DENTRO de la superficie
+  const seg = (a0, a1) => {
+    let u0 = mb, u1 = 1 - mb;
+    const da = a1 - a0, lo = ma, hi = 1 - ma;
+    if (Math.abs(da) > 1e-6) { let ua = (lo - a0) / da, ub = (hi - a0) / da; if (ua > ub) [ua, ub] = [ub, ua]; u0 = Math.max(u0, ua); u1 = Math.min(u1, ub); }
+    else if (a0 < lo || a0 > hi) return;
+    if (u1 - u0 < .18) return;
+    const A = u => at(F, a0 + da * u, u);
+    tira(gg, [A(u0), A((u0 + u1) / 2), A(u1)], 11 * sc);
+  };
+  // tiras enteras en aspa, de borde a borde pero siempre dentro de la superficie
+  if (o.strips !== false) { const sk2 = Math.min(sk, .4), n = Math.max(1, Math.round((1 - 2 * ma - sk2) / step)); for (let i = 0; i <= n; i++) { const c = ma + (1 - 2 * ma - sk2) * (n ? i / n : .5); seg(c, c + sk2); seg(c + sk2, c); } }
   (o.eggs || [[.18, .5], [.5, .5], [.82, .5]]).forEach(([a, b]) => { const q = at(F, a, b); huevo(gg, q[0], q[1], 40 * sc, o.k || .48); });
   (o.olives || [[.34, .22], [.66, .22], [.34, .8], [.66, .8], [.05, .22], [.95, .8]]).forEach(([a, b], i) => { const q = at(F, a, b); aceituna(gg, q[0], q[1], 17 * sc, o.k ? o.k + .05 : .55, i % 2 === 1); });
   (o.leaves || [[.06, .62], [.94, .35], [.5, .9]]).forEach(([a, b], i) => { const q = at(F, a, b); hojita(gg, q[0], q[1], .8 * sc, -30 + i * 40); });
@@ -241,6 +304,15 @@ function pastel(parent, o) {
   mk('path', { d: `M${f1(e0[0] + 14)},${f1(e0[1] - 3)} L${f1(e0[0] + (e1[0] - e0[0]) * .55)},${f1(e0[1] - 3)}`, stroke: '#fff', 'stroke-width': f1(4 * sc0), 'stroke-linecap': 'round', opacity: .95 }, g);
   const s0 = o.dx < 0 ? at(C.side, 0, 1) : at(C.side, 1, 1), s1 = o.dx < 0 ? at(C.side, 1, 1) : at(C.side, 0, 1);
   mk('path', { d: `M${P2(s0)} L${P2(s1)}`, stroke: K.mayo, 'stroke-width': f1(13 * sc0), 'stroke-linecap': 'round' }, g);
+  // silueta con aristas redondeadas (la mayonesa no deja cantos vivos)
+  {
+    const fb = [o.x, o.y], fr = [o.x + o.w, o.y], tr_ = [o.x + o.w, o.y - o.h], tl = [o.x, o.y - o.h], D = [o.dx, o.dy];
+    const add = (q) => [q[0] + D[0], q[1] + D[1]];
+    const hull = o.dx < 0 ? [fb, fr, tr_, add(tr_), add(tl), add(fb)] : [fb, fr, add(fr), add(tr_), add(tl), tl];
+    mk('path', { d: 'M' + hull.map(P2).join(' L') + 'Z', fill: 'none', stroke: o.frontCut || o.sideCut ? K.mayo : '#F7F1E3', 'stroke-width': f1((o.frontCut || o.sideCut ? 8 : 12) * sc0), 'stroke-linejoin': 'round', opacity: .95 }, g);
+    const vEdge = o.dx < 0 ? [fb, tl] : [fr, tr_];
+    if (!o.frontCut && !o.sideCut) mk('path', { d: `M${P2(vEdge[0])} L${P2(vEdge[1])}`, stroke: '#FFFDF6', 'stroke-width': f1(12 * sc0), 'stroke-linecap': 'round', opacity: .9, filter: 'url(#fSoft)' }, g);
+  }
   if (o.deco !== false) decoTop(g, C.top, sd + 2, o.decoOpts || {});
   // pie de mayonesa sobre la bandeja, delante
   if (!o.frontCut) mk('path', { d: `M${f1(o.x - 4)},${f1(o.y - 6)} Q${f1(o.x + o.w * .5)},${f1(o.y + 10)} ${f1(o.x + o.w + 4)},${f1(o.y - 6)} L${f1(o.x + o.w)},${f1(o.y)} L${f1(o.x)},${f1(o.y)}Z`, fill: K.mayoDk, opacity: .6 }, g);
@@ -328,7 +400,7 @@ function platoB(parent, o = {}) {
   mk('rect', { x: cx - 60, y: cy - 95, width: 440, height: 250, rx: 30, fill: 'rgba(20,10,5,.35)', filter: 'url(#fBlur)' }, sg);
   mk('ellipse', { cx: cx + 170, cy: cy + 175, rx: 250, ry: 40, fill: 'rgba(30,20,10,.45)', filter: 'url(#fBlur)' }, sg);
   pala(sg, cx + 20, cy + 150, 1.15, 5);
-  const S = { x: cx - 30, y: cy + 165, w: 400, h: 255, dx: -70, dy: -44, sd: 41, frontCut: true, decoOpts: { eggs: [[.2, .5], [.55, .5], [.88, .5]], olives: [[.38, .5], [.72, .5]], leaves: [[.06, .5]], step: .3, skew: .25, k: .3, rstep: .1 } };
+  const S = { x: cx - 30, y: cy + 165, w: 400, h: 255, dx: -70, dy: -44, sd: 41, frontCut: true, decoOpts: { strips: false, eggs: [[.2, .5], [.55, .5], [.88, .5]], olives: [[.38, .5], [.72, .5]], leaves: [[.06, .5]], k: .3 } };
   pastel(sg, S);
   return { g, slice: sg };
 }
@@ -479,25 +551,29 @@ ILL.plato = (box, o) => {
   const M = platoB(root, { cy });
   let close = null, cutS = null, frame = null, mSi = null, crumbs = [], det = null;
   if (hook) {
-    // primer plano: la porción grande, con sus capas, que la pala levanta un poco
     const cp = marco(svg, 60, 640, 960, 860);
-    close = G(svg, { 'clip-path': cp });
-    mk('rect', { x: 60, y: 640, width: 960, height: 860, fill: '#142a4a' }, close);
-    const cz = G(close);
-    bandeja(cz, 540, 1500, 700, 230);
-    cz._s = G(cz);
-    pastel(cz._s, { x: 150, y: 1380, w: 800, h: 560, dx: -110, dy: -70, sd: 61, frontCut: true, scale: 2.1,
-      decoOpts: { eggs: [[.22, .5], [.6, .5]], olives: [[.42, .5], [.85, .5]], leaves: [[.05, .5]], step: .34, skew: .25, k: .3, scale: 2 } });
-    const R = RNG(9);
-    crumbs = [...Array(7)].map(() => ({ e: blob(close, 0, 0, 5 + R() * 5, R, R() < .5 ? K.bread : K.fill, 5), x: 180 + R() * 760, ph: R() }));
-    mSi = marca(close, true);
-    // tercer plano: la decoración salada de cerca (huevo, aceitunas, pimiento), con una hoja de perejil que cae
+    // segundo plano (0,92 s): el pastel en tres cuartos visto desde la derecha: mayonesa, decoración y el corte con sus capas
     det = G(svg, { 'clip-path': cp });
     mk('rect', { x: 60, y: 640, width: 960, height: 860, fill: '#142a4a' }, det);
     det._z = G(det);
-    pastel(det._z, { x: -200, y: 1880, w: 960, h: 600, dx: 200, dy: -560, sd: 131, sideCut: true, scale: 2.2,
-      decoOpts: { eggs: [[.22, .42], [.55, .42], [.88, .42]], olives: [[.38, .18], [.72, .18], [.38, .72], [.72, .72], [.05, .72], [.95, .2]], leaves: [[.55, .88], [.1, .3]], scale: 2.3, step: .62, skew: .5, k: .62 } });
-    det._leaf = G(det); hojita(det._leaf, 0, 0, 2.6, 0);
+    bandeja(det._z, 560, 1500, 720, 200);
+    lechuga(det._z, [[240, 1440, -8], [900, 1400, 10]], 1.4, 21);
+    pastel(det._z, { x: 70, y: 1440, w: 560, h: 380, dx: 250, dy: -160, sd: 131, sideCut: true, scale: 1.5,
+      decoOpts: { eggs: [[.2, .5], [.52, .5], [.84, .5]], olives: [[.36, .2], [.68, .2], [.36, .8], [.68, .8], [.06, .8]], leaves: [[.95, .25]], scale: 1.5, step: .45, skew: .35, mb: .08, k: .5 } });
+    // tercer plano (1,96 s): la porción de cerca en la pala, en tres cuartos, con una miga que cae
+    close = G(svg, { 'clip-path': cp });
+    mk('rect', { x: 60, y: 640, width: 960, height: 860, fill: '#142a4a' }, close);
+    const cz = G(close);
+    bandeja(cz, 540, 1520, 760, 200);
+    mk('ellipse', { cx: 560, cy: 1410, rx: 380, ry: 50, fill: 'rgba(30,20,10,.45)', filter: 'url(#fBlur)' }, cz);
+    cz._s = G(cz);
+    pala(cz._s, 230, 1360, 2.1, 3);
+    pastel(cz._s, { x: 270, y: 1380, w: 600, h: 440, dx: -170, dy: -105, sd: 61, frontCut: true, scale: 1.8,
+      decoOpts: { strips: false, eggs: [[.2, .5], [.55, .5], [.88, .5]], olives: [[.38, .5], [.72, .5]], leaves: [[.06, .5]], k: .42, scale: 1.7 } });
+    close._s = cz._s;
+    const R = RNG(9);
+    crumbs = [...Array(3)].map((_, i) => ({ e: blob(close, 0, 0, 14 + i * 3, R, i === 1 ? K.fill : K.bread, 6, { stroke: i === 1 ? K.fillDk : K.breadDk, 'stroke-width': 2 }), x: 380 + i * 170, ph: i * .33 }));
+    mSi = marca(close, true);
     // cuarto plano: corte limpio con cuchillo
     cutS = G(svg, { 'clip-path': cp });
     mk('rect', { x: 60, y: 640, width: 960, height: 860, fill: '#142a4a' }, cutS);
@@ -512,19 +588,16 @@ ILL.plato = (box, o) => {
     M.slice.setAttribute('transform', `translate(${f1(lerp(-12, 34, k))},${f1(lerp(-7, 20, k))})`);
     if (hook) {
       const ph = lt < cuts[0] ? 0 : lt < cuts[1] ? 1 : lt < cuts[2] ? 2 : 3;
-      vis(root, ph === 0 ? 1 : 0); vis(close, ph === 1 ? 1 : 0); vis(det, ph === 2 ? 1 : 0); vis(cutS, ph === 3 ? 1 : 0); vis(frame, ph ? 1 : 0);
+      vis(root, ph === 0 ? 1 : 0); vis(det, ph === 1 ? 1 : 0); vis(close, ph === 2 ? 1 : 0); vis(cutS, ph === 3 ? 1 : 0); vis(frame, ph ? 1 : 0);
       if (ph === 1) {
         const q = p(lt, cuts[0], cuts[1] - cuts[0]);
-        close.lastChild.previousSibling && 0;
-        const lift = eOut(q) * 34;
-        close.childNodes[1]._s.setAttribute('transform', `translate(${f1(-lift * .4)},${f1(-lift)}) rotate(${f1(-lift * .03)},550,1380)`);
-        crumbs.forEach(c => { const qq = (q * 1.4 + c.ph) % 1; c.e.setAttribute('transform', `translate(${f1(c.x)},${f1(1340 + qq * 160)})`); vis(c.e, Math.sin(Math.PI * qq)); });
-        showMarca(mSi, 900, 740, lt, cuts[0] + .3);
+        det._z.setAttribute('transform', `translate(${f1(lerp(10, -30, q))},0)`);
       }
       if (ph === 2) {
-        const q = p(lt, cuts[1], cuts[2] - cuts[1]);
-        det._z.setAttribute('transform', `translate(${f1(lerp(0, -40, q))},0)`);
-        tr(det._leaf, lerp(640, 600, q) + Math.sin(q * 9) * 30, lerp(660, 930, eOut(q)), Math.sin(q * 7) * 40, 1);
+        const q = p(lt, cuts[1], cuts[2] - cuts[1]), lift = eOut(q) * 30;
+        close._s.setAttribute('transform', `translate(${f1(-lift * .3)},${f1(-lift)})`);
+        crumbs.forEach(c => { const qq = clamp(q * 1.3 - c.ph * .5); c.e.setAttribute('transform', `translate(${f1(c.x + qq * 10)},${f1(1370 + qq * qq * 95)}) rotate(${f1(qq * 90)})`); vis(c.e, qq > 0 ? 1 : 0); });
+        showMarca(mSi, 900, 740, lt, cuts[1] + .3);
       }
       if (ph === 3) {
         const q = p(lt, cuts[2] + .05, Math.min(1.1, D - cuts[2] - .5));
@@ -676,7 +749,7 @@ ILL.cubrir = (box, o) => {
   const C = caras(L);
   // pastel sin cubrir: se ven el pan y el relleno por los lados
   mk('path', { d: `M${L.x - 8},${L.y + 6} L${L.x + L.w + 160},${L.y + 6} L${L.x + L.w + L.dx + 24},${L.y + L.dy} L${L.x + L.dx},${L.y + L.dy}Z`, fill: 'rgba(40,30,20,.42)', filter: 'url(#fBlur)' }, root);
-  corte(root, C.front, 101, { scale: 1.1 }); corte(root, C.side, 102, { scale: 1.1 });
+  corte(root, C.front, 101, { scale: 1.1, noJut: true }); corte(root, C.side, 102, { scale: 1.1, noJut: true });
   mk('path', { d: quad(C.top), fill: K.bread }, root);
   { const R = RNG(5); for (let i = 0; i < 90; i++) { const q = at(C.top, R(), R()); mk('ellipse', { cx: f1(q[0]), cy: f1(q[1]), rx: 3, ry: 2, fill: K.breadDk, opacity: .7 }, root); } }
   // mayonesa que avanza de izquierda a derecha

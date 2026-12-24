@@ -75,17 +75,32 @@ Dos propuestas dibujadas y renderizadas antes de animar (`control/plato_a.png`, 
 - **El mismo plato en el arranque y en el cierre** (`platoB` en `ILL.plato`, modos `hook` y `fin`). Dibujo nuevo: no se reutiliza
   nada de otra carpeta.
 
+### Retoque del plato (petición del publicador tras el commit 7766840; solo dibujo, mismas tomas de voz)
+1. **Mayonesa que se lee como mayonesa**: las caras cubiertas pasan de amarillo (parecían queso o cartón) a blanco roto cremoso,
+   con pasadas de espátula anchas (cresta con luz y sombra suave debajo), sombra hacia la base, brillo largo, gotas que caen
+   desde el canto de arriba y exceso en la base sobre la bandeja; silueta con aristas redondeadas (nada de cantos vivos). Vale
+   para el gancho, la cobertura, la nevera y el cierre (todas usan la misma función).
+2. **Tiras de pimiento** recortadas en la propia superficie: ya no salen picos por las esquinas; van en aspa, enteras, con grosor,
+   sombra y brillo. En las porciones (cara de arriba estrecha) no hay tiras: huevo, aceitunas y huevo rallado. **Huevos** con canto
+   (grosor de la rodaja), sombra de contacto y brillo.
+3. **Plano de 1,96 a 2,98 s** cambiado: en vez del detalle casi cenital (perspectiva rota), la porción de cerca en tres cuartos
+   sobre la pala, que se levanta un poco mientras caen tres migas (pan y relleno). El plano de 0,92 a 1,96 s pasa a ser el pastel en
+   tres cuartos visto desde la derecha (mayonesa, decoración y corte con sus capas), con un desplazamiento lateral lento.
+4. **Relleno más jugoso e irregular**: límites entre capas más ondulados y quebrados, zonas de jugo más oscuras, hebras de atún,
+   brillos húmedos, trocitos que asoman hacia el pan y relleno que sobresale un poco por los lados del corte.
+5. Pie: quitado «🔖 Guárdalo…» (reel clásico, sin petición).
+
 ## Arranque y fotograma 0 (arranque_zoom: NO)
 - **Fotograma 0** (`arranque.png`; `miniatura.png` es el mismo plato sin textos): el pastel con la cara cortada de frente y la
   porción ya separada delante, sobre la pala, con las capas a la vista; título «Sin horno *y corta limpio*», píldora «pastel de atún
   frío», distintivo pequeño.
 - **Sin acercamiento de cámara**: el movimiento lo pone la porción, que sale hacia delante sobre la pala desde el fotograma 0, y
   los cortes de plano. Voz desde 0,0 s.
-- **Cortes**, calculados de las marcas de tiempo de la voz: **0,92 s** (en «frío»), primer plano de la porción con sus capas, que la
-  pala levanta un poco mientras caen miguitas, y ✓; **1,96 s** («y sin horno»), detalle de la decoración salada (huevo, aceitunas,
-  pimiento) con una hoja de perejil que cae; **2,98 s** («Con capas que se cortan limpias»), un cuchillo baja por el corte y la
+- **Cortes**, calculados de las marcas de tiempo de la voz: **0,92 s** (en «frío»), el pastel en tres cuartos desde la derecha, con la
+  mayonesa, la decoración y el corte; **1,96 s** («y sin horno»), la porción de cerca en la pala, en tres cuartos, que se levanta
+  mientras caen migas, y ✓; **2,98 s** («Con capas que se cortan limpias»), un cuchillo baja por el corte y la
   porción se separa limpia.
-- Fotogramas 0, 1 y 2 s: diferencia media de luminancia 39,5 (0→1), 18,6 (1→2), 42,2 (0→2): claramente distintos
+- Fotogramas 0, 1 y 2 s: diferencia media de luminancia 30,2 (0→1), 17,7 (1→2), 30,9 (0→2): claramente distintos
   (`control/arranque_0_1_2s.jpg`, `control/tira_0-5s.jpg`).
 
 ## Escenas (8) y voz

@@ -53,19 +53,19 @@ Luminancia máxima en los 40 px exteriores, un fotograma cada 0,5 s
  25.5 s  max borde 42
  26.0 s  max borde 42
  26.5 s  max borde 42
- 27.0 s  max borde 42
- 27.5 s  max borde 42
- 28.0 s  max borde 42
- 28.5 s  max borde 42
- 29.0 s  max borde 42
- 29.5 s  max borde 42
- 30.0 s  max borde 42
- 30.5 s  max borde 42
- 31.0 s  max borde 42
- 31.5 s  max borde 42
- 32.0 s  max borde 42
- 32.5 s  max borde 42
- 33.0 s  max borde 42
+ 27.0 s  max borde 43
+ 27.5 s  max borde 43
+ 28.0 s  max borde 43
+ 28.5 s  max borde 43
+ 29.0 s  max borde 43
+ 29.5 s  max borde 43
+ 30.0 s  max borde 43
+ 30.5 s  max borde 43
+ 31.0 s  max borde 43
+ 31.5 s  max borde 43
+ 32.0 s  max borde 43
+ 32.5 s  max borde 43
+ 33.0 s  max borde 43
  33.5 s  max borde 42
  34.0 s  max borde 42
  34.5 s  max borde 42
