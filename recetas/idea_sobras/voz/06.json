@@ -1,0 +1,72 @@
+{
+ "key": "498ab620f67000bfb972f0ffbb60f11f1340507a",
+ "tkey": "d52dfe057b129f9054c5280d0208ef5aa451e18b",
+ "words": [
+  {
+   "w": "Tres,",
+   "start": 0.0,
+   "end": 0.591
+  },
+  {
+   "w": "dulce:",
+   "start": 0.741,
+   "end": 1.247
+  },
+  {
+   "w": "pudin.",
+   "start": 1.326,
+   "end": 1.791
+  },
+  {
+   "w": "Remójalo",
+   "start": 1.941,
+   "end": 2.405
+  },
+  {
+   "w": "en",
+   "start": 2.429,
+   "end": 2.475
+  },
+  {
+   "w": "leche",
+   "start": 2.533,
+   "end": 2.858
+  },
+  {
+   "w": "y",
+   "start": 2.998,
+   "end": 3.102
+  },
+  {
+   "w": "mézclalo",
+   "start": 3.183,
+   "end": 3.648
+  },
+  {
+   "w": "con",
+   "start": 3.706,
+   "end": 3.833
+  },
+  {
+   "w": "huevo",
+   "start": 3.868,
+   "end": 4.101
+  },
+  {
+   "w": "batido",
+   "start": 4.147,
+   "end": 4.495
+  },
+  {
+   "w": "y",
+   "start": 4.553,
+   "end": 4.577
+  },
+  {
+   "w": "azúcar.",
+   "start": 4.623,
+   "end": 5.01
+  }
+ ],
+ "chars": 75
+}

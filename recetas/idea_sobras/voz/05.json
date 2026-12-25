@@ -1,0 +1,67 @@
+{
+ "key": "6c8c84c54d8bbcb3a5254faba9e22ea688ec2283",
+ "tkey": "a1ddcae692b6e9911f6956402e5403ed6de371bd",
+ "words": [
+  {
+   "w": "Añade",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "w": "aceite",
+   "start": 0.511,
+   "end": 0.848
+  },
+  {
+   "w": "de",
+   "start": 0.894,
+   "end": 0.94
+  },
+  {
+   "w": "oliva",
+   "start": 0.975,
+   "end": 1.312
+  },
+  {
+   "w": "y",
+   "start": 1.393,
+   "end": 1.451
+  },
+  {
+   "w": "sírvelo",
+   "start": 1.533,
+   "end": 1.939
+  },
+  {
+   "w": "frío,",
+   "start": 1.997,
+   "end": 2.436
+  },
+  {
+   "w": "con",
+   "start": 2.525,
+   "end": 2.687
+  },
+  {
+   "w": "huevo",
+   "start": 2.734,
+   "end": 3.001
+  },
+  {
+   "w": "duro",
+   "start": 3.047,
+   "end": 3.268
+  },
+  {
+   "w": "y",
+   "start": 3.314,
+   "end": 3.338
+  },
+  {
+   "w": "jamón.",
+   "start": 3.396,
+   "end": 3.861
+  }
+ ],
+ "chars": 61
+}

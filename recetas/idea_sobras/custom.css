@@ -1,0 +1,14 @@
+/* «No tires el pan de ayer» (idea I3 · prueba) — estilo «cocina de azulejo»: fondo verde petróleo para que salten el dorado de
+   las migas, el naranja del salmorejo y el caramelo del pudin; mesa de madera. Títulos en DM Serif Display, números y
+   píldoras en Inter 800. Sin distintivo de la serie: es un reel de prueba. */
+.SB{background:radial-gradient(95% 52% at 50% 50%,#1F6A6C 0%,#0F4346 48%,#062326 100%);color:#FFF6E3;--acc:#FFC83D}
+.SB #snow,.SB #progress{display:none}
+.SB .badge{display:inline-flex;align-items:center;gap:20px;background:#FFC83D;color:#0B3336;font:800 44px Inter;letter-spacing:1px;padding:10px 38px 10px 12px;border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.SB .badge .n{display:inline-block;width:72px;height:72px;line-height:72px;border-radius:50%;background:#0B3336;color:#FFC83D;font:800 50px/72px Inter;letter-spacing:0;text-align:center}
+.SB .title{font:400 100px/1.04 'DM Serif Display';color:#FFF6E3;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.SB .title em{font-style:italic;color:#FFCF55}
+.SB .title .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-2px}
+.SB #subs span.box{background:rgba(4,24,26,.92);color:#FFF6E3}.SB #subs b.on{color:#FFCF55}
+.SB .title.hk{font-size:118px;line-height:1.0}
+.SB .sub.hk{font:800 46px Inter;letter-spacing:1px;color:#0B3336}
+.SB .sub.hk span{display:inline-block;background:#FFC83D;padding:12px 36px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}

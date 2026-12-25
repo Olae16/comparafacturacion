@@ -1,0 +1,72 @@
+{
+ "key": "cf6cf300532cf4c06c173c476d7b31e9fc385892",
+ "tkey": "c11a515e0fd2840153bd129dfdcb0963865799da",
+ "words": [
+  {
+   "w": "Dos,",
+   "start": 0.0,
+   "end": 0.499
+  },
+  {
+   "w": "de",
+   "start": 0.58,
+   "end": 0.65
+  },
+  {
+   "w": "cuchara:",
+   "start": 0.697,
+   "end": 1.231
+  },
+  {
+   "w": "salmorejo.",
+   "start": 1.335,
+   "end": 2.054
+  },
+  {
+   "w": "Tritura",
+   "start": 2.128,
+   "end": 2.546
+  },
+  {
+   "w": "el",
+   "start": 2.569,
+   "end": 2.627
+  },
+  {
+   "w": "pan",
+   "start": 2.685,
+   "end": 2.848
+  },
+  {
+   "w": "con",
+   "start": 2.906,
+   "end": 3.022
+  },
+  {
+   "w": "tomate",
+   "start": 3.08,
+   "end": 3.382
+  },
+  {
+   "w": "maduro,",
+   "start": 3.44,
+   "end": 3.939
+  },
+  {
+   "w": "ajo",
+   "start": 4.077,
+   "end": 4.356
+  },
+  {
+   "w": "y",
+   "start": 4.402,
+   "end": 4.425
+  },
+  {
+   "w": "sal.",
+   "start": 4.483,
+   "end": 4.77
+  }
+ ],
+ "chars": 72
+}

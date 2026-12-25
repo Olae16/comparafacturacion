@@ -1,0 +1,62 @@
+{
+ "key": "b6dfceecedcdac13d0c0b3c08dbccb0035a97a54",
+ "tkey": "3b8bdfd2da3ec2935ddf9f2fde72cfaee170276b",
+ "words": [
+  {
+   "w": "Remueve",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "w": "hasta",
+   "start": 0.406,
+   "end": 0.604
+  },
+  {
+   "w": "que",
+   "start": 0.65,
+   "end": 0.72
+  },
+  {
+   "w": "quede",
+   "start": 0.778,
+   "end": 0.952
+  },
+  {
+   "w": "suelto",
+   "start": 0.998,
+   "end": 1.393
+  },
+  {
+   "w": "y",
+   "start": 1.44,
+   "end": 1.463
+  },
+  {
+   "w": "dorado.",
+   "start": 1.509,
+   "end": 1.948
+  },
+  {
+   "w": "Encima,",
+   "start": 2.029,
+   "end": 2.447
+  },
+  {
+   "w": "un",
+   "start": 2.482,
+   "end": 2.529
+  },
+  {
+   "w": "huevo",
+   "start": 2.563,
+   "end": 2.784
+  },
+  {
+   "w": "frito.",
+   "start": 2.842,
+   "end": 3.408
+  }
+ ],
+ "chars": 64
+}
