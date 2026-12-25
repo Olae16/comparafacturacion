@@ -1,0 +1,52 @@
+{
+ "key": "ec09296b8c15f2a916ded3e4c794adf1103af17d",
+ "tkey": "eb37a07e7e1a25bbddfe30381fd8749874f27c81",
+ "words": [
+  {
+   "w": "Reparte",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "doce",
+   "start": 0.488,
+   "end": 0.708
+  },
+  {
+   "w": "por",
+   "start": 0.755,
+   "end": 0.882
+  },
+  {
+   "w": "persona,",
+   "start": 0.94,
+   "end": 1.509
+  },
+  {
+   "w": "en",
+   "start": 1.672,
+   "end": 1.776
+  },
+  {
+   "w": "vasito",
+   "start": 1.823,
+   "end": 2.218
+  },
+  {
+   "w": "o",
+   "start": 2.276,
+   "end": 2.31
+  },
+  {
+   "w": "en",
+   "start": 2.345,
+   "end": 2.392
+  },
+  {
+   "w": "brocheta.",
+   "start": 2.426,
+   "end": 3.297
+  }
+ ],
+ "chars": 50
+}

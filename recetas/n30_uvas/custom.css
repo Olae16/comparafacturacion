@@ -1,0 +1,17 @@
+/* Las uvas (n30, variación 2 «manos en el fotograma 0») — estilo «medianoche»: ciruela profundo (complementario del verde
+   dorado de la uva) para que la pulpa parezca encendida. Títulos en Fraunces crema, cursivas en dorado, cifras en Inter 800.
+   Las imágenes son 3D propio (carpeta 3d/, Blender en local). */
+.UV{background:#2A1640;color:#FFF8EC;--acc:#FFD45C}
+.UV #snow{display:none}
+.UV .badge{display:inline-block;background:#FFD45C;color:#2A1338;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.UV .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 4px 22px rgba(20,6,32,.65)}
+.UV .title em{font-style:italic;font-weight:700;color:#FFD45C}
+.UV #progress{display:none}
+.UV #subs span.box{background:rgba(24,9,36,.92);color:#FFF8EC}.UV #subs b.on{color:#FFD45C}
+.UV .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#2A1338;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.UV .title.hk{font-size:104px;line-height:1.0}
+.UV .sub.hk{font:800 42px Inter;color:#2A1338}
+.UV .sub.hk span{display:inline-block;background:#FFD45C;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.4)}
+.UV .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.UV .title .n{font-size:.92em}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}

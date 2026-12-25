@@ -1,0 +1,62 @@
+{
+ "key": "acd8178315973388b4aed6a68396ff31df5f867d",
+ "tkey": "d4a284f15afc890d0fc24fbd31ec851e5acf1cf4",
+ "words": [
+  {
+   "w": "Las",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "doce",
+   "start": 0.244,
+   "end": 0.464
+  },
+  {
+   "w": "uvas,",
+   "start": 0.534,
+   "end": 0.929
+  },
+  {
+   "w": "sin",
+   "start": 1.01,
+   "end": 1.219
+  },
+  {
+   "w": "piel",
+   "start": 1.265,
+   "end": 1.451
+  },
+  {
+   "w": "ni",
+   "start": 1.509,
+   "end": 1.591
+  },
+  {
+   "w": "pepitas,",
+   "start": 1.637,
+   "end": 2.252
+  },
+  {
+   "w": "listas",
+   "start": 2.438,
+   "end": 2.775
+  },
+  {
+   "w": "para",
+   "start": 2.821,
+   "end": 2.984
+  },
+  {
+   "w": "las",
+   "start": 3.019,
+   "end": 3.123
+  },
+  {
+   "w": "campanadas.",
+   "start": 3.181,
+   "end": 4.18
+  }
+ ],
+ "chars": 63
+}

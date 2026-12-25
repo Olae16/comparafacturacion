@@ -1,0 +1,47 @@
+{
+ "key": "146f7b585b761e7da13bd799940d50e3718ce0de",
+ "tkey": "acac533f7fec0d44be97ea5a427f21513432bdc5",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "la",
+   "start": 0.279,
+   "end": 0.36
+  },
+  {
+   "w": "piel,",
+   "start": 0.406,
+   "end": 0.743
+  },
+  {
+   "w": "treinta",
+   "start": 0.929,
+   "end": 1.289
+  },
+  {
+   "w": "segundos",
+   "start": 1.335,
+   "end": 1.753
+  },
+  {
+   "w": "en",
+   "start": 1.823,
+   "end": 1.881
+  },
+  {
+   "w": "agua",
+   "start": 1.95,
+   "end": 2.113
+  },
+  {
+   "w": "hirviendo.",
+   "start": 2.136,
+   "end": 2.972
+  }
+ ],
+ "chars": 49
+}

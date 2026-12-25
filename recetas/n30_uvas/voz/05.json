@@ -1,0 +1,72 @@
+{
+ "key": "033f15dc85cc1e27c97bf56d964d3dca84726e5a",
+ "tkey": "1ee475acc6da6cbd098e39ba6deaaddc0bd86c29",
+ "words": [
+  {
+   "w": "Unas",
+   "start": 0.0,
+   "end": 0.267
+  },
+  {
+   "w": "gotas",
+   "start": 0.325,
+   "end": 0.546
+  },
+  {
+   "w": "de",
+   "start": 0.592,
+   "end": 0.639
+  },
+  {
+   "w": "limón,",
+   "start": 0.685,
+   "end": 1.161
+  },
+  {
+   "w": "tapadas",
+   "start": 1.324,
+   "end": 1.811
+  },
+  {
+   "w": "y",
+   "start": 1.869,
+   "end": 1.892
+  },
+  {
+   "w": "a",
+   "start": 1.927,
+   "end": 1.95
+  },
+  {
+   "w": "la",
+   "start": 1.997,
+   "end": 2.067
+  },
+  {
+   "w": "nevera:",
+   "start": 2.113,
+   "end": 2.601
+  },
+  {
+   "w": "así",
+   "start": 3.007,
+   "end": 3.181
+  },
+  {
+   "w": "no",
+   "start": 3.239,
+   "end": 3.297
+  },
+  {
+   "w": "se",
+   "start": 3.344,
+   "end": 3.39
+  },
+  {
+   "w": "oscurecen.",
+   "start": 3.413,
+   "end": 4.551
+  }
+ ],
+ "chars": 64
+}

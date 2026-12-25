@@ -1,0 +1,57 @@
+{
+ "key": "85dc8d0cf2db0372629e51ccdb1080290ee95ad3",
+ "tkey": "61bbb1501f480f9bed0ed5db2b8e7b0a89105d79",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.104
+  },
+  {
+   "w": "para",
+   "start": 0.174,
+   "end": 0.348
+  },
+  {
+   "w": "los",
+   "start": 0.383,
+   "end": 0.499
+  },
+  {
+   "w": "niños",
+   "start": 0.557,
+   "end": 0.778
+  },
+  {
+   "w": "pequeños,",
+   "start": 0.824,
+   "end": 1.393
+  },
+  {
+   "w": "nunca",
+   "start": 1.533,
+   "end": 1.881
+  },
+  {
+   "w": "enteras:",
+   "start": 1.904,
+   "end": 2.473
+  },
+  {
+   "w": "cortadas",
+   "start": 2.763,
+   "end": 3.193
+  },
+  {
+   "w": "en",
+   "start": 3.251,
+   "end": 3.309
+  },
+  {
+   "w": "cuartos.",
+   "start": 3.355,
+   "end": 4.412
+  }
+ ],
+ "chars": 62
+}
