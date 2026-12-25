@@ -65,8 +65,8 @@ pan duro para ellos. Ninguno es croquetas, tarta de turrón, torrijas ni sopa de
   - vapor o goteo: sí, vapor y yema que chorrea. (El salmorejo, frío: cuenco empañado.)
   - contraste: sí, tonos cálidos sobre verde petróleo.
   - tamaño: ≈ 85 % del ancho; se reconoce y apetece a tamaño completo y a 150 px.
-  - «¿me lo comería?»: sí. Al lado de los arranques de `extra20_pure_robuchon/`, `n25_croquetas_berasategui/` e
-    `idea_3errores_arroz/`, mismo nivel de acabado (el de `libre_gambones_horno/` no lo llegué a comparar).
+  - «¿me lo comería?»: sí. Al lado de los arranques de `extra20_pure_robuchon/`, `n25_croquetas_berasategui/` y
+    `libre_gambones_horno/`, mismo nivel de acabado.
 - El mismo plato en el arranque y en el cierre (`platoMigas`). Todos los dibujos son propios de esta carpeta.
 
 ## Fuentes (abiertas y leídas)
