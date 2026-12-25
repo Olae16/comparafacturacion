@@ -10,9 +10,12 @@ const SEQ = window.SEQ_N = /*SEQ*/{"clip": {"n": 191, "fps": 30}, "escaldar": {"
 const load = n => { const k = SEQ[n]; if (!k) return []; if (!load[n]) load[n] = [...Array(k.n)].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); return load[n]; };
 Object.keys(SEQ).forEach(load);   // todo se precarga antes del primer fotograma (el evento «load» de la página lo espera)
 // lienzo que pinta el fotograma que toca de una secuencia
-function video(box, up = 0) {   // up: píxeles que se sube la imagen para que el subtítulo no pise nada
+function video(box, up = 0, k = 1) {   // up: píxeles que se sube la imagen para que el subtítulo no pise nada; k: escala (anclada a la izquierda y a y = 1420)
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; let last = null;
-  return (n, t) => { const S = load(n); if (!S.length) return; const i = clamp(Math.floor(t * SEQ[n].fps + 1e-4), 0, S.length - 1), im = S[i]; if (im === last || !im.complete || !im.naturalWidth) return; last = im; x.drawImage(im, 0, -up, 1080, 1920); if (up) x.drawImage(im, 0, im.naturalHeight - 4, im.naturalWidth, 4, 0, 1920 - up - 1, 1080, up + 1); };
+  return (n, t) => { const S = load(n); if (!S.length) return; const i = clamp(Math.floor(t * SEQ[n].fps + 1e-4), 0, S.length - 1), im = S[i]; if (im === last || !im.complete || !im.naturalWidth) return; last = im; const nw = im.naturalWidth, nh = im.naturalHeight, w = Math.round(1080 * k), h = Math.round(1920 * k), y0 = Math.round(1420 * (1 - k)) - (k < 1 ? 38 : up);
+    if (k < 1) {   // el fondo es liso: los márgenes que quedan se rellenan estirando el borde de la imagen
+      x.drawImage(im, 0, 0, nw, 3, 0, 0, w, y0 + 2); x.drawImage(im, 0, nh - 3, nw, 3, 0, y0 + h - 2, w, 1920 - y0 - h + 2); x.drawImage(im, 0, y0, w, h); x.drawImage(c, w - 4, 0, 3, 1920, w - 2, 0, 1080 - w + 2, 1920); return; }
+    x.drawImage(im, 0, -up, 1080, 1920); if (up) x.drawImage(im, 0, im.naturalHeight - 4, im.naturalWidth, 4, 0, 1920 - up - 1, 1080, up + 1); };
 }
 const svgOver = box => { const d = div(null, null, 'position:absolute;inset:0', box); d.innerHTML = '<svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden"><defs><filter id="fb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="11"/></filter></defs></svg>'; return d.firstChild; };
 const vis = (e, k) => e.setAttribute('opacity', f1(clamp(k) * 100) / 100);
@@ -38,7 +41,7 @@ ILL.escaldar = box => { under(box); const v = video(box), g = svgOver(box), vg =
   return (lt, D, t) => { v('escaldar', lt); vp.forEach((e, i) => { e.setAttribute('d', steamD(360 + i * 180, 830, i, t, 210)); vis(e, .13 + .08 * Math.sin(t * 1.4 + i * 2)); });
     tx.textContent = '30'; arc.setAttribute('stroke-dashoffset', f1(653.5 * (1 - eInOut(p(lt, .4, D - 1))))); }; };
 ILL.hielo = (box, o) => { under(box); const v = video(box), s = R.scenes.find(s => s.illus === o), c = at(s, /^la$/i) - .06; return (lt) => { if (lt < c) v('hielo', lt); else v('tirar', lt - c); }; };
-ILL.clip = box => { under(box); const v = video(box, 60); return lt => v('clip', lt); };
+ILL.clip = box => { under(box); const v = video(box, 0, .89); return lt => v('clip', lt); };
 ILL.guardar = (box, o) => { under(box); const v = video(box), s = R.scenes.find(s => s.illus === o), c = at(s, /^nevera/i) - .1; return lt => { if (lt < c) v('guardar', lt); else v('nevera', lt - c); }; };
 ILL.servir = box => { under(box); const v = video(box, 50), g = svgOver(box), st = [star(g, 560, 710, 34), star(g, 330, 1080, 40), star(g, 760, 1000, 40)]; return lt => { v('servir', lt); st.forEach((e, i) => e(lt, i * 1.9 + .6)); }; };
 ILL.ninos = (box, o) => { under(box); const v = video(box), g = svgOver(box), no = mark(g, false), si = mark(g, true), s = R.scenes.find(s => s.illus === o), a = at(s, /^nunca/i), b = at(s, /^cortadas/i);

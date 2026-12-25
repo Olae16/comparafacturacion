@@ -1,7 +1,7 @@
 # Las uvas, listas para las campanadas · n30, reel del feed (formato corto)
 
 variación: 2 · manos en el fotograma 0 · petición: COMPARTIR · arranque_zoom: NO
-portada_ms: @@PORTADA@@
+portada_ms: 3300
 
 UNA petición, con voz y en pantalla una sola vez, en el cierre: «Pásalo al grupo de la familia». Distintivo «Recetas de Navidad» sin
 número. Se dice «campanadas», nunca la fecha. Sin nombres de chefs ni restaurantes.
@@ -14,13 +14,17 @@ es lo primero que conviene mirar. Mano: malla articulada de `@webxr-input-profil
 la pose, la piel, las uñas y los pliegues son propios. Para rehacerlo: `3d/render_todo.sh`, `3d/montar.py` y `plantilla/build.py`.
 
 ## Resultado
-- `n30_uvas.mp4`: **@@DUR@@ s**, 1080×1920, 30 fps, H.264 + AAC. **90 palabras**, 8 escenas; voz desde 0,0 s.
-- Audio: **@@LUFS@@ LUFS** integrados, **pico real @@PICO@@ dBTP**. Música `plantilla/music.py` (caja de música, 100 bpm, +3 semitonos),
+- `n30_uvas.mp4`: **35,5 s**, 1080×1920, 30 fps, H.264 + AAC. **90 palabras**, 8 escenas; voz desde 0,0 s.
+- Audio: **−14,1 LUFS** integrados, **pico real −1,9 dBTP**. Música `plantilla/music.py` (caja de música, 100 bpm, +3 semitonos),
   volumen 0,20 (≤ 0,25), sin contrabajo ni bombo. Remezcla y máster con `remezclar_voz.py . -4 200` (copia de n28).
-- `medir_voz.py`: `@@VOZ@@`
+- `medir_voz.py`: `n30_uvas.mp4 {"margen_db": 17.0, "graves_db": -8.3, "cumple": true}`
 - `control_cifras.py`:
   ```
-@@CIFRAS@@
+  == n30_uvas
+    1. pantalla: 12 | voz: 12
+    2. pantalla: 30 s | voz: 30 s
+    6. pantalla: 12 | voz: 12
+    → cumple
   ```
   A ojo: el cronómetro del dibujo pone «30 segundos», como título, voz, subtítulo y pie. Hay 12 uvas de verdad en el vasito (7 + 4 + 1), en el cazo,
   en el bol, en el táper (4 × 3) y en las brochetas (2 de 6); por detrás, alguna queda tapada en parte. Los subtítulos ponen «12» y «30», como los títulos.
@@ -47,7 +51,7 @@ Lista de comprobación:
 - **Fotograma 0**: dos manos pelan una uva (una la sujeta en pinza, la otra tira de una tira de piel); detrás, bien a la vista, el vasito con las 12.
   Cinco dedos por mano (en la derecha alguno queda fuera de cuadro). `miniatura.png` es el mismo sin textos.
 - **Corte a 1,4 s** al vasito terminado, que manda antes del segundo 2. La cámara gira alrededor sin acercarse.
-- Diferencia media de luminancia: @@DIF@@.
+- Diferencia media de luminancia: 11,8 (0→1), 27,7 (1→2), 33,3 (0→2).
 - Portada: `portada.png`, el vasito terminado con el título y la píldora enteros.
 
 ## Escenas
@@ -80,4 +84,14 @@ Lista de comprobación:
 - **Limón en uvas peladas**: el detalle solo está en Frutas Charito, un comercio; Onda Vasca lo apoya en general. Por eso no se dice cuánto aguantan (Charito habla de 48 h: una sola fuente).
 - **Consejos del pie sin fuente** (sentido común): uvas firmes, no pasarse de tiempo porque se ablandan, contar los clips al terminar.
 - **Horquilla**: el truco se atribuye a un chef (Karlos Arguiñano, en Directo al Paladar); no se usa ni se nombra.
-@@FIN@@
+
+## Bordes y textos
+- `control/bordes_cada_0.5s.jpg` y `control/bordes.txt` (71 fotogramas). Entran por los lados a propósito las manos, el mango del cazo y la botella y el tarro de
+  la nevera, cortados por el encuadre; `bordes.txt` los marca como saltos. Nada más toca el borde.
+- Nada animado pasa por detrás de los títulos: las uvas que caen aparecen por debajo del título con un fundido y la tapa entra de lado.
+- El subtítulo pisa la punta del pulgar (escenas 3 y 4), el canto de la bandeja (6) y la base del cazo y del táper; ninguna uva queda tapada.
+
+## Archivos
+Los del encargo, más `portada.png`, `3d/` (escenas de Blender, mano y su licencia; `3d/clips/` son las secuencias ya montadas, sin rótulos) y `remezclar_voz.py`.
+`master.py` queda en la carpeta, pero no hizo falta: el máster va dentro de `remezclar_voz.py`. Para volver a montar sin renderizar el 3D, basta con extraer
+`3d/clips/<escena>.mp4` a `build/clips/<escena>/%04d.jpg`.
