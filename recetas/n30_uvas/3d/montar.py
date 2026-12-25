@@ -4,8 +4,10 @@ Al final escribe en custom.js cuántos fotogramas tiene cada una.   uso: montar.
 import glob, os, re, shutil, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); S = H + '/build/seq'; C = H + '/build/clips'
-INTERP = {'manos', 'heroe', 'tirar', 'nevera', 'servir', 'clip', 'ninos'}
+INTERP = {'manos', 'heroe', 'tirar', 'nevera', 'servir', 'ninos'}
 UP = 'scale=1080:1920:flags=lanczos,unsharp=5:5:0.35:5:5:0'
+# nada pasa por detrás de los títulos: en estas escenas la franja de arriba (fondo quieto) se toma del último fotograma, con un fundido de y0 a y1
+TOP = {'escaldar': (525, 575), 'hielo': (530, 640)}
 def one(n):
     fs = sorted(glob.glob(f'{S}/{n}_*.png')); ts = [int(re.search(r'_(\d+)\.png', f)[1]) / 1000 for f in fs]
     if not fs: return n, 0
@@ -28,7 +30,7 @@ def one(n):
             for j in range(k0, k1 + 1): src[j] = fs[max(i for i in idx if ts[i] <= j / 30 + 1e-3)]
     for j in range(N): src[j] = src[j] or src[j - 1]
     for j, f in enumerate(src): os.symlink(f, f'{w}/{j + 1:04d}.png')
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-framerate', '30', '-i', f'{w}/%04d.png', '-vf', UP, '-q:v', '2', f'{d}/%04d.jpg'], check=True); shutil.rmtree(w); return n, N
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-framerate', '30', '-i', f'{w}/%04d.png', *(['-loop', '1', '-i', fs[-1], '-filter_complex', f"[0:v]{UP},format=gbrp[a];[1:v]{UP},format=gbrap,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='255*clip(({TOP[n][1]}-Y)/{TOP[n][1] - TOP[n][0]},0,1)'[b];[a][b]overlay=shortest=1:format=gbrp"] if n in TOP else ['-vf', UP]), '-q:v', '2', f'{d}/%04d.jpg'], check=True); shutil.rmtree(w); return n, N
 names = sys.argv[1:] or sorted({os.path.basename(f).split('_')[0] for f in glob.glob(S + '/*.png')})
 with ThreadPoolExecutor(2) as ex: res = dict(ex.map(one, names))
 import json

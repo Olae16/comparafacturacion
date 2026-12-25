@@ -98,7 +98,9 @@ def pip(m):
     smooth(o); o.data.materials.append(m); return o
 def s_clip():            # la uva pelada sujeta con dos dedos; el clip se abre, entra por el agujero del rabito, gira y saca las pepitas
     G0 = Vector((0, -6, 6)); X = Pelar(G=tuple(G0)); bpy.data.objects.remove(X.R.o); 
-    pm = peeled_mat('clara'); b = pm.node_tree.nodes['Principled BSDF']; b.inputs['Transmission Weight'].default_value = .86; b.inputs['Roughness'].default_value = .16; b.inputs['IOR'].default_value = 1.16
+    pm = peeled_mat('clara'); b = pm.node_tree.nodes['Principled BSDF']; b.inputs['Transmission Weight'].default_value = .62; b.inputs['Roughness'].default_value = .16; b.inputs['IOR'].default_value = 1.12; b.inputs['Emission Color'].default_value = (*hexc('#D8E04A'), 1); b.inputs['Emission Strength'].default_value = .1
+    for q in pm.node_tree.nodes:      # más clara: la luz atraviesa la pulpa dos veces y con el color normal salía verde oliva
+        if q.type == 'MIX' and not q.inputs[6].is_linked and q.inputs[7].default_value[2] < .1: q.inputs[6].default_value = (*hexc('#DCEB74'), 1); q.inputs[7].default_value = (*hexc('#EEEA7C'), 1)
     X.core.data.materials.clear(); X.core.data.materials.append(pm); A = Euler((.12, .1, 0)).to_matrix().to_4x4(); X.core.matrix_world = Matrix.Translation(G0) @ A @ Matrix.Scale(1.18, 4)
     X.place(X.L, X.aL, X.cL, G0 + Vector((-.25, .25, -.35)), (.86, .5, -.05), (-.15, .75, .55))
     bpy.ops.mesh.primitive_torus_add(major_radius=.36, minor_radius=.1, location=G0 + Vector((.14, -.17, 1.36))); h = bpy.context.object; h.name = 'agujero'; h.scale = (1, 1, .5); h.rotation_euler = (.12, .1, 0); smooth(h); h.data.materials.append(peeled_mat('borde'))
@@ -119,7 +121,7 @@ def s_clip():            # la uva pelada sujeta con dos dedos; el clip se abre, 
             if outk > 0 or tw > .5: q = pos - d * (tipz - .22) + rot.to_3x3() @ Vector((.2 * (1 if i else -1), 0, 0)); p_.location = loc0.lerp(q, min(1, max(outk * 4, (tw - .5) * 2)))
             else: p_.location = loc0
             p_.rotation_euler = (.1, .25 * (1 if i else -1), .4 + 3.4 * tw)
-    return f, sorted({round(x, 3) for x in [i / 10 for i in range(12, 41)] + [i / 10 for i in range(46, 65)] + [0]})
+    return f, [0] + [i / 15 for i in range(18, 61)] + [i / 15 for i in range(70, 96)]
 
 def box_(r, h, m, x=0, y=0, z=0, name='taper', t=.16):
     """recipiente cuadrado redondeado (superelipse) de cristal"""
@@ -158,7 +160,7 @@ def s_guardar():         # táper de cristal: gotas de limón y tapa
         for i, o in enumerate(D):
             t0 = .05 + i * .1; k = (t - t0) / .34; x = 1.0 + [0, -1.2, .8, -2.2, 1.9, -.4, .5, -1.7, 1.3, -.8, .2][i]; vis = 0 < k < 1
             o.location = (x, -2.6 + .3 * (i % 3), 8.5 - 6.4 * k * k) if vis else (0, 0, -50); o.scale = (.21, .21, .34)
-        q = seg(t, 1.45, .75); L.location = (0, 0, 4.15 + 7 * (1 - q)) if t > 1.4 else (0, 0, -60); L.scale = [.001 + .999 * min(1, max(0, (t - 1.4) / .15))] * 3; L.rotation_euler = (.22 * (1 - q), 0, 0)
+        q, dn = seg(t, 1.4, .6), seg(t, 1.9, .3); L.location = (17 * (1 - q), 0, 5.6 - 1.45 * dn) if t > 1.35 else (0, 0, -60); L.rotation_euler = (0, -.12 * (1 - dn), 0)   # la tapa entra de lado, por debajo del título
     return f, [i / 12 for i in range(30)]
 def s_nevera():          # el táper cerrado, dentro de la nevera
     T = box_(5.6, 4.0, glass_mat()); U = layer12((0, 0, .3), peeled_mat()); droplets(U, 6, WATER(), 2, .05, .14, front)
