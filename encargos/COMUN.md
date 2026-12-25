@@ -52,3 +52,10 @@ No reutilices tal cual el dibujo del plato protagonista de otra carpeta.
 - Toca SOLO tu carpeta. Commit y push a `claude/reel-receta-sopa-navidad-dq8rz4`; si te rechazan el push, `git pull --rebase`.
 - Trabajas hasta las 06:45 de Madrid (`TZ=Europe/Madrid date`). Si no llegas, sube lo que tengas y apunta lo que falta.
 - Al terminar, UN send_message a session_01ENXovKQYouKmFc5yhM7kd4: título, duración y palabras; LUFS, pico, medir_voz y control_cifras; caracteres; fuentes y lo no contrastado; qué plato ganó y por qué; qué se ve en el fotograma 0; el commit.
+
+## 8 · FALLOS DEVUELTOS HACE POCO (repásalos antes de entregar)
+- El subtítulo tapa el plato o lo pisa al servir; un rótulo se sale de su etiqueta o de la pantalla.
+- El distintivo y el título del gancho, más altos o más bajos que en los modelos (distintivo en y ≈ 236).
+- Caras del plato lisas como cartón, guarnición que flota o se sale, perspectiva que se rompe al cambiar de plano.
+- Salsa que parece chocolate, corte que parece una diana, comida pasada o quemada en el «así no» que da asco.
+- Una petición (guardar, seguir…) en el pie o en la pantalla que el encargo no pide.
