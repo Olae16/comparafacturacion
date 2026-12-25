@@ -112,8 +112,8 @@ def s_clip():            # la uva pelada sujeta con dos dedos; el clip se abre, 
         inn, tw, outk = seg(t, 2.75, 1.15), seg(t, 4.7, .75), seg(t, 5.5, .75)
         top = G0 + Vector((.14, -.17, 1.36)); d = Vector((.1, -.12, 1)).normalized()
         tipz = 2.61; CS = .8; tipz = 2.61 * CS
-        a0 = Vector((2.5, 0, 1.6)); near = top + d * (tipz + .35); far = Vector((2.9, -6.6, 7.6)); go = seg(t, 1.9, .85)
-        pos = far.lerp(near, go) if inn == 0 else top + d * (tipz + .35 * (1 - inn) - 1.35 * inn + 2.0 * outk)
+        a0 = Vector((2.5, 0, 1.6)); near = top + d * (tipz + .35); far = Vector((2.35, -6.6, 7.6)); go = seg(t, 1.9, .85)
+        pos = far.lerp(near, go) if inn == 0 else top + d * (tipz + .35 * (1 - inn) - 1.35 * inn + 1.7 * outk)
         tilt = (1 - go) * .25; rot = d.to_track_quat('Z', 'Y').to_matrix().to_4x4() @ Matrix.Rotation(.5 + math.pi * tw, 4, 'Z') @ Matrix.Rotation(-tilt, 4, 'Y')
         o.matrix_world = Matrix.Translation(pos) @ rot @ Matrix.Scale(CS, 4)
         for i, p_ in enumerate(S):
@@ -207,7 +207,7 @@ def s_ninos():           # una uva pelada y sin pepitas; se abre a lo largo en c
     for o in Q:
         o.data.materials.append(cp)
         for f_ in o.data.polygons: f_.material_index = 1 if f_.area > .5 else 0
-    hero_lights((0, 0, 3), 1.0); camera((0, -36, 25), (0, 0, 3.0), 54, 4, 43)
+    hero_lights((0, 0, 3), 1.0); camera((0, -36, 25), (0, 0, 3.0), 50, 4, 43)
     # la uva tumbada: eje largo (Z local) hacia la cámara en diagonal
     A = (Matrix.Rotation(.35, 4, 'Z') @ Matrix.Rotation(math.pi / 2, 4, 'Y')).to_4x4(); C = Vector((0, 0, 2.4))
     def f(t):

@@ -6,7 +6,7 @@ const f1 = n => (+n).toFixed(1);
 R.scenes.forEach(s => (s.words || []).forEach(w => { w.w = w.w.replace(/^doce\b/i, '12').replace(/^treinta\b/i, '30'); }));
 
 const DIR = '../n30_uvas/build/clips/';
-const SEQ = window.SEQ_N = /*SEQ*/{"clip": {"n": 193, "fps": 30}, "escaldar": {"n": 104, "fps": 30}, "guardar": {"n": 74, "fps": 30}, "heroe": {"n": 99, "fps": 30}, "hielo": {"n": 78, "fps": 30}, "manos": {"n": 43, "fps": 30}, "nevera": {"n": 86, "fps": 30}, "ninos": {"n": 124, "fps": 30}, "servir": {"n": 112, "fps": 30}, "tirar": {"n": 85, "fps": 30}}/*SEQ*/;
+const SEQ = window.SEQ_N = /*SEQ*/{"clip": {"n": 191, "fps": 30}, "escaldar": {"n": 104, "fps": 30}, "guardar": {"n": 74, "fps": 30}, "heroe": {"n": 99, "fps": 30}, "hielo": {"n": 78, "fps": 30}, "manos": {"n": 43, "fps": 30}, "nevera": {"n": 86, "fps": 30}, "ninos": {"n": 124, "fps": 30}, "servir": {"n": 112, "fps": 30}, "tirar": {"n": 85, "fps": 30}}/*SEQ*/;
 const load = n => { const k = SEQ[n]; if (!k) return []; if (!load[n]) load[n] = [...Array(k.n)].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); return load[n]; };
 Object.keys(SEQ).forEach(load);   // todo se precarga antes del primer fotograma (el evento «load» de la página lo espera)
 // lienzo que pinta el fotograma que toca de una secuencia
@@ -38,7 +38,7 @@ ILL.escaldar = box => { under(box); const v = video(box), g = svgOver(box), vg =
   return (lt, D, t) => { v('escaldar', lt); vp.forEach((e, i) => { e.setAttribute('d', steamD(360 + i * 180, 830, i, t, 210)); vis(e, .13 + .08 * Math.sin(t * 1.4 + i * 2)); });
     tx.textContent = '30'; arc.setAttribute('stroke-dashoffset', f1(653.5 * (1 - eInOut(p(lt, .4, D - 1))))); }; };
 ILL.hielo = (box, o) => { under(box); const v = video(box), s = R.scenes.find(s => s.illus === o), c = at(s, /^la$/i) - .06; return (lt) => { if (lt < c) v('hielo', lt); else v('tirar', lt - c); }; };
-ILL.clip = box => { under(box); const v = video(box, 70); return lt => v('clip', lt); };
+ILL.clip = box => { under(box); const v = video(box, 60); return lt => v('clip', lt); };
 ILL.guardar = (box, o) => { under(box); const v = video(box), s = R.scenes.find(s => s.illus === o), c = at(s, /^nevera/i) - .1; return lt => { if (lt < c) v('guardar', lt); else v('nevera', lt - c); }; };
 ILL.servir = box => { under(box); const v = video(box, 50), g = svgOver(box), st = [star(g, 560, 710, 34), star(g, 330, 1080, 40), star(g, 760, 1000, 40)]; return lt => { v('servir', lt); st.forEach((e, i) => e(lt, i * 1.9 + .6)); }; };
 ILL.ninos = (box, o) => { under(box); const v = video(box), g = svgOver(box), no = mark(g, false), si = mark(g, true), s = R.scenes.find(s => s.illus === o), a = at(s, /^nunca/i), b = at(s, /^cortadas/i);
