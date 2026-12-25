@@ -1,0 +1,47 @@
+{
+ "key": "5502becc63654b764a00f9c0b54e791075ac3af2",
+ "tkey": "01ab32d4856e241aa6a0172e962bf1a6219ea29a",
+ "words": [
+  {
+   "w": "Síguenos:",
+   "start": 0.0,
+   "end": 0.685
+  },
+  {
+   "w": "la",
+   "start": 0.882,
+   "end": 0.975
+  },
+  {
+   "w": "de",
+   "start": 1.022,
+   "end": 1.08
+  },
+  {
+   "w": "mañana,",
+   "start": 1.126,
+   "end": 1.567
+  },
+  {
+   "w": "el",
+   "start": 1.683,
+   "end": 1.823
+  },
+  {
+   "w": "suquet",
+   "start": 1.881,
+   "end": 2.194
+  },
+  {
+   "w": "de",
+   "start": 2.264,
+   "end": 2.334
+  },
+  {
+   "w": "pescado.",
+   "start": 2.38,
+   "end": 3.111
+  }
+ ],
+ "chars": 45
+}

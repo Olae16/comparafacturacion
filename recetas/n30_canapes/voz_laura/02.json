@@ -1,0 +1,77 @@
+{
+ "key": "f5d2435193613ea668b03508142d9123758eeeae",
+ "tkey": "46344db92dc6c0c0ea6e45ec5765ad798cfec74f",
+ "words": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "qué",
+   "start": 0.348,
+   "end": 0.43
+  },
+  {
+   "w": "se",
+   "start": 0.476,
+   "end": 0.522
+  },
+  {
+   "w": "ablandan?",
+   "start": 0.546,
+   "end": 1.149
+  },
+  {
+   "w": "Porque",
+   "start": 2.159,
+   "end": 2.45
+  },
+  {
+   "w": "el",
+   "start": 2.473,
+   "end": 2.519
+  },
+  {
+   "w": "relleno",
+   "start": 2.577,
+   "end": 2.937
+  },
+  {
+   "w": "suelta",
+   "start": 2.984,
+   "end": 3.32
+  },
+  {
+   "w": "agua",
+   "start": 3.379,
+   "end": 3.715
+  },
+  {
+   "w": "y",
+   "start": 3.855,
+   "end": 3.913
+  },
+  {
+   "w": "el",
+   "start": 3.971,
+   "end": 4.04
+  },
+  {
+   "w": "pan",
+   "start": 4.11,
+   "end": 4.296
+  },
+  {
+   "w": "la",
+   "start": 4.354,
+   "end": 4.412
+  },
+  {
+   "w": "absorbe.",
+   "start": 4.435,
+   "end": 5.433
+  }
+ ],
+ "chars": 72
+}

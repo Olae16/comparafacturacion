@@ -1,0 +1,82 @@
+{
+ "key": "d4a33248092088880bd9997a3fdf63cc6ec4296d",
+ "tkey": "b6cce745df6efaa87b852eca976c90ddbae48a93",
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "solución:",
+   "start": 0.244,
+   "end": 0.964
+  },
+  {
+   "w": "pan",
+   "start": 1.184,
+   "end": 1.405
+  },
+  {
+   "w": "bien",
+   "start": 1.474,
+   "end": 1.66
+  },
+  {
+   "w": "tostado",
+   "start": 1.718,
+   "end": 2.159
+  },
+  {
+   "w": "y",
+   "start": 2.229,
+   "end": 2.252
+  },
+  {
+   "w": "una",
+   "start": 2.299,
+   "end": 2.45
+  },
+  {
+   "w": "capa",
+   "start": 2.508,
+   "end": 2.74
+  },
+  {
+   "w": "fina",
+   "start": 2.786,
+   "end": 3.007
+  },
+  {
+   "w": "de",
+   "start": 3.053,
+   "end": 3.123
+  },
+  {
+   "w": "grasa,",
+   "start": 3.17,
+   "end": 3.518
+  },
+  {
+   "w": "que",
+   "start": 3.564,
+   "end": 3.692
+  },
+  {
+   "w": "hace",
+   "start": 3.75,
+   "end": 3.971
+  },
+  {
+   "w": "de",
+   "start": 4.029,
+   "end": 4.098
+  },
+  {
+   "w": "barrera.",
+   "start": 4.133,
+   "end": 5.851
+  }
+ ],
+ "chars": 76
+}

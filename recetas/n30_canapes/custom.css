@@ -1,0 +1,21 @@
+/* Canapés de última hora (n30, variación 8 «otra voz») — estilo «mesa de picoteo»: verde botella muy oscuro para que el naranja del
+   salmón, el rojo del piquillo y el amarillo de la yema salten sobre la porcelana. Títulos en Fraunces, cursivas en salmón claro,
+   cifras en Inter 800. Distintivo del gancho en y = 236, como en los modelos. */
+.CN{background:radial-gradient(115% 70% at 50% 58%,#235643 0%,#11352A 52%,#061711 100%);color:#FFF8EC;--acc:#FFA46B}
+.CN #snow{display:none}
+.CN .badge{display:inline-block;background:#FFF8EC;color:#0B2A20;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.CN .badge:has(.no){background:#C8372B;color:#FFF8EC}
+.CN .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.CN .title em{font-style:italic;font-weight:600;color:#FFB07C}
+.CN .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:rgba(255,248,236,.1);border:2px solid rgba(255,176,124,.65);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.CN .chip.cta{background:#FFB07C;border-color:#FFB07C;color:#1b1206!important;font-weight:800;font-size:42px}
+.CN #progress{display:none}
+.CN #subs span.box{background:rgba(5,20,15,.9);color:#FFF8EC}.CN #subs b.on{color:#FFB07C}
+.CN .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#061711;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.CN .title.hk{font-size:108px;line-height:1.0}
+.CN .sub.hk{font:800 42px Inter;letter-spacing:1px;color:#FFF8EC}
+.CN .sub.hk span{display:inline-block;background:#B8452A;padding:12px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+.CN .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.CN .title .n{font-size:.92em}
+.CN .chip .n{letter-spacing:-1px}
+.mota{position:absolute;border-radius:50%;background:rgba(255,176,124,.06)}

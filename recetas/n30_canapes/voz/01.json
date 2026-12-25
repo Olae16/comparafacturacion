@@ -1,0 +1,82 @@
+{
+ "key": "68ab658a43d7234cf9a11098b7c827aa6cfbd1de",
+ "tkey": "2e191bacadbdade90641737d3a44aa158eb7f8c5",
+ "words": [
+  {
+   "w": "Tres",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "w": "canapés",
+   "start": 0.325,
+   "end": 0.743
+  },
+  {
+   "w": "de",
+   "start": 0.801,
+   "end": 0.882
+  },
+  {
+   "w": "última",
+   "start": 0.952,
+   "end": 1.335
+  },
+  {
+   "w": "hora,",
+   "start": 1.37,
+   "end": 1.765
+  },
+  {
+   "w": "sin",
+   "start": 1.881,
+   "end": 2.078
+  },
+  {
+   "w": "horno",
+   "start": 2.125,
+   "end": 2.392
+  },
+  {
+   "w": "y",
+   "start": 2.426,
+   "end": 2.461
+  },
+  {
+   "w": "sin",
+   "start": 2.508,
+   "end": 2.635
+  },
+  {
+   "w": "hojaldre.",
+   "start": 2.682,
+   "end": 3.228
+  },
+  {
+   "w": "Y",
+   "start": 3.39,
+   "end": 3.46
+  },
+  {
+   "w": "con",
+   "start": 3.529,
+   "end": 3.634
+  },
+  {
+   "w": "el",
+   "start": 3.704,
+   "end": 3.773
+  },
+  {
+   "w": "pan",
+   "start": 3.831,
+   "end": 3.971
+  },
+  {
+   "w": "crujiente.",
+   "start": 4.04,
+   "end": 4.83
+  }
+ ],
+ "chars": 78
+}

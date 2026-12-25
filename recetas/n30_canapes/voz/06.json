@@ -1,0 +1,82 @@
+{
+ "key": "e678a26e4ee399f0c4ae37906d2c2f5416d27671",
+ "tkey": "495f3f794bc8f7ef27de8ee06bd50bc7de8d3b40",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "tercero:",
+   "start": 0.255,
+   "end": 0.952
+  },
+  {
+   "w": "mayonesa,",
+   "start": 1.312,
+   "end": 2.206
+  },
+  {
+   "w": "una",
+   "start": 2.426,
+   "end": 2.601
+  },
+  {
+   "w": "rodaja",
+   "start": 2.659,
+   "end": 3.042
+  },
+  {
+   "w": "de",
+   "start": 3.111,
+   "end": 3.216
+  },
+  {
+   "w": "huevo",
+   "start": 3.239,
+   "end": 3.553
+  },
+  {
+   "w": "cocido",
+   "start": 3.611,
+   "end": 3.982
+  },
+  {
+   "w": "diez",
+   "start": 4.052,
+   "end": 4.284
+  },
+  {
+   "w": "minutos",
+   "start": 4.354,
+   "end": 4.876
+  },
+  {
+   "w": "y",
+   "start": 5.178,
+   "end": 5.236
+  },
+  {
+   "w": "una",
+   "start": 5.306,
+   "end": 5.433
+  },
+  {
+   "w": "gamba",
+   "start": 5.492,
+   "end": 5.793
+  },
+  {
+   "w": "ya",
+   "start": 5.863,
+   "end": 5.979
+  },
+  {
+   "w": "cocida.",
+   "start": 6.037,
+   "end": 7.988
+  }
+ ],
+ "chars": 84
+}

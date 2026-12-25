@@ -1,0 +1,324 @@
+{
+ "slug": "n30_canapes_laura",
+ "extra": true,
+ "name": "Canapés de última hora",
+ "theme": "CN",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 3,
+  "bpm": 104,
+  "timbre": "marimba",
+  "bells": 0.12,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "<span class='n'>3</span> canapés<br>*de última hora*",
+   "sub": "sin horno ni hojaldre",
+   "illus": {
+    "type": "plato",
+    "mode": "hook"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.05,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "t": 1.6,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "at": 0.85,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Tres canapés de última hora, sin horno y sin hojaldre. Y con el pan crujiente."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<span class='no'>Así no</span>",
+   "title": "El relleno moja<br>*y el pan se ablanda*",
+   "titleSize": 88,
+   "illus": {
+    "type": "humedo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.35,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.85,
+     "gain": 0.35
+    }
+   ],
+   "vo": "¿Por qué se ablandan? Porque el relleno suelta agua y el pan la absorbe."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Primero,<br>*una capa de grasa*",
+   "titleSize": 100,
+   "illus": {
+    "type": "barrera"
+   },
+   "chips": [
+    [
+     "🧈",
+     "mantequilla, queso crema o mayonesa"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.4,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.88,
+     "gain": 0.3
+    }
+   ],
+   "vo": "La solución: pan bien tostado y una capa fina de grasa, que hace de barrera."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El primero",
+   "title": "Salmón ahumado<br>*y eneldo*",
+   "titleSize": 98,
+   "illus": {
+    "type": "uno"
+   },
+   "chips": [
+    [
+     "🧀",
+     "con queso crema"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.55,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "El primero: queso crema, un rizo de salmón ahumado y eneldo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El segundo",
+   "title": "Anchoa<br>*y piquillo*",
+   "titleSize": 106,
+   "illus": {
+    "type": "dos"
+   },
+   "chips": [
+    [
+     "🧈",
+     "con mantequilla · piquillo bien seco"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.25,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "El segundo: mantequilla, una tira de pimiento del piquillo, bien seca, y una anchoa."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El tercero",
+   "title": "Huevo<br>*y gamba*",
+   "titleSize": 106,
+   "illus": {
+    "type": "tres"
+   },
+   "chips": [
+    [
+     "🥚",
+     "<span>con mayonesa · huevo: <span class='n'>10</span> minutos</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.25,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "El tercero: mayonesa, una rodaja de huevo cocido diez minutos y una gamba ya cocida."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Para que crujan",
+   "title": "Móntalos<br>*justo al servir*",
+   "titleSize": 104,
+   "illus": {
+    "type": "montar"
+   },
+   "chips": [
+    [
+     "❄️",
+     "rellenos en la nevera · pan aparte"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.55,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.62,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.69,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.76,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "at": 0.88,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Deja los rellenos listos en la nevera y el pan, aparte. Y móntalos justo antes de servir."
+  },
+  {
+   "type": "cierre",
+   "title": "Síguenos",
+   "chip": [
+    "🐟",
+    "La de mañana: suquet de pescado"
+   ],
+   "illus": {
+    "type": "plato",
+    "mode": "fin"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.2,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.7,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Síguenos: la de mañana, el suquet de pescado."
+  }
+ ]
+}

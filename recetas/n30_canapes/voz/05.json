@@ -1,0 +1,77 @@
+{
+ "key": "290e9a016af0c024f1de06e083ea50aef63ca65a",
+ "tkey": "0246fc717bcf861753bdc3d6d7fc132d329ac6e1",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "segundo:",
+   "start": 0.244,
+   "end": 0.871
+  },
+  {
+   "w": "mantequilla,",
+   "start": 1.01,
+   "end": 1.834
+  },
+  {
+   "w": "una",
+   "start": 2.09,
+   "end": 2.276
+  },
+  {
+   "w": "tira",
+   "start": 2.322,
+   "end": 2.531
+  },
+  {
+   "w": "de",
+   "start": 2.577,
+   "end": 2.635
+  },
+  {
+   "w": "pimiento",
+   "start": 2.682,
+   "end": 3.065
+  },
+  {
+   "w": "del",
+   "start": 3.123,
+   "end": 3.228
+  },
+  {
+   "w": "piquillo,",
+   "start": 3.286,
+   "end": 3.959
+  },
+  {
+   "w": "bien",
+   "start": 4.18,
+   "end": 4.412
+  },
+  {
+   "w": "seca,",
+   "start": 4.481,
+   "end": 4.969
+  },
+  {
+   "w": "y",
+   "start": 5.166,
+   "end": 5.213
+  },
+  {
+   "w": "una",
+   "start": 5.317,
+   "end": 5.457
+  },
+  {
+   "w": "anchoa.",
+   "start": 5.48,
+   "end": 7.198
+  }
+ ],
+ "chars": 84
+}

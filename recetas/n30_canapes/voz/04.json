@@ -1,0 +1,62 @@
+{
+ "key": "fac949e55e1c7562f30764ebf999a7d9fdc5cc9d",
+ "tkey": "209b5246297d44cd908f159b77ea3052ac6b31c0",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "primero:",
+   "start": 0.221,
+   "end": 0.755
+  },
+  {
+   "w": "queso",
+   "start": 0.975,
+   "end": 1.254
+  },
+  {
+   "w": "crema,",
+   "start": 1.3,
+   "end": 1.881
+  },
+  {
+   "w": "un",
+   "start": 2.101,
+   "end": 2.206
+  },
+  {
+   "w": "rizo",
+   "start": 2.287,
+   "end": 2.543
+  },
+  {
+   "w": "de",
+   "start": 2.601,
+   "end": 2.659
+  },
+  {
+   "w": "salmón",
+   "start": 2.705,
+   "end": 3.03
+  },
+  {
+   "w": "ahumado",
+   "start": 3.088,
+   "end": 3.506
+  },
+  {
+   "w": "y",
+   "start": 3.576,
+   "end": 3.599
+  },
+  {
+   "w": "eneldo.",
+   "start": 3.646,
+   "end": 5.016
+  }
+ ],
+ "chars": 60
+}
