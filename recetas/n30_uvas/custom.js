@@ -6,12 +6,13 @@ const f1 = n => (+n).toFixed(1);
 R.scenes.forEach(s => (s.words || []).forEach(w => { w.w = w.w.replace(/^doce\b/i, '12').replace(/^treinta\b/i, '30'); }));
 
 const DIR = '../n30_uvas/build/clips/';
-const SEQ = window.SEQ_N = /*SEQ*/{}/*SEQ*/;
+const SEQ = window.SEQ_N = /*SEQ*/{"heroe": {"n": 99, "fps": 30}, "manos": {"n": 43, "fps": 30}}/*SEQ*/;
 const load = n => { const k = SEQ[n]; if (!k) return []; if (!load[n]) load[n] = [...Array(k.n)].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); return load[n]; };
+Object.keys(SEQ).forEach(load);   // todo se precarga antes del primer fotograma (el evento «load» de la página lo espera)
 // lienzo que pinta el fotograma que toca de una secuencia
 function video(box) {
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; let last = null;
-  return (n, t) => { const S = load(n); if (!S.length) return; const i = clamp(Math.floor(t * SEQ[n].fps + 1e-4), 0, S.length - 1), im = S[i]; if (im === last) return; last = im; x.drawImage(im, 0, 0, 1080, 1920); };
+  return (n, t) => { const S = load(n); if (!S.length) return; const i = clamp(Math.floor(t * SEQ[n].fps + 1e-4), 0, S.length - 1), im = S[i]; if (im === last || !im.complete || !im.naturalWidth) return; last = im; x.drawImage(im, 0, 0, 1080, 1920); };
 }
 const svgOver = box => { const d = div(null, null, 'position:absolute;inset:0', box); d.innerHTML = '<svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden"><defs><filter id="fb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="11"/></filter></defs></svg>'; return d.firstChild; };
 const vis = (e, k) => e.setAttribute('opacity', f1(clamp(k) * 100) / 100);
