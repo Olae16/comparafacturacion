@@ -1,0 +1,97 @@
+{
+ "key": "940ed93dea3af6e0ff7d27d0bc9235e2f9e08c4f",
+ "tkey": "807fa55cbad7b22132710954e92a383eaf1dc929",
+ "words": [
+  {
+   "w": "Quinientos",
+   "start": 0.0,
+   "end": 0.546
+  },
+  {
+   "w": "mililitros",
+   "start": 0.604,
+   "end": 1.08
+  },
+  {
+   "w": "de",
+   "start": 1.115,
+   "end": 1.173
+  },
+  {
+   "w": "leche,",
+   "start": 1.219,
+   "end": 1.788
+  },
+  {
+   "w": "tres",
+   "start": 2.078,
+   "end": 2.287
+  },
+  {
+   "w": "cucharadas",
+   "start": 2.334,
+   "end": 2.798
+  },
+  {
+   "w": "de",
+   "start": 2.833,
+   "end": 2.879
+  },
+  {
+   "w": "azúcar,",
+   "start": 2.914,
+   "end": 3.46
+  },
+  {
+   "w": "tres",
+   "start": 3.715,
+   "end": 3.947
+  },
+  {
+   "w": "cucharadas",
+   "start": 4.005,
+   "end": 4.516
+  },
+  {
+   "w": "de",
+   "start": 4.563,
+   "end": 4.609
+  },
+  {
+   "w": "maicena",
+   "start": 4.667,
+   "end": 5.155
+  },
+  {
+   "w": "y",
+   "start": 5.294,
+   "end": 5.375
+  },
+  {
+   "w": "dos",
+   "start": 5.445,
+   "end": 5.561
+  },
+  {
+   "w": "cucharadas",
+   "start": 5.619,
+   "end": 6.107
+  },
+  {
+   "w": "de",
+   "start": 6.153,
+   "end": 6.211
+  },
+  {
+   "w": "café",
+   "start": 6.258,
+   "end": 6.478
+  },
+  {
+   "w": "soluble.",
+   "start": 6.513,
+   "end": 7.755
+  }
+ ],
+ "chars": 119
+}

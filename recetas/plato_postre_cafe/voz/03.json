@@ -1,0 +1,107 @@
+{
+ "key": "515e9be0fec51ea8f9ca66f5401daef8b392a445",
+ "tkey": "17317e5ed6c80a98c924bd76fa34b46e7f621743",
+ "words": [
+  {
+   "w": "Aparta",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "cien",
+   "start": 0.453,
+   "end": 0.639
+  },
+  {
+   "w": "mililitros",
+   "start": 0.697,
+   "end": 1.231
+  },
+  {
+   "w": "de",
+   "start": 1.265,
+   "end": 1.312
+  },
+  {
+   "w": "leche",
+   "start": 1.358,
+   "end": 1.567
+  },
+  {
+   "w": "fría",
+   "start": 1.614,
+   "end": 1.939
+  },
+  {
+   "w": "y",
+   "start": 2.055,
+   "end": 2.125
+  },
+  {
+   "w": "disuelve",
+   "start": 2.183,
+   "end": 2.577
+  },
+  {
+   "w": "ahí",
+   "start": 2.612,
+   "end": 2.705
+  },
+  {
+   "w": "la",
+   "start": 2.752,
+   "end": 2.81
+  },
+  {
+   "w": "maicena.",
+   "start": 2.868,
+   "end": 3.39
+  },
+  {
+   "w": "Si",
+   "start": 3.68,
+   "end": 3.808
+  },
+  {
+   "w": "la",
+   "start": 3.866,
+   "end": 3.924
+  },
+  {
+   "w": "echas",
+   "start": 3.959,
+   "end": 4.168
+  },
+  {
+   "w": "en",
+   "start": 4.226,
+   "end": 4.272
+  },
+  {
+   "w": "la",
+   "start": 4.307,
+   "end": 4.365
+  },
+  {
+   "w": "leche",
+   "start": 4.412,
+   "end": 4.609
+  },
+  {
+   "w": "caliente,",
+   "start": 4.644,
+   "end": 5.201
+  },
+  {
+   "w": "salen",
+   "start": 5.306,
+   "end": 5.596
+  },
+  {
+   "w": "grumos.",
+   "start": 5.631,
+   "end": 6.502
+  }
+ ],
+ "chars": 111
+}

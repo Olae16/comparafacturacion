@@ -1,0 +1,107 @@
+{
+ "key": "a966535c2b99abe7cf4f0cdfc963958475a60a7c",
+ "tkey": "8c17d285bfbf10c337f9ea97c8060c4b9bec420c",
+ "words": [
+  {
+   "w": "Baja",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "w": "el",
+   "start": 0.302,
+   "end": 0.348
+  },
+  {
+   "w": "fuego",
+   "start": 0.406,
+   "end": 0.766
+  },
+  {
+   "w": "y",
+   "start": 0.987,
+   "end": 1.057
+  },
+  {
+   "w": "no",
+   "start": 1.126,
+   "end": 1.207
+  },
+  {
+   "w": "dejes",
+   "start": 1.242,
+   "end": 1.474
+  },
+  {
+   "w": "de",
+   "start": 1.509,
+   "end": 1.556
+  },
+  {
+   "w": "remover",
+   "start": 1.614,
+   "end": 1.974
+  },
+  {
+   "w": "hasta",
+   "start": 2.02,
+   "end": 2.218
+  },
+  {
+   "w": "que",
+   "start": 2.264,
+   "end": 2.345
+  },
+  {
+   "w": "quede",
+   "start": 2.403,
+   "end": 2.624
+  },
+  {
+   "w": "como",
+   "start": 2.67,
+   "end": 2.833
+  },
+  {
+   "w": "una",
+   "start": 2.856,
+   "end": 2.972
+  },
+  {
+   "w": "crema.",
+   "start": 3.019,
+   "end": 3.471
+  },
+  {
+   "w": "Apártalo",
+   "start": 4.342,
+   "end": 4.853
+  },
+  {
+   "w": "ya:",
+   "start": 4.911,
+   "end": 5.271
+  },
+  {
+   "w": "al",
+   "start": 5.619,
+   "end": 5.735
+  },
+  {
+   "w": "enfriar,",
+   "start": 5.793,
+   "end": 6.304
+  },
+  {
+   "w": "espesa",
+   "start": 6.49,
+   "end": 7.024
+  },
+  {
+   "w": "más.",
+   "start": 7.082,
+   "end": 7.941
+  }
+ ],
+ "chars": 104
+}

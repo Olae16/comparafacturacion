@@ -1,0 +1,19 @@
+/* Postre cremoso de café (P1, prueba) — estilo «sobremesa clara»: azul porcelana suave para que el café con leche destaque.
+   Títulos en Fraunces café oscuro, cursivas en teja, cifras en Inter 800. */
+.CF{background:radial-gradient(95% 60% at 50% 56%,#E9F4F8 0%,#BFDCE7 48%,#8FBCCD 100%);color:#2E1A10;--acc:#A8431F}
+.CF #snow{display:none}
+.CF .badge{display:inline-block;background:#2E1A10;color:#FFF6E8;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase}
+.CF .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#2E1A10}
+.CF .title em{font-style:italic;font-weight:700;color:#A8431F}
+.CF .chip{display:inline-flex;gap:14px;align-items:center;padding:16px 28px;border-radius:999px;background:#FFFBF3;border:3px solid #2E1A10;font:700 38px Inter;color:#2E1A10;white-space:nowrap}
+.CF #progress{display:none}
+.CF #subs span.box{background:rgba(46,26,16,.94);color:#FFF6E8}.CF #subs b.on{color:#FFC98A}
+.CF .title.hk{font-size:112px;line-height:1.0}
+.CF .sub.hk{font:800 42px Inter;color:#FFF6E8}
+.CF .sub.hk span{display:inline-block;background:#2E1A10;padding:14px 36px;border-radius:999px;box-shadow:0 8px 22px rgba(46,26,16,.28)}
+.CF .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.CF .title .n{font-size:.92em;color:#A8431F}
+.CF .chip .n{letter-spacing:-1px}
+.CF .it{position:absolute;width:440px;text-align:center;color:#2E1A10}
+.CF .it .q{font:800 50px/1 Inter;letter-spacing:-1px;white-space:nowrap}
+.CF .it .w{font:600 40px/1.2 Inter;margin-top:6px}

@@ -1,0 +1,62 @@
+{
+ "key": "787d4f96679c9627acbae728151dc443bde277e1",
+ "tkey": "7fa115fa24bc629519ff224eb9b863ab699842f1",
+ "words": [
+  {
+   "w": "Repártelo",
+   "start": 0.0,
+   "end": 0.534
+  },
+  {
+   "w": "en",
+   "start": 0.557,
+   "end": 0.604
+  },
+  {
+   "w": "vasitos",
+   "start": 0.65,
+   "end": 1.196
+  },
+  {
+   "w": "y",
+   "start": 1.254,
+   "end": 1.277
+  },
+  {
+   "w": "a",
+   "start": 1.312,
+   "end": 1.335
+  },
+  {
+   "w": "la",
+   "start": 1.382,
+   "end": 1.451
+  },
+  {
+   "w": "nevera,",
+   "start": 1.509,
+   "end": 1.974
+  },
+  {
+   "w": "dos",
+   "start": 2.078,
+   "end": 2.299
+  },
+  {
+   "w": "horas",
+   "start": 2.357,
+   "end": 2.554
+  },
+  {
+   "w": "como",
+   "start": 2.612,
+   "end": 2.81
+  },
+  {
+   "w": "mínimo.",
+   "start": 2.856,
+   "end": 3.762
+  }
+ ],
+ "chars": 58
+}

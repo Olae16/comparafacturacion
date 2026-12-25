@@ -1,0 +1,233 @@
+{
+ "slug": "plato_postre_cafe",
+ "extra": true,
+ "name": "Postre cremoso de café",
+ "theme": "CF",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -2,
+  "bpm": 96,
+  "timbre": "epiano",
+  "bells": 0.05,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "Postre de café<br>*con <span class='n'>4</span> ingredientes*",
+   "sub": "sin horno y sin huevo",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "pop",
+     "t": 0.05,
+     "gain": 0.2
+    },
+    {
+     "type": "whoosh",
+     "t": 0.9,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 1.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Postre cremoso de café, con solo cuatro ingredientes: sin horno, sin huevo y para comer con cuchara."
+  },
+  {
+   "type": "ingr",
+   "badge": "Solo esto",
+   "title": "Esto es *todo*",
+   "items": [
+    [
+     "<span class='n'>500</span> ml",
+     "leche"
+    ],
+    [
+     "<span class='n'>3</span> cucharadas",
+     "azúcar"
+    ],
+    [
+     "<span class='n'>3</span> cucharadas",
+     "maicena"
+    ],
+    [
+     "<span class='n'>2</span> cucharadas",
+     "café soluble"
+    ]
+   ],
+   "illus": {
+    "type": "ingr"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    }
+   ],
+   "vo": "Quinientos mililitros de leche, tres cucharadas de azúcar, tres cucharadas de maicena y dos cucharadas de café soluble."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Maicena,<br>*siempre en frío*",
+   "titleSize": 100,
+   "chips": [
+    [
+     "🥛",
+     "<span>en <span class='n'>100</span> ml de leche fría</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "truco"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Aparta cien mililitros de leche fría y disuelve ahí la maicena. Si la echas en la leche caliente, salen grumos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al cazo",
+   "title": "Calienta<br>*el resto*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🔥",
+     "sin que llegue a hervir"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "calienta"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "pour",
+     "at": 0.62,
+     "durFrac": 0.3,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Calienta el resto con el azúcar y el café, sin que hierva, y añade la maicena poco a poco."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A fuego bajo",
+   "title": "No dejes<br>*de remover*",
+   "titleSize": 104,
+   "chips": [
+    [
+     "🥄",
+     "al enfriar, espesa más"
+    ]
+   ],
+   "chipsTop": 560,
+   "illus": {
+    "type": "remueve"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "boil",
+     "at": 0.1,
+     "durFrac": 0.8,
+     "gain": 0.15
+    }
+   ],
+   "vo": "Baja el fuego y no dejes de remover hasta que quede como una crema. Apártalo ya: al enfriar, espesa más."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al frío",
+   "title": "Mínimo <span class='n'>2</span> horas<br>*de nevera*",
+   "titleSize": 104,
+   "illus": {
+    "type": "nevera"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "clink",
+     "t": 0.4,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Repártelo en vasitos y a la nevera, dos horas como mínimo."
+  },
+  {
+   "type": "cierre",
+   "title": "Cremoso<br>*hasta el fondo*",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "ding",
+     "at": 0.5,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Frío, cremoso y con todo el sabor del café."
+  }
+ ]
+}

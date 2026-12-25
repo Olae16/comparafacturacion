@@ -1,0 +1,92 @@
+{
+ "key": "786c7902b353465110e5aeb6c2f34782973cdebb",
+ "tkey": "a5e9295f3fbd94ca77484be6b6a899e205b78dd9",
+ "words": [
+  {
+   "w": "Postre",
+   "start": 0.0,
+   "end": 0.406
+  },
+  {
+   "w": "cremoso",
+   "start": 0.441,
+   "end": 0.836
+  },
+  {
+   "w": "de",
+   "start": 0.882,
+   "end": 0.952
+  },
+  {
+   "w": "café,",
+   "start": 0.998,
+   "end": 1.405
+  },
+  {
+   "w": "con",
+   "start": 1.567,
+   "end": 1.707
+  },
+  {
+   "w": "solo",
+   "start": 1.753,
+   "end": 1.939
+  },
+  {
+   "w": "cuatro",
+   "start": 1.997,
+   "end": 2.241
+  },
+  {
+   "w": "ingredientes:",
+   "start": 2.264,
+   "end": 2.995
+  },
+  {
+   "w": "sin",
+   "start": 3.135,
+   "end": 3.344
+  },
+  {
+   "w": "horno,",
+   "start": 3.39,
+   "end": 3.75
+  },
+  {
+   "w": "sin",
+   "start": 3.796,
+   "end": 3.994
+  },
+  {
+   "w": "huevo",
+   "start": 4.017,
+   "end": 4.342
+  },
+  {
+   "w": "y",
+   "start": 4.423,
+   "end": 4.481
+  },
+  {
+   "w": "para",
+   "start": 4.54,
+   "end": 4.702
+  },
+  {
+   "w": "comer",
+   "start": 4.748,
+   "end": 4.981
+  },
+  {
+   "w": "con",
+   "start": 5.039,
+   "end": 5.143
+  },
+  {
+   "w": "cuchara.",
+   "start": 5.178,
+   "end": 5.944
+  }
+ ],
+ "chars": 100
+}
