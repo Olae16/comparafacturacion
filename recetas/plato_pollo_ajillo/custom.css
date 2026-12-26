@@ -1,0 +1,20 @@
+/* Pollo al ajillo (prueba) — estilo «taberna»: rojo vino, para que salten el dorado del pollo y el verde azulado de la cazuela. Títulos en
+   Fraunces crema, cursivas en ámbar de aceite, cifras en Inter 800. Sin distintivo en el gancho (es una prueba). Imágenes: 3D propio. */
+.PA{background:#5a0c1a;color:#FFF8EC;--acc:#FFC65A}
+.PA #snow{display:none}
+.PA .badge{display:inline-block;background:#FFC65A;color:#3a0a14;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(20,0,6,.35)}
+.PA .badge.no{background:#D43D22;color:#FFF8EC}
+.PA .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 4px 22px rgba(30,4,10,.7)}
+.PA .title em{font-style:italic;font-weight:700;color:#FFC65A}
+.PA .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:rgba(48,8,18,.86);border:2px solid rgba(255,198,90,.75);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.PA #progress{display:none}
+.PA #subs span.box{background:rgba(38,6,14,.93);color:#FFF8EC}.PA #subs b.on{color:#FFC65A}
+.PA .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#3a0a14;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.PA .title.hk{font-size:104px;line-height:1.0}
+.PA .sub.hk{font:800 42px Inter;color:#3a0a14}
+.PA .sub.hk span{display:inline-block;background:#FFC65A;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(20,0,6,.45)}
+.PA .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.PA .title .n{font-size:.92em}
+.PA .chip .n{letter-spacing:-1px}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+
