@@ -44,12 +44,22 @@
     },
     {
      "type": "whoosh",
-     "t": 1.5,
-     "gain": 0.3
+     "t": 0.9,
+     "gain": 0.28
     },
     {
      "type": "clink",
-     "t": 1.7,
+     "t": 1.05,
+     "gain": 0.2
+    },
+    {
+     "type": "whoosh",
+     "t": 1.9,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 3.22,
      "gain": 0.22
     }
    ],
@@ -270,7 +280,7 @@
   },
   {
    "type": "cierre",
-   "title": "Crujen por fuera,<br>*cremosas por dentro*",
+   "title": "Costra por fuera,<br>*crema por dentro*",
    "illus": {
     "type": "cierre"
    },

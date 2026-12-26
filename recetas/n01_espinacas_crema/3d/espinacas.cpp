@@ -89,7 +89,7 @@ static void cazo(V p,H&h){F r=hypotf(p.x,p.z);F out=max(max(r-1.20f,p.y-.62f),-p
  if(mante>.02f){F k=mante;V q=p-v3(-.42f,nivel+.10f*k,.22f);F ca=.8f,sa=.6f;V w={q.x*ca+q.z*sa,q.y,-q.x*sa+q.z*ca};U(h,box(w,v3(0,0,0),v3(.23f*k+.02f,.13f*k,.17f*k+.02f),.035f*k),MANTE);}
  if(harina>.02f){F q=hypotf(p.x-.40f,(p.z-.30f));U(h,max(p.y-nivel+.05f-harina*(.42f*max(0.f,1-q/.52f)+.05f*fbm(p*7.f))+.05f*ss(.4f,.55f,q),q-.60f)*.6f,HARINA);}
  if(fase>0){F w=.012f*sinf(p.y*9+ang*7);U(h,max(hypotf(p.x+.42f+w,p.z-.18f)-(.050f+.018f*p.y),max(nivel-.02f-p.y,p.y-2.6f))*.8f,LECHE);F q=hypotf(p.x+.42f,p.z-.18f);F qa=q*(1+.12f*sinf(atan2f(p.z-.18f,p.x+.42f)*3+ang));U(h,max(p.y-nivel-.022f-.05f*ss(.30f,.02f,qa)-.018f*sinf(qa*34-ang*9)*ss(.42f,.1f,qa)-.03f*ss(.42f,.3f,qa),qa-.42f)*.45f,LECHE);}
- F ca=cosf(ang),sa=sinf(ang);V t={.25f+ca*.42f,nivel+.05f,-.02f+sa*.34f},e={1.35f,1.75f,-.75f};V dd=norm(e-t);U(h,caps(p,t,e,.045f,.055f),MADERA);V l=p-t;F al=dot(l,dd);V pr=l-dd*al;U(h,(sqrtf(dot(pr,pr)/(.17f*.17f)+(al-.05f)*(al-.05f)/(.25f*.25f))-1)*.12f,MADERA);}
+ F ca=cosf(ang),sa=sinf(ang);V t={.25f+ca*.42f,nivel+.05f,-.02f+sa*.34f},e={1.0f,1.30f,-.55f};V dd=norm(e-t);U(h,caps(p,t,e,.045f,.055f),MADERA);V l=p-t;F al=dot(l,dd);V pr=l-dd*al;U(h,(sqrtf(dot(pr,pr)/(.17f*.17f)+(al-.05f)*(al-.05f)/(.25f*.25f))-1)*.12f,MADERA);}
 static H mapa(V p){H h{1e9f,NADA};
  if(scene==1){cazuela(p,h);comida(p,h);if(cuch>0){cuchara(p,h);if(strings>0)hilos(p,h);}}
  if(scene==2){F r=hypotf(p.x,p.z);F yp=.03f+.12f*ss(.95f,1.5f,r);F pl=max(fabsf(p.y-yp)-.022f,r-1.55f);U(h,pl*.7f-.008f,r>1.49f?RIM:PLATO);
@@ -109,7 +109,7 @@ static H mapa(V p){H h{1e9f,NADA};
   // bol con el agua verde
   F R=.80f+.30f*sqrtf(cl(p.y/.42f));F o=max(max(r-R,p.y-.42f),-p.y),in=max(r-R+.06f,.05f-p.y);U(h,max(o,-in)*.7f-.006f,BOL);U(h,max(p.y-.24f-.006f*sinf(r*26-ang*6.9115f),r-R+.05f)*.7f,LIQ);
   for(int i=0;i<16;i++){F a=i*2.4f,rr=.80f*sqrtf((i+.5f)/16);F f=ang*1.1f+h1(i,3,3);f-=floorf(f);F yy=mixf(.50f+.40f*rr*rr,.22f,f*f);V c={cosf(a)*rr,yy,sinf(a)*rr+.10f};if(h1(i,9,(int)floorf(ang*1.1f+h1(i,3,3)))<gota){V u=p-c;u.y*=.55f;U(h,(len(u)-.042f)*.8f,GOTA);}}
-  V t={.12f,1.22f+.12f*(1-aprieta),.18f},e={1.25f,2.67f,-.75f};V dd=norm(e-t);U(h,caps(p,t,e,.045f,.058f),MADERA);V l=p-t;F al=dot(l,dd);V pr=l-dd*al;U(h,(sqrtf(dot(pr,pr)/(.21f*.21f)+(al-.05f)*(al-.05f)/(.30f*.30f))-1)*.14f,MADERA);}
+  V t={.12f,1.22f+.12f*(1-aprieta),.18f},e={.78f,2.18f,-.45f};V dd=norm(e-t);U(h,caps(p,t,e,.045f,.058f),MADERA);V l=p-t;F al=dot(l,dd);V pr=l-dd*al;U(h,(sqrtf(dot(pr,pr)/(.21f*.21f)+(al-.05f)*(al-.05f)/(.30f*.30f))-1)*.14f,MADERA);}
  return h;}
 static void prepara(){auto R=[](int i,int k){return h1(i,k,77);};
  if(scene==1){int n=stage>=1?(stage>=3?170:230):0;for(int i=0;i<n;i++){F a=i*2.39996f,r=1.18f*sqrtf((i+.5f)/n),x=cosf(a)*r+.08f*(R(i,1)-.5f),z=sinf(a)*r+.08f*(R(i,2)-.5f);if(stage>=2){F k=rho(x,z);if(hole<.02f||k>1.12f)continue;}

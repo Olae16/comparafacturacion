@@ -3,7 +3,25 @@
 Tipo: CLÁSICO, sin variación y sin ninguna petición (ni en voz, ni en pantalla, ni en el pie). arranque_zoom: NO.
 
 ## Resultado
-@@RES@@
+`n01_espinacas_crema.mp4`: **49,3 s**, 1080×1920, 30 fps, 9 escenas, **125 palabras**. ElevenLabs: **765 caracteres** (Laura López, 0.45 / 0.3 / 1.1):
+710 del guion y 55 de regenerar la frase 8, para no pasar de 125 palabras. Música: `plantilla/music.py` (marimba, 102 bpm), volumen 0,20.
+**−14,1 LUFS, pico real −1,9 dBTP**.
+
+medir_voz: `{"margen_db": 21.5, "graves_db": -8.2, "cumple": true}`. La mezcla normal no cumplía en graves (−5,4); se remezcló con
+`python3 remezclar_voz.py . -4 200 build/rem.mp4 -7`, que ya incluye el máster.
+
+control_cifras:
+```
+== n01_espinacas_crema
+  3. pantalla: 1 kg, 5 min | voz: 1 kg, 5 min
+  5. pantalla: 50 g | voz: 50 g, 50 g
+  6. pantalla: 500 ml | voz: 500 ml
+  7. pantalla: 50 g | voz: 50 g
+  8. pantalla: 5 min | voz: 5 min
+  aviso · números en los dibujos (custom.js), míralos: 50 g, 500 ml
+  → cumple
+```
+Los dibujos no llevan ningún número: los del aviso son los de los subtítulos.
 
 ## El plato
 - **A · la cazuela de barro con la costra rota** (`control/plato_a.png`): la cuchara levanta hojas verdes, crema y un trozo de costra, con hilos de queso.
@@ -21,7 +39,7 @@ Lista de comprobación:
 - Caliente: vapor e hilos de queso. ✔
 - Contraste: verde, dorado y barro sobre azul petróleo. ✔
 - Ancho: la cazuela con sus asas ocupa ≈ 85 %; el mango de la cuchara sale por la derecha, a propósito. ✔
-- 150 px (`arranque_150.png`): @@150@@
+- 150 px (`arranque_150.png`): se reconocen la cazuela, la costra dorada y el verde. ✔
 - ¿Me lo comería? Sí. El mismo modelo en el arranque y en el cierre.
 
 ## Técnica
@@ -32,14 +50,24 @@ crema, cuchara y demás escenas son nuevas. Secuencias: `3d/secuencias.py`; mont
 
 ## Arranque
 Fotograma 0: la cuchara, ya cargada, saliendo del hueco de la costra, con hilos de queso; «Espinacas a la crema *gratinadas*» y «cremosas, no aguadas».
-Sin acercamiento de cámara: el movimiento es de la cuchara y del vapor. Corte a 1,5 s a la ración servida y a 3,3 s al hueco de la cazuela, de cerca
-(en estos dos planos la cámara gira un poco alrededor del plato, sin acercarse).
-@@DIF@@
+Sin acercamiento de cámara: el movimiento es de la cuchara y del vapor. Corte a 0,95 s a la ración servida, a 1,95 s
+al hueco de la cazuela, de cerca, y a 3,3 s otra vez a la cuchara (en los dos planos de en medio la cámara gira un poco alrededor del plato, sin acercarse).
+Diferencia media de luminancia: 41,3 (0→1 s), 36,0 (1→2 s), 34,8 (0→2 s).
 
 Bordes (`control/bordes.txt`, cada 0,5 s): por los lados solo salen, a propósito, mangos y el plato en el primer plano.
 
 ## Escenas
-@@ESC@@
+| # | Pantalla | Voz |
+|---|---|---|
+| 1 | Recetas de Navidad · Espinacas a la crema *gratinadas* · cremosas, no aguadas | Espinacas a la crema gratinadas: costra dorada por fuera y mucha crema por dentro. |
+| 2 | Así no · Sin escurrir, *queda aguada* | El fallo de siempre es no escurrirlas: sueltan agua y la crema queda aguada. |
+| 3 | Las espinacas · 1 kilo *de espinacas frescas* · salteadas 5 minutos | Un kilo de espinacas frescas, a la sartén. Parece muchísimo, pero en cinco minutos se queda en nada. |
+| 4 | El truco · Escúrrelas *muy bien* | Ahora, al colador: aprieta con la cuchara hasta que casi no salga agua. |
+| 5 | La bechamel · Mantequilla *y harina* · 50 g de cada | Para la bechamel, cincuenta gramos de mantequilla y cincuenta gramos de harina, a fuego suave. |
+| 6 | La bechamel · 500 ml de leche, *poco a poco* | Añade quinientos mililitros de leche, poco a poco, y remueve hasta que espese. |
+| 7 | A la cazuela · Espinacas, crema *y queso* · 50 g de queso rallado | Mezcla las espinacas con la crema y cubre con cincuenta gramos de queso rallado. |
+| 8 | Al horno · Hasta que *se dore* · grill · 5 minutos | Y al grill, cinco minutos, hasta que la costra se dore. |
+| 9 | Costra por fuera, *crema por dentro* | Rompe la costra y ahí están: verdes, cremosas y con el queso fundido. |
 
 ## Versión elegida
 Con **bechamel** (mantequilla, harina y leche), no con nata: es la de las tres recetas de Directo al Paladar, las dos de OKDiario, Consumer,
