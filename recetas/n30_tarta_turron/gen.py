@@ -15,7 +15,7 @@ S=[
  "vo":"Guarda un poco de esa leche, fría, y disuelve en ella un sobre de cuajada."},
 {"type":"step","trick":True,"badge":"El punto","title":"Que vuelva<br>*a hervir*","titleSize":112,"illus":{"type":"hervir"},"chips":[["♨️","y fuera del fuego"]],"chipsTop":560,"sfx":[w(),{"type":"boil","t":.1,"durFrac":.95,"gain":.3},{"type":"pour","at":.2,"dur":1.0,"gain":.25}],
  "vo":"Cuando hierva, échala y remueve hasta que vuelva a hervir."},
-{"type":"step","trick":True,"badge":"A la nevera","title":f"{n(4)} horas<br>*y cuaja sola*","titleSize":108,"illus":{"type":"molde"},"chips":[["❄️","templada antes de entrar"]],"chipsTop":560,"sfx":[w(),{"type":"pour","t":.1,"dur":1.6,"gain":.28},{"type":"ding","at":.85,"gain":.25}],
+{"type":"step","trick":True,"badge":"A la nevera","title":f"{n(4)} horas<br>*y cuaja sola*","titleSize":108,"illus":{"type":"molde"},"etq":["❄️ templada antes de entrar"],"sfx":[w(),{"type":"pour","t":.1,"dur":1.6,"gain":.28},{"type":"ding","at":.85,"gain":.25}],
  "vo":"Viértelo en el molde, déjalo templar y cuatro horas a la nevera."},
 {"type":"step","trick":True,"badge":"Al servir","title":"Almendra picada<br>*y a cortar*","titleSize":100,"illus":{"type":"almendra"},"sfx":[w(),{"type":"crunch","at":.3,"gain":.35},{"type":"knife","at":.8,"gain":.3}],
  "vo":"Almendra picada por encima, y a cortar."},

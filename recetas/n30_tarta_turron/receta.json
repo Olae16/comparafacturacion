@@ -243,13 +243,9 @@
    "illus": {
     "type": "molde"
    },
-   "chips": [
-    [
-     "❄️",
-     "templada antes de entrar"
-    ]
+   "etq": [
+    "❄️ templada antes de entrar"
    ],
-   "chipsTop": 560,
    "sfx": [
     {
      "type": "whoosh",

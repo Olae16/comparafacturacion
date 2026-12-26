@@ -151,13 +151,13 @@ def base():
     T = [t for t in rango(0, 5.2, 15) if t < 2.3 or 2.7 <= t <= 4.6 or t in (5.2,)]; return T, pose
 def aplastar():
     set_basico(c=(0, 0, 3)); K = Kit(); molde(z=0); rnd = random.Random(5); N = mat; q = Liquido(9.1, K.miga, 70, 260); cam((0, -46, 42), (0, 0, 3.4), 49); v = [noise.voronoi(Vector((x * 1.5, y * 1.5, 0)))[0][0] for x, y in zip(q.x, q.y)]; v = np.array(v); n1 = np.array([noise.noise(Vector((x * .5, y * .5, 3))) for x, y in zip(q.x, q.y)])
-    vf = np.array([noise.voronoi(Vector((x * 3, y * 3, 1)))[0][0] for x, y in zip(q.x, q.y)]); g = vaso_medida(3.5, 9.5, (0, 0, 0)); Pz = [(-4.2, -2.4), (2.6, -4.0), (4.6, 2.4), (-1.6, 4.6), (-.2, 0)]
+    vf = np.array([noise.voronoi(Vector((x * 3, y * 3, 1)))[0][0] for x, y in zip(q.x, q.y)]); g = vaso_medida(3.3, 5.6, (0, 0, 0)); g.data.materials[0] = porcelana('#D6E6EE', 'vaso2'); Pz = [(-4.2, -2.4), (2.6, -4.0), (4.6, 2.4), (-1.6, 4.6), (-.2, 0)]
     M = [(inst(rnd.choice(K.M), (0, 0, 0), (rnd.uniform(0, 6), rnd.uniform(0, 6), 0)), 8.6 * math.sqrt(rnd.random()), rnd.uniform(0, 6.28), rnd.uniform(.8, 2.)) for _ in range(150)]
     def pose(t):
         pr = np.zeros_like(q.x); T0 = .42; gz = 9
         for i, (x, y) in enumerate(Pz):
             d = (t + .1 - i * T0) / T0; dn = ease(d / .45); pr = np.maximum(pr, dn * (1 / (1 + np.exp((np.hypot(q.x - x, q.y - y) - 4.1) * 3))))
-            if 0 <= d < 1 or (i == len(Pz) - 1 and d >= 1): d = min(d, 1); h = 2.6 * (1 - ease(d / .45)) + 2.2 * ease((d - .55) / .45); nx, ny = Pz[min(i + 1, len(Pz) - 1)]; m = ease((d - .6) / .4) * .5; g.location = (x + (nx - x) * m, y + (ny - y) * m, 1.2 + h)
+            if 0 <= d < 1 or (i == len(Pz) - 1 and d >= 1): d = min(d, 1); h = 1.5 * (1 - ease(d / .45)) + 1.3 * ease((d - .55) / .45); nx, ny = Pz[min(i + 1, len(Pz) - 1)]; m = ease((d - .6) / .4) * .5; g.location = (x + (nx - x) * m, y + (ny - y) * m, 1.2 + h)
         co = 1.95 + n1 * .55 + (.45 - v) * .9; co = co * (1 - pr) + (1.32 + (.42 - vf) * .14) * pr; q.set(0, 0, 0, 0, None, co)
         for o, r, a, s in M:
             x, y = r * math.cos(a), r * math.sin(a); j = np.argmin((q.x - x) ** 2 + (q.y - y) ** 2); k = pr[j]; o.location = (x, y, co[j] + .12 * s * (1 - 1.6 * k)); o.scale = [s * (1 - .55 * k)] * 3
@@ -187,15 +187,15 @@ def sobre_obj():
     m = mat('papel', Base_Color='#F7F1E3', Roughness=.35, Coat_Weight=.3); n = NT(m); tc = n.pos(); sx = n.add('ShaderNodeSeparateXYZ'); n.ln(tc, sx.inputs[0]); k = n.mul(n.rng(sx.outputs[2], -.3, -.28), n.rng(sx.outputs[2], 2.8, 2.82, 1, 0)); n.ln(n.mix(k, '#F7F1E3', '#B5472B'), n.b.inputs['Base Color']); o = mesh('papel', V, F, m); o.parent = e
     c = bpy.data.curves.new('t', 'FONT'); c.body = 'CUAJADA'; c.size = 1.45; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.extrude = .01; c.offset = .035; to = bpy.data.objects.new('t', c); bpy.context.collection.objects.link(to); to.location = (0, -.84, 1.25); to.rotation_euler = (math.pi / 2, 0, 0); c.materials.append(mat('tinta', Base_Color='#FFFFFF', Roughness=.5)); to.parent = e; return e
 def cuajada():
-    set_basico(c=(0, 0, 5)); K = Kit(); cam((0, -50, 26), (1.2, 0, 8.), 56, foc=(0, -2, 6)); LE = leche_mat('#FBFAF4', 'leche2'); vaso_medida(4.4, 9.4, (0, 0, 0)); h = 4.6; q = Liquido(4.24, LE, 24, 90); li = lathe('lleno', [(0, .62), (3.9, .62), (4.24, .7), (4.24, .6 + h), (4.1, .55 + h), (0, .55 + h)], LE, 96, 0)
-    s = sobre_obj(); pm = mat('polvo', Base_Color='#FFF8E6', Roughness=.8); bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=1); g0 = bpy.context.object; g0.data.materials.append(pm); g0.location.z = -60; rnd = random.Random(8); PZ = [(inst(g0.data, (0, 0, -60)), rnd.random(), rnd.gauss(0, 1), rnd.gauss(0, 1), rnd.uniform(.05, .13)) for _ in range(420)]
+    set_basico(c=(0, 0, 5)); K = Kit(); cam((0, -50, 26), (1.2, 0, 7.6), 52, foc=(0, -2, 6)); LE = leche_mat('#FBFAF4', 'leche2'); vaso_medida(4.4, 9.4, (0, 0, 0)); h = 4.6; q = Liquido(4.24, LE, 24, 90); li = lathe('lleno', [(0, .62), (3.9, .62), (4.24, .7), (4.24, .6 + h), (4.1, .55 + h), (0, .55 + h)], LE, 96, 0)
+    s = sobre_obj(); s.scale = (.78,) * 3; pm = mat('polvo', Base_Color='#FFF8E6', Roughness=.8); bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=1, radius=1); g0 = bpy.context.object; g0.data.materials.append(pm); g0.location.z = -60; rnd = random.Random(8); PZ = [(inst(g0.data, (0, 0, -60)), rnd.random(), rnd.gauss(0, 1), rnd.gauss(0, 1), rnd.uniform(.05, .13)) for _ in range(420)]
     mo = lathe('monton', [(0, 1), (.35, .92), (.8, .3), (1, 0)], pm, 48, 1); cu = empty('cu'); M = metal('#E4E5E8', .15, 'cuch'); lathe('m', [(0, 0), (.24, 0), (.26, 3), (.2, 6), (.28, 9), (.36, 10.8), (.3, 11.6), (0, 11.8)], M, 24, 1).parent = cu
     def pose(t):
         z = .62 + h; giro = ease((t - 3.) / .4); wa = max(0, t - 2.7) * 7; W = (1.7 * math.cos(wa), 1.7 * math.sin(wa)); q.set(z, wa * .5, .02 + .05 * giro, t, None, -.18 * giro * np.exp(-(q.rr / 1.6) ** 2))
-        on = ease((t - 1.0) / .7) * (1 - ease((t - 2.75) / .4)); out = ease((t - 2.8) / .5); s.location = (5.4 - .9 * on + 18 * out, -1.2, 11.0 + 3. * on); s.rotation_euler = (0, math.radians(-14 - 104 * on), math.radians(8 * (1 - on))); 
+        on = ease((t - 1.0) / .7) * (1 - ease((t - 2.75) / .4)); out = ease((t - 2.8) / .5); s.location = (5.2 - 1.4 * on + 18 * out, -1.2, 10.2 + 1.9 * on); s.rotation_euler = (0, math.radians(-14 - 104 * on), math.radians(8 * (1 - on))); 
         kf = lambda a: cl((t - a) / .3); f0 = kf(1.55); f1 = kf(2.7)
         for o, u, gx, gy, r in PZ:
-            uu = (u + t * 2.6) % 1; ok = f1 < 1 and uu < f0 and uu >= f1; o.location = (.1 + gx * (.12 + .28 * uu), -1.0 * (1 - uu) + gy * (.12 + .28 * uu), 13.2 - (13.2 - z) * uu ** 1.5) if ok else (0, 0, -60); o.scale = (r, r, r)
+            uu = (u + t * 2.6) % 1; ok = f1 < 1 and uu < f0 and uu >= f1; o.location = (.1 + gx * (.12 + .28 * uu), -1.0 * (1 - uu) + gy * (.12 + .28 * uu), 11.2 - (11.2 - z) * uu ** 1.5) if ok else (0, 0, -60); o.scale = (r, r, r)
         mk = ease((t - 1.8) / .9) * (1 - ease((t - 3.) / .8)); mo.location = (.1, 0, z - .1 if mk > .01 else -50); mo.scale = (2.3 * mk + .01, 2.3 * mk + .01, 1.1 * mk + .01)
         c = ease((t - 2.75) / .4); cu.location = (W[0] + 22 * (1 - c), W[1] - 1, z - 3. + 5 * (1 - c)) if c > 0 else (0, 0, -80); cu.rotation_euler = (math.radians(-10) * math.sin(wa), math.radians(17), 0)
     return rango(0, 5.1, 15), pose
@@ -215,10 +215,10 @@ def nevera():
     return [0.], lambda t: None
 def lluvia():
     """cae almendra picada sobre la tarta entera"""
-    K = Kit(); world(); fondo(); plato(K, 11.6); e = empty('t', (0, 0, .46)); trozo_tarta(K, 0, 2 * math.pi, e, 5, top=False); O = cobertura(K, 0, 2 * math.pi, H1, e, 5); luces((0, 0, 4)); camera((0, -60, 30), (.9, 0, 4.6), 57, 5.6, (0, -4, 6)); rnd = random.Random(1); D = [(o, o.location.copy(), o.rotation_euler.copy(), rnd.uniform(-.75, 1.25)) for o in O]
+    K = Kit(); world(); fondo(); plato(K, 11.6); e = empty('t', (0, 0, .46)); trozo_tarta(K, 0, 2 * math.pi, e, 5, top=False); O = cobertura(K, 0, 2 * math.pi, H1, e, 5); luces((0, 0, 4)); camera((0, -60, 30), (.9, 0, 4.6), 57, 5.6, (0, -4, 6)); rnd = random.Random(1); D = [(o, o.location.copy(), o.rotation_euler.copy(), rnd.uniform(-.75, 1.25), o.scale.copy()) for o in O]
     def pose(t):
-        for o, l, r, t0 in D:
-            u = cl((t - t0) / .3); o.location = (l.x, l.y, l.z + 13 * (1 - u * u)) if u > 0 else (0, 0, -60); o.rotation_euler = (r.x + 6 * (1 - u), r.y + 5 * (1 - u), r.z)
+        for o, l, r, t0, s0 in D:
+            u = cl((t - t0) / .3); o.location = (l.x, l.y, l.z + 4.6 * (1 - u * u)) if u > 0 else (0, 0, -60); o.scale = s0 * max(.001, cl(u * 5)); o.rotation_euler = (r.x + 6 * (1 - u), r.y + 5 * (1 - u), r.z)
     return rango(0, 1.75, 15), pose
 def lista():
     """la porción sola, con fondo transparente, para la lista"""

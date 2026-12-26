@@ -4,7 +4,7 @@ import glob, os, re, shutil, subprocess, sys, json
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); S, C = H + '/build/seq', H + '/build/clips'
 INTERP = {'porcion', 'cortar', 'aterriza', 'cierre'}; UP = 'scale=1080:1920:flags=lanczos,unsharp=5:5:0.35:5:5:0'
-TOP = {'cazo': (612, 690)}        # el chorro nace por debajo del rótulo: la franja de arriba se toma del primer fotograma
+TOP = {'cazo': (612, 690), 'base': (640, 700)}        # el chorro nace por debajo del rótulo: la franja de arriba se toma del primer fotograma
 SRC = {'cortar': ('porcion', 10, 99), 'porcion': ('porcion', 0, 9)}
 def one(n):
     src, a0, a1 = SRC.get(n, (n, 0, 99)); L = [(int(re.search(r'_(\d+)\.png', f)[1]) / 1000, f) for f in sorted(glob.glob(f'{S}/{src}_[0-9]*.png'))]; L = [(t - a0, f) for t, f in L if a0 <= t <= a1]
