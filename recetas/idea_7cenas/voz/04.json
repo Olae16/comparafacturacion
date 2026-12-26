@@ -1,0 +1,37 @@
+{
+ "key": "8a6076470e011b613f406bbf1507536c80486ecc",
+ "tkey": "a78aafe8214374cdd0723166f3fea6289c7f61a4",
+ "words": [
+  {
+   "w": "Miércoles:",
+   "start": 0.0,
+   "end": 0.685
+  },
+  {
+   "w": "crema",
+   "start": 0.77,
+   "end": 1.118
+  },
+  {
+   "w": "de",
+   "start": 1.164,
+   "end": 1.223
+  },
+  {
+   "w": "calabacín",
+   "start": 1.281,
+   "end": 1.791
+  },
+  {
+   "w": "con",
+   "start": 1.861,
+   "end": 1.977
+  },
+  {
+   "w": "picatostes.",
+   "start": 2.047,
+   "end": 2.877
+  }
+ ],
+ "chars": 45
+}

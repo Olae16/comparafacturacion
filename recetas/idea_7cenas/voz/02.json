@@ -1,0 +1,42 @@
+{
+ "key": "5324f31213462bcbcb3e1d15f43dbff90b4c52be",
+ "tkey": "bde37caf63e721b26cb2494ac3427b56f4459479",
+ "words": [
+  {
+   "w": "Lunes:",
+   "start": 0.0,
+   "end": 0.592
+  },
+  {
+   "w": "un",
+   "start": 0.701,
+   "end": 0.852
+  },
+  {
+   "w": "plato",
+   "start": 0.899,
+   "end": 1.166
+  },
+  {
+   "w": "de",
+   "start": 1.212,
+   "end": 1.27
+  },
+  {
+   "w": "lentejas",
+   "start": 1.305,
+   "end": 1.769
+  },
+  {
+   "w": "con",
+   "start": 1.827,
+   "end": 1.955
+  },
+  {
+   "w": "chorizo.",
+   "start": 2.013,
+   "end": 2.564
+  }
+ ],
+ "chars": 40
+}

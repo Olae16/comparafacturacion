@@ -1,0 +1,18 @@
+/* «7 cenas en 30 segundos» (idea I4 · prueba): un color de fondo por día, el día en Anton y el plato en Fraunces; cifras en Inter 800.
+   Sin distintivo de la serie: es un reel de prueba. */
+.SC{background:#0B2233;color:#FFF7E6;--acc:#FFC83D}
+.SC #snow,.SC #deco,.SC #progress{display:none}
+.SC .title{font:800 78px/1.05 Fraunces;letter-spacing:-1px;color:#FFF7E6;text-shadow:0 5px 22px rgba(0,0,0,.5);white-space:nowrap}
+.SC .title em{font-style:normal;color:#FFCF55}
+.SC .title .n{font-family:Inter;font-weight:800;letter-spacing:-3px}
+.SC .title.hk{font-size:124px;line-height:1.0}
+.SC .title.fin{font-size:106px;line-height:1.02}
+.SC .dia{font:400 138px/1.08 Anton;letter-spacing:3px;color:#FFCF55;text-shadow:0 5px 22px rgba(0,0,0,.45)}
+.SC .sub.hk{font:800 46px Inter;color:#0B2233}
+.SC .sub.hk span{display:inline-block;background:#FFC83D;padding:12px 36px;border-radius:999px;box-shadow:0 8px 26px rgba(0,0,0,.45)}
+.SC .sem{display:flex;justify-content:center;gap:16px}
+.SC .sem i{width:62px;height:62px;border-radius:50%;font:800 32px/58px Inter;border:2px solid rgba(255,247,230,.55);color:rgba(255,247,230,.8);text-align:center}
+.SC .sem i.ya{background:rgba(255,247,230,.85);color:#0B2233;border-color:transparent}
+.SC .sem i.hoy{background:#FFC83D;color:#0B2233;border-color:#FFC83D;box-shadow:0 0 0 7px rgba(255,200,61,.3)}
+.SC #subs span.box{background:rgba(8,20,30,.92);color:#FFF7E6}.SC #subs b.on{color:#FFCF55}
+.SC .scene>.a{z-index:2}

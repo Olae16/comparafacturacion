@@ -1,0 +1,42 @@
+{
+ "key": "58ac411a38b567c809ff9b4ac417ba54f6ea1ad9",
+ "tkey": "7de358243f0acb971601eb536614294439f79048",
+ "words": [
+  {
+   "w": "Martes:",
+   "start": 0.0,
+   "end": 0.615
+  },
+  {
+   "w": "tortilla",
+   "start": 0.686,
+   "end": 1.115
+  },
+  {
+   "w": "francesa",
+   "start": 1.162,
+   "end": 1.719
+  },
+  {
+   "w": "y",
+   "start": 1.858,
+   "end": 1.963
+  },
+  {
+   "w": "pan",
+   "start": 2.044,
+   "end": 2.23
+  },
+  {
+   "w": "con",
+   "start": 2.288,
+   "end": 2.404
+  },
+  {
+   "w": "tomate.",
+   "start": 2.462,
+   "end": 2.899
+  }
+ ],
+ "chars": 43
+}

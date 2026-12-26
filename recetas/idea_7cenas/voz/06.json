@@ -1,0 +1,52 @@
+{
+ "key": "4847cbeadcf7509f77acd59f14d4d3b170e5040d",
+ "tkey": "a8b5f479ab59c39c51e0870e87517c31594f5b4b",
+ "words": [
+  {
+   "w": "Viernes:",
+   "start": 0.0,
+   "end": 0.627
+  },
+  {
+   "w": "pisto",
+   "start": 0.691,
+   "end": 1.028
+  },
+  {
+   "w": "con",
+   "start": 1.075,
+   "end": 1.191
+  },
+  {
+   "w": "un",
+   "start": 1.249,
+   "end": 1.295
+  },
+  {
+   "w": "huevo",
+   "start": 1.33,
+   "end": 1.527
+  },
+  {
+   "w": "frito,",
+   "start": 1.585,
+   "end": 1.957
+  },
+  {
+   "w": "para",
+   "start": 1.98,
+   "end": 2.178
+  },
+  {
+   "w": "mojar",
+   "start": 2.224,
+   "end": 2.468
+  },
+  {
+   "w": "pan.",
+   "start": 2.526,
+   "end": 2.857
+  }
+ ],
+ "chars": 50
+}
