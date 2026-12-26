@@ -1,0 +1,292 @@
+{
+ "slug": "n01_espinacas_crema",
+ "extra": true,
+ "name": "Espinacas a la crema gratinadas",
+ "theme": "EC",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 0,
+  "bpm": 102,
+  "timbre": "marimba",
+  "bells": 0.12,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Espinacas a la crema<br>*gratinadas*",
+   "sub": "cremosas, no aguadas",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "whoosh",
+     "t": 1.5,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 1.7,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Espinacas a la crema gratinadas: costra dorada por fuera y mucha crema por dentro."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<span class='no'>Así no</span>",
+   "title": "Sin escurrir,<br>*queda aguada*",
+   "titleSize": 100,
+   "illus": {
+    "type": "mal"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "splash",
+     "at": 0.4,
+     "gain": 0.2
+    }
+   ],
+   "vo": "El fallo de siempre es no escurrirlas: sueltan agua y la crema queda aguada."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Las espinacas",
+   "title": "<span class='n'>1</span> kilo<br>*de espinacas frescas*",
+   "titleSize": 92,
+   "illus": {
+    "type": "sarten"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "durFrac": 0.9,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Un kilo de espinacas frescas, a la sartén. Parece muchísimo, pero en cinco minutos se queda en nada.",
+   "chips": [
+    [
+     "🍃",
+     "<span>salteadas <span class='n'>5</span> minutos</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Escúrrelas<br>*muy bien*",
+   "titleSize": 108,
+   "illus": {
+    "type": "colador"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.6,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.92,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Ahora, al colador: aprieta con la cuchara hasta que casi no salga agua."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La bechamel",
+   "title": "Mantequilla<br>*y harina*",
+   "titleSize": 108,
+   "illus": {
+    "type": "roux"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.2,
+     "durFrac": 0.8,
+     "gain": 0.14
+    }
+   ],
+   "vo": "Para la bechamel, cincuenta gramos de mantequilla y cincuenta gramos de harina, a fuego suave.",
+   "chips": [
+    [
+     "🧈",
+     "<span><span class='n'>50</span> g de cada</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La bechamel",
+   "title": "<span class='n'>500</span> ml de leche,<br>*poco a poco*",
+   "titleSize": 98,
+   "illus": {
+    "type": "leche"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "durFrac": 0.5,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Añade quinientos mililitros de leche, poco a poco, y remueve hasta que espese."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la cazuela",
+   "title": "Espinacas, crema<br>*y queso*",
+   "titleSize": 100,
+   "illus": {
+    "type": "montaje"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.65,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Mezcla las espinacas con la crema y cubre con cincuenta gramos de queso rallado.",
+   "chips": [
+    [
+     "🧀",
+     "<span><span class='n'>50</span> g de queso rallado</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al horno",
+   "title": "Hasta que<br>*se dore*",
+   "titleSize": 112,
+   "illus": {
+    "type": "horno"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "at": 0.35,
+     "durFrac": 0.6,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.93,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y al grill, cinco minutos, hasta que la costra se dore.",
+   "chips": [
+    [
+     "🔥",
+     "<span>grill · <span class='n'>5</span> minutos</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "cierre",
+   "title": "Crujen por fuera,<br>*cremosas por dentro*",
+   "illus": {
+    "type": "cierre"
+   },
+   "sfx": [
+    {
+     "type": "crunch",
+     "at": 0.22,
+     "gain": 0.4
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Rompe la costra y ahí están: verdes, cremosas y con el queso fundido."
+  }
+ ]
+}

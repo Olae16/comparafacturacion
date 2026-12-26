@@ -1,0 +1,72 @@
+{
+ "key": "ee5e24ab3fe3865be449a507ef3379731aae75fc",
+ "tkey": "b9f3697d30411544075ef2b1cedd7059744fb105",
+ "words": [
+  {
+   "w": "Rompe",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "w": "la",
+   "start": 0.313,
+   "end": 0.383
+  },
+  {
+   "w": "costra",
+   "start": 0.441,
+   "end": 0.789
+  },
+  {
+   "w": "y",
+   "start": 0.859,
+   "end": 0.882
+  },
+  {
+   "w": "ahí",
+   "start": 0.94,
+   "end": 1.068
+  },
+  {
+   "w": "están:",
+   "start": 1.103,
+   "end": 1.498
+  },
+  {
+   "w": "verdes,",
+   "start": 1.788,
+   "end": 2.264
+  },
+  {
+   "w": "cremosas",
+   "start": 2.299,
+   "end": 2.902
+  },
+  {
+   "w": "y",
+   "start": 3.007,
+   "end": 3.053
+  },
+  {
+   "w": "con",
+   "start": 3.123,
+   "end": 3.251
+  },
+  {
+   "w": "el",
+   "start": 3.297,
+   "end": 3.355
+  },
+  {
+   "w": "queso",
+   "start": 3.413,
+   "end": 3.599
+  },
+  {
+   "w": "fundido.",
+   "start": 3.646,
+   "end": 4.598
+  }
+ ],
+ "chars": 69
+}

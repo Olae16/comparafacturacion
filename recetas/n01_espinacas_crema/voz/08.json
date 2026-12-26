@@ -1,0 +1,62 @@
+{
+ "key": "a2f4bccb43da586ae4028351a6a75c9c02c17f33",
+ "tkey": "fd89401cc8c4fc6d5b6c2cb4a83ea429c71ae17b",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.058
+  },
+  {
+   "w": "al",
+   "start": 0.128,
+   "end": 0.197
+  },
+  {
+   "w": "grill,",
+   "start": 0.232,
+   "end": 0.627
+  },
+  {
+   "w": "cinco",
+   "start": 0.789,
+   "end": 1.126
+  },
+  {
+   "w": "minutos,",
+   "start": 1.173,
+   "end": 1.8
+  },
+  {
+   "w": "hasta",
+   "start": 1.858,
+   "end": 2.125
+  },
+  {
+   "w": "que",
+   "start": 2.171,
+   "end": 2.241
+  },
+  {
+   "w": "la",
+   "start": 2.276,
+   "end": 2.345
+  },
+  {
+   "w": "costra",
+   "start": 2.403,
+   "end": 2.74
+  },
+  {
+   "w": "se",
+   "start": 2.786,
+   "end": 2.879
+  },
+  {
+   "w": "dore.",
+   "start": 2.926,
+   "end": 3.715
+  }
+ ],
+ "chars": 55
+}

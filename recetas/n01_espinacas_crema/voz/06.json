@@ -1,0 +1,72 @@
+{
+ "key": "d3185d8accc5a73b8dd10f7fb2ef674c891d7e1a",
+ "tkey": "d1a8a8ce55b91eb6afed0bc48f2ed236597c1dc1",
+ "words": [
+  {
+   "w": "Añade",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "quinientos",
+   "start": 0.441,
+   "end": 0.871
+  },
+  {
+   "w": "mililitros",
+   "start": 0.929,
+   "end": 1.428
+  },
+  {
+   "w": "de",
+   "start": 1.474,
+   "end": 1.533
+  },
+  {
+   "w": "leche,",
+   "start": 1.579,
+   "end": 2.009
+  },
+  {
+   "w": "poco",
+   "start": 2.09,
+   "end": 2.334
+  },
+  {
+   "w": "a",
+   "start": 2.357,
+   "end": 2.392
+  },
+  {
+   "w": "poco,",
+   "start": 2.415,
+   "end": 2.833
+  },
+  {
+   "w": "y",
+   "start": 3.181,
+   "end": 3.251
+  },
+  {
+   "w": "remueve",
+   "start": 3.355,
+   "end": 3.715
+  },
+  {
+   "w": "hasta",
+   "start": 3.75,
+   "end": 3.971
+  },
+  {
+   "w": "que",
+   "start": 4.017,
+   "end": 4.087
+  },
+  {
+   "w": "espese.",
+   "start": 4.11,
+   "end": 5.108
+  }
+ ],
+ "chars": 78
+}

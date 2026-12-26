@@ -1,0 +1,77 @@
+{
+ "key": "6465fcd873c137a0290dd78464dc221a85644b88",
+ "tkey": "58c239f3e2f358b3c79f6383cfb016eb3befa409",
+ "words": [
+  {
+   "w": "Mezcla",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "las",
+   "start": 0.43,
+   "end": 0.546
+  },
+  {
+   "w": "espinacas",
+   "start": 0.604,
+   "end": 1.057
+  },
+  {
+   "w": "con",
+   "start": 1.103,
+   "end": 1.196
+  },
+  {
+   "w": "la",
+   "start": 1.231,
+   "end": 1.289
+  },
+  {
+   "w": "crema",
+   "start": 1.335,
+   "end": 1.695
+  },
+  {
+   "w": "y",
+   "start": 1.916,
+   "end": 1.985
+  },
+  {
+   "w": "cubre",
+   "start": 2.067,
+   "end": 2.31
+  },
+  {
+   "w": "con",
+   "start": 2.357,
+   "end": 2.473
+  },
+  {
+   "w": "cincuenta",
+   "start": 2.519,
+   "end": 2.961
+  },
+  {
+   "w": "gramos",
+   "start": 2.995,
+   "end": 3.274
+  },
+  {
+   "w": "de",
+   "start": 3.32,
+   "end": 3.379
+  },
+  {
+   "w": "queso",
+   "start": 3.437,
+   "end": 3.669
+  },
+  {
+   "w": "rallado.",
+   "start": 3.727,
+   "end": 4.923
+  }
+ ],
+ "chars": 80
+}
