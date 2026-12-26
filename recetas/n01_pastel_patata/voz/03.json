@@ -1,0 +1,97 @@
+{
+ "key": "1914f08e64f30df929a5eb37d938aff7acae578d",
+ "tkey": "2108f9c1883ec992269dec60784471ec69592c8b",
+ "words": [
+  {
+   "w": "Sofríe",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "cebolla,",
+   "start": 0.464,
+   "end": 0.998
+  },
+  {
+   "w": "zanahoria",
+   "start": 1.103,
+   "end": 1.695
+  },
+  {
+   "w": "y",
+   "start": 1.858,
+   "end": 1.962
+  },
+  {
+   "w": "ajo,",
+   "start": 2.067,
+   "end": 2.531
+  },
+  {
+   "w": "y",
+   "start": 2.786,
+   "end": 2.844
+  },
+  {
+   "w": "añade",
+   "start": 2.902,
+   "end": 3.17
+  },
+  {
+   "w": "quinientos",
+   "start": 3.228,
+   "end": 3.599
+  },
+  {
+   "w": "gramos",
+   "start": 3.634,
+   "end": 3.936
+  },
+  {
+   "w": "de",
+   "start": 3.971,
+   "end": 4.029
+  },
+  {
+   "w": "carne",
+   "start": 4.075,
+   "end": 4.342
+  },
+  {
+   "w": "picada,",
+   "start": 4.389,
+   "end": 4.946
+  },
+  {
+   "w": "hasta",
+   "start": 5.132,
+   "end": 5.399
+  },
+  {
+   "w": "que",
+   "start": 5.445,
+   "end": 5.515
+  },
+  {
+   "w": "no",
+   "start": 5.561,
+   "end": 5.642
+  },
+  {
+   "w": "quede",
+   "start": 5.689,
+   "end": 5.886
+  },
+  {
+   "w": "nada",
+   "start": 5.944,
+   "end": 6.13
+  },
+  {
+   "w": "rosa.",
+   "start": 6.188,
+   "end": 6.966
+  }
+ ],
+ "chars": 105
+}
