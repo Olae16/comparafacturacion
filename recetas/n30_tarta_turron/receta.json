@@ -1,0 +1,382 @@
+{
+ "slug": "n30_tarta_turron",
+ "extra": true,
+ "name": "Tarta de turrón sin horno",
+ "theme": "TT",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.12,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 5,
+  "bpm": 104,
+  "timbre": "musicbox",
+  "bells": 0.12,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Tarta de turrón<br>*sin horno*",
+   "sub": "con el turrón que sobra",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.1,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 1.5,
+     "gain": 0.3
+    }
+   ],
+   "vo": "¿Te ha sobrado turrón? Haz esta tarta: sin horno y muy cremosa."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Turrón deshecho,<br>*cero grumos*",
+   "titleSize": 100,
+   "illus": {
+    "type": "truco"
+   },
+   "chips": [
+    [
+     "🥄",
+     "en caliente y removiendo"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.9,
+     "gain": 0.25
+    }
+   ],
+   "vo": "El truco para que no queden grumos: deshacer el turrón en leche y nata calientes, sin parar de remover."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La base",
+   "title": "Galleta<br>*y mantequilla*",
+   "titleSize": 106,
+   "illus": {
+    "type": "base"
+   },
+   "chips": [
+    [
+     "🍪",
+     "<span><span class='n'>150</span> g de galleta</span>"
+    ],
+    [
+     "🧈",
+     "<span><span class='n'>75</span> g de mantequilla</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.2,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "at": 0.75,
+     "gain": 0.3
+    }
+   ],
+   "vo": "La base: ciento cincuenta gramos de galleta y setenta y cinco gramos de mantequilla. Aplasta y a la nevera."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al cazo",
+   "title": "Turrón,<br>*nata y leche*",
+   "titleSize": 106,
+   "illus": {
+    "type": "cazo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.52,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.78,
+     "gain": 0.3
+    }
+   ],
+   "etq": [
+    "<span class='n'>250</span> g · turrón blando",
+    "<span class='n'>300</span> ml · nata",
+    "<span class='n'>200</span> ml · leche"
+   ],
+   "vo": "Al cazo: doscientos cincuenta gramos de turrón blando, el de almendra, trescientos mililitros de nata y doscientos mililitros de leche."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La cuajada",
+   "title": "Disuélvela<br>*en leche fría*",
+   "titleSize": 106,
+   "illus": {
+    "type": "cuajada"
+   },
+   "chips": [
+    [
+     "🥛",
+     "<span><span class='n'>1</span> sobre · un poco de esa leche</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.55,
+     "gain": 0.25
+    },
+    {
+     "type": "clink",
+     "at": 0.75,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Guarda un poco de esa leche, fría, y disuelve en ella un sobre de cuajada."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El punto",
+   "title": "Que vuelva<br>*a hervir*",
+   "titleSize": 112,
+   "illus": {
+    "type": "hervir"
+   },
+   "chips": [
+    [
+     "♨️",
+     "y fuera del fuego"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "t": 0.1,
+     "durFrac": 0.95,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "at": 0.2,
+     "dur": 1.0,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cuando hierva, échala y remueve hasta que vuelva a hervir."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la nevera",
+   "title": "<span class='n'>4</span> horas<br>*y cuaja sola*",
+   "titleSize": 108,
+   "illus": {
+    "type": "molde"
+   },
+   "chips": [
+    [
+     "❄️",
+     "templada antes de entrar"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "t": 0.1,
+     "dur": 1.6,
+     "gain": 0.28
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Viértelo en el molde, déjalo templar y cuatro horas a la nevera."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al servir",
+   "title": "Almendra picada<br>*y a cortar*",
+   "titleSize": 100,
+   "illus": {
+    "type": "almendra"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.3,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Almendra picada por encima, y a cortar."
+  },
+  {
+   "type": "cierre",
+   "title": "¿Turrón blando<br>*o duro?*",
+   "chip": [
+    "💬",
+    "Dilo con una palabra"
+   ],
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "minDur": 2.9,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.1,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 0.45,
+     "gain": 0.3
+    }
+   ],
+   "vo": "¿Turrón blando o duro?"
+  },
+  {
+   "type": "captura",
+   "title": "Haz captura",
+   "subs": false,
+   "minDur": 4.0,
+   "illus": {
+    "type": "nada"
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.05,
+     "gain": 0.25
+    }
+   ],
+   "items": [
+    [
+     "<span class='n'>250</span> g",
+     "turrón blando, de almendra"
+    ],
+    [
+     "<span class='n'>300</span> ml",
+     "nata para montar"
+    ],
+    [
+     "<span class='n'>200</span> ml",
+     "leche"
+    ],
+    [
+     "<span class='n'>1</span> sobre",
+     "cuajada en polvo"
+    ],
+    [
+     "<span class='n'>150</span> g",
+     "galleta tipo María"
+    ],
+    [
+     "<span class='n'>75</span> g",
+     "mantequilla"
+    ],
+    [
+     "Encima",
+     "almendra picada y turrón"
+    ]
+   ],
+   "pasos": [
+    "Base al molde y a la nevera",
+    "Turrón, nata y leche al fuego",
+    "Cuajada en leche fría, y a hervir",
+    "Templar y <span class='n'>4</span> horas de nevera"
+   ],
+   "foot": "Lleva almendra, leche y gluten",
+   "vo": "Haz captura: aquí lo tienes todo."
+  }
+ ]
+}

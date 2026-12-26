@@ -1,0 +1,28 @@
+/* Tarta de turrón (n30, variación 6 «lista para capturar») — «noche de azul y oro»: azul petróleo, el complementario del tostado del turrón.
+   Títulos en Fraunces crema, cursivas en dorado, cifras en Inter 800. Las imágenes son 3D propio (3d/). Distintivo en y = 236. */
+.TT{background:#0C3A50;color:#FFF6E6;--acc:#FFC76B}
+.TT #snow,.TT #progress{display:none}
+.TT .badge{display:inline-block;background:#FFC76B;color:#0B2636;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.TT .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 4px 24px rgba(3,20,32,.6)}
+.TT .title em{font-style:italic;font-weight:700;color:#FFC76B}
+.TT .chip,.TT .etq span{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#0E2A3D;border:2px solid rgba(255,199,107,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
+.TT .etq span{display:inline-block;font-size:36px;padding:12px 24px;box-shadow:0 6px 20px rgba(3,20,32,.4)}
+.TT .etq.grande span{font-size:40px;padding:14px 28px}
+.TT #subs span.box{background:rgba(7,26,39,.93);color:#FFF6E6}.TT #subs b.on{color:#FFC76B}
+.TT .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#0B2636;background:#FFF6E6;padding:9px 18px;border-radius:999px}
+.TT .title.hk{font-size:108px;line-height:1.0}
+.TT .sub.hk{font:800 42px Inter;color:#0B2636}
+.TT .sub.hk span{display:inline-block;background:#FFC76B;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(3,20,32,.45)}
+.TT .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.TT .title .n{font-size:.92em;letter-spacing:-3px}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.TT .cap{inset:0;background:radial-gradient(90% 55% at 50% 30%,#15607C 0%,#0B3549 60%,#082433 100%)}
+.cap>*{position:absolute}
+.cap .ct{left:70px;top:236px;font:800 84px/1 Fraunces;color:#FFF6E6;white-space:nowrap}.cap .ct .emo{font-size:66px;margin-right:16px;vertical-align:6px}
+.cap .cn{left:74px;top:344px;font:700 36px/1 Inter;color:#FFC76B}
+.cap .ci{left:660px;top:-62px;width:372px}
+.cap .cc{left:64px;width:866px;top:440px;background:#FFF8EA;border-radius:40px;padding:26px 44px 30px;color:#1D2B33;box-shadow:0 16px 50px rgba(3,20,32,.45)}
+.cap .ch{font:800 28px Inter;letter-spacing:3px;text-transform:uppercase;color:#A65A12;margin-bottom:4px}.cap .ch.p2{margin-top:22px}
+.cap .cr{display:flex;align-items:baseline;font:600 41px/1.2 Inter;padding:10px 0;border-bottom:2px solid #EBDDC1}.cap .cr b{width:226px;flex:none;font-weight:800;color:#0E4560;font-size:43px}.cap .cr b .n{letter-spacing:-1px}
+.cap .cp{display:flex;align-items:center;font:600 40px/1.2 Inter;padding:8px 0}.cap .cp i{font:800 26px/44px Inter;width:44px;height:44px;border-radius:50%;background:#0E4560;color:#FFF8EA;text-align:center;margin-right:18px;flex:none}
+.cap .cf{left:64px;width:866px;top:1428px;text-align:center;font:700 34px Inter;color:#FFC76B}

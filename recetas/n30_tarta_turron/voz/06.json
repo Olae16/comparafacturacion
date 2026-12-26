@@ -1,0 +1,57 @@
+{
+ "key": "293019ae1f7424ab7087b47bf01f78f9b43698b5",
+ "tkey": "4ae75bd939b9e1ef6d5629b014ee4e20c5fe44d8",
+ "words": [
+  {
+   "w": "Cuando",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "w": "hierva,",
+   "start": 0.372,
+   "end": 0.836
+  },
+  {
+   "w": "échala",
+   "start": 0.998,
+   "end": 1.474
+  },
+  {
+   "w": "y",
+   "start": 1.614,
+   "end": 1.683
+  },
+  {
+   "w": "remueve",
+   "start": 1.788,
+   "end": 2.171
+  },
+  {
+   "w": "hasta",
+   "start": 2.194,
+   "end": 2.403
+  },
+  {
+   "w": "que",
+   "start": 2.45,
+   "end": 2.531
+  },
+  {
+   "w": "vuelva",
+   "start": 2.577,
+   "end": 2.856
+  },
+  {
+   "w": "a",
+   "start": 2.879,
+   "end": 2.914
+  },
+  {
+   "w": "hervir.",
+   "start": 2.949,
+   "end": 3.808
+  }
+ ],
+ "chars": 58
+}

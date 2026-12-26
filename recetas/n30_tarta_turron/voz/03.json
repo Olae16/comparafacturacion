@@ -1,0 +1,102 @@
+{
+ "key": "bfd8761c36dd11a384c96ab237076be663a3873b",
+ "tkey": "feca69e1f67bfdd630548b73438276b136603b1a",
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "base:",
+   "start": 0.209,
+   "end": 0.72
+  },
+  {
+   "w": "ciento",
+   "start": 0.859,
+   "end": 1.196
+  },
+  {
+   "w": "cincuenta",
+   "start": 1.242,
+   "end": 1.672
+  },
+  {
+   "w": "gramos",
+   "start": 1.707,
+   "end": 1.985
+  },
+  {
+   "w": "de",
+   "start": 2.009,
+   "end": 2.055
+  },
+  {
+   "w": "galleta",
+   "start": 2.101,
+   "end": 2.566
+  },
+  {
+   "w": "y",
+   "start": 2.752,
+   "end": 2.821
+  },
+  {
+   "w": "setenta",
+   "start": 2.879,
+   "end": 3.251
+  },
+  {
+   "w": "y",
+   "start": 3.274,
+   "end": 3.309
+  },
+  {
+   "w": "cinco",
+   "start": 3.344,
+   "end": 3.611
+  },
+  {
+   "w": "gramos",
+   "start": 3.646,
+   "end": 3.924
+  },
+  {
+   "w": "de",
+   "start": 3.959,
+   "end": 4.005
+  },
+  {
+   "w": "mantequilla.",
+   "start": 4.052,
+   "end": 4.76
+  },
+  {
+   "w": "Aplasta",
+   "start": 5.224,
+   "end": 5.7
+  },
+  {
+   "w": "y",
+   "start": 5.759,
+   "end": 5.782
+  },
+  {
+   "w": "a",
+   "start": 5.817,
+   "end": 5.84
+  },
+  {
+   "w": "la",
+   "start": 5.875,
+   "end": 5.933
+  },
+  {
+   "w": "nevera.",
+   "start": 5.979,
+   "end": 6.734
+  }
+ ],
+ "chars": 107
+}

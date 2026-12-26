@@ -1,0 +1,37 @@
+{
+ "key": "1ce7e2dd145da01fc81ebae59c5dc532b074421a",
+ "tkey": "f943e82ea55615372d80d3e74810ca12125614d4",
+ "words": [
+  {
+   "w": "Haz",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "captura:",
+   "start": 0.163,
+   "end": 0.546
+  },
+  {
+   "w": "aquí",
+   "start": 0.569,
+   "end": 0.743
+  },
+  {
+   "w": "lo",
+   "start": 0.789,
+   "end": 0.859
+  },
+  {
+   "w": "tienes",
+   "start": 0.894,
+   "end": 1.126
+  },
+  {
+   "w": "todo.",
+   "start": 1.184,
+   "end": 1.858
+  }
+ ],
+ "chars": 33
+}
