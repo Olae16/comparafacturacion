@@ -1,0 +1,87 @@
+{
+ "key": "92e911d5ab11d49b093ad1eddd7a5ff7ecd71aff",
+ "tkey": "8ae68a1b04275594781e6b5f225083a60a5c46d5",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "desde",
+   "start": 0.151,
+   "end": 0.372
+  },
+  {
+   "w": "ahí,",
+   "start": 0.418,
+   "end": 0.813
+  },
+  {
+   "w": "guarda",
+   "start": 0.929,
+   "end": 1.242
+  },
+  {
+   "w": "la",
+   "start": 1.289,
+   "end": 1.347
+  },
+  {
+   "w": "cuchara.",
+   "start": 1.393,
+   "end": 1.974
+  },
+  {
+   "w": "Coge",
+   "start": 2.322,
+   "end": 2.601
+  },
+  {
+   "w": "la",
+   "start": 2.635,
+   "end": 2.705
+  },
+  {
+   "w": "cazuela",
+   "start": 2.752,
+   "end": 3.111
+  },
+  {
+   "w": "por",
+   "start": 3.17,
+   "end": 3.309
+  },
+  {
+   "w": "las",
+   "start": 3.355,
+   "end": 3.471
+  },
+  {
+   "w": "asas",
+   "start": 3.529,
+   "end": 3.866
+  },
+  {
+   "w": "y",
+   "start": 3.947,
+   "end": 4.017
+  },
+  {
+   "w": "muévela",
+   "start": 4.075,
+   "end": 4.4
+  },
+  {
+   "w": "en",
+   "start": 4.423,
+   "end": 4.47
+  },
+  {
+   "w": "vaivén.",
+   "start": 4.516,
+   "end": 5.294
+  }
+ ],
+ "chars": 81
+}

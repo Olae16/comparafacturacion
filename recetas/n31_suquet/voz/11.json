@@ -1,0 +1,107 @@
+{
+ "key": "d6ef5e2417d637f855d22d55aa9769b3dc5e5b97",
+ "tkey": "be13e149fcb7be896ab1522fbddbdab9d6ae331d",
+ "words": [
+  {
+   "w": "Porque",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "necesita",
+   "start": 0.36,
+   "end": 0.836
+  },
+  {
+   "w": "mucho",
+   "start": 0.882,
+   "end": 1.138
+  },
+  {
+   "w": "menos",
+   "start": 1.173,
+   "end": 1.393
+  },
+  {
+   "w": "tiempo",
+   "start": 1.451,
+   "end": 1.718
+  },
+  {
+   "w": "que",
+   "start": 1.753,
+   "end": 1.823
+  },
+  {
+   "w": "la",
+   "start": 1.858,
+   "end": 1.916
+  },
+  {
+   "w": "patata.",
+   "start": 1.962,
+   "end": 2.531
+  },
+  {
+   "w": "El",
+   "start": 2.937,
+   "end": 3.065
+  },
+  {
+   "w": "rape",
+   "start": 3.135,
+   "end": 3.355
+  },
+  {
+   "w": "va",
+   "start": 3.39,
+   "end": 3.46
+  },
+  {
+   "w": "al",
+   "start": 3.483,
+   "end": 3.529
+  },
+  {
+   "w": "final,",
+   "start": 3.587,
+   "end": 4.098
+  },
+  {
+   "w": "con",
+   "start": 4.261,
+   "end": 4.4
+  },
+  {
+   "w": "la",
+   "start": 4.435,
+   "end": 4.505
+  },
+  {
+   "w": "patata",
+   "start": 4.551,
+   "end": 4.888
+  },
+  {
+   "w": "ya",
+   "start": 4.934,
+   "end": 5.027
+  },
+  {
+   "w": "tierna:",
+   "start": 5.074,
+   "end": 5.503
+  },
+  {
+   "w": "cinco",
+   "start": 5.538,
+   "end": 5.84
+  },
+  {
+   "w": "minutos.",
+   "start": 5.898,
+   "end": 6.687
+  }
+ ],
+ "chars": 110
+}

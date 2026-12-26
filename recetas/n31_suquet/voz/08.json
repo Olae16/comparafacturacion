@@ -1,0 +1,92 @@
+{
+ "key": "1e4dfa9e6d9d31f3bfc33179245c184bc5953a99",
+ "tkey": "f409871e4ce000795691c5241f199487148b7cb4",
+ "words": [
+  {
+   "w": "Mientras,",
+   "start": 0.0,
+   "end": 0.546
+  },
+  {
+   "w": "la",
+   "start": 0.58,
+   "end": 0.662
+  },
+  {
+   "w": "picada:",
+   "start": 0.708,
+   "end": 1.324
+  },
+  {
+   "w": "un",
+   "start": 1.73,
+   "end": 1.892
+  },
+  {
+   "w": "majado",
+   "start": 1.95,
+   "end": 2.345
+  },
+  {
+   "w": "de",
+   "start": 2.403,
+   "end": 2.485
+  },
+  {
+   "w": "treinta",
+   "start": 2.543,
+   "end": 2.891
+  },
+  {
+   "w": "gramos",
+   "start": 2.926,
+   "end": 3.228
+  },
+  {
+   "w": "de",
+   "start": 3.286,
+   "end": 3.332
+  },
+  {
+   "w": "almendra",
+   "start": 3.367,
+   "end": 3.727
+  },
+  {
+   "w": "tostada,",
+   "start": 3.773,
+   "end": 4.458
+  },
+  {
+   "w": "dos",
+   "start": 4.865,
+   "end": 5.039
+  },
+  {
+   "w": "ajos,",
+   "start": 5.108,
+   "end": 5.503
+  },
+  {
+   "w": "pan",
+   "start": 5.561,
+   "end": 5.747
+  },
+  {
+   "w": "frito",
+   "start": 5.817,
+   "end": 6.2
+  },
+  {
+   "w": "y",
+   "start": 6.269,
+   "end": 6.316
+  },
+  {
+   "w": "perejil.",
+   "start": 6.374,
+   "end": 7.616
+  }
+ ],
+ "chars": 100
+}

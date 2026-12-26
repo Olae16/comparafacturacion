@@ -1,0 +1,529 @@
+{
+ "slug": "n31_suquet",
+ "extra": true,
+ "name": "Suquet de pescado",
+ "theme": "SQ",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -3,
+  "bpm": 96,
+  "timbre": "pluck",
+  "bells": 0.15,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "¿Por qué se te<br>*deshace el pescado?*",
+   "sub": "suquet de pescado",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "t": 0,
+     "dur": 3,
+     "gain": 0.18
+    },
+    {
+     "type": "clink",
+     "t": 0.2,
+     "gain": 0.22
+    },
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.0
+    },
+    {
+     "type": "whoosh",
+     "t": 1.35,
+     "gain": 0.3
+    }
+   ],
+   "vo": "¿Por qué se te deshace el pescado en el guiso? En este suquet queda entero."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El error",
+   "title": "Tratarlo<br>*como una patata*",
+   "titleSize": 100,
+   "illus": {
+    "type": "error"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.1,
+     "durFrac": 0.8,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "El error: tratar el pescado igual que la patata. Acaba hecho migas en el caldo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El suquet",
+   "title": "Guiso marinero<br>*de la costa catalana*",
+   "titleSize": 88,
+   "illus": {
+    "type": "barco"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    }
+   ],
+   "vo": "El suquet es un guiso marinero de la costa catalana."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El pescado",
+   "title": "Rape,<br>*que es firme*",
+   "titleSize": 100,
+   "illus": {
+    "type": "rape"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.6,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Para cuatro: ochocientos gramos de rape, en trozos grandes.",
+   "chips": [
+    [
+     "🐟",
+     "<span class='n'>4</span>&nbsp;personas · <span class='n'>800 g</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El sofrito",
+   "title": "Cebolla,<br>*ajo y tomate*",
+   "titleSize": 100,
+   "illus": {
+    "type": "sofrito"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.45,
+     "durFrac": 0.5,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Primero, el sofrito: una cebolla, dos ajos y dos tomates rallados, sin prisa, hasta que parezca una pasta.",
+   "chips": [
+    [
+     "🍅",
+     "<span class='n'>1</span>&nbsp;cebolla · <span class='n'>2</span>&nbsp;ajos · <span class='n'>2</span>&nbsp;tomates"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La patata",
+   "title": "Chascada,<br>*no cortada*",
+   "titleSize": 100,
+   "illus": {
+    "type": "patata"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "at": 0.35,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.5,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Cuatro patatas, chascadas: clavas el cuchillo y rompes. Sueltan almidón, y el caldo engorda solo.",
+   "chips": [
+    [
+     "🥔",
+     "<span class='n'>4</span>&nbsp;patatas medianas"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La patata",
+   "title": "<span class='n'>20 min</span><br>*ella sola*",
+   "titleSize": 100,
+   "illus": {
+    "type": "cocer"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.05,
+     "durFrac": 0.35,
+     "gain": 0.28
+    },
+    {
+     "type": "boil",
+     "at": 0.4,
+     "durFrac": 0.55,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Cubre con seiscientos mililitros de caldo de pescado, y veinte minutos a fuego suave. La patata, sola. Y aquí está la pista.",
+   "chips": [
+    [
+     "🥣",
+     "<span class='n'>600 ml</span>&nbsp;de caldo de pescado"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La picada",
+   "title": "Al mortero,<br>*y a majar*",
+   "titleSize": 100,
+   "illus": {
+    "type": "picada"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.55,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "at": 0.75,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "at": 0.88,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Mientras, la picada: un majado de treinta gramos de almendra tostada, dos ajos, pan frito y perejil.",
+   "chips": [
+    [
+     "🌰",
+     "<span class='n'>30 g</span>&nbsp;de almendra · <span class='n'>2</span>&nbsp;ajos"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La picada",
+   "title": "Espesa<br>*y da sabor*",
+   "titleSize": 108,
+   "illus": {
+    "type": "echar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.5,
+     "gain": 0.25
+    },
+    {
+     "type": "boil",
+     "at": 0.5,
+     "durFrac": 0.45,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Aclárala con un poco de caldo, y a la cazuela: espesa el guiso y le da sabor."
+  },
+  {
+   "type": "giro",
+   "title": "Y ahora sí:<br>*¿por qué se deshace?*",
+   "illus": {
+    "type": "giro"
+   },
+   "subs": false,
+   "minDur": 2.2,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y ahora sí: ¿por qué se deshace?"
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La respuesta",
+   "title": "<span class='n'>5 min</span><br>*y al final*",
+   "titleSize": 108,
+   "illus": {
+    "type": "pez"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.45,
+     "gain": 0.22
+    },
+    {
+     "type": "splash",
+     "at": 0.55,
+     "gain": 0.22
+    },
+    {
+     "type": "splash",
+     "at": 0.65,
+     "gain": 0.22
+    },
+    {
+     "type": "boil",
+     "at": 0.6,
+     "durFrac": 0.4,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Porque necesita mucho menos tiempo que la patata. El rape va al final, con la patata ya tierna: cinco minutos.",
+   "chips": [
+    [
+     "🐟",
+     "con la patata ya tierna"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Y sin cuchara",
+   "title": "Mueve la cazuela,<br>*no el pescado*",
+   "titleSize": 94,
+   "illus": {
+    "type": "vaiven"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "at": 0.5,
+     "gain": 0.22
+    },
+    {
+     "type": "whoosh",
+     "at": 0.65,
+     "gain": 0.22
+    },
+    {
+     "type": "whoosh",
+     "at": 0.8,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Y desde ahí, guarda la cuchara. Coge la cazuela por las asas y muévela en vaivén."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El punto",
+   "title": "Blanco<br>*y en lascas*",
+   "titleSize": 108,
+   "illus": {
+    "type": "punto"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.55,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Está cuando se ve blanco y se abre en lascas jugosas. Si te pasas, queda seco."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Antes de servir",
+   "title": "Reposo<br>*y perejil*",
+   "titleSize": 108,
+   "illus": {
+    "type": "reposo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Apaga el fuego, deja que repose unos minutos, y perejil por encima.",
+   "chips": [
+    [
+     "🌿",
+     "unos minutos, con el fuego apagado"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "cierre",
+   "title": "Suquet,<br>*y el pescado entero*",
+   "chip": [
+    "🔖",
+    "Guárdalo para Año Nuevo"
+   ],
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "t": 0,
+     "dur": 3,
+     "gain": 0.15
+    },
+    {
+     "type": "ding",
+     "at": 0.7,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Suquet, con el pescado entero, y pan para mojar. Guárdalo para Año Nuevo."
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "key": "aacee40f5e39f757df1c472eede160ea4d5f7228",
+ "tkey": "09bf8f61f343e9ba216b0e94bbfb2cca9b403cb1",
+ "words": [
+  {
+   "w": "Cuatro",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "w": "patatas,",
+   "start": 0.36,
+   "end": 0.975
+  },
+  {
+   "w": "chascadas:",
+   "start": 1.138,
+   "end": 1.892
+  },
+  {
+   "w": "clavas",
+   "start": 2.183,
+   "end": 2.496
+  },
+  {
+   "w": "el",
+   "start": 2.554,
+   "end": 2.601
+  },
+  {
+   "w": "cuchillo",
+   "start": 2.659,
+   "end": 3.123
+  },
+  {
+   "w": "y",
+   "start": 3.344,
+   "end": 3.425
+  },
+  {
+   "w": "rompes.",
+   "start": 3.506,
+   "end": 4.029
+  },
+  {
+   "w": "Sueltan",
+   "start": 4.319,
+   "end": 4.667
+  },
+  {
+   "w": "almidón,",
+   "start": 4.725,
+   "end": 5.213
+  },
+  {
+   "w": "y",
+   "start": 5.329,
+   "end": 5.387
+  },
+  {
+   "w": "el",
+   "start": 5.445,
+   "end": 5.526
+  },
+  {
+   "w": "caldo",
+   "start": 5.584,
+   "end": 5.817
+  },
+  {
+   "w": "engorda",
+   "start": 5.84,
+   "end": 6.177
+  },
+  {
+   "w": "solo.",
+   "start": 6.223,
+   "end": 7.152
+  }
+ ],
+ "chars": 97
+}

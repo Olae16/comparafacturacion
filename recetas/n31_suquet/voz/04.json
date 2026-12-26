@@ -1,0 +1,52 @@
+{
+ "key": "00c6636a000dab0cd6f5b5b4511fc9da93dfa249",
+ "tkey": "d5c7bfa55177d095485515a09c02eee54e69c005",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "cuatro:",
+   "start": 0.302,
+   "end": 0.813
+  },
+  {
+   "w": "ochocientos",
+   "start": 1.219,
+   "end": 1.834
+  },
+  {
+   "w": "gramos",
+   "start": 1.869,
+   "end": 2.171
+  },
+  {
+   "w": "de",
+   "start": 2.218,
+   "end": 2.276
+  },
+  {
+   "w": "rape,",
+   "start": 2.345,
+   "end": 2.763
+  },
+  {
+   "w": "en",
+   "start": 2.926,
+   "end": 3.065
+  },
+  {
+   "w": "trozos",
+   "start": 3.123,
+   "end": 3.437
+  },
+  {
+   "w": "grandes.",
+   "start": 3.471,
+   "end": 4.505
+  }
+ ],
+ "chars": 59
+}

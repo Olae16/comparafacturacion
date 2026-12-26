@@ -1,0 +1,67 @@
+{
+ "key": "196541b1d4053ca5ed37a0ca7114c20a8c0b2752",
+ "tkey": "6e6b070eb98eb60a382ebcd0c620a91a33c708a6",
+ "words": [
+  {
+   "w": "Apaga",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "w": "el",
+   "start": 0.36,
+   "end": 0.406
+  },
+  {
+   "w": "fuego,",
+   "start": 0.464,
+   "end": 0.987
+  },
+  {
+   "w": "deja",
+   "start": 1.207,
+   "end": 1.428
+  },
+  {
+   "w": "que",
+   "start": 1.474,
+   "end": 1.544
+  },
+  {
+   "w": "repose",
+   "start": 1.602,
+   "end": 1.916
+  },
+  {
+   "w": "unos",
+   "start": 1.962,
+   "end": 2.113
+  },
+  {
+   "w": "minutos,",
+   "start": 2.159,
+   "end": 2.752
+  },
+  {
+   "w": "y",
+   "start": 2.914,
+   "end": 2.995
+  },
+  {
+   "w": "perejil",
+   "start": 3.053,
+   "end": 3.39
+  },
+  {
+   "w": "por",
+   "start": 3.448,
+   "end": 3.553
+  },
+  {
+   "w": "encima.",
+   "start": 3.599,
+   "end": 4.365
+  }
+ ],
+ "chars": 67
+}
