@@ -74,7 +74,7 @@ static void strs(V p,H&h){ // hilos: del borde de la porción al borde del hueco
   Q q[]={{.10f,0,.020f,-.02f},{.24f,0,.034f,.03f},{.40f,0,.015f,-.03f},{.55f,0,.028f,.04f},{.72f,0,.018f,.0f},{.88f,0,.024f,.02f},{.18f,1,.022f,.02f},{.42f,1,.032f,-.03f},{.62f,1,.016f,.02f},{.80f,1,.024f,.03f}};
   for(auto&k:q){V a,b; if(k.side==0){a={x0+k.u*.88f,Y3-.04f,z0+.01f};b={x0+(k.u+k.du)*.88f,Y3-.01f,z0-.02f};}else{a={x0+.0f,Y3-.10f,z0+k.u*.8f+.06f};b={x0-.05f,Y3+.0f,z0+(k.u+k.du)*.8f+.12f};}
    L.push_back({a+off,b,k.r});}}
- for(auto&s:L){V pa=p-s.a,ba=s.b-s.a;F t=cl(dot(pa,ba)/dot(ba,ba));F sg=t*(1-t)*4;V c=s.a+ba*t;V bn=norm(ba);c=c+(v3(0,-1,0)+bn*bn.y)*(.07f*sg);F e=sqrtf(max(0.f,1-sg));F r=s.r*(.50f+1.5f*e*e*e)*mixf(1.f,.55f,cl(len(ba)-.9f)); if(strings<.999f)r=min(r,(max(strings*.5f-t,t-1+strings*.5f)+.03f)*.6f); F d=len(p-c)-r; U(h,d*.7f,HILO);}}
+ for(auto&s:L){V pa=p-s.a,ba=s.b-s.a;F t=cl(dot(pa,ba)/dot(ba,ba));F sg=t*(1-t)*4;V c=s.a+ba*t;V bn=norm(ba);c=c+(v3(0,-1,0)+bn*bn.y)*(.07f*sg);F e=sqrtf(max(0.f,1-sg));F r=s.r*(.52f+.75f*e*e*e)*mixf(1.f,.55f,cl(len(ba)-.9f)); if(strings<.999f)r=min(r,(max(strings*.5f-t,t-1+strings*.5f)+.03f)*.6f); F d=len(p-c)-r; U(h,d*.7f,HILO);}}
 static V slumpf(V p){ return p; }
 static void cubierta(V p,H&h){ } 
 static void spatula(V p,H&h){ // bajo la porción: hoja y mango a la derecha

@@ -7,7 +7,7 @@ io = lambda t: t*t*(3-2*t)
 L = lambda a, b, t: a+(b-a)*t
 HOOK = dict(scene=1, w=1240, h=1000, fov=34.2, ty=.85, tx=.30)
 PASO = dict(w=1080, h=760)
-FTE = dict(scene=1, fov=26, ty=.42, tx=0, **PASO)
+FTE = dict(scene=1, fov=29.7, ty=.42, tx=0, w=1240, h=760)
 SOF = dict(scene=3, fov=24, ty=.35, tx=.1, **PASO)
 def lift(u): return dict(HOOK, hole=1, slice=1, strings=1, spat=1, ox=.16, oy=round(L(.90, 1.34, u), 4), oz=.40)
 def sofrito(t):   # t en segundos de escena
@@ -23,7 +23,7 @@ S = {
  'mal': (45, lambda i: dict(scene=2, fov=23, ty=.25, slump=round(io(i/44), 3), wet=round(io(i/44)*1.0, 3), **PASO)),
  'capas': (4, lambda i: dict(FTE, stage=i)),
  'horno': (5, lambda i: dict(FTE, stage=4 if i == 0 else 5, dorado=[0, 0, .4, .75, 1][i])),
- 'reposo': (1, lambda i: dict(FTE, stage=5, az=22, el=31, fov=25)),
+ 'reposo': (1, lambda i: dict(FTE, stage=5, az=22, el=31, fov=28.6)),
  'patatas': (1, lambda i: dict(scene=4, potato=1, fov=24, ty=.5, **PASO)),
  'pure': (48, lambda i: dict(scene=4, spat=1, butter=round(max(0, 1-io(i/40) if i < 40 else 0)+.0, 3), ang=round(i/12*1.3, 3), fov=24, ty=.5, **PASO)),
  'sofrito': (87, lambda i: sofrito(i/12)),
