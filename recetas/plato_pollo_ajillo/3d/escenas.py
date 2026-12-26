@@ -99,7 +99,13 @@ def s_vino():
         k = seg(t, .4, 1.4); r = seg(t, 3.2, 2.4); cal.boil = .03 + .10 * seg(t, 1.6, .6); dz = -.35 + .45 * k - .25 * r; cal.anim(t); cal.o.location.z = dz; verter(J, ch, t, .45, 1.05, 3.6, 6.6); nivel(w, J.rotation_euler.y, .85 - .84 * seg(t, .5, 1.0)); q = caer(la, 1.5, -7.6, 2.75 + dz, t, 1.75, .45); la.rotation_euler = (.12 + (1 - q) * 1.5, -.1, .35 + (1 - q))
     return f, [round(.125 * i, 3) for i in range(18)] + [2.7, 3.4, 4.2, 5.1, 6.0]
 def s_tapar():
-    cazuela_p(); D = contenido(); g = poner(trozo('gordo', 3, 0, .085, 1.1), -.3, -4.4, 3.3, .1, 0, .15); G0 = tuple(g.location); A0 = tuple(D['ab'].g.location); J, w = vaso_v('#DDEEF4'); ch = chorro(mat('aguac', Base_Color=hexc('#DCEBF0'), Roughness=.03, Coat_Weight=.9, Transmission_Weight=.6, IOR=1.2)); f1 = esmalte('#1F5B57', 'tapam'); T = empty(); a = lathe('tapa', [(13.35, 0), (13.5, .25), (13.2, .6), (12.0, 1.7), (9.0, 3.0), (5.0, 3.8), (1.2, 4.1), (1.0, 4.5), (1.5, 5.0), (2.0, 5.4), (1.9, 5.95), (1.2, 6.2), (0, 6.25)], f1, 160, 1); a.parent = T; luz(); c = camera((0, -45, 40), (0, .2, 5.2), 36.8, 8, None); cal = D['cal']
+    # con la tapa puesta, los huesos no pueden asomar: los muslitos van más metidos y tumbados
+    L_ = [l if l[0] != 'muslito' or l[1] == 9 else (l[0], l[1], l[2] * .80, l[3] - .3, l[4] - .35, .1, -.03, l[7], l[8] * .92) for l in A_]
+    cazuela_p(); D = contenido(L_, verdes=False); g = poner(trozo('gordo', 3, 0, .085, 1.1), -.3, -4.4, 3.3, .1, 0, .15); G0 = tuple(g.location); A0 = tuple(D['ab'].g.location); J, w = vaso_v('#DDEEF4'); ch = chorro(mat('aguac', Base_Color=hexc('#DCEBF0'), Roughness=.03, Coat_Weight=.9, Transmission_Weight=.6, IOR=1.2)); f1 = esmalte('#1F5B57', 'tapam'); T = empty(); a = lathe('tapa', [(13.35, 0), (13.5, .25), (13.2, .6), (12.0, 1.7), (9.0, 3.0), (5.0, 3.8), (1.2, 4.1), (1.0, 4.5), (1.5, 5.0), (2.0, 5.4), (1.9, 5.95), (1.2, 6.2), (0, 6.25)], f1, 160, 1); a.parent = T; luz()
+    B_ = bpy.data.collections.new('sinTapa'); [B_.objects.link(o) for o in bpy.context.scene.objects if o.type == 'MESH' and o is not a]
+    for o in bpy.context.scene.objects:   # la tapa en el aire no oscurece la mesa
+        if o.type == 'LIGHT' and o.light_linking.receiver_collection and o.light_linking.receiver_collection.name.startswith('mesa'): o.light_linking.blocker_collection = B_
+    c = camera((0, -45, 40), (0, .2, 5.2), 36.8, 8, None); cal = D['cal']
     def f(t):
         cal.anim(t); verter(J, ch, t, .35, .6, 3.6, 6.6); nivel(w, J.rotation_euler.y, .45 - .44 * seg(t, .35, .6)); v_ = t > 2.5; g.location = FU if v_ else G0; D['ab'].g.location = A0 if v_ else FU; d = seg(t, 1.15, .55); s = seg(t, 3.55, .7); T.location = (0, 0, 5.45 + 19 * (1 - d) + 22 * s) if t > 1.1 and s < 1 else FU; D['ab'].abrir(1.0 * seg(t, 3.9, 1.1) if t > 3.4 else 0)
     return f, [round(.125 * i, 3) for i in range(15)] + [2.5, 3.5] + [round(3.6 + .14 * i, 3) for i in range(10)] + [5.3, 5.6]
@@ -108,7 +114,7 @@ def s_cierre():
     def f(t):
         cal.anim(t)
         for o, p, t0 in P0: caer(o, *p, t, t0, .38, 9)
-        k = seg(t, 1.45, .8); w = max(0, t - 2.2); q = seg(t, 3.0, .7); poner(b, 5.6 + 9 * (1 - k) - .5 * math.sin(w * 2.6) * (w < 1.2), -6.6 - 1 * (1 - k), 5.7 + 6.5 * (1 - k) + 1.0 * q, 1.2, .22, -.35)
+        k = seg(t, 1.45, .8); w = max(0, t - 2.2); q = seg(t, 3.0, .7); poner(b, 5.6 + 17 * (1 - k) - .5 * math.sin(w * 2.6) * (w < 1.2), -6.6 - 1 * (1 - k), 5.7 + 6.5 * (1 - k) + 1.0 * q, 1.2, .22, -.35)
     return f, [round(.11 * i, 3) for i in range(12)] + [round(1.45 + .14 * i, 3) for i in range(7)] + [2.8, 3.2, 3.6, 4.4, 5.3, 6.3]
 if __name__ == '__main__':
     n, d, pct, spp = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4]); os.makedirs(d, exist_ok=True); reset(pct=pct, spp=spp); mundo(); fondo_p(); f, ts = globals()['s_' + n]()

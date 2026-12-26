@@ -6,10 +6,10 @@ const CIF = { ocho: '8', cinco: '5', quince: '15' };
 R.scenes.forEach(s => (s.words || []).forEach((w, i, W) => { const sig = (W[i + 1] || {}).w || '', o = w.w; w.w = /^una?$/i.test(o) && /^(kilo|vaso|hoja)/i.test(sig) ? '1' : o.replace(/^[a-záéíóú]+/i, m => CIF[m.toLowerCase()] || m); }));
 
 const DIR = '../plato_pollo_ajillo/build/clips/';
-const SEQ = /*SEQ*/{"ajo": 45, "heroe": 12}/*SEQ*/;
+const SEQ = /*SEQ*/{"ajo": 238, "cierre": 190, "detalle": 136, "dorar": 163, "heroe": 46, "quemado": 163, "secar": 169, "tapar": 169, "vino": 181}/*SEQ*/;
 const load = n => { const k = SEQ[n]; if (!k) return []; if (!load[n]) load[n] = [...Array(k)].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); return load[n]; };
 Object.keys(SEQ).forEach(load);
-const BAJA = { quemado: 40, secar: 40, dorar: 40, ajo: 40, vino: 60, tapar: 60, cierre: 0 };   // píxeles que baja la imagen para que nada roce la píldora
+const BAJA = { quemado: 40, secar: 0, dorar: 40, ajo: 40, vino: 34, tapar: 34, cierre: 0 };   // píxeles que baja la imagen para que nada roce la píldora
 const LENTO = {}, LIMPIO = { secar: 'quemado', dorar: 'quemado', ajo: 'quemado', vino: 'quemado', tapar: 'quemado' };
 function video(box) {
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); let last = null;
