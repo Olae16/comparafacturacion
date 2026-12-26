@@ -3,7 +3,7 @@ Los movimientos lentos se interpolan con compensación; caídas y chorros van a 
 import glob, os, re, shutil, subprocess, sys, json
 from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); S, C = H + '/build/seq', H + '/build/clips'
-INTERP = {'truco', 'porcion', 'cortar', 'aterriza', 'cierre'}; UP = 'scale=1080:1920:flags=lanczos,unsharp=5:5:0.35:5:5:0'
+INTERP = {'porcion', 'cortar', 'aterriza', 'cierre'}; UP = 'scale=1080:1920:flags=lanczos,unsharp=5:5:0.35:5:5:0'
 TOP = {'cazo': (612, 690)}        # el chorro nace por debajo del rótulo: la franja de arriba se toma del primer fotograma
 SRC = {'cortar': ('porcion', 10, 99), 'porcion': ('porcion', 0, 9)}
 def one(n):

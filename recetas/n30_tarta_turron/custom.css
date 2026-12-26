@@ -5,9 +5,9 @@
 .TT .badge{display:inline-block;background:#FFC76B;color:#0B2636;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
 .TT .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 4px 24px rgba(3,20,32,.6)}
 .TT .title em{font-style:italic;font-weight:700;color:#FFC76B}
-.TT .chip,.TT .etq span{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#0E2A3D;border:2px solid rgba(255,199,107,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
-.TT .etq span{display:inline-block;font-size:36px;padding:12px 24px;box-shadow:0 6px 20px rgba(3,20,32,.4)}
-.TT .etq.grande span{font-size:40px;padding:14px 28px}
+.TT .chip,.TT .etq>span{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#0E2A3D;border:2px solid rgba(255,199,107,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
+.TT .etq>span{display:inline-block;font-size:36px;padding:12px 24px;box-shadow:0 6px 20px rgba(3,20,32,.4)}
+.TT .etq.grande>span{font-size:38px;padding:9px 26px}
 .TT #subs span.box{background:rgba(7,26,39,.93);color:#FFF6E6}.TT #subs b.on{color:#FFC76B}
 .TT .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#0B2636;background:#FFF6E6;padding:9px 18px;border-radius:999px}
 .TT .title.hk{font-size:108px;line-height:1.0}

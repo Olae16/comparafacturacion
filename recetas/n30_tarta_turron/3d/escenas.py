@@ -50,6 +50,9 @@ def varillas(m):
         for q, (x, z) in zip(s.points, pts): q.co = (x * math.cos(a), x * math.sin(a), z, 1)
         s.use_endpoint_u = True; s.order_u = 4; o = bpy.data.objects.new('v', c); bpy.context.collection.objects.link(o); c.materials.append(m); o.parent = e
     lathe('mg', [(0, 7.4), (.5, 7.4), (.6, 7.8), (.72, 8.4), (.78, 9.4), (.72, 10.6), (.5, 11.2), (0, 11.3)], mat('mango', Base_Color='#8E5A2C', Roughness=.45), 48, 1).parent = e; return e
+def mano(v, W, wa, fuera=0):
+    """varillas llevadas por la mano: el mango siempre hacia la derecha y bajo (nunca llega al título); entran por la derecha"""
+    v.scale = (.85,) * 3; v.location = (W[0] + fuera * 1.3, W[1], 5.7 + fuera * .35); v.rotation_euler = (0, math.radians(40 + 5 * math.cos(wa)), math.radians(-14 + 6 * math.sin(wa)))
 def chorro(m, name='chorro'):
     o = lathe(name, [(0, 1), (.9, 1), (.95, .8), (1, .5), (.95, .25), (1.1, .08), (1.5, 0)], m, 40, 1); return o   # se escala: x,y = grosor; z = largo
 def vaso_medida(R, H, loc):
@@ -93,21 +96,21 @@ def cierre():
     def pose(t): e.rotation_euler = (0, 0, math.radians(-16 + 26 * t / 3.3))
     return rango(0, 3.3, 8), pose
 def truco():
-    set_basico(c=(0, 0, 7)); K = Kit(); cazo_obj(); L = crema_liquida(); q = Liquido(8.86, L); v = varillas(metal('#E8E9EA', .15, 'alambre')); cam((0, -48, 44), (.9, 0, 5.2), 53, foc=(0, -3, 7)); rnd = random.Random(4)
+    set_basico(c=(0, 0, 7)); K = Kit(); cazo_obj(); L = crema_liquida(); q = Liquido(8.86, L); v = varillas(metal('#E8E9EA', .15, 'alambre')); cam((0, -48, 44), (.9, 0, 5.2), 50, .027, foc=(0, -3, 7)); rnd = random.Random(4)
     B = [(inst(K.C[i % 6], (0, 0, 0)), rnd.uniform(2.2, 7.4), i * 2 * math.pi / 11 + rnd.uniform(-.2, .2), rnd.uniform(1.0, 1.5), rnd.uniform(.0, 1.), rnd.uniform(0, 6)) for i in range(11)]
     def pose(t):
-        setk(L, .12 + .88 * ease((t - .5) / 4.2)); wa = -1.2 + t * 4.4; W = (3.5 * math.cos(wa), 3.2 * math.sin(wa)); q.set(6.9, t * 1.9, .05, t, W); v.location = (*W, 5.6); v.rotation_euler = (math.radians(14) * math.cos(wa * .5), math.radians(20), wa)
+        setk(L, .12 + .88 * ease((t - .5) / 4.2)); wa = -1.2 + t * 4.4; W = (.2 + 3.2 * math.cos(wa), -1.6 + 2.2 * math.sin(wa)); q.set(6.9, t * 1.9, .05, t, W); mano(v, W, wa)
         for o, r, a, s, d, h in B:
             k = 1 - ease((t - 1.6 - d * 1.2) / 2.6); fall = 4.5 * (1 - cl((t + .55 - d * .9) / .35)); aa = a + t * 1.15 * (1.5 - r / 9); o.location = (r * math.cos(aa), r * math.sin(aa), 6.95 + fall + .05 * math.sin(t * 6 + a) - .5 * (1 - k)); o.scale = [s * max(k, .001)] * 3; o.rotation_euler = (h * .1, .2 * math.sin(t * 3 + h), h + t)
-    return rango(0, 6.7, 10), pose
+    return rango(0, 6.7, 15), pose
 def hervir():
-    set_basico(c=(0, 0, 7)); K = Kit(); cazo_obj(); L = crema_liquida(); setk(L, 1.); q = Liquido(8.86, L); v = varillas(metal('#E8E9EA', .15, 'alambre')); cam((0, -48, 44), (.9, 0, 5.2), 53, foc=(0, -3, 7)); rnd = random.Random(6)
+    set_basico(c=(0, 0, 7)); K = Kit(); cazo_obj(); L = crema_liquida(); setk(L, 1.); q = Liquido(8.86, L); v = varillas(metal('#E8E9EA', .15, 'alambre')); cam((0, -48, 44), (.9, 0, 5.2), 50, .027, foc=(0, -3, 7)); rnd = random.Random(6)
     bpy.ops.mesh.primitive_uv_sphere_add(segments=28, ring_count=14, radius=1); b0 = smooth(bpy.context.object); bm_ = mat('burbuja', Base_Color='#D9AC68', Roughness=.12, Subsurface_Weight=.4, Subsurface_Scale=.3, Coat_Weight=.7, Coat_Roughness=.05); b0.data.materials.append(bm_); b0.location.z = -60
     B = [(inst(b0.data, (0, 0, -60)), 7.5 * math.sqrt(rnd.random()), rnd.uniform(0, 6.28), rnd.uniform(.35, 1.05), rnd.random(), rnd.uniform(1.3, 2.4)) for _ in range(95)]
     MK = leche_mat(); vs = empty('vs'); g = lathe('taza', [(0, .1), (1.7, .1), (1.85, 0), (2.1, .1), (2.4, .7), (2.62, 2), (2.7, 7.3), (2.62, 7.5), (2.5, 7.4), (2.36, 2), (1.8, .9), (0, .8)], porcelana('#F4F6F5'), 96, 1); g.parent = vs; g2 = lathe('cerco', [(2.68, 6.5), (2.73, 6.5), (2.74, 6.85), (2.69, 6.85), (2.68, 6.5)], mat('azul', Base_Color='#1F5E86', Roughness=.2), 96, 0); g2.parent = vs; li = nivel(MK); ch = chorro(MK)
     def pose(t):
-        calor = .35 + .65 * max(1 - ease((t - 1.0) / .6), ease((t - 2.1) / .9)); e = ease((t - 1.45) / .5); wa = -1.9 + max(0, t - 1.45) * 5.; W = (3.2 * math.cos(wa), 3. * math.sin(wa)) if t > 1.45 else None
-        q.set(6.9, t * 1.2, .05 + .12 * calor, t * 1.4, W if e > .6 else None); v.location = ((*W, 5.6 + 14 * (1 - e)) if W else (0, 0, -80)); v.rotation_euler = (0, math.radians(20), wa)
+        calor = .35 + .65 * max(1 - ease((t - 1.0) / .6), ease((t - 2.1) / .9)); e = ease((t - 1.45) / .5); wa = -1.9 + max(0, t - 1.45) * 5.; W = (.2 + 3.2 * math.cos(wa), -1.6 + 2.2 * math.sin(wa)) if t > 1.45 else None
+        q.set(6.9, t * 1.2, .05 + .12 * calor, t * 1.4, W if e > .6 else None); mano(v, W, wa, 16 * (1 - e)) if W else setattr(v, 'location', (0, 0, -80))
         for o, r, a, s, ph, f in B:
             u = (t * f + ph) % 1; g_ = s * calor * (math.sin(min(u / .8, 1) * math.pi / 2) if u < .86 else 0); o.location = (r * math.cos(a + t * .3), r * math.sin(a + t * .3), 6.9 + g_ * .05); o.scale = (max(g_, .001), max(g_, .001), max(g_ * .7, .001))
         # la leche con la cuajada cae desde el vaso
