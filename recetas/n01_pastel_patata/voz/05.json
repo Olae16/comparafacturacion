@@ -1,0 +1,67 @@
+{
+ "key": "5b5110c9b021825ec7e698a4d1c06f6e119ae24d",
+ "tkey": "bc5460f2e69b256f93ebc4b88c8752176df6506c",
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "kilo",
+   "start": 0.232,
+   "end": 0.418
+  },
+  {
+   "w": "de",
+   "start": 0.464,
+   "end": 0.522
+  },
+  {
+   "w": "patatas",
+   "start": 0.557,
+   "end": 0.906
+  },
+  {
+   "w": "cocidas,",
+   "start": 0.964,
+   "end": 1.556
+  },
+  {
+   "w": "mantequilla",
+   "start": 1.614,
+   "end": 2.218
+  },
+  {
+   "w": "y",
+   "start": 2.334,
+   "end": 2.392
+  },
+  {
+   "w": "poca",
+   "start": 2.496,
+   "end": 2.775
+  },
+  {
+   "w": "leche",
+   "start": 2.821,
+   "end": 3.019
+  },
+  {
+   "w": "caliente:",
+   "start": 3.053,
+   "end": 3.529
+  },
+  {
+   "w": "puré",
+   "start": 3.587,
+   "end": 3.878
+  },
+  {
+   "w": "espeso.",
+   "start": 3.901,
+   "end": 5.341
+  }
+ ],
+ "chars": 75
+}

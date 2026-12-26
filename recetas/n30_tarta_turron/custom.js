@@ -5,7 +5,7 @@ const f1 = n => (+n).toFixed(1), f3 = n => (+n).toFixed(3);
 const CIF = [[['ciento', 'cincuenta', 'gramos'], '150 g'], [['setenta', 'y', 'cinco', 'gramos'], '75 g'], [['doscientos', 'cincuenta', 'gramos'], '250 g'], [['trescientos', 'mililitros'], '300 ml'], [['doscientos', 'mililitros'], '200 ml'], [['cuatro', 'horas'], '4 horas'], [['un', 'sobre'], '1 sobre']];
 R.scenes.forEach(s => { s.vw = s.words || []; const o = []; for (let i = 0; i < s.vw.length;) { const c = CIF.find(([k]) => k.every((x, j) => s.vw[i + j] && s.vw[i + j].w.toLowerCase() === x)); if (c) { o.push({ w: c[1].replace(' ', '\u00a0'), start: s.vw[i].start, end: s.vw[i + c[0].length - 1].end }); i += c[0].length; } else o.push(s.vw[i++]); } s.words = o; if (s.illus) s.illus.scene = s; });
 const at = (s, re, n = 0) => { const w = s.vw.filter(w => re.test(w.w))[n]; return w ? w.start - s.start : 1e9; };
-const DIR = '../n30_tarta_turron/build/clips/', SEQ = /*SEQ*/{"aplastar": 63, "aterriza": 106, "base": 157, "cazo": 247, "cierre": 99, "cortar": 31, "cuajada": 153, "hervir": 121, "lluvia": 53, "molde_v": 69, "nevera": 1, "porcion": 49, "truco": 202}/*SEQ*/, IM = {};
+const DIR = '../n30_tarta_turron/build/clips/', SEQ = /*SEQ*/{"aplastar": 63, "aterriza": 106, "base": 157, "cazo": 247, "cierre": 99, "cortar": 31, "cuajada": 153, "hervir": 133, "lluvia": 53, "molde_v": 69, "nevera": 1, "porcion": 49, "truco": 201}/*SEQ*/, IM = {};
 Object.keys(SEQ).forEach(n => { IM[n] = [...Array(SEQ[n])].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); });
 function video(box) {
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; let last = '';
@@ -17,13 +17,13 @@ const vapor = (g, xs, y, h) => { const q = mk('g', { filter: 'url(#fb)' }, g), P
 const under = box => box.parentNode.insertBefore(box, box.parentNode.firstChild);
 const lento = (lt, D) => 1 + .02 * lt / D;      // en los pasos la imagen nunca se queda del todo quieta
 const simple = (...tr) => (box, o) => { under(box); const v = video(box), s = o.scene; return (lt, D, t) => { let n = tr[0][0], t0 = 0; tr.forEach(([m, f]) => { const c = f ? f(s) : 0; if (lt >= c) { n = m; t0 = c; } }); v(n, lt - t0, lento(lt, D)); }; };
-ILL.gancho = box => { under(box); const v = video(box); return lt => lt < 1.5 ? v('porcion', lt) : v('aterriza', lt - 1.5 + .2); };   // sin acercamiento de cámara
+ILL.gancho = box => { under(box); const v = video(box); return lt => lt < .92 ? v('porcion', lt * 1.6) : lt < 1.95 ? v('aterriza', lt - .92 + .2) : lt < 3.2 ? v('lluvia', lt - 1.95 + .25) : v('cierre', lt - 3.2 + 1.2); };   // sin acercamiento de cámara
 ILL.base = simple(['base'], ['aplastar', s => at(s, /^aplasta/i) - .08]);
 ILL.cuajada = simple(['cuajada']);
 ILL.almendra = simple(['lluvia'], ['cortar', s => at(s, /^cortar/i) - .3]);
 ILL.cierre = box => { under(box); const v = video(box); return lt => v('cierre', lt); };
 ILL.truco = box => { under(box); const v = video(box), u = vapor(over(box), [330, 520, 690], 860, 200); return (lt, D, t) => { v('truco', lt, lento(lt, D)); u(t); }; };
-ILL.hervir = box => { under(box); const v = video(box), u = vapor(over(box), [300, 500, 700], 850, 200); return (lt, D, t) => { v('hervir', lt, lento(lt, D)); u(t, 1.5); }; };
+ILL.hervir = (box, o) => { under(box); const c = at(o.scene, /^vuelva/i), E = div('a c etq', `<span>${o.scene.etq[0]}</span>`, 'top:560px', box), v = video(box), u = vapor(over(box), [300, 500, 700], 850, 200); return (lt, D, t) => { v('hervir', lt, lento(lt, D)); u(t, 1.5); const k = p(lt, c, .35); E.style.opacity = k ? 1 : 0; E.style.transform = `scale(${f3(Math.max(.01, eBack(k)))})`; }; };
 ILL.cazo = (box, o) => { under(box); const v = video(box), s = o.scene, T = [at(s, /^doscientos/i), at(s, /^trescientos/i), at(s, /^doscientos/i, 1)], pos = [[540, 540], [318, 960], [752, 960]];
   const E = s.etq.map((h, i) => div('a etq' + (i ? '' : ' grande'), h, `left:${pos[i][0] - 300}px;width:600px;top:${pos[i][1]}px;text-align:center`, box)); E.forEach(e => { e.innerHTML = `<span>${e.innerHTML}</span>`; });
   return (lt, D) => { v('cazo', lt, lento(lt, D), 22); E.forEach((e, i) => { const k = p(lt, T[i] - .1, .35); e.style.opacity = k ? 1 : 0; e.style.transform = `scale(${f3(Math.max(.01, eBack(k)))})`; }); }; };

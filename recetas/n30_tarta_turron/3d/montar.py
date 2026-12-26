@@ -28,7 +28,7 @@ def one(n):
     for j in range(N): out[j] = out[j] or out[j - 1]
     for j, f in enumerate(out): os.symlink(f, f'{w}/{j + 1:04d}.png')
     vf = ['-vf', UP]
-    if n in TOP: y0, y1 = TOP[n]; vf = ['-loop', '1', '-i', fs[0], '-filter_complex', f"[0:v]{UP},format=gbrp[a];[1:v]{UP},format=gbrap,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='255*clip(({y1}-Y)/{y1 - y0},0,1)'[b];[a][b]overlay=shortest=1:format=gbrp"]
+    if n in TOP: y0, y1 = TOP[n]; vf = ['-loop', '1', '-i', fs[-1 if n == 'base' else 0], '-filter_complex', f"[0:v]{UP},format=gbrp[a];[1:v]{UP},format=gbrap,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='255*clip(({y1}-Y)/{y1 - y0},0,1)'[b];[a][b]overlay=shortest=1:format=gbrp"]
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-framerate', '30', '-i', f'{w}/%04d.png', *vf, '-q:v', '2', f'{d}/%04d.jpg'], check=True); shutil.rmtree(w); return n, N
 names = sys.argv[1:] or ['porcion', 'cortar', 'aterriza', 'cierre', 'truco', 'base', 'aplastar', 'cazo', 'cuajada', 'hervir', 'molde_v', 'nevera', 'lluvia']
 with ThreadPoolExecutor(3) as ex: print(dict(ex.map(one, names)))

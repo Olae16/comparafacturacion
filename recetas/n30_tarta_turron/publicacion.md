@@ -24,7 +24,7 @@
 
 📌 ¿Por qué en caliente? El turrón blando se deshace en la leche y la nata, y la crema queda sin grumos. Si ves alguno, pásale la batidora antes de echar la cuajada.
 📌 La cuajada, siempre disuelta en frío: así no hace grumos. Mira también las indicaciones de tu sobre.
-📌 No lleva azúcar añadido: el turrón ya endulza.
+📌 No hace falta echar azúcar: el turrón ya endulza.
 📌 Si te queda menos turrón, haz la mitad de todo en un molde más pequeño.
 
 ⚠️ Lleva almendra, leche y gluten (por la galleta). Revisa las etiquetas del turrón y de la cuajada.

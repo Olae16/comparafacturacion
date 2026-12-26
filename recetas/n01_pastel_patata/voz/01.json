@@ -1,0 +1,77 @@
+{
+ "key": "3bb0d9419d227b6cb9d3d9767c2caf2a3d94ed76",
+ "tkey": "fe9634a0b4f0efc46f4c2d7ae442ee5afe0fd72c",
+ "words": [
+  {
+   "w": "Pastel",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "de",
+   "start": 0.43,
+   "end": 0.488
+  },
+  {
+   "w": "patata",
+   "start": 0.534,
+   "end": 0.894
+  },
+  {
+   "w": "gratinado,",
+   "start": 0.929,
+   "end": 1.498
+  },
+  {
+   "w": "con",
+   "start": 1.556,
+   "end": 1.683
+  },
+  {
+   "w": "una",
+   "start": 1.73,
+   "end": 1.846
+  },
+  {
+   "w": "porción",
+   "start": 1.892,
+   "end": 2.218
+  },
+  {
+   "w": "que",
+   "start": 2.276,
+   "end": 2.345
+  },
+  {
+   "w": "sale",
+   "start": 2.392,
+   "end": 2.577
+  },
+  {
+   "w": "entera",
+   "start": 2.601,
+   "end": 2.926
+  },
+  {
+   "w": "y",
+   "start": 2.961,
+   "end": 2.984
+  },
+  {
+   "w": "no",
+   "start": 3.042,
+   "end": 3.158
+  },
+  {
+   "w": "se",
+   "start": 3.216,
+   "end": 3.297
+  },
+  {
+   "w": "desmorona.",
+   "start": 3.344,
+   "end": 4.226
+  }
+ ],
+ "chars": 78
+}
