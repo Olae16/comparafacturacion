@@ -1,0 +1,82 @@
+{
+ "key": "55877cff3872e5ef215a4cabe89221944316708d",
+ "tkey": "012d90302a9830a97db2440fdd0e5530cff5dc0e",
+ "words": [
+  {
+   "w": "Remueve,",
+   "start": 0.0,
+   "end": 0.592
+  },
+  {
+   "w": "y",
+   "start": 0.755,
+   "end": 0.859
+  },
+  {
+   "w": "rápido,",
+   "start": 0.998,
+   "end": 1.591
+  },
+  {
+   "w": "un",
+   "start": 1.73,
+   "end": 1.834
+  },
+  {
+   "w": "litro",
+   "start": 1.881,
+   "end": 2.159
+  },
+  {
+   "w": "y",
+   "start": 2.183,
+   "end": 2.206
+  },
+  {
+   "w": "medio",
+   "start": 2.252,
+   "end": 2.508
+  },
+  {
+   "w": "de",
+   "start": 2.554,
+   "end": 2.612
+  },
+  {
+   "w": "caldo",
+   "start": 2.659,
+   "end": 2.914
+  },
+  {
+   "w": "caliente.",
+   "start": 2.961,
+   "end": 3.611
+  },
+  {
+   "w": "Veinte",
+   "start": 3.796,
+   "end": 4.087
+  },
+  {
+   "w": "minutos",
+   "start": 4.133,
+   "end": 4.586
+  },
+  {
+   "w": "a",
+   "start": 4.667,
+   "end": 4.69
+  },
+  {
+   "w": "fuego",
+   "start": 4.748,
+   "end": 5.004
+  },
+  {
+   "w": "suave.",
+   "start": 5.062,
+   "end": 5.851
+  }
+ ],
+ "chars": 84
+}

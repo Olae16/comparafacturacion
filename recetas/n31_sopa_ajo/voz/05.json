@@ -1,0 +1,72 @@
+{
+ "key": "2af0cece86a748a46bf85ab222cf4618143eba77",
+ "tkey": "673349ae76e503d4d3e7389c336001e4c3ded537",
+ "words": [
+  {
+   "w": "Aparta",
+   "start": 0.0,
+   "end": 0.395
+  },
+  {
+   "w": "la",
+   "start": 0.441,
+   "end": 0.499
+  },
+  {
+   "w": "cazuela",
+   "start": 0.546,
+   "end": 0.859
+  },
+  {
+   "w": "del",
+   "start": 0.894,
+   "end": 0.998
+  },
+  {
+   "w": "fuego,",
+   "start": 1.057,
+   "end": 1.533
+  },
+  {
+   "w": "porque",
+   "start": 1.614,
+   "end": 1.881
+  },
+  {
+   "w": "el",
+   "start": 1.904,
+   "end": 1.962
+  },
+  {
+   "w": "pimentón",
+   "start": 2.02,
+   "end": 2.496
+  },
+  {
+   "w": "se",
+   "start": 2.554,
+   "end": 2.647
+  },
+  {
+   "w": "quema",
+   "start": 2.705,
+   "end": 2.914
+  },
+  {
+   "w": "enseguida:",
+   "start": 2.937,
+   "end": 3.506
+  },
+  {
+   "w": "dos",
+   "start": 3.727,
+   "end": 3.878
+  },
+  {
+   "w": "cucharaditas.",
+   "start": 3.936,
+   "end": 5.341
+  }
+ ],
+ "chars": 85
+}
