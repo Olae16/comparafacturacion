@@ -2,7 +2,7 @@ import json
 n=lambda x:f"<span class='n'>{x}</span>"
 w=lambda g=.35:{"type":"whoosh","t":0,"gain":g}
 S=[
-{"type":"gancho","badge":"Recetas de Navidad","title":"Tarta de turrón<br>*sin horno*","sub":"con el turrón que sobra","illus":{"type":"gancho"},"subs":False,"sfx":[{"type":"clink","t":.1,"gain":.25},{"type":"whoosh","t":1.5,"gain":.3}],
+{"type":"gancho","badge":"Recetas de Navidad","title":"Tarta de turrón<br>*sin horno*","sub":"con el turrón que sobra","illus":{"type":"gancho"},"subs":False,"sfx":[{"type":"clink","t":.1,"gain":.25},{"type":"whoosh","t":.85,"gain":.3},{"type":"crunch","t":2.2,"gain":.25},{"type":"whoosh","t":3.1,"gain":.2}],
  "vo":"¿Te ha sobrado turrón? Haz esta tarta: sin horno y muy cremosa."},
 {"type":"step","trick":True,"badge":"El truco","title":"Turrón deshecho,<br>*cero grumos*","titleSize":100,"illus":{"type":"truco"},"chips":[["🥄","en caliente y removiendo"]],"chipsTop":560,"sfx":[w(),{"type":"pop","at":.2,"gain":.25},{"type":"ding","at":.9,"gain":.25}],
  "vo":"El truco para que no queden grumos: deshacer el turrón en leche y nata calientes, sin parar de remover."},
@@ -13,7 +13,7 @@ S=[
  "vo":"Al cazo: doscientos cincuenta gramos de turrón blando, el de almendra, trescientos mililitros de nata y doscientos mililitros de leche."},
 {"type":"step","trick":True,"badge":"La cuajada","title":"Disuélvela<br>*en leche fría*","titleSize":106,"illus":{"type":"cuajada"},"chips":[["🥛",f"<span>{n(1)} sobre · un poco de esa leche</span>"]],"chipsTop":560,"sfx":[w(),{"type":"clink","at":.55,"gain":.25},{"type":"clink","at":.75,"gain":.2}],
  "vo":"Guarda un poco de esa leche, fría, y disuelve en ella un sobre de cuajada."},
-{"type":"step","trick":True,"badge":"El punto","title":"Que vuelva<br>*a hervir*","titleSize":112,"illus":{"type":"hervir"},"chips":[["♨️","y fuera del fuego"]],"chipsTop":560,"sfx":[w(),{"type":"boil","t":.1,"durFrac":.95,"gain":.3},{"type":"pour","at":.2,"dur":1.0,"gain":.25}],
+{"type":"step","trick":True,"badge":"El punto","title":"Que vuelva<br>*a hervir*","titleSize":112,"illus":{"type":"hervir"},"etq":["♨️ y fuera del fuego"],"sfx":[w(),{"type":"boil","t":.1,"durFrac":.95,"gain":.3},{"type":"pour","at":.2,"dur":1.0,"gain":.25}],
  "vo":"Cuando hierva, échala y remueve hasta que vuelva a hervir."},
 {"type":"step","trick":True,"badge":"A la nevera","title":f"{n(4)} horas<br>*y cuaja sola*","titleSize":108,"illus":{"type":"molde"},"etq":["❄️ templada antes de entrar"],"sfx":[w(),{"type":"pour","t":.1,"dur":1.6,"gain":.28},{"type":"ding","at":.85,"gain":.25}],
  "vo":"Viértelo en el molde, déjalo templar y cuatro horas a la nevera."},
