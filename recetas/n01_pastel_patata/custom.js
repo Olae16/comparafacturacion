@@ -32,9 +32,9 @@ const levanta = (D, u, z) => { D('fuente', 0, z); D('fuente', 1, { ...z, a: u })
 ILL.gancho = (box, o) => {
   under(box); const D = lienzo(box), u = vapor(capa(box), [560, 700, 830], 800, 160), c1 = at(o, /^con$/i) - .02, c2 = at(o, /^y$/i) - .02;
   return (lt, Dur, t) => { D.clear();
-    if (lt < c1) { const k = lt / c1, v = lerp(.34, 1, eInOut(clamp(.12 + .88 * k)));  levanta(D, v, { x: HX, y: 520, s: lerp(.93, 1.05, eInOut(clamp(.1 + .9 * k))), cx: 600, cy: 1010 }); u(t, 1, 0, lerp(30, -60, v)); }
-    else if (lt < c2) { D('plato', (lt - c1) * 30, { y: 570, s: lerp(.92, .97, (lt - c1) / (c2 - c1)), cy: 1050 }); u(t, .9, -60, 0); }
-    else { D('macro', 0, { x: -110, y: 470, s: lerp(.80, .86, eOut(p(lt, c2, 1.5))), cx: 540, cy: 1000 }); D.fade(1600, 1740); u(t, .9, -60, -20); }
+    if (lt < c1) { const k = lt / c1, v = lerp(.34, 1, eInOut(clamp(.12 + .88 * k)));  levanta(D, v, { x: HX, y: 520, s: lerp(.93, 1.05, eInOut(clamp(.1 + .9 * k))), cx: 600, cy: 1010 }); D.fade(1440, 1480); u(t, 1, 0, lerp(30, -60, v)); }
+    else if (lt < c2) { D('plato', (lt - c1) * 30, { y: 570, s: lerp(.92, .97, (lt - c1) / (c2 - c1)), cy: 1050 }); D.fade(1478, 1524); u(t, .9, -60, 0); }
+    else { D('macro', 0, { x: -110, y: 470, s: lerp(.835, .87, eOut(p(lt, c2, 1.5))), cx: 540, cy: 1000 }); D.fade(1600, 1740); u(t, .9, -60, -20); }
   };
 };
 ILL.mal = (box, o) => {
@@ -47,9 +47,9 @@ const seq = (n, v, fn) => (box, o) => { under(box); const D = lienzo(box), u = v
 ILL.sofrito = seq('sofrito', lt => .8);
 ILL.reducir = seq('reducir', lt => 1.3);
 ILL.pure = (box, o) => { under(box); const D = lienzo(box), u = vapor(capa(box), [430, 560, 690], 860, 170), c = at(o, /^mantequilla/i) - .15;
-  return (lt, Dur, t) => { D.clear(); const z = { y: 655, s: lerp(1, 1.04, lt / Dur) }, k = p(lt, c, .22); if (k < 1) D('patatas', 0, z); D('pure', (lt - c) * 12, { ...z, a: k }); D.fade(1385, 1425); u(t, 1); }; };
+  return (lt, Dur, t) => { D.clear(); const z = { y: 672, s: lerp(.95, .98, lt / Dur) }, k = p(lt, c, .22); if (k < 1) D('patatas', 0, z); D('pure', (lt - c) * 12, { ...z, a: k }); D.fade(1370, 1410); u(t, 1); }; };
 ILL.montaje = (box, o) => { under(box); const D = lienzo(box), T = [at(o, /^capa/i) - .1, at(o, /^carne/i) - .1, at(o, /^otra/i) - .05];
-  return (lt, Dur) => { D.clear(); const z = { x: HX, y: 655, s: lerp(.93, .97, lt / Dur) }; D('capas', 0, z); T.forEach((c, i) => D('capas', i + 1, { ...z, w: eInOut(p(lt, c, .75)) })); D.fade(1385, 1425); }; };
+  return (lt, Dur) => { D.clear(); const z = { x: HX, y: 655, s: lerp(.93, .97, lt / Dur) }; D('capas', 0, z); T.forEach((c, i) => D('capas', i + 1, { ...z, w: eInOut(p(lt, c, .75)) })); D.fade(1356, 1388); }; };
 ILL.horno = (box, o) => {
   under(box); const g0 = capa(box), D = lienzo(box), g1 = capa(box), c = at(o, /^horno/i) - .1;
   const h = mk('g', {}, g0); mk('rect', { x: 40, y: 662, width: 1000, height: 756, rx: 46, fill: '#1B0B10', stroke: '#C9BDB6', 'stroke-width': 10 }, h); mk('rect', { x: 66, y: 688, width: 948, height: 704, rx: 28, fill: '#2B1218' }, h);
@@ -58,14 +58,14 @@ ILL.horno = (box, o) => {
   const brillo = mk('ellipse', { cx: 540, cy: 980, rx: 430, ry: 210, fill: 'url(#cal)' }, g1);
   return (lt, Dur, t) => { D.clear(); const k = p(lt, c, .3), z = { x: HX, y: 655, s: lerp(.95, .82, eInOut(p(lt, c - .1, .5))), cy: 1090 };
     D('capas', 3, z); D('horno', 0, { ...z, w: eInOut(p(lt, .08, .75)) });
-    const q = clamp((lt - c - .5) / (Dur - c - 1.1)) * 4; for (let i = 1; i < 5; i++) D('horno', i, { ...z, a: clamp(q - i + 1) }); if (k < 1) D.fade(1385, 1425);
+    const q = clamp((lt - c - .5) / (Dur - c - 1.1)) * 4; for (let i = 1; i < 5; i++) D('horno', i, { ...z, a: clamp(q - i + 1) }); D.fade(1090 + 325 * z.s - 34, 1090 + 325 * z.s - 2);
     h.setAttribute('opacity', f3(k)); luz.setAttribute('opacity', f3(.75 + .2 * Math.sin(t * 3))); res.forEach((e, i) => e.setAttribute('stroke', hexMix('#FF5A1E', '#FFB04A', .5 + .5 * Math.sin(t * 4 + i)))); brillo.setAttribute('opacity', f3(k * (.16 + .06 * Math.sin(t * 3)))); };
 };
 ILL.reposo = (box, o) => {
   under(box); const D = lienzo(box), g = capa(box), u = vapor(g, [380, 540, 700], 880, 190), c = at(o, /^diez/i) - .1, q = mk('g', {}, g);
   mk('circle', { r: 108, fill: '#FFF6E6', stroke: '#3A0F22', 'stroke-width': 12 }, q); const sec = mk('path', { fill: '#FFC45E' }, q); for (let i = 0; i < 12; i++) mk('path', { d: 'M0,-94 V-80', stroke: '#3A0F22', 'stroke-width': i % 3 ? 5 : 9, 'stroke-linecap': 'round', transform: `rotate(${i * 30})` }, q);
   const m = mk('path', { d: 'M0,10 V-72', stroke: '#C2371F', 'stroke-width': 10, 'stroke-linecap': 'round' }, q); mk('circle', { r: 11, fill: '#3A0F22' }, q);
-  return (lt, Dur, t) => { D.clear(); D('reposo', 0, { x: HX, y: 690, s: lerp(.92, .96, lt / Dur) }); D.fade(1390, 1428); u(t, 1.2);
+  return (lt, Dur, t) => { D.clear(); D('reposo', 0, { x: HX, y: 690, s: lerp(.92, .96, lt / Dur) }); D.fade(1388, 1417); u(t, 1.2);
     const k = p(lt, c - .15, .35), a = 60 * eInOut(p(lt, c + .1, Dur - c - .7)), r = a * Math.PI / 180;   // 10 minutos = 60° de esfera
     q.setAttribute('opacity', k > 0 ? 1 : 0); q.setAttribute('transform', `translate(900,690) scale(${f3(Math.max(.01, eBack(k)))})`); m.setAttribute('transform', `rotate(${f1(a)})`); sec.setAttribute('d', `M0,0 V-76 A76,76 0 0 1 ${f1(76 * Math.sin(r))},${f1(-76 * Math.cos(r))} Z`); };
 };
