@@ -33,15 +33,15 @@ ILL.gancho = (box, o) => {
   under(box); const D = lienzo(box), u = vapor(capa(box), [560, 700, 830], 800, 160), c1 = at(o, /^con$/i) - .02, c2 = at(o, /^y$/i) - .02;
   return (lt, Dur, t) => { D.clear();
     if (lt < c1) { const k = lt / c1, v = lerp(.34, 1, eInOut(clamp(.12 + .88 * k)));  levanta(D, v, { x: HX, y: 520, s: lerp(.93, 1.05, eInOut(clamp(.1 + .9 * k))), cx: 600, cy: 1010 }); u(t, 1, 0, lerp(30, -60, v)); }
-    else if (lt < c2) { D('plato', (lt - c1) * 30, { y: 570, s: lerp(1, 1.05, (lt - c1) / (c2 - c1)), cy: 1050 }); u(t, .9, -60, 0); }
-    else { D('macro', 0, { x: -110, y: 470, s: lerp(.80, .86, eOut(p(lt, c2, 1.5))), cx: 540, cy: 1000 }); u(t, .9, -60, -20); }
+    else if (lt < c2) { D('plato', (lt - c1) * 30, { y: 570, s: lerp(.92, .97, (lt - c1) / (c2 - c1)), cy: 1050 }); u(t, .9, -60, 0); }
+    else { D('macro', 0, { x: -110, y: 470, s: lerp(.80, .86, eOut(p(lt, c2, 1.5))), cx: 540, cy: 1000 }); D.fade(1600, 1740); u(t, .9, -60, -20); }
   };
 };
 ILL.mal = (box, o) => {
   under(box); const D = lienzo(box), g = capa(box), a = at(o, /^cortarlo/i) - .15, b = at(o, /^jugoso/i) - .05, c = at(o, /^con$/i) - .05, no = marca(g, false, 900, 750), si = marca(g, true, 930, 655), no2 = marca(g, false, 900, 750);
   return (lt, Dur) => { D.clear(); const bien = lt >= b && lt < c;
     if (bien) D('macro', 0, { x: -110, y: 385, s: lerp(.84, .87, (lt - b) / (c - b)), cx: 540, cy: 920 }); else D('mal', (lt - a) * 30, { y: 640, s: lt < c ? lerp(1, 1.04, lt / b) : lerp(1.10, 1.16, (lt - c) / (Dur - c)), cx: 500, cy: 1080 });
-    if (!bien) D.fade(1395, 1430); no(bien || lt >= c ? 0 : p(lt, at(o, /^deshace/i), .35)); si(bien ? p(lt, b + .25, .35) : 0); no2(lt >= c ? p(lt, c + .3, .35) : 0); };
+    if (bien) D.fade(1580, 1700); else D.fade(1395, 1430); no(bien || lt >= c ? 0 : p(lt, at(o, /^deshace/i), .35)); si(bien ? p(lt, b + .25, .35) : 0); no2(lt >= c ? p(lt, c + .3, .35) : 0); };
 };
 const seq = (n, v, fn) => (box, o) => { under(box); const D = lienzo(box), u = vapor(capa(box), [400, 540, 680], 850, 170); return (lt, Dur, t) => { D.clear(); D(n, lt * 12, { y: 655, s: lerp(1, 1.04, lt / Dur) }); D.fade(1385, 1425); u(t, v(lt)); }; };
 ILL.sofrito = seq('sofrito', lt => .8);
