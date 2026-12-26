@@ -1,0 +1,82 @@
+{
+ "key": "4adc547b392b61295fe2d19f71396e3eef540532",
+ "tkey": "21d5f68b80fb8bf6ee80ab8223ba9f6a88342b78",
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "vaso",
+   "start": 0.232,
+   "end": 0.546
+  },
+  {
+   "w": "de",
+   "start": 0.604,
+   "end": 0.662
+  },
+  {
+   "w": "vino",
+   "start": 0.708,
+   "end": 0.906
+  },
+  {
+   "w": "blanco",
+   "start": 0.94,
+   "end": 1.312
+  },
+  {
+   "w": "y",
+   "start": 1.37,
+   "end": 1.405
+  },
+  {
+   "w": "una",
+   "start": 1.463,
+   "end": 1.614
+  },
+  {
+   "w": "hoja",
+   "start": 1.649,
+   "end": 1.869
+  },
+  {
+   "w": "de",
+   "start": 1.927,
+   "end": 1.997
+  },
+  {
+   "w": "laurel.",
+   "start": 2.055,
+   "end": 2.589
+  },
+  {
+   "w": "Cinco",
+   "start": 2.949,
+   "end": 3.274
+  },
+  {
+   "w": "minutos,",
+   "start": 3.32,
+   "end": 3.982
+  },
+  {
+   "w": "para",
+   "start": 4.052,
+   "end": 4.261
+  },
+  {
+   "w": "que",
+   "start": 4.319,
+   "end": 4.389
+  },
+  {
+   "w": "reduzca.",
+   "start": 4.458,
+   "end": 5.387
+  }
+ ],
+ "chars": 77
+}

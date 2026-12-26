@@ -87,3 +87,14 @@ enteros y en láminas (1; láminas gruesas, 4) · perejil (2 y 8, opcional).
   se acerca. El subtítulo cae justo debajo de la cazuela, sin tapar comida. Por encima de y ≈ 660 se pinta el fondo limpio: lo que cae o sube se funde bajo la píldora.
 - Para rehacer: `3d/render_todo.sh`, un fotograma entero de «ajo» en `build/base/ajo_00000.png` (el fondo que usa `montar.py`), `3d/montar.py`,
   `plantilla/build.py` y `remezclar_voz.py . -5 200 <salida>`. Para no repetir el 3D: extrae `3d/clips/<escena>.mp4` a `build/clips/<escena>/%04d.jpg`.
+
+## Versión con voz de hombre (cambio del encargo del 26 dic)
+- `plato_pollo_ajillo_gonzalo.mp4`: **49,9 s**, mismo guion (126 palabras) y mismas imágenes; cada secuencia va algo más rápida o más lenta para casar con la
+  voz nueva. La versión de Laura (`plato_pollo_ajillo.mp4`) no cambia. Pie, título, comentario y portada sirven para las dos.
+- Voz: Gonzalo Varela, ajustes de `dia09_crema_marisco`. **645 caracteres** más (máximo 900): 844 de Laura + 645 = **1.489** en total.
+- **−14,1 LUFS · pico real −1,7 dBTP.** A la voz no se le recorta ningún grave (ni paso alto ni estante).
+- **Margen voz/huecos: 21,5 dB** (≥ 14, cumple). **Graves en los huecos entre frases: −16,6 dB** (≤ −8, cumple). Medidos con `gonzalo/medir_gonzalo.py` sobre la
+  mezcla final, donde no hay palabras: 10 tramos de 0,1 s, así que es una muestra corta y lleva música y efectos juntos.
+- `medir_voz.py` a secas: `{"margen_db": 21.5, "graves_db": 2.9, "cumple": false}`. El «no cumple» es por los graves de la propia voz, como avisa el encargo.
+- **No la he podido escuchar**: si suena natural y cercana, y no de locutor, hay que decidirlo de oído.
+- Fuentes de esta versión: `gonzalo/` (receta, custom.js y mezcla) y `voz_gonzalo/`. Para rehacerla, carpeta aparte con `gonzalo/*`, `custom.css` y `voz_gonzalo` como `voz`.
