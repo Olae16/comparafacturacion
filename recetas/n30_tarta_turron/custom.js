@@ -5,7 +5,7 @@ const f1 = n => (+n).toFixed(1), f3 = n => (+n).toFixed(3);
 const CIF = [[['ciento', 'cincuenta', 'gramos'], '150 g'], [['setenta', 'y', 'cinco', 'gramos'], '75 g'], [['doscientos', 'cincuenta', 'gramos'], '250 g'], [['trescientos', 'mililitros'], '300 ml'], [['doscientos', 'mililitros'], '200 ml'], [['cuatro', 'horas'], '4 horas'], [['un', 'sobre'], '1 sobre']];
 R.scenes.forEach(s => { s.vw = s.words || []; const o = []; for (let i = 0; i < s.vw.length;) { const c = CIF.find(([k]) => k.every((x, j) => s.vw[i + j] && s.vw[i + j].w.toLowerCase() === x)); if (c) { o.push({ w: c[1].replace(' ', '\u00a0'), start: s.vw[i].start, end: s.vw[i + c[0].length - 1].end }); i += c[0].length; } else o.push(s.vw[i++]); } s.words = o; if (s.illus) s.illus.scene = s; });
 const at = (s, re, n = 0) => { const w = s.vw.filter(w => re.test(w.w))[n]; return w ? w.start - s.start : 1e9; };
-const DIR = '../n30_tarta_turron/build/clips/', SEQ = /*SEQ*/{}/*SEQ*/, IM = {};
+const DIR = '../n30_tarta_turron/build/clips/', SEQ = /*SEQ*/{"aterriza": 106, "cortar": 31, "porcion": 49}/*SEQ*/, IM = {};
 Object.keys(SEQ).forEach(n => { IM[n] = [...Array(SEQ[n])].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); });
 function video(box) {
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; let last = '';
@@ -17,7 +17,7 @@ const vapor = (g, xs, y, h) => { const q = mk('g', { filter: 'url(#fb)' }, g), P
 const under = box => box.parentNode.insertBefore(box, box.parentNode.firstChild);
 const lento = (lt, D) => 1 + .035 * lt / D;      // en los pasos la imagen nunca se queda del todo quieta
 const simple = (...tr) => (box, o) => { under(box); const v = video(box), s = o.scene; return (lt, D, t) => { let n = tr[0][0], t0 = 0; tr.forEach(([m, f]) => { const c = f ? f(s) : 0; if (lt >= c) { n = m; t0 = c; } }); v(n, lt - t0, lento(lt, D)); }; };
-ILL.gancho = box => { under(box); const v = video(box); return lt => lt < 1.5 ? v('porcion', lt) : v('aterriza', lt - 1.5); };   // sin acercamiento de cámara
+ILL.gancho = box => { under(box); const v = video(box); return lt => lt < 1.5 ? v('porcion', lt) : v('aterriza', lt - 1.5 + .2); };   // sin acercamiento de cámara
 ILL.base = simple(['base'], ['aplastar', s => at(s, /^aplasta/i) - .08]);
 ILL.cuajada = simple(['cuajada']);
 ILL.almendra = simple(['lluvia'], ['cortar', s => at(s, /^cortar/i) - .3]);
