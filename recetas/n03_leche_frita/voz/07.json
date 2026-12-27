@@ -1,0 +1,42 @@
+{
+ "key": "9860903dbb8ac7e51c47e5fd769063e909259a21",
+ "tkey": "c201a4f8a376f4c7781ad177c68b2ce670a913ef",
+ "words": [
+  {
+   "w": "Pásalos",
+   "start": 0.0,
+   "end": 0.43
+  },
+  {
+   "w": "por",
+   "start": 0.476,
+   "end": 0.592
+  },
+  {
+   "w": "harina",
+   "start": 0.627,
+   "end": 0.871
+  },
+  {
+   "w": "y",
+   "start": 0.894,
+   "end": 0.917
+  },
+  {
+   "w": "por",
+   "start": 0.964,
+   "end": 1.103
+  },
+  {
+   "w": "huevo",
+   "start": 1.149,
+   "end": 1.347
+  },
+  {
+   "w": "batido.",
+   "start": 1.382,
+   "end": 2.043
+  }
+ ],
+ "chars": 38
+}

@@ -1,0 +1,67 @@
+{
+ "key": "96141d23e6999e9bcd0a3be7a2150176f883087e",
+ "tkey": "b7fd68dfa9d3a1b7baf2f66f39ded9053d1dcfab",
+ "words": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.058
+  },
+  {
+   "w": "una",
+   "start": 0.128,
+   "end": 0.255
+  },
+  {
+   "w": "fuente,",
+   "start": 0.313,
+   "end": 0.789
+  },
+  {
+   "w": "tapada,",
+   "start": 0.836,
+   "end": 1.405
+  },
+  {
+   "w": "y",
+   "start": 1.544,
+   "end": 1.591
+  },
+  {
+   "w": "a",
+   "start": 1.649,
+   "end": 1.672
+  },
+  {
+   "w": "la",
+   "start": 1.707,
+   "end": 1.776
+  },
+  {
+   "w": "nevera:",
+   "start": 1.834,
+   "end": 2.264
+  },
+  {
+   "w": "cuatro",
+   "start": 2.45,
+   "end": 2.891
+  },
+  {
+   "w": "horas",
+   "start": 2.914,
+   "end": 3.17
+  },
+  {
+   "w": "como",
+   "start": 3.228,
+   "end": 3.425
+  },
+  {
+   "w": "mínimo.",
+   "start": 3.471,
+   "end": 4.458
+  }
+ ],
+ "chars": 62
+}
