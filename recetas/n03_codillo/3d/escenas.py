@@ -72,15 +72,15 @@ def servido():
     return D, mv
 def s_heroe():
     D, mv = servido(); c = camera(*CAM, 8, None)
-    def f(t): mv(t, -.3 + 1.5 * ez(t / 1.5)); q = ez(t / 1.9); aim(c, mixv(CAM[0], (-1.5, -33, 32), q), mixv(CAM[1], (-1.4, -1, 7.8), q))
+    def f(t): mv(t, -.3 + 1.5 * ez(t / 1.5)); q = ez(t / 1.9); aim(c, mixv(CAM[0], (-1.5, -33, 32), q), mixv(CAM[1], (-1.0, -1, 9.2), q))
     return f, rs((0, 1.4, 15))
 def s_detalle():
     D, mv = servido(); c = camera((0, 0, 0), (1, 0, 0), 60, 9, None)
-    def f(t): mv(t + 1.4, .1 + 1.7 * ez(t / 2.6), .2 + .25 * ez(t / 2.6)); q = t / 2.7; aim(c, mixv((-14, -31, 25), (-3, -34, 26), q), mixv((-2.6, -2.8, 9.2), (-2.2, -2.8, 9.6), q)); c.data.lens = 60 - 4 * q
+    def f(t): mv(t + 1.4, .1 + 1.7 * ez(t / 2.6), .2 + .25 * ez(t / 2.6)); q = t / 2.7; aim(c, mixv((-14, -31, 25), (-3, -34, 26), q), mixv((-1.6, -2.8, 12.2), (-1.2, -2.8, 12.7), q)); c.data.lens = 52 - 2 * q
     return f, rs((0, 2.7, 15))
 def s_cierre():
     D, mv = servido(); c = camera(*CAM, 8, None)
-    def f(t): mv(t + 2, .2 + 1.3 * ez(t / 4) + .2 * math.sin(t * 1.3), .15); a = .42 * (1 - ez(t / 6.5)); q = ez(t / 5); r = 32 + 13.5 * q; aim(c, (-r * math.sin(a), -r * math.cos(a), 31 + 11 * q), (-.8 * (1 - q), 0, 7.6 - .6 * q))
+    def f(t): mv(t + 2, .2 + 1.3 * ez(t / 4) + .2 * math.sin(t * 1.3), .15); a = .42 * (1 - ez(t / 6.5)); q = ez(t / 5); r = 35 + 10.5 * q; aim(c, (-r * math.sin(a), -r * math.cos(a), 31 + 11 * q), (-.8 * (1 - q), 0, 9.2 - 2.2 * q))
     return f, rs((0, 8.5, 7.5))
 
 # ---- el error: a borbotones
@@ -191,7 +191,7 @@ def s_porque():
 def s_tapa():
     D = olla(.2); arde = fuego(); T = tapa_(); bu = burbujas(D['C'], 16, 10, .2, .42); LG(); c = camera((0, -46, 41), (0, 0, 5.8), 37, 8, None)
     def f(t):
-        arde(t, 1.3 - .9 * seg(t, 1.6, .8)); D['cal'].boil = .10; D['mv'](t); bu(t, D['cal'], .9); d = t - 1.45; k = seg(t, .75, .7); ab = seg(t, 3.75, .55); T.location = (15 * ab, 5 * ab, 6.7 + 17 * (1 - k) + (.35 * math.exp(-d * 9) * abs(math.sin(d * 16)) if d > 0 else 0) + 7.5 * ab); T.rotation_euler = (.10 * (1 - k) + .32 * ab, .5 * ab + (.04 * math.exp(-d * 6) * math.sin(d * 20) if d > 0 else 0), 0); T.hide_render = t < .7
+        arde(t, 1.3 - .9 * seg(t, 1.6, .8)); D['cal'].boil = .10; D['mv'](t); bu(t, D['cal'], .9); d = t - 1.45; k = seg(t, .75, .7); ab = seg(t, 3.75, .55); T.location = (21 * ab, 2 * ab, 6.7 + 17 * (1 - k) + (.35 * math.exp(-d * 9) * abs(math.sin(d * 16)) if d > 0 else 0) + 1.5 * ab + 4 * math.sin(math.pi * ab)); T.rotation_euler = (.10 * (1 - k) + .32 * ab, .5 * ab + (.04 * math.exp(-d * 6) * math.sin(d * 20) if d > 0 else 0), 0); T.hide_render = t < .7
         q = ez(t / 5.6); a = -.12 + .3 * q; aim(c, (46 * math.sin(a), -46 * math.cos(a), 41), (0, 0, 6.0))
     return f, rs((0, .75, 7.5), (.75, 2.0, 30), (2.0, 3.7, 7.5), (3.7, 4.4, 30), (4.4, 5.8, 10))
 def s_vuelta():

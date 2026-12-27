@@ -159,7 +159,7 @@ def tiron(D, esc=1.0):
     _, fh = hebras(A, B, W=W); hi, fhi = hilo(D['S']); go = [bola_(D['S']) for _ in range(3)]
     def f(t, sube=0.0, rota=.25, dx=0):
         loc = (A_LOC[0] - 3.3 + dx + .12 * math.sin(t * 1.7), A_LOC[1] - 1.9 + .1 * sube, A_LOC[2] + 5.7 + sube); rot = (.18 + .05 * math.sin(t * 1.9), .16 + .05 * math.sin(t * 1.4), .3); M = matriz(loc, rot, 1.12); bo.matrix_world = M; fh(M, MB, t, rota)
-        T.location = (loc[0] + .3, loc[1] - 1.1, loc[2] + .75); T.rotation_euler = (.30 + .03 * math.sin(t * 1.9), .10, -.98); 
+        T.location = (loc[0] + .3, loc[1] - 1.1, loc[2] + .75); T.rotation_euler = (.10 + .03 * math.sin(t * 1.9), .10, -1.16); 
         q = M @ Vector((-.7, -.5, -.9)); zb = D['cal'].z + .05; fhi(q, 6.2, t, .15 * (.8 + .25 * math.sin(t * 2.6)))
         for i, g in enumerate(go):
             u = (t * 1.1 + i / 3) % 1; p = M @ Vector((-.8 + 1.0 * i, -1.3, -.9)); z = p.z - .2 - 26 * max(0, u - .45) ** 2; k = .15 * min(1, u / .35) if z > 5.2 else .001; g.location = (p.x, p.y, z); g.scale = (k, k, k * 1.35)

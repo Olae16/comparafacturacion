@@ -4,10 +4,10 @@ build.py deja la mezcla con loudnorm de una pasada (suele quedar en torno a −1
 1) ganancia para llegar a −14 LUFS integrados,
 2) limitador de picos con sobremuestreo ×4 (aproxima un limitador de true peak) a −2 dBFS (el AAC sube el pico unas décimas),
 3) remux con el vídeo sin recodificar y comprobación final: ≈ −14 LUFS y pico real ≤ −1 dBTP.
-uso: python3 master.py   (lee y reescribe n31_suquet.mp4; guarda el original en build/premaster.mp4)"""
+uso: python3 master.py   (lee y reescribe n03_codillo.mp4; guarda el original en build/premaster.mp4)"""
 import os, re, shutil, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, 'n31_suquet.mp4')
+OUT = os.path.join(HERE, 'n03_codillo.mp4')
 B = os.path.join(HERE, 'build')
 SRC = os.path.join(B, 'premaster.mp4')
 if not os.path.exists(SRC): shutil.copy(OUT, SRC)
