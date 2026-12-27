@@ -21,6 +21,7 @@ No reutilices tal cual el dibujo del plato protagonista de otra carpeta.
 - Movimiento y voz desde el fotograma 0; primer corte o cambio claro antes de 1,5–2 s; los fotogramas de 0, 1 y 2 s, claramente distintos.
 - `arranque_zoom` (lo dice tu encargo). SÍ: acercamiento al plato en los primeros 2 s. NO: sin acercamiento de cámara, pero nunca plano quieto: el movimiento lo ponen la cuchara, el corte, el vapor o el chorro, y el cambio de plano es un corte a otra escena u otro ángulo. Apúntalo en notas.md.
 
+- ESTILO (27 dic): el DIBUJO DE SIEMPRE, como los reels del 25 al 29 dic (croquetas, albóndigas, buñuelos). NADA en 3D (ni Blender ni trazador propio), salvo que tu encargo lo pida con todas las letras.
 - La escena «ASÍ NO» (con su aspa) va SOLO si tu encargo pide la variación 3 («así no, así sí»). Los últimos reels en 3D la llevan casi todos: no la copies del modelo.
 - CLÁSICO significa: título con el nombre del plato, los pasos y el cierre. Sin escena «así no», sin pregunta de gancho, sin lista final y sin petición.
 
