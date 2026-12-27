@@ -25,6 +25,7 @@ function lienzo(box) {
   // lo mismo por arriba (chorro de leche) y por los lados (sombra dentro del horno)
   const grad = (x0, y0, x1, y1) => { x.setTransform(1, 0, 0, 1, 0, 0); x.globalCompositeOperation = 'destination-in'; const g = x.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, '#000'); x.fillStyle = g; x.fillRect(0, 0, 1080, 1920); x.globalCompositeOperation = 'source-over'; };
   D.techo = (a, b) => grad(0, a, 0, b); D.lados = (a, b) => { grad(a, 0, b, 0); grad(1080 - a, 0, 1080 - b, 0); };
+  D.calido = (k = 1) => { c.style.filter = k > .01 ? `sepia(${f3(.24 * k)}) saturate(${f3(1 + .4 * k)}) brightness(${f3(1 + .03 * k)})` : 'none'; };   // pan crudo: miga crema, no gris
   return D;
 }
 const capa = box => { const d = div(null, '<svg class="v" viewBox="0 0 1080 1920"><defs><filter id="fb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter><radialGradient id="cal" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF9A3C" stop-opacity=".6"/><stop offset="1" stop-color="#FF6A1C" stop-opacity="0"/></radialGradient></defs></svg>', 'position:absolute;inset:0', box); return d.firstChild; };
@@ -45,16 +46,16 @@ const CUT = 1.45;
 ILL.gancho = (box, o) => { under(box); const D = lienzo(box), u = vapor(capa(box), [300, 470, 640], 860, 210);
   return (lt, Dur, t) => { D.clear();
     if (lt < CUT) { D('heroe', 30 * lt, { y: 520 }); D.fade(1450, 1518); u(t + .4, 1); }
-    else { D('detalle', 20 * (lt - CUT), { y: 505 }); D.techo(510, 640); D.fade(1455, 1580); u(t, .9, 0, -30); } }; };
-ILL.mal = (box, o) => { under(box); const D = lienzo(box), no = marca(capa(box), false, 890, 740);
+    else { D('detalle', 20 * (lt - CUT), { y: 535 }); D.techo(536, 575); D.fade(1430, 1556); u(t, .9); } }; };
+ILL.mal = (box, o) => { under(box); const D = lienzo(box), no = marca(capa(box), false, 190, 770);
   return lt => { plano(D, 'mal', 13 * lt, 635, 60); no(p(lt, at(o, /^pasado/i), .35)); }; };
-ILL.pan = (box, o) => { under(box); const D = lienzo(box); return lt => plano(D, 'pan', 15 * lt, 640, 110); };
-ILL.agua = (box, o) => { under(box); const D = lienzo(box), c = at(o, /^húmedo/i) - .1; return lt => lt < c ? plano(D, 'agua', 12 * lt, 650, 110) : cerca(D, 'agua2', 13 * (lt - c), 650); };
+ILL.pan = (box, o) => { under(box); const D = lienzo(box); D.calido(); return lt => plano(D, 'pan', 15 * lt, 640, 110); };
+ILL.agua = (box, o) => { under(box); const D = lienzo(box), c = at(o, /^húmedo/i) - .1; D.calido(); return lt => lt < c ? plano(D, 'agua', 12 * lt, 650, 110) : cerca(D, 'agua2', 13 * (lt - c), 650); };
 ILL.reposo = (box, o) => { under(box); const D = lienzo(box), r = reloj(capa(box), '10', 540, 985), a = at(o, /^diez/i) - .15; return (lt, Dur) => { plano(D, 'reposo', 21 * lt, 640, 110); r(p(lt, a, .35), eInOut(p(lt, a + .1, Dur - a - .35))); }; };
 ILL.carne = (box, o) => { under(box); const D = lienzo(box), u = vapor(capa(box), [400, 540, 680], 860, 170), c = at(o, /^ciento/i) - .05;
   return (lt, Dur, t) => { if (lt < c) plano(D, 'carne', 8.1 * lt, 660); else cerca(D, 'carne2', 10 * (lt - c), 660); u(t, .8); }; };
-ILL.remover = (box, o) => { under(box); const D = lienzo(box), g = capa(box), u = vapor(g, [360, 540, 720], 840, 160), r = reloj(g, '20', 880, 1330), c = at(o, /^así/i) - .05, a = at(o, /^veinte/i) - .1;
-  return (lt, Dur, t) => { if (lt < c) plano(D, 'remover', 12 * lt, 640, 60); else cerca(D, 'remover2', 12 * (lt - c), 640); u(t, .8); r(p(lt, a, .35), eInOut(p(lt, a + .2, Dur - a - .7))); }; };
+ILL.remover = (box, o) => { under(box); const D = lienzo(box), g = capa(box), u = vapor(g, [360, 540, 720], 840, 160), r = reloj(g, '20', 890, 1285), c = at(o, /^así/i) - .05, a = at(o, /^veinte/i) - .1;
+  return (lt, Dur, t) => { D.calido(1 - clamp(lt / c)); if (lt < c) plano(D, 'remover', 12 * lt, 640, 60); else cerca(D, 'remover2', 12 * (lt - c), 640); u(t, .8); r(p(lt, a, .35), eInOut(p(lt, a + .2, Dur - a - .7))); }; };
 ILL.pimenton = (box, o) => { under(box); const D = lienzo(box), u = vapor(capa(box), [360, 540, 720], 860, 160); return (lt, Dur, t) => { plano(D, 'pimenton', 12 * lt, 640, 110); u(t, .7); }; };
 ILL.cierre = (box, o) => { under(box); const D = lienzo(box), u = vapor(capa(box), [300, 470, 640], 860, 210); return (lt, Dur, t) => { D.clear(); D('cierre', 12 * lt, { y: 520 }); D.techo(520, 600); D.fade(1450, 1518); u(t, 1); }; };
 SCENES.gancho = ({ s, add }) => {

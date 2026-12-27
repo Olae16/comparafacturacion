@@ -4,7 +4,25 @@ Prueba: sin distintivo «Recetas de Navidad» y sin peticiones. arranque_zoom: *
 No repite `idea_sobras` («No tires el pan de ayer», tres platos): aquí el gancho es el punto de las migas, y el dibujo, la voz y los textos son nuevos.
 
 ## Resultado
-@@RES@@
+`plato_migas.mp4`: **48,9 s**, 1080×1920, 30 fps, 9 escenas, **125 palabras**. ElevenLabs: **725 caracteres** (Laura López, 0.45 / 0.3 / 1.1): 676 de la primera pasada y 49 por rehacer la toma del cierre.
+Música: `plantilla/music.py` (pluck, 104 bpm), volumen 0,20. **−14,1 LUFS, pico real −1,7 dBTP**.
+Remezcla: `python3 remezclar_voz.py . -4 200 build/fin.mp4 -7` (incluye el máster del día 19).
+
+medir_voz: `{"margen_db": 17.5, "graves_db": -9.0, "cumple": true}`
+
+control_cifras:
+```
+== plato_migas
+  3. pantalla: 500 g | voz: 500 g
+  4. pantalla: 150 ml | voz: 150 ml
+  5. pantalla: 10 min | voz: 10 min
+  6. pantalla: 150 g, 5 | voz: 5, 150 g
+  7. pantalla: 20 min | voz: 20 min, 0.5
+  8. pantalla: 1 cucharadita | voz: 1 cucharadita
+  aviso · números en los dibujos (custom.js), míralos: 150 g, 150 ml, 500 g
+  → cumple
+```
+El «0,5» de la escena 7 es «fuego medio-bajo». Dibujos mirados a ojo: los relojes dicen 10 y 20 min, y en la sartén hay 5 ajos (salían 6; corregido).
 
 ## El plato
 - **A · sartén de hierro llena, cuchara cargada que sube y migas que saltan** (`control/plato_a.png`).
@@ -20,17 +38,26 @@ Lista de comprobación:
 - Caliente: vapor y migas que saltan. ✔
 - Contraste: dorado, rojo y verde uva sobre hierro negro y fondo verde pino. ✔
 - Ancho: la sartén ocupa ≈ 80 %; el mango sale por la derecha, a propósito. ✔
-- 150 px (`arranque_150.png`): @@150@@
+- 150 px (`arranque_150.png`): se reconocen la sartén, el pan suelto y dorado, el chorizo y las uvas. ✔
 - ¿Me lo comería? Sí. El mismo modelo en el arranque y en el cierre.
 
 ## Arranque
 Fotograma 0: la sartén llena, con la cuchara cargada y migas en el aire; «Migas de pastor *sueltas y doradas*» y «ni una pasta ni pan duro».
-@@ARR@@
+Cortes a 1,45 s (primer plano, la cámara solo gira) y 4,4 s («así no»). Diferencia media de luminancia: 15,2 (0→1 s), 26,0 (1→2 s), 31,3 (0→2 s).
+Bordes (`control/bordes.txt`, cada 0,5 s): por los lados solo salen, a propósito, los mangos y el recipiente en los primeros planos.
 
 ## Escenas
 | # | Pantalla | Voz |
 |---|---|---|
-@@ESC@@
+| 1 | Migas de pastor *sueltas y doradas* · ni una pasta ni pan duro | Migas de pastor sueltas y doradas: ni una pasta, ni pan duro. |
+| 2 | Así no · Demasiada agua, *una pasta* | Si te quedan como una pasta, te has pasado con el agua. |
+| 3 | El pan · 500 g de pan duro, *en trocitos* | Quinientos gramos de pan duro, en trocitos pequeños. |
+| 4 | El truco · Húmedo, *nunca empapado* · 150 ml de agua con sal | Salpícalo con ciento cincuenta mililitros de agua con sal, poco a poco: húmedo, nunca empapado. |
+| 5 | El reposo · Tapado, *10 minutos* | Tápalo con un paño, diez minutos. |
+| 6 | A la sartén · Chorizo, panceta *y ajos con piel* · 5 ajos · 150 g de cada uno | En aceite de oliva, dora cinco ajos con piel, chorizo y panceta: ciento cincuenta gramos de cada uno. Sácalos y deja ahí su grasa. |
+| 7 | En esa grasa · 20 minutos *sin parar de remover* | En esa grasa, el pan: veinte minutos a fuego medio-bajo, sin parar de remover. Así se seca, se suelta y se dora. |
+| 8 | Al final · Pimentón, *y fuera del fuego* · 1 cucharadita | Vuelve todo a la sartén, con una cucharadita de pimentón. Remueve y fuera del fuego. |
+| 9 | Con uvas frías, *y al centro* | Con uvas frías, y la sartén al centro de la mesa. |
 
 ## Técnica
 Trazador propio en C++ (`3d/migas.cpp`): motor (luz, ruido, cámara) de `n03_leche_frita`; nuevos, las migas una a una con física de partículas (choques, saltos, caídas), chorizo, panceta, ajos, uvas, sartén, lebrillo, cuchara, hogaza y paño.
@@ -53,4 +80,5 @@ El porqué: exceso de agua = pasta (4, y «sin empapar» en 3); se seca, se suel
 - El reposo va de 10 minutos a toda la noche según la fuente: el vídeo dice 10 y el pie explica que puede ser más.
 - Hay fuentes que dejan los ajos en la sartén con el pan (1); aquí se sacan y vuelven al final (2 y 3).
 - La 4 cita a un cocinero que hace vídeos: no se le nombra.
+- Al decir «Sácalos» (escena 6), en la imagen el chorizo, la panceta y los ajos siguen en la sartén: el gesto de sacarlos no se ve.
 - El vídeo no se ha escuchado, solo medido.
