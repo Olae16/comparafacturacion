@@ -1,0 +1,87 @@
+{
+ "key": "a05c1e18851b558d8d0bc0a40e6a4b16061470dd",
+ "tkey": "2ac2a411cb6d864887c993b6b8fee0ef6725bf02",
+ "words": [
+  {
+   "w": "Pocha",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "una",
+   "start": 0.406,
+   "end": 0.557
+  },
+  {
+   "w": "cebolla,",
+   "start": 0.604,
+   "end": 1.184
+  },
+  {
+   "w": "una",
+   "start": 1.289,
+   "end": 1.44
+  },
+  {
+   "w": "zanahoria,",
+   "start": 1.486,
+   "end": 2.113
+  },
+  {
+   "w": "un",
+   "start": 2.218,
+   "end": 2.287
+  },
+  {
+   "w": "pimiento",
+   "start": 2.322,
+   "end": 2.694
+  },
+  {
+   "w": "verde",
+   "start": 2.74,
+   "end": 3.065
+  },
+  {
+   "w": "y",
+   "start": 3.228,
+   "end": 3.332
+  },
+  {
+   "w": "dos",
+   "start": 3.413,
+   "end": 3.564
+  },
+  {
+   "w": "ajos.",
+   "start": 3.634,
+   "end": 4.168
+  },
+  {
+   "w": "Después,",
+   "start": 4.911,
+   "end": 5.55
+  },
+  {
+   "w": "un",
+   "start": 5.77,
+   "end": 5.898
+  },
+  {
+   "w": "chorizo",
+   "start": 5.956,
+   "end": 6.304
+  },
+  {
+   "w": "en",
+   "start": 6.327,
+   "end": 6.374
+  },
+  {
+   "w": "rodajas.",
+   "start": 6.432,
+   "end": 7.198
+  }
+ ],
+ "chars": 95
+}

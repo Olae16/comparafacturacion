@@ -1,0 +1,57 @@
+{
+ "key": "f51b267601d7cb0fcadc907ef216f7f5a7866e36",
+ "tkey": "d062c8fe8bb9b820f825ea4e0c97f2cdde9693ef",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.058
+  },
+  {
+   "w": "ahora,",
+   "start": 0.128,
+   "end": 0.441
+  },
+  {
+   "w": "lo",
+   "start": 0.464,
+   "end": 0.557
+  },
+  {
+   "w": "prometido:",
+   "start": 0.592,
+   "end": 1.184
+  },
+  {
+   "w": "¿cómo",
+   "start": 1.347,
+   "end": 1.637
+  },
+  {
+   "w": "espesa,",
+   "start": 1.66,
+   "end": 2.148
+  },
+  {
+   "w": "si",
+   "start": 2.194,
+   "end": 2.299
+  },
+  {
+   "w": "no",
+   "start": 2.357,
+   "end": 2.426
+  },
+  {
+   "w": "hay",
+   "start": 2.45,
+   "end": 2.543
+  },
+  {
+   "w": "harina?",
+   "start": 2.577,
+   "end": 3.855
+  }
+ ],
+ "chars": 54
+}

@@ -1,0 +1,77 @@
+{
+ "key": "556d2cbd9110ff4c59b1c93f79bc42e1d3c4c8b6",
+ "tkey": "85c91d6b6318b743bf5c52f3b8d82469e4fcfc72",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.07
+  },
+  {
+   "w": "ahora,",
+   "start": 0.128,
+   "end": 0.395
+  },
+  {
+   "w": "el",
+   "start": 0.418,
+   "end": 0.488
+  },
+  {
+   "w": "pimentón:",
+   "start": 0.546,
+   "end": 1.161
+  },
+  {
+   "w": "aparta",
+   "start": 1.416,
+   "end": 1.788
+  },
+  {
+   "w": "la",
+   "start": 1.834,
+   "end": 1.892
+  },
+  {
+   "w": "cazuela",
+   "start": 1.939,
+   "end": 2.264
+  },
+  {
+   "w": "del",
+   "start": 2.299,
+   "end": 2.392
+  },
+  {
+   "w": "fuego,",
+   "start": 2.45,
+   "end": 2.961
+  },
+  {
+   "w": "echa",
+   "start": 3.123,
+   "end": 3.379
+  },
+  {
+   "w": "una",
+   "start": 3.425,
+   "end": 3.564
+  },
+  {
+   "w": "cucharadita,",
+   "start": 3.611,
+   "end": 4.377
+  },
+  {
+   "w": "y",
+   "start": 4.458,
+   "end": 4.516
+  },
+  {
+   "w": "remueve.",
+   "start": 4.621,
+   "end": 5.712
+  }
+ ],
+ "chars": 83
+}
