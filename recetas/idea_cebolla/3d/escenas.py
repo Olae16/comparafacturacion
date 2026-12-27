@@ -1,4 +1,4 @@
-"""uso: escenas.py <clip> <tipo> <fotogramas a 6 fps> [--solo f1,f2 --pct 50]  → build/r/<clip>_<tipo>/NNN.png (RGBA)"""
+"""uso: escenas.py <clip> <tipo> <fotogramas a 6 fps («heroe») , 4, 3 o 2,5 fps (el resto)> [--solo f1,f2 --pct 50]  → build/r/<clip>_<tipo>/NNN.png (RGBA)"""
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tor import *; import time
 clip, tipo, N = sys.argv[1], sys.argv[2], int(sys.argv[3]); A = sys.argv; solo = [int(x) for x in A[A.index('--solo') + 1].split(',')] if '--solo' in A else None; pct = int(A[A.index('--pct') + 1]) if '--pct' in A else 100
@@ -41,4 +41,4 @@ suelo(); luces()
 for f in (solo or range(N)):
     o = f'{OUT}/{f:03d}.png'
     if not solo and os.path.exists(o): continue
-    t0 = time.time(); pose(f / 6); render(o); print('seg', clip, tipo, f, round(time.time() - t0, 1), flush=True)
+    t0 = time.time(); pose(f / dict(heroe=6, mitad=2.5, comun=3).get(clip, 4)); render(o); print('seg', clip, tipo, f, round(time.time() - t0, 1), flush=True)
