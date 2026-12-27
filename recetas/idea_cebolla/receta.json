@@ -1,0 +1,177 @@
+{
+ "slug": "idea_cebolla",
+ "extra": true,
+ "name": "¿Con cebolla o sin cebolla?",
+ "theme": "CB",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.28,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.06
+  }
+ },
+ "music": {
+  "transpose": 0,
+  "bpm": 108,
+  "timbre": "marimba",
+  "bells": 0.04,
+  "pad": 0.45,
+  "volume": 0.21
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "¿Con cebolla<br>*o sin cebolla?*",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0,
+     "dur": 1.2,
+     "gain": 0.18
+    },
+    {
+     "type": "whoosh",
+     "t": 1.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "¿Con cebolla o sin cebolla? La tortilla de patatas, en dos equipos."
+  },
+  {
+   "type": "bando",
+   "b": "con",
+   "title": "Con su<br>*punto dulce*",
+   "illus": {
+    "type": "bando",
+    "clip": "macro_con"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Los de con cebolla dicen: bien pochada, le da un punto dulce.",
+   "minDur": 4.62
+  },
+  {
+   "type": "bando",
+   "b": "sin",
+   "title": "Manda<br>*la patata*",
+   "illus": {
+    "type": "bando",
+    "clip": "macro_sin"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Los de sin cebolla dicen: así manda el sabor de la patata.",
+   "minDur": 4.62
+  },
+  {
+   "type": "bando",
+   "b": "con",
+   "title": "Más jugosa<br>*y melosa*",
+   "illus": {
+    "type": "bando",
+    "clip": "porcion_con"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Con cebolla, además, la encuentran más jugosa y más melosa.",
+   "minDur": 5.36
+  },
+  {
+   "type": "bando",
+   "b": "sin",
+   "title": "Textura<br>*sin distracciones*",
+   "illus": {
+    "type": "bando",
+    "clip": "porcion_sin"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Sin cebolla, además, disfrutan la textura de la patata, sin distracciones.",
+   "minDur": 5.36
+  },
+  {
+   "type": "comun",
+   "title": "Y en las dos,<br>*lo mismo*",
+   "illus": {
+    "type": "comun"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "dur": 3,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Y en las dos: patata, huevo y buen aceite de oliva."
+  },
+  {
+   "type": "cierre",
+   "title": "Con o sin:<br>*dilo en los comentarios*",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "t": 0.5,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Con o sin: dilo en los comentarios."
+  }
+ ]
+}

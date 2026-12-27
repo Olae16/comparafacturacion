@@ -1,0 +1,62 @@
+{
+ "key": "670ed18cff70460c250cafea514555763e4a216f",
+ "tkey": "fe32bfcdc7b4876f4ca469d00e03387c671a10f1",
+ "words": [
+  {
+   "w": "Sin",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "cebolla,",
+   "start": 0.279,
+   "end": 0.778
+  },
+  {
+   "w": "además,",
+   "start": 0.824,
+   "end": 1.463
+  },
+  {
+   "w": "disfrutan",
+   "start": 1.66,
+   "end": 2.125
+  },
+  {
+   "w": "la",
+   "start": 2.159,
+   "end": 2.229
+  },
+  {
+   "w": "textura",
+   "start": 2.276,
+   "end": 2.694
+  },
+  {
+   "w": "de",
+   "start": 2.74,
+   "end": 2.786
+  },
+  {
+   "w": "la",
+   "start": 2.821,
+   "end": 2.879
+  },
+  {
+   "w": "patata,",
+   "start": 2.914,
+   "end": 3.402
+  },
+  {
+   "w": "sin",
+   "start": 3.483,
+   "end": 3.692
+  },
+  {
+   "w": "distracciones.",
+   "start": 3.738,
+   "end": 4.923
+  }
+ ],
+ "chars": 74
+}
