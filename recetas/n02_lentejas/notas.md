@@ -131,3 +131,4 @@ Lista de comprobación:
 ## Archivos
 Los del encargo, más `3d/` (escenas de Blender, posiciones de la física en `3d/sim/` y secuencias sin rótulos en `3d/clips/`), `gen.py` (escribe `receta.json`) y `remezclar_voz.py`. `master.py` va en la carpeta, pero el máster lo hace `remezclar_voz.py`.
 Para rehacer: `3d/render_todo.sh`, `3d/montar.py`, `plantilla/build.py --preview` y `3d/montar.sh`. Para no repetir el 3D, extrae `3d/clips/<escena>.mp4` a `build/clips/<escena>/%04d.jpg`.
+Los movimientos rápidos (tapa, vaso, batidora, jarra, cucharita) se calculan aparte con `3d/rapidos.sh`, a 15–30 fps de verdad: con la interpolación, las piezas se deformaban.
