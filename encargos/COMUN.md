@@ -22,8 +22,7 @@ No reutilices tal cual el dibujo del plato protagonista de otra carpeta.
 - `arranque_zoom` (lo dice tu encargo). SÍ: acercamiento al plato en los primeros 2 s. NO: sin acercamiento de cámara, pero nunca plano quieto: el movimiento lo ponen la cuchara, el corte, el vapor o el chorro, y el cambio de plano es un corte a otra escena u otro ángulo. Apúntalo en notas.md.
 
 - ESTILO (27 dic): el DIBUJO DE SIEMPRE, como los reels del 25 al 29 dic (croquetas, albóndigas, buñuelos). NADA en 3D (ni Blender ni trazador propio), salvo que tu encargo lo pida con todas las letras.
-- MOVIMIENTOS (dueño, 27 dic: lo que le falló en un reel fueron «los movimientos»): cada movimiento tiene su causa A LA VISTA: una mano, una cuchara, una pinza, un chorro que sale de su vaso o su botella. Nada entra ni sale flotando ni llueve del cielo (ni ajos, ni tapas, ni paños, ni pan clavado en el borde). Nada se abre solo: el interior lo enseña un cuchillo que corta o un tenedor que levanta. Antes de entregar, saca una hoja a 2 fotogramas por segundo del vídeo entero, búscalo y corrígelo; en notas.md escribe qué mueve cada cosa, escena a escena.
-- CALIDAD DEL DIBUJO (dueño: «en formato dibujo pero que fueramos mejorando la calidad»): más volumen con sombreado, brillos, textura, interior a la vista, vapor y mejor luz. La carne cruda, ni pálida ni de plástico.
+- CALIDAD DEL DIBUJO (dueño: «en formato dibujo pero que fueramos mejorando la calidad»): más volumen con sombreado, brillos, textura, interior a la vista, vapor y mejor luz. El movimiento, como en los reels del 25 al 29 dic que ya aprobó.
 - La escena «ASÍ NO» (con su aspa) va SOLO si tu encargo pide la variación 3 («así no, así sí»). Los últimos reels en 3D la llevan casi todos: no la copies del modelo.
 - CLÁSICO significa: título con el nombre del plato, los pasos y el cierre. Sin escena «así no», sin pregunta de gancho, sin lista final y sin petición.
 
