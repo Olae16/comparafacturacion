@@ -196,6 +196,7 @@ def camera(loc, target, lens=70, fstop=None, focus=None, shift=(0, 0)):
     return o
 def aim(o, loc, target):
     o.location = loc; o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler()
+    if o.type == 'CAMERA' and o.data.dof.use_dof: o.data.dof.focus_distance = (Vector(target) - Vector(loc)).length   # el foco sigue al plato
 
 def hero_lights(c=(0, 0, 3), k=1.0):
     """contraluz cálido (enciende la pulpa por dentro), ventana suave a la izquierda y relleno; ninguno toca la mesa

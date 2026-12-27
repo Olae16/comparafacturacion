@@ -7,11 +7,11 @@ R.scenes.forEach(s => { const W = s.words || [], i = W.findIndex(w => /^cuarenta
 R.scenes.forEach(s => (s.words || []).forEach(w => { w.w = w.w.replace(/^[a-záéíóú]+/i, m => CIF[m.toLowerCase()] || m); }));
 
 const DIR = '../n02_lentejas/build/clips/';
-const SEQ = /*SEQ*/{}/*SEQ*/;
+const SEQ = /*SEQ*/{"agua": 249, "detalle": 125, "error1": 125, "error2": 178, "heroe": 43, "sofrito": 230, "triturar": 174, "volver": 228}/*SEQ*/;
 const load = n => { const k = SEQ[n]; if (!k) return []; if (!load[n]) load[n] = [...Array(k)].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); return load[n]; };
 Object.keys(SEQ).forEach(load);
-const BAJA = { detalle: 40, sofrito: 60, agua: 40, pardina: 40, pimenton: 40, triturar: 20, error1: 30, error3: 50, volver: 50, reposo: 40 };   // píxeles que baja la imagen para que nada roce la píldora
-const LENTO = {}, LIMPIO = { pardina: 'sofrito', sofrito: 'sofrito', agua: 'sofrito', triturar: 'sofrito', pimenton: 'sofrito', volver: 'sofrito', reposo: 'sofrito', error3: 'sofrito', error1: 'sofrito' };
+const BAJA = { detalle: 40, sofrito: 60, agua: 66, pardina: 40, pimenton: 40, triturar: 20, error1: 30, error3: 50, volver: 50, reposo: 40 };   // píxeles que baja la imagen para que nada roce la píldora
+const LENTO = {}, LIMPIO = { pardina: 'sofrito', sofrito: 'sofrito', agua: 'sofrito', triturar: 'sofrito', pimenton: 'sofrito', volver: 'sofrito', reposo: 'sofrito', error3: 'sofrito' };
 function video(box) {
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); let last = null;
   // la imagen, con los bordes fundidos (8 px a los lados, 70 arriba y abajo) para que el relleno no deje costura
@@ -26,7 +26,7 @@ function video(box) {
       banda(im, 0, 0, 3, 1920, -80, Y, X + 160, h); banda(im, 1077, 0, 3, 1920, 1000 - X, Y, X + 160, h); banda(im, 0, 0, 1080, 30, -80, -80, 1240, Y + 160); banda(im, 0, 1890, 1080, 30, -80, Y + h - 80, 1240, 2080 - Y - h); x.drawImage(fundido(im, true), X, Y, w, h); return; }
      if (d) banda(im, 0, 0, 1080, 30, -80, -80, 1240, d + 160); x.drawImage(d ? fundido(im) : im, 0, d, 1080, 1920);
     // nada pasa por detrás de títulos ni píldoras: por encima de y ≈ 660 se pinta el fondo limpio, con un fundido
-    const L = LIMPIO[n] && load(LIMPIO[n]); if (L && L.length && L[L.length - 1].complete) { y.globalCompositeOperation = 'source-over'; y.clearRect(0, 0, 1080, 1920); y.drawImage(L[L.length - 1], 0, d, 1080, 1920); if (d) y.drawImage(L[L.length - 1], 0, 0, 1080, 4, 0, 0, 1080, d + 4); y.globalCompositeOperation = 'destination-in'; const g = y.createLinearGradient(0, 0, 0, 1920); [[0, 0], [70, 1], [648, 1], [700, 0], [1920, 0]].forEach(([o, a]) => g.addColorStop(o / 1920, `rgba(0,0,0,${a})`)); y.fillStyle = g; y.fillRect(0, 0, 1080, 1920); x.drawImage(q, 0, 0); } };
+    const L = LIMPIO[n] && load(LIMPIO[n]); if (L && L.length && L[L.length - 1].complete) { y.globalCompositeOperation = 'source-over'; y.clearRect(0, 0, 1080, 1920); y.drawImage(L[L.length - 1], 0, d, 1080, 1920); if (d) y.drawImage(L[L.length - 1], 0, 0, 1080, 4, 0, 0, 1080, d + 4); y.globalCompositeOperation = 'destination-in'; const g = y.createLinearGradient(0, 0, 0, 1920); [[0, 1], [70, 1], [648, 1], [700, 0], [1920, 0]].forEach(([o, a]) => g.addColorStop(o / 1920, `rgba(0,0,0,${a})`)); y.fillStyle = g; y.fillRect(0, 0, 1080, 1920); x.drawImage(q, 0, 0); } };
 }
 const svgOver = box => { const d = div(null, null, 'position:absolute;inset:0', box); d.innerHTML = '<svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden"><defs><filter id="fb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="13"/></filter></defs></svg>'; return d.firstChild; };
 const vis = (e, k) => e.setAttribute('opacity', (clamp(k)).toFixed(3));
@@ -43,7 +43,7 @@ const pp = (t, a, b) => { const L = b - a, u = ((t - a) % (2 * L) + 2 * L) % (2 
 
 
 // humo: volutas grises que crecen (el pimentón que se quema)
-const humo = (g, xs = [300, 420, 540, 660, 760], base = 960) => { const vg = mk('g', { filter: 'url(#fb)' }, g), P = xs.map(() => mk('path', { fill: 'none', stroke: '#C9C2BA', 'stroke-width': 46, 'stroke-linecap': 'round' }, vg)); return (t, k) => P.forEach((e, i) => { e.setAttribute('d', steamD(xs[i], base - 20 * (i % 2), i, t * 1.5, 190 + 60 * k)); vis(e, (.34 + .1 * Math.sin(t * 2 + i * 2)) * k); }); };
+const humo = (g, xs = [300, 420, 540, 660, 760], base = 960) => { const vg = mk('g', { filter: 'url(#fb)' }, g), P = xs.map(() => mk('path', { fill: 'none', stroke: '#C9C2BA', 'stroke-width': 46, 'stroke-linecap': 'round' }, vg)); return (t, k) => P.forEach((e, i) => { e.setAttribute('d', steamD(xs[i], base - 20 * (i % 2), i, t * 1.5, 190 + 60 * k)); vis(e, (.5 + .12 * Math.sin(t * 2 + i * 2)) * k); }); };
 
 SCENES.gancho = ({ s, add }) => { add(s.badge, 'rn', '', { instant: true }); add(md(s.title), 'c title hk', 'top:300px;padding:0 30px', { instant: true }); add(`<span>${s.sub}</span>`, 'c sub hk', 'top:1560px', { instant: true }); };
 SCENES.giro = ({ s, add }) => { add(md(s.title), 'c title', 'top:300px;padding:0 30px;font-size:104px', { at: .02, dy: 50 }); };
@@ -51,7 +51,7 @@ SCENES.cierre = ({ s, add }) => { add(md(s.title), 'c title', 'top:300px;padding
 
 const scn = o => R.scenes.find(s => s.illus === o);
 const CUT = 1.35;   // primer corte: de la cazuela a la cucharada
-ILL.gancho = box => { under(box); const v = video(box), g = svgOver(box), a = vapor(g, 800, 190, [250, 400, 660]), st = [star(g, 480, 930, 40), star(g, 760, 1190, 40)]; return (lt, D, t) => { if (lt < CUT) v('heroe', lt); else v('detalle', lt - CUT); a(t, lt < CUT ? 1.3 : 1.1); st.forEach((e, i) => e(lt, i * 2 + 1)); }; };
+ILL.gancho = box => { under(box); const pil = box.parentNode.querySelector('.sub.hk'); const v = video(box), g = svgOver(box), a = vapor(g, 800, 190, [250, 400, 660]), st = [star(g, 480, 930, 40), star(g, 760, 1190, 40)]; return (lt, D, t) => { pil.style.visibility = lt < CUT ? 'visible' : 'hidden'; if (lt < CUT) v('heroe', lt); else v('detalle', lt - CUT); a(t, lt < CUT ? 1.3 : 1.1); st.forEach((e, i) => e(lt, i * 2 + 1)); }; };
 ILL.cierre = box => { under(box); const v = video(box), g = svgOver(box), a = vapor(g, 800, 190, [250, 400, 660]), st = [star(g, 480, 930, 40), star(g, 760, 1190, 40)]; return (lt, D, t) => { v('cierre', lt); a(t, 1.3); st.forEach((e, i) => e(lt, i * 2 + 1)); }; };
 // una escena con lo que lleve encima: vapor, humo, aspa o tic (en la palabra que toca) y reloj
 const esc = (n, o = {}) => (box, i) => { under(box); const v = video(box), g = svgOver(box), s = scn(i), a = o.vapor ? vapor(g, o.base || 830, 190) : null, h = o.humo ? humo(g) : null, m = o.marca ? mark(g, o.marca === 'ok') : null, tm = m ? at(s, o.en, o.nth || 0) : 0, c = o.reloj ? reloj(g, o.reloj, o.ry || 720) : null, w = c ? at(s, o.re) : 0;
