@@ -1,0 +1,20 @@
+/* Migas de pastor (prueba) — «monte»: verde pino de fondo para que salten el dorado del pan, el rojo del chorizo y la sartén de hierro.
+   Títulos en Fraunces crema, cursivas en ámbar, cifras en Inter 800. Sin distintivo en el gancho (es una prueba). Imágenes 3D propias (3d/). */
+.MP{background:radial-gradient(95% 52% at 50% 56%,#3E8A72 0%,#1D5344 50%,#0B261F 100%);color:#FFF6E6;--acc:#FFC45E}
+.MP #snow,.MP #progress{display:none}
+.MP .badge{display:inline-block;background:#FFF6E6;color:#12352B;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.MP .badge:has(.no){background:#D8402B;color:#FFF6E6}
+.MP .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 5px 26px rgba(3,20,15,.6)}
+.MP .title em{font-style:italic;font-weight:600;color:#FFC45E}
+.MP .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:999px;background:#12352B;border:2px solid rgba(255,196,94,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
+.MP #subs span.box{background:rgba(8,30,24,.93);color:#FFF6E6}.MP #subs b.on{color:#FFC45E}
+.MP .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#12352B;background:#FFF6E6;padding:9px 18px;border-radius:999px}
+.MP .title.hk{font-size:112px;line-height:1.0}
+.MP .sub.hk{font:800 42px Inter;color:#12352B}
+.MP .sub.hk span{display:inline-block;background:#FFC45E;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(3,20,15,.45)}
+.MP .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.MP .title .n{font-size:.95em;letter-spacing:-3px}.MP .title.hk .n{font-size:1.12em;line-height:.8}
+canvas.v,svg.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.MP .title .n{margin-right:.10em}
+
+.MP .sub.hk span{line-height:1.25}.MP #sig span{background:#FFF6E6;border-radius:40px;padding:18px 44px;font-size:46px}

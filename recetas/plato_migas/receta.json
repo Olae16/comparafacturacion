@@ -1,0 +1,336 @@
+{
+ "slug": "plato_migas",
+ "extra": true,
+ "name": "Migas de pastor sueltas y doradas",
+ "theme": "MP",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -3,
+  "bpm": 104,
+  "timbre": "pluck",
+  "bells": 0,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "",
+   "title": "Migas de pastor<br>*sueltas y doradas*",
+   "sub": "ni una pasta ni pan duro",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0,
+     "dur": 3.5,
+     "gain": 0.16
+    },
+    {
+     "type": "whoosh",
+     "t": 1.45,
+     "gain": 0.28
+    },
+    {
+     "type": "crunch",
+     "t": 1.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Migas de pastor sueltas y doradas: ni una pasta, ni pan duro."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<span class='no'>Así no</span>",
+   "title": "Demasiada agua,<br>*una pasta*",
+   "titleSize": 108,
+   "illus": {
+    "type": "mal"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "splash",
+     "at": 0.35,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Si te quedan como una pasta, te has pasado con el agua."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El pan",
+   "title": "<span class='n'>500</span> g de pan duro,<br>*en trocitos*",
+   "titleSize": 100,
+   "illus": {
+    "type": "pan"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "at": 0.15,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.6,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Quinientos gramos de pan duro, en trocitos pequeños."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Húmedo,<br>*nunca empapado*",
+   "titleSize": 112,
+   "illus": {
+    "type": "agua"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.3,
+     "dur": 3,
+     "gain": 0.14
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Salpícalo con ciento cincuenta mililitros de agua con sal, poco a poco: húmedo, nunca empapado.",
+   "chips": [
+    [
+     "💧",
+     "<span><span class='n'>150</span> ml de agua con sal</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El reposo",
+   "title": "Tapado,<br>*<span class='n'>10</span> minutos*",
+   "titleSize": 112,
+   "illus": {
+    "type": "reposo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Tápalo con un paño, diez minutos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la sartén",
+   "title": "Chorizo, panceta<br>*y ajos con piel*",
+   "titleSize": 104,
+   "illus": {
+    "type": "carne"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.05,
+     "durFrac": 0.95,
+     "gain": 0.24
+    }
+   ],
+   "vo": "En aceite de oliva, dora cinco ajos con piel, chorizo y panceta: ciento cincuenta gramos de cada uno. Sácalos y deja ahí su grasa.",
+   "chips": [
+    [
+     "🧄",
+     "<span><span class='n'>5</span> ajos</span>"
+    ],
+    [
+     "🥓",
+     "<span><span class='n'>150</span> g de cada uno</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "En esa grasa",
+   "title": "<span class='n'>20</span> minutos<br>*sin parar de remover*",
+   "titleSize": 100,
+   "illus": {
+    "type": "remover"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.05,
+     "durFrac": 0.95,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "at": 0.3,
+     "gain": 0.15
+    },
+    {
+     "type": "crunch",
+     "at": 0.6,
+     "gain": 0.18
+    },
+    {
+     "type": "crunch",
+     "at": 0.85,
+     "gain": 0.2
+    }
+   ],
+   "vo": "En esa grasa, el pan: veinte minutos a fuego medio-bajo, sin parar de remover. Así se seca, se suelta y se dora."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al final",
+   "title": "Pimentón,<br>*y fuera del fuego*",
+   "titleSize": 108,
+   "illus": {
+    "type": "pimenton"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.05,
+     "durFrac": 0.8,
+     "gain": 0.18
+    },
+    {
+     "type": "pop",
+     "at": 0.12,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Vuelve todo a la sartén, con una cucharadita de pimentón. Remueve y fuera del fuego.",
+   "chips": [
+    [
+     "🌶️",
+     "<span><span class='n'>1</span> cucharadita</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "cierre",
+   "title": "Con uvas frías,<br>*y al centro*",
+   "subs": false,
+   "illus": {
+    "type": "cierre"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 0.75,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "t": 1.0,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "t": 1.3,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "at": 0.5,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.65,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Con uvas frías, y la sartén al centro de la mesa."
+  }
+ ]
+}

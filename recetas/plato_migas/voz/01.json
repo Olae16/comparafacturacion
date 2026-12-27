@@ -1,0 +1,67 @@
+{
+ "key": "ce11e348880f4ebdc9b17e946dc9f8b50037e0e9",
+ "tkey": "b6b13bfe28bbb2e8b49eb5dee748fd8a8f0e6cba",
+ "words": [
+  {
+   "w": "Migas",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "de",
+   "start": 0.36,
+   "end": 0.418
+  },
+  {
+   "w": "pastor",
+   "start": 0.464,
+   "end": 0.871
+  },
+  {
+   "w": "sueltas",
+   "start": 0.94,
+   "end": 1.312
+  },
+  {
+   "w": "y",
+   "start": 1.37,
+   "end": 1.393
+  },
+  {
+   "w": "doradas:",
+   "start": 1.44,
+   "end": 1.985
+  },
+  {
+   "w": "ni",
+   "start": 2.334,
+   "end": 2.415
+  },
+  {
+   "w": "una",
+   "start": 2.461,
+   "end": 2.589
+  },
+  {
+   "w": "pasta,",
+   "start": 2.635,
+   "end": 3.088
+  },
+  {
+   "w": "ni",
+   "start": 3.17,
+   "end": 3.274
+  },
+  {
+   "w": "pan",
+   "start": 3.332,
+   "end": 3.471
+  },
+  {
+   "w": "duro.",
+   "start": 3.518,
+   "end": 4.226
+  }
+ ],
+ "chars": 61
+}
