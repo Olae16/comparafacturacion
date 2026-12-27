@@ -6,17 +6,17 @@ const CIF = { cuatro: '4', dos: '2', doscientos: '200', quinientos: '500', trein
 R.scenes.forEach(s => (s.words || []).forEach(w => { w.w = w.w.replace(/^[a-záéíóú]+/i, m => CIF[m.toLowerCase()] || m); }));
 
 const DIR = '../n03_codillo/build/clips/';
-const SEQ = /*SEQ*/{"agua": 249, "cierre": 271, "detalle": 125, "error1": 125, "error2": 178, "error3": 168, "giro": 129, "heroe": 43, "pardina": 213, "pimenton": 189, "reposo": 140, "sofrito": 230, "suave": 164, "triturar": 174, "volver": 228}/*SEQ*/;
+const SEQ = /*SEQ*/{"carne": 214, "cierre": 256, "detalle": 82, "dorar": 163, "error": 184, "giro": 91, "heroe": 43, "liquido": 268, "porque": 244, "punto": 223, "sofrito": 199, "tapa": 175, "vuelta": 211}/*SEQ*/;
 const load = n => { const k = SEQ[n]; if (!k) return []; if (!load[n]) load[n] = [...Array(k)].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); return load[n]; };
 Object.keys(SEQ).forEach(load);
 const BAJA = {};   // píxeles que baja la imagen para que nada roce la píldora
-const LENTO = {}, LIMPIO = { carne: 'sofrito', dorar: 'sofrito', sofrito: 'sofrito', liquido: 'sofrito', tapa: 'sofrito', vuelta: 'sofrito' };
+const LENTO = {}, LIMPIO = { carne: 'carne', dorar: 'carne', sofrito: 'carne', liquido: 'carne', tapa: 'carne', vuelta: 'carne' };
 // la misma imagen con los 70 px de arriba fundidos (sin costura con el relleno)
 const _fa = new Map(); const fundirArriba = im => { if (!_fa.has(im)) { const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; const k = c.getContext('2d'); k.drawImage(im, 0, 0, 1080, 1920); k.globalCompositeOperation = 'destination-in'; const g = k.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(70 / 1920, 'rgba(0,0,0,1)'); k.fillStyle = g; k.fillRect(0, 0, 1080, 1920); _fa.set(im, c); } return _fa.get(im); };
 // ningún subtítulo se queda colgado sobre la escena siguiente
 window.ON_RENDER = () => { chunks.forEach(c => { const s = R.scenes.find(s => c.start >= s.start && c.start < s.end); if (s) c.hold = Math.min(c.hold, s.end - .02); }); window.ON_RENDER = null; };
 // el fondo limpio se retira cuando ya no cae nada: si no, al acercarse la cámara se nota el escalón
-const HASTA = { carne: 2.6 };
+const HASTA = {};
 function video(box) {
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); let last = null;
   // la imagen, con los bordes fundidos (8 px a los lados, 70 arriba y abajo) para que el relleno no deje costura
@@ -31,7 +31,7 @@ function video(box) {
       banda(im, 0, 0, 3, 1920, -80, Y, X + 160, h); banda(im, 1077, 0, 3, 1920, 1000 - X, Y, X + 160, h); banda(im, 0, 0, 1080, 30, -80, -80, 1240, Y + 160); banda(im, 0, 1890, 1080, 30, -80, Y + h - 80, 1240, 2080 - Y - h); x.drawImage(fundido(im, true), X, Y, w, h); return; }
      if (d) banda(im, 0, 0, 1080, 30, -80, -80, 1240, d + 160); x.drawImage(d ? fundido(im) : im, 0, d, 1080, 1920);
     // nada pasa por detrás de títulos ni píldoras: por encima de y ≈ 660 se pinta el fondo limpio, con un fundido
-    const L = LIMPIO[n] && load(LIMPIO[n]); const al = HASTA[n] ? 1 - eInOut(p(t, HASTA[n], .5)) : 1; if (al > 0 && L && L.length && L[L.length - 1].complete) { y.globalCompositeOperation = 'source-over'; y.clearRect(0, 0, 1080, 1920); if (!d) y.drawImage(L[L.length - 1], 0, 0, 1080, 1920); if (d) { y.filter = 'blur(26px)'; y.drawImage(L[L.length - 1], 0, 0, 1080, 30, -80, -80, 1240, d + 160); y.filter = 'none'; y.drawImage(fundirArriba(L[L.length - 1]), 0, d, 1080, 1920); } y.globalCompositeOperation = 'destination-in'; const g = y.createLinearGradient(0, 0, 0, 1920); [[0, 1], [70, 1], [648, 1], [700, 0], [1920, 0]].forEach(([o, a]) => g.addColorStop(o / 1920, `rgba(0,0,0,${a})`)); y.fillStyle = g; y.fillRect(0, 0, 1080, 1920); x.globalAlpha = al; x.drawImage(q, 0, 0); x.globalAlpha = 1; } };
+    const L = LIMPIO[n] && load(LIMPIO[n]); const al = HASTA[n] ? 1 - eInOut(p(t, HASTA[n], .5)) : 1; if (al > 0 && L && L.length && L[0].complete) { y.globalCompositeOperation = 'source-over'; y.clearRect(0, 0, 1080, 1920); if (!d) y.drawImage(L[0], 0, 0, 1080, 1920); if (d) { y.filter = 'blur(26px)'; y.drawImage(L[0], 0, 0, 1080, 30, -80, -80, 1240, d + 160); y.filter = 'none'; y.drawImage(fundirArriba(L[0]), 0, d, 1080, 1920); } y.globalCompositeOperation = 'destination-in'; const g = y.createLinearGradient(0, 0, 0, 1920); [[0, 1], [70, 1], [n === 'tapa' ? 548 : 648, 1], [n === 'tapa' ? 610 : 700, 0], [1920, 0]].forEach(([o, a]) => g.addColorStop(o / 1920, `rgba(0,0,0,${a})`)); y.fillStyle = g; y.fillRect(0, 0, 1080, 1920); x.globalAlpha = al; x.drawImage(q, 0, 0); x.globalAlpha = 1; } };
 }
 const svgOver = box => { const d = div(null, null, 'position:absolute;inset:0', box); d.innerHTML = '<svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden"><defs><filter id="fb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="13"/></filter></defs></svg>'; return d.firstChild; };
 const vis = (e, k) => e.setAttribute('opacity', (clamp(k)).toFixed(3));
