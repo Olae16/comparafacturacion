@@ -1,0 +1,20 @@
+/* Leche frita (n03) — «loza azul»: añil de fondo para que salten el dorado de la costra, el marfil de la crema y el plato de loza.
+   Títulos en Fraunces crema, cursivas doradas, cifras en Inter 800. Imágenes 3D propias (3d/). Distintivo en y = 236. */
+.LF{background:radial-gradient(95% 52% at 50% 56%,#34509E 0%,#1A2C68 50%,#0A1130 100%);color:#FFF6E6;--acc:#FFC45E}
+.LF #snow,.LF #progress{display:none}
+.LF .badge{display:inline-block;background:#FFF6E6;color:#16244F;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.LF .badge:has(.no){background:#D8402B;color:#FFF6E6}
+.LF .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 5px 26px rgba(4,8,28,.6)}
+.LF .title em{font-style:italic;font-weight:600;color:#FFC45E}
+.LF .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:999px;background:#16244F;border:2px solid rgba(255,196,94,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
+.LF #subs span.box{background:rgba(9,16,44,.93);color:#FFF6E6}.LF #subs b.on{color:#FFC45E}
+.LF .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#16244F;background:#FFF6E6;padding:9px 18px;border-radius:999px}
+.LF .title.hk{font-size:112px;line-height:1.0}
+.LF .sub.hk{font:800 42px Inter;color:#16244F}
+.LF .sub.hk span{display:inline-block;background:#FFC45E;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(4,8,28,.45)}
+.LF .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.LF .title .n{font-size:.95em;letter-spacing:-3px}.LF .title.hk .n{font-size:1.12em;line-height:.8}
+canvas.v,svg.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.LF .title .n{margin-right:.10em}
+
+.LF .sub.hk span{line-height:1.25}.LF #sig span{background:#FFF6E6;border-radius:40px;padding:18px 44px;font-size:46px}
