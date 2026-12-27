@@ -21,6 +21,9 @@ No reutilices tal cual el dibujo del plato protagonista de otra carpeta.
 - Movimiento y voz desde el fotograma 0; primer corte o cambio claro antes de 1,5–2 s; los fotogramas de 0, 1 y 2 s, claramente distintos.
 - `arranque_zoom` (lo dice tu encargo). SÍ: acercamiento al plato en los primeros 2 s. NO: sin acercamiento de cámara, pero nunca plano quieto: el movimiento lo ponen la cuchara, el corte, el vapor o el chorro, y el cambio de plano es un corte a otra escena u otro ángulo. Apúntalo en notas.md.
 
+- La escena «ASÍ NO» (con su aspa) va SOLO si tu encargo pide la variación 3 («así no, así sí»). Los últimos reels en 3D la llevan casi todos: no la copies del modelo.
+- CLÁSICO significa: título con el nombre del plato, los pasos y el cierre. Sin escena «así no», sin pregunta de gancho, sin lista final y sin petición.
+
 ## 3 · CIFRAS (dueño, 23 dic: «No me gustan estas incongruencias»)
 - En cada escena, las cifras del rótulo, las píldoras, los dibujos (básculas, vasos, relojes), los subtítulos y la voz son LAS MISMAS y en la misma unidad; y también en el pie. No mezcles proporciones con cantidades («3 a 1» y «6 cucharadas») ni «30 min» con «media hora».
 - `python3 recetas/herramientas/control_cifras.py recetas/<tu carpeta>` tiene que dar «cumple». Si una FALLA es una suma correcta (300 + 300 = 600 g), explícalo en notas.md. Mira a ojo los números de los dibujos.
