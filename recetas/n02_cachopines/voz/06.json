@@ -1,0 +1,82 @@
+{
+ "key": "0d8fd49f43b5d558a71ffd9b0c6e0f6a2fb6ff94",
+ "tkey": "e4fcbee1a61253dbe691b0404661a756043a8a1b",
+ "words": [
+  {
+   "w": "Aprieta",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "w": "bien",
+   "start": 0.499,
+   "end": 0.639
+  },
+  {
+   "w": "los",
+   "start": 0.673,
+   "end": 0.789
+  },
+  {
+   "w": "bordes:",
+   "start": 0.836,
+   "end": 1.289
+  },
+  {
+   "w": "si",
+   "start": 1.393,
+   "end": 1.533
+  },
+  {
+   "w": "queda",
+   "start": 1.579,
+   "end": 1.753
+  },
+  {
+   "w": "un",
+   "start": 1.788,
+   "end": 1.846
+  },
+  {
+   "w": "hueco,",
+   "start": 1.869,
+   "end": 2.31
+  },
+  {
+   "w": "el",
+   "start": 2.38,
+   "end": 2.496
+  },
+  {
+   "w": "queso",
+   "start": 2.566,
+   "end": 2.775
+  },
+  {
+   "w": "se",
+   "start": 2.821,
+   "end": 2.891
+  },
+  {
+   "w": "sale",
+   "start": 2.937,
+   "end": 3.146
+  },
+  {
+   "w": "en",
+   "start": 3.17,
+   "end": 3.216
+  },
+  {
+   "w": "la",
+   "start": 3.262,
+   "end": 3.32
+  },
+  {
+   "w": "sartén.",
+   "start": 3.367,
+   "end": 4.505
+  }
+ ],
+ "chars": 74
+}

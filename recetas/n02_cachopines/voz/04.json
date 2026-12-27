@@ -1,0 +1,52 @@
+{
+ "key": "d210cf473fa95cbc81dbb6ef98e257b3c3ecdceb",
+ "tkey": "c13e2167f662609a7219bd86a126d9c82314dfe3",
+ "words": [
+  {
+   "w": "Aplánalos",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "w": "con",
+   "start": 0.627,
+   "end": 0.731
+  },
+  {
+   "w": "un",
+   "start": 0.801,
+   "end": 0.848
+  },
+  {
+   "w": "mazo:",
+   "start": 0.882,
+   "end": 1.335
+  },
+  {
+   "w": "más",
+   "start": 1.498,
+   "end": 1.672
+  },
+  {
+   "w": "finos",
+   "start": 1.741,
+   "end": 2.067
+  },
+  {
+   "w": "y",
+   "start": 2.113,
+   "end": 2.148
+  },
+  {
+   "w": "más",
+   "start": 2.194,
+   "end": 2.334
+  },
+  {
+   "w": "tiernos.",
+   "start": 2.38,
+   "end": 3.251
+  }
+ ],
+ "chars": 47
+}

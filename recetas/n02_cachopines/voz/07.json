@@ -1,0 +1,67 @@
+{
+ "key": "117590ad017ebfdeb729c2ca90ef56d77783ea3b",
+ "tkey": "60489e5e79715a0a2049b98311cbfab8a25d17cb",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.569
+  },
+  {
+   "w": "harina,",
+   "start": 0.731,
+   "end": 1.382
+  },
+  {
+   "w": "huevo",
+   "start": 1.579,
+   "end": 2.055
+  },
+  {
+   "w": "y",
+   "start": 2.194,
+   "end": 2.264
+  },
+  {
+   "w": "pan",
+   "start": 2.345,
+   "end": 2.496
+  },
+  {
+   "w": "rallado,",
+   "start": 2.601,
+   "end": 3.077
+  },
+  {
+   "w": "en",
+   "start": 3.181,
+   "end": 3.309
+  },
+  {
+   "w": "ese",
+   "start": 3.379,
+   "end": 3.529
+  },
+  {
+   "w": "orden",
+   "start": 3.587,
+   "end": 3.901
+  },
+  {
+   "w": "y",
+   "start": 3.982,
+   "end": 4.063
+  },
+  {
+   "w": "bien",
+   "start": 4.122,
+   "end": 4.272
+  },
+  {
+   "w": "cubiertos.",
+   "start": 4.319,
+   "end": 5.851
+  }
+ ],
+ "chars": 66
+}
