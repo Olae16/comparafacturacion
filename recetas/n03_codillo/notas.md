@@ -5,7 +5,7 @@ variación: 4 · pregunta de gancho («¿Por qué se deshace así?») · petici�
 Una sola petición, «Guárdalo para un día de frío»: una vez en la voz y una en la pantalla, al cierre. El pie no lleva petición. Sin chefs, restaurantes, fechas ni promesas de salud.
 
 ## Resultado
-- `n03_codillo.mp4`: **76,9 s**, 1080×1920, 30 fps. **197 palabras**, 12 escenas; voz desde 0,0 s.
+- `n03_codillo.mp4`: **76,9 s**, 1080×1920, 30 fps. **196 palabras**, 12 escenas; voz desde 0,0 s.
 - Audio: **−14,2 LUFS**, **pico real −1,8 dBTP**. Música `plantilla/music.py` (pluck, 96 bpm), volumen 0,20, sin contrabajo ni bombo. Mezcla con `remezclar_voz.py . -5 200` (lleva dentro el máster de siempre).
 - medir_voz: `n03_codillo.mp4 {"margen_db": 21.1, "graves_db": -10.5, "cumple": true}`
 - control_cifras: **cumple**.
