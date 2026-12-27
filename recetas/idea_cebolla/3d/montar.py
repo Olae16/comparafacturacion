@@ -1,4 +1,4 @@
-"""build/r (RGBA, 6 fps) → build/clips/<escena>/NNNN.jpg (1080×1920, 30 fps): interpola el movimiento, pone fondos y compone los duelos.
+"""build/r (RGBA, 6 o 4 fps) → build/clips/<escena>/NNNN.jpg (1080×1920, 30 fps): interpola el movimiento, pone fondos y compone los duelos.
 uso: montar.py [escena …]"""
 import cv2, numpy as np, os, sys, glob
 from concurrent.futures import ProcessPoolExecutor
@@ -17,12 +17,12 @@ CA = {}
 def lee(c, i):
     if (c, i) not in CA:
         if len(CA) > 8: CA.pop(next(iter(CA)))
-        im = cv2.imread(f'build/r/{c}/{i:03d}.png', -1).astype(np.float32); im[..., :3] *= im[..., 3:] / 255; CA[c, i] = im
+        im = cv2.imread(f'build/r/{c}/{i:03d}.png', -1).astype(np.float32); im = im if im.shape[1] == 1080 else cv2.resize(im, (1080, round(im.shape[0] * 1080 / im.shape[1] / 10) * 10), interpolation=cv2.INTER_CUBIC).clip(0, 255); im[..., :3] *= im[..., 3:] / 255; a = im[..., :3]; im[..., :3] = np.clip(a + .55 * (a - cv2.GaussianBlur(a, (0, 0), 5)) + .3 * (a - cv2.GaussianBlur(a, (0, 0), 1.4)), 0, im[..., 3:]); CA[c, i] = im
     return CA[c, i]
 FL = {}
 def cuadro(c, t):
     """fotograma del clip c en el segundo t (premultiplicado)"""
-    n = len(glob.glob(f'build/r/{c}/*.png')); u = min(max(t * 6, 0), n - 1); i = min(int(u), n - 2); f = u - i; A = lee(c, i)
+    n = len(glob.glob(f'build/r/{c}/*.png')); u = min(max(t * dict(heroe=6, mitad=2.5, comun=3).get(c.split('_')[0], 4), 0), n - 1); i = min(int(u), n - 2); f = u - i; A = lee(c, i)
     if f < 1e-3: return A
     B = lee(c, i + 1)
     if (c, i) not in FL:
