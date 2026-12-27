@@ -1,0 +1,92 @@
+{
+ "key": "420c3b6ca2514d57944e60e678204c4ee4109d7d",
+ "tkey": "6448104aaa9f1506f7d61079c92f250614bbc110",
+ "words": [
+  {
+   "w": "Cada",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "w": "treinta",
+   "start": 0.325,
+   "end": 0.627
+  },
+  {
+   "w": "minutos,",
+   "start": 0.673,
+   "end": 1.289
+  },
+  {
+   "w": "dales",
+   "start": 1.393,
+   "end": 1.649
+  },
+  {
+   "w": "la",
+   "start": 1.707,
+   "end": 1.765
+  },
+  {
+   "w": "vuelta.",
+   "start": 1.811,
+   "end": 2.276
+  },
+  {
+   "w": "Y",
+   "start": 2.566,
+   "end": 2.624
+  },
+  {
+   "w": "cuando",
+   "start": 2.705,
+   "end": 2.972
+  },
+  {
+   "w": "falten",
+   "start": 3.03,
+   "end": 3.332
+  },
+  {
+   "w": "los",
+   "start": 3.379,
+   "end": 3.495
+  },
+  {
+   "w": "últimos",
+   "start": 3.564,
+   "end": 3.924
+  },
+  {
+   "w": "treinta,",
+   "start": 3.982,
+   "end": 4.551
+  },
+  {
+   "w": "una",
+   "start": 4.807,
+   "end": 5.016
+  },
+  {
+   "w": "patata",
+   "start": 5.062,
+   "end": 5.399
+  },
+  {
+   "w": "grande",
+   "start": 5.433,
+   "end": 5.689
+  },
+  {
+   "w": "en",
+   "start": 5.712,
+   "end": 5.77
+  },
+  {
+   "w": "trozos.",
+   "start": 5.817,
+   "end": 6.594
+  }
+ ],
+ "chars": 104
+}
