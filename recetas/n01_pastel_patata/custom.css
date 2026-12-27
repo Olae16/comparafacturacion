@@ -1,0 +1,17 @@
+/* Pastel de patata gratinado (n01) — «mantel de vino»: granate profundo para que el dorado de la costra y la fuente blanca salten.
+   Títulos en Fraunces crema, cursivas en dorado de gratinado, cifras en Inter 800. Imágenes 3D propias (3d/). Distintivo en y = 236. */
+.PP{background:radial-gradient(95% 52% at 50% 56%,#8A3350 0%,#5A1C35 48%,#2A0A18 100%);color:#FFF6E6;--acc:#FFC45E}
+.PP #snow,.PP #progress{display:none}
+.PP .badge{display:inline-block;background:#FFF6E6;color:#3A0F22;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.PP .badge:has(.no){background:#D8402B;color:#FFF6E6}
+.PP .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 5px 26px rgba(25,4,12,.6)}
+.PP .title em{font-style:italic;font-weight:600;color:#FFC45E}
+.PP .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:999px;background:#3A0F22;border:2px solid rgba(255,196,94,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
+.PP #subs span.box{background:rgba(30,6,16,.93);color:#FFF6E6}.PP #subs b.on{color:#FFC45E}
+.PP .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#3A0F22;background:#FFF6E6;padding:9px 18px;border-radius:999px}
+.PP .title.hk{font-size:112px;line-height:1.0}
+.PP .sub.hk{font:800 42px Inter;color:#3A0F22}
+.PP .sub.hk span{display:inline-block;background:#FFC45E;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(25,4,12,.45)}
+.PP .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.PP .title .n{font-size:.92em;letter-spacing:-3px}
+canvas.v,svg.v{position:absolute;left:0;top:0;width:1080px;height:1920px}

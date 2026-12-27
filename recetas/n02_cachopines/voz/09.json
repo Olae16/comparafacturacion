@@ -1,0 +1,47 @@
+{
+ "key": "56ea3cb1e267b6830a38ff8670b6a4107286d0b7",
+ "tkey": "ab9dbdd0e7b2cab3c7cf84f0b8d2404dcfd5a8b3",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.07
+  },
+  {
+   "w": "ahora,",
+   "start": 0.139,
+   "end": 0.441
+  },
+  {
+   "w": "mójate:",
+   "start": 0.464,
+   "end": 0.917
+  },
+  {
+   "w": "¿de",
+   "start": 0.94,
+   "end": 1.045
+  },
+  {
+   "w": "lomo",
+   "start": 1.115,
+   "end": 1.358
+  },
+  {
+   "w": "o",
+   "start": 1.405,
+   "end": 1.428
+  },
+  {
+   "w": "de",
+   "start": 1.486,
+   "end": 1.556
+  },
+  {
+   "w": "ternera?",
+   "start": 1.602,
+   "end": 2.322
+  }
+ ],
+ "chars": 39
+}

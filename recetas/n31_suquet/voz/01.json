@@ -1,0 +1,82 @@
+{
+ "key": "3a475de0140fa93868152dc058e30ae05228fb2c",
+ "tkey": "ad9e8d9416ceade5fc91a9b52dde0daa3bd8d3ea",
+ "words": [
+  {
+   "w": "¿Por",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "qué",
+   "start": 0.337,
+   "end": 0.406
+  },
+  {
+   "w": "se",
+   "start": 0.441,
+   "end": 0.511
+  },
+  {
+   "w": "te",
+   "start": 0.557,
+   "end": 0.627
+  },
+  {
+   "w": "deshace",
+   "start": 0.673,
+   "end": 0.975
+  },
+  {
+   "w": "el",
+   "start": 0.998,
+   "end": 1.045
+  },
+  {
+   "w": "pescado",
+   "start": 1.103,
+   "end": 1.463
+  },
+  {
+   "w": "en",
+   "start": 1.486,
+   "end": 1.533
+  },
+  {
+   "w": "el",
+   "start": 1.591,
+   "end": 1.66
+  },
+  {
+   "w": "guiso?",
+   "start": 1.707,
+   "end": 2.125
+  },
+  {
+   "w": "En",
+   "start": 2.31,
+   "end": 2.438
+  },
+  {
+   "w": "este",
+   "start": 2.485,
+   "end": 2.647
+  },
+  {
+   "w": "suquet",
+   "start": 2.694,
+   "end": 3.019
+  },
+  {
+   "w": "queda",
+   "start": 3.1,
+   "end": 3.309
+  },
+  {
+   "w": "entero.",
+   "start": 3.332,
+   "end": 3.947
+  }
+ ],
+ "chars": 75
+}

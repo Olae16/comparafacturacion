@@ -1,0 +1,97 @@
+{
+ "key": "22e07df2ec4a41f9c74ce50b7d84f7a1b71f268a",
+ "tkey": "27de04e70b60c18f106c4951ef77cd6dc6dbc6a6",
+ "words": [
+  {
+   "w": "Primero,",
+   "start": 0.0,
+   "end": 0.488
+  },
+  {
+   "w": "el",
+   "start": 0.511,
+   "end": 0.58
+  },
+  {
+   "w": "sofrito:",
+   "start": 0.639,
+   "end": 1.242
+  },
+  {
+   "w": "una",
+   "start": 1.591,
+   "end": 1.788
+  },
+  {
+   "w": "cebolla,",
+   "start": 1.834,
+   "end": 2.368
+  },
+  {
+   "w": "dos",
+   "start": 2.415,
+   "end": 2.612
+  },
+  {
+   "w": "ajos",
+   "start": 2.717,
+   "end": 3.1
+  },
+  {
+   "w": "y",
+   "start": 3.32,
+   "end": 3.402
+  },
+  {
+   "w": "dos",
+   "start": 3.46,
+   "end": 3.587
+  },
+  {
+   "w": "tomates",
+   "start": 3.646,
+   "end": 3.994
+  },
+  {
+   "w": "rallados,",
+   "start": 4.052,
+   "end": 4.574
+  },
+  {
+   "w": "sin",
+   "start": 4.632,
+   "end": 4.83
+  },
+  {
+   "w": "prisa,",
+   "start": 4.888,
+   "end": 5.364
+  },
+  {
+   "w": "hasta",
+   "start": 5.468,
+   "end": 5.735
+  },
+  {
+   "w": "que",
+   "start": 5.782,
+   "end": 5.851
+  },
+  {
+   "w": "parezca",
+   "start": 5.898,
+   "end": 6.235
+  },
+  {
+   "w": "una",
+   "start": 6.281,
+   "end": 6.397
+  },
+  {
+   "w": "pasta.",
+   "start": 6.444,
+   "end": 7.384
+  }
+ ],
+ "chars": 106
+}

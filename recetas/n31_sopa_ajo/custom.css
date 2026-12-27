@@ -1,0 +1,26 @@
+/* Sopa de ajo (n31, variación 3 «así no, así sí» + seguir) — estilo «madrugada»: azul añil de noche, complementario del barro y del
+   caldo de pimentón. Títulos en Fraunces crema, cursivas en ámbar de aceite, cifras en Inter 800. Imágenes: 3D propio (carpeta 3d/). */
+.SA{background:#1c2a68;color:#FFF8EC;--acc:#FFC65A}
+.SA #snow{display:none}
+.SA .badge{display:inline-block;background:#FFC65A;color:#171f4a;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,20,32,.35)}
+.SA .badge.no{background:#D43D22;color:#FFF8EC}
+.SA .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 4px 22px rgba(8,12,40,.7)}
+.SA .title em{font-style:italic;font-weight:700;color:#FFC65A}
+.SA .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:rgba(14,20,56,.86);border:2px solid rgba(255,198,90,.75);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.SA #progress{display:none}
+.SA #subs span.box{background:rgba(12,17,46,.93);color:#FFF8EC}.SA #subs b.on{color:#FFC65A}
+.SA .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#171f4a;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.SA .title.hk{font-size:104px;line-height:1.0}
+.SA .sub.hk{font:800 42px Inter;color:#171f4a}
+.SA .sub.hk span{display:inline-block;background:#FFC65A;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,16,26,.45)}
+.SA .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.SA .title .n{font-size:.92em}
+.SA .chip .n{letter-spacing:-1px}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+
+.SA .panel{position:absolute;left:40px;width:1000px;height:486px;border-radius:34px;overflow:hidden;border:7px solid #C22E1E;box-sizing:border-box;box-shadow:0 14px 40px rgba(4,8,30,.5)}
+.SA .panel.si{border-color:#2E9A5B}
+.SA .panel canvas{position:absolute;left:0;top:-16px;width:986px;height:511px}
+.SA .panel .rot{position:absolute;left:18px;top:18px;display:flex;align-items:center;gap:16px;padding:9px 30px 9px 10px;border-radius:999px;background:#C22E1E;color:#FFF8EC;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.SA .panel.si .rot{background:#1F7A45}
+.SA .panel .rot b{font:800 48px Inter}.SA .panel .rot i{font:600 38px Inter;font-style:normal}

@@ -1,0 +1,92 @@
+{
+ "key": "b403a86f20e70a11e54c44e026bd821834f3daff",
+ "tkey": "4a1df4a4e9142f285fc4814c176bb725b2d6e456",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "ese",
+   "start": 0.244,
+   "end": 0.43
+  },
+  {
+   "w": "aceite,",
+   "start": 0.476,
+   "end": 1.138
+  },
+  {
+   "w": "ocho",
+   "start": 1.358,
+   "end": 1.637
+  },
+  {
+   "w": "dientes",
+   "start": 1.683,
+   "end": 2.043
+  },
+  {
+   "w": "de",
+   "start": 2.09,
+   "end": 2.171
+  },
+  {
+   "w": "ajo:",
+   "start": 2.241,
+   "end": 2.717
+  },
+  {
+   "w": "enteros",
+   "start": 2.879,
+   "end": 3.437
+  },
+  {
+   "w": "y",
+   "start": 3.738,
+   "end": 3.808
+  },
+  {
+   "w": "en",
+   "start": 3.866,
+   "end": 3.913
+  },
+  {
+   "w": "láminas",
+   "start": 3.971,
+   "end": 4.354
+  },
+  {
+   "w": "gruesas.",
+   "start": 4.423,
+   "end": 5.19
+  },
+  {
+   "w": "Ya",
+   "start": 5.747,
+   "end": 5.886
+  },
+  {
+   "w": "dorados,",
+   "start": 5.921,
+   "end": 6.513
+  },
+  {
+   "w": "vuelve",
+   "start": 6.676,
+   "end": 6.989
+  },
+  {
+   "w": "el",
+   "start": 7.012,
+   "end": 7.07
+  },
+  {
+   "w": "pollo.",
+   "start": 7.129,
+   "end": 8.173
+  }
+ ],
+ "chars": 94
+}

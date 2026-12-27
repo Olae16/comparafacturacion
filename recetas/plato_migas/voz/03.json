@@ -1,0 +1,47 @@
+{
+ "key": "0bb2f7b3e3c7e1952f91380706ff67fcb61790a0",
+ "tkey": "2bf246d390b5082a1393941fa873bb3e0539e2f5",
+ "words": [
+  {
+   "w": "Quinientos",
+   "start": 0.0,
+   "end": 0.546
+  },
+  {
+   "w": "gramos",
+   "start": 0.58,
+   "end": 0.871
+  },
+  {
+   "w": "de",
+   "start": 0.906,
+   "end": 0.964
+  },
+  {
+   "w": "pan",
+   "start": 1.022,
+   "end": 1.219
+  },
+  {
+   "w": "duro,",
+   "start": 1.277,
+   "end": 1.625
+  },
+  {
+   "w": "en",
+   "start": 1.73,
+   "end": 1.869
+  },
+  {
+   "w": "trocitos",
+   "start": 1.904,
+   "end": 2.299
+  },
+  {
+   "w": "pequeños.",
+   "start": 2.345,
+   "end": 3.297
+  }
+ ],
+ "chars": 52
+}

@@ -1,0 +1,82 @@
+{
+ "key": "a67587e241990568e993beaeb00d5fb95d9bde9e",
+ "tkey": "401db738b2537e6dfe43b0a41c1d6f12c9696be4",
+ "words": [
+  {
+   "w": "Por",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "eso:",
+   "start": 0.267,
+   "end": 0.708
+  },
+  {
+   "w": "tapa,",
+   "start": 0.871,
+   "end": 1.3
+  },
+  {
+   "w": "y",
+   "start": 1.358,
+   "end": 1.44
+  },
+  {
+   "w": "dos",
+   "start": 1.498,
+   "end": 1.625
+  },
+  {
+   "w": "horas",
+   "start": 1.672,
+   "end": 1.858
+  },
+  {
+   "w": "y",
+   "start": 1.916,
+   "end": 1.95
+  },
+  {
+   "w": "media",
+   "start": 2.009,
+   "end": 2.334
+  },
+  {
+   "w": "a",
+   "start": 2.438,
+   "end": 2.508
+  },
+  {
+   "w": "fuego",
+   "start": 2.577,
+   "end": 2.844
+  },
+  {
+   "w": "muy",
+   "start": 2.902,
+   "end": 3.03
+  },
+  {
+   "w": "suave.",
+   "start": 3.065,
+   "end": 3.529
+  },
+  {
+   "w": "Que",
+   "start": 3.878,
+   "end": 3.994
+  },
+  {
+   "w": "apenas",
+   "start": 4.029,
+   "end": 4.319
+  },
+  {
+   "w": "burbujee.",
+   "start": 4.365,
+   "end": 5.341
+  }
+ ],
+ "chars": 74
+}

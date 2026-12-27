@@ -1,0 +1,72 @@
+{
+ "key": "30687c7fed51c00ed72eee8b275e42a6c7b49ed2",
+ "tkey": "0c1cc9fab5feb0fe02bd59a9bc22a22388568b11",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.453
+  },
+  {
+   "w": "al",
+   "start": 0.592,
+   "end": 0.697
+  },
+  {
+   "w": "colador:",
+   "start": 0.755,
+   "end": 1.254
+  },
+  {
+   "w": "aprieta",
+   "start": 1.544,
+   "end": 1.985
+  },
+  {
+   "w": "con",
+   "start": 2.02,
+   "end": 2.125
+  },
+  {
+   "w": "la",
+   "start": 2.159,
+   "end": 2.218
+  },
+  {
+   "w": "cuchara",
+   "start": 2.264,
+   "end": 2.694
+  },
+  {
+   "w": "hasta",
+   "start": 2.763,
+   "end": 3.019
+  },
+  {
+   "w": "que",
+   "start": 3.065,
+   "end": 3.135
+  },
+  {
+   "w": "casi",
+   "start": 3.193,
+   "end": 3.402
+  },
+  {
+   "w": "no",
+   "start": 3.46,
+   "end": 3.541
+  },
+  {
+   "w": "salga",
+   "start": 3.587,
+   "end": 3.866
+  },
+  {
+   "w": "agua.",
+   "start": 3.889,
+   "end": 4.69
+  }
+ ],
+ "chars": 71
+}

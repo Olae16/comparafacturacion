@@ -1,0 +1,87 @@
+{
+ "key": "7a3a36aefe9c86c33630b0a76d946c489bbffc51",
+ "tkey": "09320b3dc6badf9e950d3f8615660b86cc3ede2a",
+ "words": [
+  {
+   "w": "Medio",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "vaso",
+   "start": 0.313,
+   "end": 0.534
+  },
+  {
+   "w": "de",
+   "start": 0.592,
+   "end": 0.65
+  },
+  {
+   "w": "agua,",
+   "start": 0.708,
+   "end": 0.952
+  },
+  {
+   "w": "tapa",
+   "start": 0.987,
+   "end": 1.289
+  },
+  {
+   "w": "y",
+   "start": 1.347,
+   "end": 1.382
+  },
+  {
+   "w": "quince",
+   "start": 1.463,
+   "end": 1.753
+  },
+  {
+   "w": "minutos",
+   "start": 1.8,
+   "end": 2.171
+  },
+  {
+   "w": "más,",
+   "start": 2.241,
+   "end": 2.705
+  },
+  {
+   "w": "hasta",
+   "start": 2.902,
+   "end": 3.158
+  },
+  {
+   "w": "que",
+   "start": 3.204,
+   "end": 3.286
+  },
+  {
+   "w": "esté",
+   "start": 3.309,
+   "end": 3.529
+  },
+  {
+   "w": "bien",
+   "start": 3.587,
+   "end": 3.773
+  },
+  {
+   "w": "hecho",
+   "start": 3.831,
+   "end": 4.052
+  },
+  {
+   "w": "por",
+   "start": 4.098,
+   "end": 4.226
+  },
+  {
+   "w": "dentro.",
+   "start": 4.296,
+   "end": 5.248
+  }
+ ],
+ "chars": 84
+}

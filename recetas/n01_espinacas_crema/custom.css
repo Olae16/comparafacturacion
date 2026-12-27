@@ -1,0 +1,18 @@
+/* Espinacas a la crema gratinadas (n01) — «barro sobre azul»: petróleo de fondo para que salten el verde, el dorado de la costra y el barro de la cazuela.
+   Títulos en Fraunces crema, cursivas doradas, cifras en Inter 800. Imágenes 3D propias (3d/). Distintivo en y = 236. */
+.EC{background:radial-gradient(95% 52% at 50% 56%,#2C6B74 0%,#154049 50%,#08201F 100%);color:#FFF6E6;--acc:#FFC45E}
+.EC #snow,.EC #progress{display:none}
+.EC .badge{display:inline-block;background:#FFF6E6;color:#0E3038;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.EC .badge:has(.no){background:#D8402B;color:#FFF6E6}
+.EC .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 5px 26px rgba(3,18,22,.6)}
+.EC .title em{font-style:italic;font-weight:600;color:#FFC45E}
+.EC .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:999px;background:#0E3038;border:2px solid rgba(255,196,94,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
+.EC #subs span.box{background:rgba(5,26,31,.93);color:#FFF6E6}.EC #subs b.on{color:#FFC45E}
+.EC .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#0E3038;background:#FFF6E6;padding:9px 18px;border-radius:999px}
+.EC .title.hk{font-size:112px;line-height:1.0}
+.EC .sub.hk{font:800 42px Inter;color:#0E3038}
+.EC .sub.hk span{display:inline-block;background:#FFC45E;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(3,18,22,.45)}
+.EC .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.EC .title .n{font-size:.92em;letter-spacing:-3px}
+canvas.v,svg.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.EC .title .n{margin-right:.10em}

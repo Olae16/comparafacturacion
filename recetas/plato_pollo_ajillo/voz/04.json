@@ -1,0 +1,82 @@
+{
+ "key": "12df56d588bea687b792900499a940c492fb562c",
+ "tkey": "7d0b9295fd926b2af5da74aa4ab711f3c7d4b601",
+ "words": [
+  {
+   "w": "Con",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "sal,",
+   "start": 0.302,
+   "end": 0.731
+  },
+  {
+   "w": "dóralo",
+   "start": 0.894,
+   "end": 1.242
+  },
+  {
+   "w": "por",
+   "start": 1.277,
+   "end": 1.405
+  },
+  {
+   "w": "todos",
+   "start": 1.474,
+   "end": 1.695
+  },
+  {
+   "w": "los",
+   "start": 1.718,
+   "end": 1.846
+  },
+  {
+   "w": "lados",
+   "start": 1.916,
+   "end": 2.183
+  },
+  {
+   "w": "en",
+   "start": 2.241,
+   "end": 2.299
+  },
+  {
+   "w": "aceite",
+   "start": 2.368,
+   "end": 2.705
+  },
+  {
+   "w": "de",
+   "start": 2.775,
+   "end": 2.821
+  },
+  {
+   "w": "oliva",
+   "start": 2.844,
+   "end": 3.111
+  },
+  {
+   "w": "bien",
+   "start": 3.146,
+   "end": 3.32
+  },
+  {
+   "w": "caliente.",
+   "start": 3.367,
+   "end": 3.936
+  },
+  {
+   "w": "Y",
+   "start": 3.971,
+   "end": 4.04
+  },
+  {
+   "w": "sácalo.",
+   "start": 4.145,
+   "end": 5.341
+  }
+ ],
+ "chars": 79
+}

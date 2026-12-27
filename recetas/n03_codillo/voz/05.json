@@ -1,0 +1,82 @@
+{
+ "key": "6c1b302edabd243aad396905da6a651c0487c28b",
+ "tkey": "e95948fcd67feefe9ec98871486c30fc3bf2e067",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "ese",
+   "start": 0.232,
+   "end": 0.372
+  },
+  {
+   "w": "mismo",
+   "start": 0.43,
+   "end": 0.673
+  },
+  {
+   "w": "aceite,",
+   "start": 0.708,
+   "end": 1.242
+  },
+  {
+   "w": "dos",
+   "start": 1.463,
+   "end": 1.625
+  },
+  {
+   "w": "cebollas,",
+   "start": 1.649,
+   "end": 2.334
+  },
+  {
+   "w": "dos",
+   "start": 2.496,
+   "end": 2.647
+  },
+  {
+   "w": "zanahorias",
+   "start": 2.705,
+   "end": 3.274
+  },
+  {
+   "w": "y",
+   "start": 3.379,
+   "end": 3.437
+  },
+  {
+   "w": "cuatro",
+   "start": 3.518,
+   "end": 3.796
+  },
+  {
+   "w": "ajos,",
+   "start": 3.843,
+   "end": 4.319
+  },
+  {
+   "w": "hasta",
+   "start": 4.505,
+   "end": 4.772
+  },
+  {
+   "w": "que",
+   "start": 4.818,
+   "end": 4.899
+  },
+  {
+   "w": "cojan",
+   "start": 4.946,
+   "end": 5.213
+  },
+  {
+   "w": "color.",
+   "start": 5.271,
+   "end": 6.223
+  }
+ ],
+ "chars": 87
+}

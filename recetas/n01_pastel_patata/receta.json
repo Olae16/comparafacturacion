@@ -1,0 +1,297 @@
+{
+ "slug": "n01_pastel_patata",
+ "extra": true,
+ "name": "Pastel de patata gratinado",
+ "theme": "PP",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -2,
+  "bpm": 100,
+  "timbre": "marimba",
+  "bells": 0.12,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Pastel de patata<br>*gratinado*",
+   "sub": "la porción que no se desmorona",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0,
+     "dur": 1.6,
+     "gain": 0.18
+    },
+    {
+     "type": "whoosh",
+     "t": 1.55,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 1.75,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Pastel de patata gratinado, con una porción que sale entera y no se desmorona."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<span class='no'>Así no</span>",
+   "title": "Con líquido,<br>*se desmorona*",
+   "titleSize": 100,
+   "illus": {
+    "type": "mal"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "splash",
+     "at": 0.35,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Si el relleno lleva líquido, al cortarlo se deshace. Jugoso, sí; con caldo, no."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El sofrito",
+   "title": "<span class='n'>500</span> g de carne<br>*bien hecha*",
+   "titleSize": 100,
+   "illus": {
+    "type": "sofrito"
+   },
+   "chips": [
+    [
+     "🧅",
+     "cebolla · zanahoria · ajo"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "durFrac": 0.9,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Sofríe cebolla, zanahoria y ajo, y añade quinientos gramos de carne picada, hasta que no quede nada rosa."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Que reduzca<br>*el tomate*",
+   "titleSize": 100,
+   "illus": {
+    "type": "reducir"
+   },
+   "chips": [
+    [
+     "🍅",
+     "<span><span class='n'>100</span> g de tomate frito · <span class='n'>15</span> minutos</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "boil",
+     "t": 0.1,
+     "durFrac": 0.9,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.92,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cien gramos de tomate frito y quince minutos de fuego, hasta que casi no quede líquido."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El puré",
+   "title": "<span class='n'>1</span> kilo de patatas,<br>*puré espeso*",
+   "titleSize": 96,
+   "illus": {
+    "type": "pure"
+   },
+   "chips": [
+    [
+     "🧈",
+     "mantequilla y leche caliente"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Un kilo de patatas cocidas, mantequilla y poca leche caliente: puré espeso."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El montaje",
+   "title": "Puré, carne<br>*y más puré*",
+   "titleSize": 100,
+   "illus": {
+    "type": "montaje"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.25,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "En la fuente, una capa fina de puré, la carne y otra más gruesa."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al horno",
+   "title": "Queso por encima<br>*y a gratinar*",
+   "titleSize": 96,
+   "illus": {
+    "type": "horno"
+   },
+   "chips": [
+    [
+     "🔥",
+     "<span><span class='n'>200</span> °C · <span class='n'>20</span> minutos</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "at": 0.45,
+     "durFrac": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.93,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Queso rallado y al horno: doscientos grados, veinte minutos, hasta que se dore."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Antes de cortar",
+   "title": "<span class='n'>10</span> minutos<br>*de reposo*",
+   "titleSize": 112,
+   "illus": {
+    "type": "reposo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Y no lo cortes aún: diez minutos de reposo, y las capas se asientan."
+  },
+  {
+   "type": "cierre",
+   "title": "La porción<br>*sale entera*",
+   "illus": {
+    "type": "cierre"
+   },
+   "sfx": [
+    {
+     "type": "knife",
+     "t": 0,
+     "gain": 0.2
+    },
+    {
+     "type": "clink",
+     "at": 0.55,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.75,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Ahora sí: corta, levanta y la porción sale entera."
+  }
+ ]
+}

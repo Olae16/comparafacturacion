@@ -1,0 +1,42 @@
+{
+ "key": "1074eee7ce6d7b7b06ec138e151d6a4dde1d2d92",
+ "tkey": "db1f6c07fba56ba460a1e49a56e86d061b86dd3e",
+ "words": [
+  {
+   "w": "Con",
+   "start": 0.0,
+   "end": 0.267
+  },
+  {
+   "w": "o",
+   "start": 0.348,
+   "end": 0.372
+  },
+  {
+   "w": "sin:",
+   "start": 0.418,
+   "end": 0.627
+  },
+  {
+   "w": "dilo",
+   "start": 0.65,
+   "end": 0.848
+  },
+  {
+   "w": "en",
+   "start": 0.871,
+   "end": 0.917
+  },
+  {
+   "w": "los",
+   "start": 0.94,
+   "end": 1.033
+  },
+  {
+   "w": "comentarios.",
+   "start": 1.08,
+   "end": 2.136
+  }
+ ],
+ "chars": 35
+}

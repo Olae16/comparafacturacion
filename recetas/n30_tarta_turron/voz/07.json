@@ -1,0 +1,67 @@
+{
+ "key": "6f49213fb29bc825a40d726e687e8e1102edeeb7",
+ "tkey": "2578586a0a49e16d7d91ec99a286066cc6b7c58d",
+ "words": [
+  {
+   "w": "Viértelo",
+   "start": 0.0,
+   "end": 0.453
+  },
+  {
+   "w": "en",
+   "start": 0.476,
+   "end": 0.522
+  },
+  {
+   "w": "el",
+   "start": 0.569,
+   "end": 0.627
+  },
+  {
+   "w": "molde,",
+   "start": 0.673,
+   "end": 1.126
+  },
+  {
+   "w": "déjalo",
+   "start": 1.173,
+   "end": 1.498
+  },
+  {
+   "w": "templar",
+   "start": 1.544,
+   "end": 1.974
+  },
+  {
+   "w": "y",
+   "start": 2.055,
+   "end": 2.113
+  },
+  {
+   "w": "cuatro",
+   "start": 2.194,
+   "end": 2.473
+  },
+  {
+   "w": "horas",
+   "start": 2.496,
+   "end": 2.682
+  },
+  {
+   "w": "a",
+   "start": 2.74,
+   "end": 2.763
+  },
+  {
+   "w": "la",
+   "start": 2.81,
+   "end": 2.868
+  },
+  {
+   "w": "nevera.",
+   "start": 2.926,
+   "end": 3.622
+  }
+ ],
+ "chars": 64
+}

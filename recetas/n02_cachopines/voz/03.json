@@ -1,0 +1,107 @@
+{
+ "key": "5fbe06c63b2056ab10234c8498aada6a9a01eabf",
+ "tkey": "e091007dea12a88eb3a439016c2ac6e4d039d883",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "cuatro",
+   "start": 0.29,
+   "end": 0.569
+  },
+  {
+   "w": "cachopines:",
+   "start": 0.604,
+   "end": 1.347
+  },
+  {
+   "w": "ocho",
+   "start": 1.823,
+   "end": 2.055
+  },
+  {
+   "w": "filetes",
+   "start": 2.113,
+   "end": 2.496
+  },
+  {
+   "w": "finos",
+   "start": 2.554,
+   "end": 2.798
+  },
+  {
+   "w": "de",
+   "start": 2.833,
+   "end": 2.891
+  },
+  {
+   "w": "lomo,",
+   "start": 2.937,
+   "end": 3.367
+  },
+  {
+   "w": "cuatro",
+   "start": 3.564,
+   "end": 3.866
+  },
+  {
+   "w": "lonchas",
+   "start": 3.913,
+   "end": 4.249
+  },
+  {
+   "w": "de",
+   "start": 4.296,
+   "end": 4.354
+  },
+  {
+   "w": "jamón",
+   "start": 4.389,
+   "end": 4.644
+  },
+  {
+   "w": "serrano",
+   "start": 4.69,
+   "end": 5.166
+  },
+  {
+   "w": "y",
+   "start": 5.387,
+   "end": 5.457
+  },
+  {
+   "w": "cuatro",
+   "start": 5.561,
+   "end": 5.84
+  },
+  {
+   "w": "lonchas",
+   "start": 5.886,
+   "end": 6.188
+  },
+  {
+   "w": "de",
+   "start": 6.223,
+   "end": 6.281
+  },
+  {
+   "w": "queso",
+   "start": 6.339,
+   "end": 6.583
+  },
+  {
+   "w": "que",
+   "start": 6.629,
+   "end": 6.699
+  },
+  {
+   "w": "funda.",
+   "start": 6.757,
+   "end": 7.523
+  }
+ ],
+ "chars": 120
+}

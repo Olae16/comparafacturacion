@@ -1,0 +1,267 @@
+{
+ "slug": "idea_7cenas",
+ "extra": true,
+ "name": "7 cenas en 30 segundos",
+ "theme": "SC",
+ "timing": {
+  "lead": 0.08,
+  "tail": 0.14,
+  "hookLead": 0.0,
+  "endTail": 1.6
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 116,
+  "timbre": "marimba",
+  "bells": 0.05,
+  "pad": 0.45,
+  "volume": 0.22
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "<span class='n'>7</span> cenas<br>*en <span class='n'>30</span> segundos*",
+   "sub": "de lunes a domingo",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0,
+     "dur": 0.9,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 0.92,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "t": 1.82,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "t": 2.77,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Siete cenas en treinta segundos: la semana entera, de lunes a domingo."
+  },
+  {
+   "type": "dia",
+   "n": 1,
+   "dia": "LUNES",
+   "title": "Lentejas con chorizo",
+   "illus": {
+    "type": "dia",
+    "plato": "len"
+   },
+   "minDur": 3.12,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "pour",
+     "t": 0.9,
+     "dur": 0.6,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Lunes: un plato de lentejas con chorizo."
+  },
+  {
+   "type": "dia",
+   "n": 2,
+   "dia": "MARTES",
+   "title": "Tortilla francesa",
+   "illus": {
+    "type": "dia",
+    "plato": "tor"
+   },
+   "minDur": 3.12,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "knife",
+     "t": 0.35,
+     "gain": 0.25
+    },
+    {
+     "type": "pour",
+     "t": 0.5,
+     "dur": 0.9,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Martes: tortilla francesa y pan con tomate."
+  },
+  {
+   "type": "dia",
+   "n": 3,
+   "dia": "MIÉRCOLES",
+   "title": "Crema de calabacín",
+   "illus": {
+    "type": "dia",
+    "plato": "cre"
+   },
+   "minDur": 3.12,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "pop",
+     "t": 0.7,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "t": 1.0,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Miércoles: crema de calabacín con picatostes."
+  },
+  {
+   "type": "dia",
+   "n": 4,
+   "dia": "JUEVES",
+   "title": "Garbanzos con espinacas",
+   "illus": {
+    "type": "dia",
+    "plato": "gar"
+   },
+   "minDur": 3.12,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "clink",
+     "t": 0.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Jueves: garbanzos con espinacas, de cuchara."
+  },
+  {
+   "type": "dia",
+   "n": 5,
+   "dia": "VIERNES",
+   "title": "Pisto con huevo",
+   "illus": {
+    "type": "dia",
+    "plato": "pis"
+   },
+   "minDur": 3.12,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "dur": 1.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Viernes: pisto con un huevo frito, para mojar pan."
+  },
+  {
+   "type": "dia",
+   "n": 6,
+   "dia": "SÁBADO",
+   "title": "Sándwich mixto",
+   "illus": {
+    "type": "dia",
+    "plato": "san"
+   },
+   "minDur": 3.12,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "crunch",
+     "t": 0.4,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Sábado: sándwich mixto, con el queso fundido."
+  },
+  {
+   "type": "dia",
+   "n": 7,
+   "dia": "DOMINGO",
+   "title": "Sopa de fideos",
+   "illus": {
+    "type": "dia",
+    "plato": "sop"
+   },
+   "minDur": 3.12,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "pour",
+     "t": 0.7,
+     "dur": 1.0,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Y domingo: sopa de fideos bien caliente."
+  },
+  {
+   "type": "cierre",
+   "title": "¿Cuál harías<br>*el lunes?*",
+   "illus": {
+    "type": "final"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "ding",
+     "t": 0.75,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Ya tienes las siete. ¿Cuál harías el lunes?"
+  }
+ ]
+}

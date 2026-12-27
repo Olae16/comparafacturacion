@@ -1,0 +1,20 @@
+/* Suquet (n31, variación 4 «pregunta de gancho» + guardar) — estilo «puerto»: azul de mar profundo, complementario del
+   caldo anaranjado y del barro, para que el guiso parezca encendido. Títulos en Fraunces crema, cursivas en ámbar, cifras en
+   Inter 800. Las imágenes son 3D propio (carpeta 3d/, Blender en local). */
+.SQ{background:#00506e;color:#FFF8EC;--acc:#FFC65A}
+.SQ #snow{display:none}
+.SQ .badge{display:inline-block;background:#FFC65A;color:#06293a;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,20,32,.35)}
+.SQ .badge.no{background:#D43D22;color:#FFF8EC}
+.SQ .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 4px 22px rgba(0,24,38,.65)}
+.SQ .title em{font-style:italic;font-weight:700;color:#FFC65A}
+.SQ .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:rgba(3,32,48,.82);border:2px solid rgba(255,198,90,.75);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.SQ #progress{display:none}
+.SQ #subs span.box{background:rgba(3,24,36,.92);color:#FFF8EC}.SQ #subs b.on{color:#FFC65A}
+.SQ .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#06293a;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.SQ .title.hk{font-size:104px;line-height:1.0}
+.SQ .sub.hk{font:800 42px Inter;color:#06293a}
+.SQ .sub.hk span{display:inline-block;background:#FFC65A;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,16,26,.45)}
+.SQ .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.SQ .title .n{font-size:.92em}
+.SQ .chip .n{letter-spacing:-1px}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}

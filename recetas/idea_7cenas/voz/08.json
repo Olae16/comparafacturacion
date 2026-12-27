@@ -1,0 +1,42 @@
+{
+ "key": "452f146bc0bfbf480391dc596bf0fd36180a2bce",
+ "tkey": "43629d13f7345b3da64d802854e49792ac31d452",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "domingo:",
+   "start": 0.139,
+   "end": 0.696
+  },
+  {
+   "w": "sopa",
+   "start": 0.829,
+   "end": 1.108
+  },
+  {
+   "w": "de",
+   "start": 1.143,
+   "end": 1.189
+  },
+  {
+   "w": "fideos",
+   "start": 1.236,
+   "end": 1.538
+  },
+  {
+   "w": "bien",
+   "start": 1.584,
+   "end": 1.735
+  },
+  {
+   "w": "caliente.",
+   "start": 1.77,
+   "end": 2.324
+  }
+ ],
+ "chars": 40
+}

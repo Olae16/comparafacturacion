@@ -1,0 +1,42 @@
+{
+ "key": "cf077e1a3e0fce937322cf96b16f1b9754148749",
+ "tkey": "5dbc2395ae99caf0af149b4a3d354927b12aad11",
+ "words": [
+  {
+   "w": "Sábado:",
+   "start": 0.0,
+   "end": 0.569
+  },
+  {
+   "w": "sándwich",
+   "start": 0.673,
+   "end": 1.08
+  },
+  {
+   "w": "mixto,",
+   "start": 1.149,
+   "end": 1.533
+  },
+  {
+   "w": "con",
+   "start": 1.567,
+   "end": 1.683
+  },
+  {
+   "w": "el",
+   "start": 1.741,
+   "end": 1.8
+  },
+  {
+   "w": "queso",
+   "start": 1.846,
+   "end": 2.032
+  },
+  {
+   "w": "fundido.",
+   "start": 2.078,
+   "end": 2.579
+  }
+ ],
+ "chars": 45
+}

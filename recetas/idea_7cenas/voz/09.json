@@ -1,0 +1,47 @@
+{
+ "key": "d2f987b3fbc0acd2689514f9e106f63d8d35674b",
+ "tkey": "eafb77e2220b9eca9c2ba0bd1f83c77f4b9c2b08",
+ "words": [
+  {
+   "w": "Ya",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "tienes",
+   "start": 0.186,
+   "end": 0.453
+  },
+  {
+   "w": "las",
+   "start": 0.511,
+   "end": 0.627
+  },
+  {
+   "w": "siete.",
+   "start": 0.65,
+   "end": 1.057
+  },
+  {
+   "w": "¿Cuál",
+   "start": 1.094,
+   "end": 1.326
+  },
+  {
+   "w": "harías",
+   "start": 1.372,
+   "end": 1.616
+  },
+  {
+   "w": "el",
+   "start": 1.674,
+   "end": 1.732
+  },
+  {
+   "w": "lunes?",
+   "start": 1.755,
+   "end": 2.149
+  }
+ ],
+ "chars": 43
+}

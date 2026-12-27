@@ -1,0 +1,314 @@
+{
+ "slug": "n02_cachopines",
+ "extra": true,
+ "name": "Cachopines de lomo",
+ "theme": "CH",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.08
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 102,
+  "timbre": "marimba",
+  "bells": 0.12,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Cachopines de lomo<br>*con el queso dentro*",
+   "sub": "hasta que los cortas",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "t": 0.1,
+     "gain": 0.2
+    },
+    {
+     "type": "whoosh",
+     "t": 1.3,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "t": 1.5,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Cachopines de lomo: crujientes por fuera y con el queso dentro, hasta que los cortas."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "¿Qué son?",
+   "title": "El cachopo,<br>*en pequeño*",
+   "titleSize": 108,
+   "illus": {
+    "type": "tamano"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "t": 1.0,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Son la versión pequeña del cachopo asturiano."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Para 4 cachopines",
+   "title": "<span class='n'>8</span> filetes<br>*de lomo, finos*",
+   "titleSize": 104,
+   "illus": {
+    "type": "ingr"
+   },
+   "chips": [
+    [
+     "🥓",
+     "<span><span class='n'>4</span> lonchas de jamón serrano</span>"
+    ],
+    [
+     "🧀",
+     "<span><span class='n'>4</span> lonchas de queso que funda</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.76,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Para cuatro cachopines: ocho filetes finos de lomo, cuatro lonchas de jamón serrano y cuatro lonchas de queso que funda."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La carne",
+   "title": "Aplánalos<br>*con un mazo*",
+   "titleSize": 104,
+   "illus": {
+    "type": "aplanar"
+   },
+   "chips": [
+    [
+     "🥩",
+     "más finos y más tiernos"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Aplánalos con un mazo: más finos y más tiernos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El relleno",
+   "title": "Que no asome<br>*por ningún lado*",
+   "titleSize": 98,
+   "illus": {
+    "type": "relleno"
+   },
+   "chips": [
+    [
+     "🥪",
+     "jamón, queso y otro filete"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Dentro, el jamón y el queso; encima, otro filete. Y que el relleno no asome."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Aprieta bien<br>*los bordes*",
+   "titleSize": 106,
+   "illus": {
+    "type": "bordes"
+   },
+   "chips": [
+    [
+     "🧀",
+     "si no, el queso se sale"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.52,
+     "durFrac": 0.48,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Aprieta bien los bordes: si queda un hueco, el queso se sale en la sartén."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El empanado",
+   "title": "Harina, huevo<br>*y pan rallado*",
+   "titleSize": 102,
+   "illus": {
+    "type": "empanar"
+   },
+   "chips": [
+    [
+     "👌",
+     "en ese orden y bien cubiertos"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.15,
+     "gain": 0.25
+    },
+    {
+     "type": "splash",
+     "at": 0.42,
+     "gain": 0.15
+    },
+    {
+     "type": "crunch",
+     "at": 0.65,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Ahora, harina, huevo y pan rallado, en ese orden y bien cubiertos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la sartén",
+   "title": "Unos <span class='n'>3</span> minutos<br>*por cada lado*",
+   "titleSize": 100,
+   "illus": {
+    "type": "freir"
+   },
+   "chips": [
+    [
+     "🍳",
+     "aceite caliente, a fuego medio"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "t": 0,
+     "durFrac": 1,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Fríelos en abundante aceite caliente, a fuego medio: unos tres minutos por cada lado, hasta que el cerdo esté bien hecho."
+  },
+  {
+   "type": "cierre",
+   "title": "¿De lomo<br>*o de ternera?*",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "t": 0.1,
+     "gain": 0.35
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y ahora, mójate: ¿de lomo o de ternera?"
+  }
+ ]
+}

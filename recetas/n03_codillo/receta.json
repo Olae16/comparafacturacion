@@ -1,0 +1,416 @@
+{
+ "slug": "n03_codillo",
+ "extra": true,
+ "name": "Codillo guisado que se deshace",
+ "theme": "CO",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -2,
+  "bpm": 96,
+  "timbre": "pluck",
+  "bells": 0.1,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "¿Por qué<br>*se deshace así?*",
+   "sub": "codillo guisado",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "gain": 0.16,
+     "t": 0,
+     "dur": 3
+    },
+    {
+     "type": "clink",
+     "gain": 0.2,
+     "t": 0.1
+    },
+    {
+     "type": "whoosh",
+     "gain": 0.3,
+     "t": 1.3
+    }
+   ],
+   "vo": "Se suelta del hueso con un tenedor. ¿Qué le ha pasado por dentro?"
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<i class='err'></i>El error de siempre",
+   "title": "Cocerlo<br>*a borbotones*",
+   "titleSize": 100,
+   "illus": {
+    "type": "error"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0,
+     "gain": 0.4,
+     "durFrac": 0.95
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Desde luego, no ha hervido a borbotones. Con prisas, el codillo queda correoso."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La carne",
+   "title": "Codillo *fresco*,<br>no salado",
+   "titleSize": 96,
+   "illus": {
+    "type": "carne"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.35,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Para cuatro personas: dos codillos frescos, no de los salados. Sécalos bien, sal y pimienta.",
+   "chips": [
+    [
+     "🍖",
+     "<span class='n'>4</span>&nbsp;personas · <span class='n'>2</span>&nbsp;codillos"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la cazuela",
+   "title": "Dora *la piel*<br>por todos lados",
+   "titleSize": 96,
+   "illus": {
+    "type": "dorar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.05,
+     "gain": 0.3,
+     "durFrac": 0.9
+    }
+   ],
+   "vo": "Dóralos en aceite, por todos los lados, hasta que la piel esté tostada. Sácalos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El sofrito",
+   "title": "En ese aceite,<br>*la verdura*",
+   "titleSize": 100,
+   "illus": {
+    "type": "sofrito"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "gain": 0.24,
+     "durFrac": 0.85
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.2
+    }
+   ],
+   "vo": "En ese mismo aceite, dos cebollas, dos zanahorias y cuatro ajos, hasta que cojan color.",
+   "chips": [
+    [
+     "🥕",
+     "<span class='n'>2</span> cebollas · <span class='n'>2</span> zanahorias · <span class='n'>4</span> ajos"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El líquido",
+   "title": "Vino, caldo<br>*y laurel*",
+   "titleSize": 100,
+   "illus": {
+    "type": "liquido"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.08,
+     "gain": 0.28,
+     "durFrac": 0.25
+    },
+    {
+     "type": "splash",
+     "at": 0.5,
+     "gain": 0.22
+    },
+    {
+     "type": "pour",
+     "at": 0.62,
+     "gain": 0.28,
+     "durFrac": 0.25
+    }
+   ],
+   "vo": "Doscientos mililitros de vino blanco, y que hierva un poco. Luego, los codillos, quinientos mililitros de caldo y una hoja de laurel.",
+   "chips": [
+    [
+     "🍷",
+     "<span class='n'>200 ml</span> de vino · <span class='n'>500 ml</span> de caldo"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "giro",
+   "title": "¿Y qué pasa<br>*ahí dentro?*",
+   "illus": {
+    "type": "giro"
+   },
+   "subs": false,
+   "minDur": 2.4,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.5,
+     "t": 0
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y aquí viene lo bueno. ¿Qué pasa ahí dentro?"
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El porqué",
+   "title": "El colágeno<br>*se hace gelatina*",
+   "titleSize": 96,
+   "illus": {
+    "type": "porque"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.3,
+     "gain": 0.16,
+     "durFrac": 0.6
+    },
+    {
+     "type": "ding",
+     "at": 0.72,
+     "gain": 0.28
+    }
+   ],
+   "vo": "El codillo es duro porque tiene mucho colágeno. Con calor suave y tiempo, ese colágeno se hace gelatina, y la carne se suelta."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El paso clave",
+   "title": "<span class='n'>2</span> horas y media,<br>*muy suave*",
+   "titleSize": 100,
+   "illus": {
+    "type": "tapa"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.15,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.3,
+     "gain": 0.15,
+     "durFrac": 0.6
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Por eso: tapa, y dos horas y media a fuego muy suave. Que apenas burbujee."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Mientras tanto",
+   "title": "Cada <span class='n'>30 min</span>,<br>*dales la vuelta*",
+   "titleSize": 96,
+   "illus": {
+    "type": "vuelta"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "type": "pop",
+     "at": 0.75,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.82,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Cada treinta minutos, dales la vuelta. Y cuando falten los últimos treinta, una patata grande en trozos.",
+   "chips": [
+    [
+     "🥔",
+     "<span class='n'>1</span>&nbsp;patata, al final"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El punto",
+   "title": "¿Entra solo?<br>*Destapa y reduce*",
+   "titleSize": 94,
+   "illus": {
+    "type": "punto"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.12,
+     "gain": 0.25
+    },
+    {
+     "type": "boil",
+     "at": 0.45,
+     "gain": 0.28,
+     "durFrac": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Pincha: si el tenedor entra solo, ya está. Destapa, sube un poco el fuego, y la salsa espesa y brilla."
+  },
+  {
+   "type": "cierre",
+   "title": "Codillo *guisado*,<br>del que pide pan",
+   "chip": [
+    "📌",
+    "Guárdalo para un día de frío"
+   ],
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "gain": 0.15,
+     "t": 0,
+     "dur": 3
+    },
+    {
+     "type": "ding",
+     "at": 0.7,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Y así acaba: piel melosa, carne en hebras y una salsa que pide pan. Guárdalo para un día de frío."
+  }
+ ]
+}

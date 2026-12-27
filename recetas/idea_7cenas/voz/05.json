@@ -1,0 +1,37 @@
+{
+ "key": "3461e104f462992a0003a560515385c641942a05",
+ "tkey": "3e792ff5001c394c64425ac9460697ccc0f616c4",
+ "words": [
+  {
+   "w": "Jueves:",
+   "start": 0.0,
+   "end": 0.534
+  },
+  {
+   "w": "garbanzos",
+   "start": 0.639,
+   "end": 1.138
+  },
+  {
+   "w": "con",
+   "start": 1.184,
+   "end": 1.3
+  },
+  {
+   "w": "espinacas,",
+   "start": 1.358,
+   "end": 2.171
+  },
+  {
+   "w": "de",
+   "start": 2.206,
+   "end": 2.287
+  },
+  {
+   "w": "cuchara.",
+   "start": 2.334,
+   "end": 2.92
+  }
+ ],
+ "chars": 44
+}

@@ -1,0 +1,67 @@
+{
+ "key": "c6e68b857faa7d943c6e9ceaab668170b8dec02f",
+ "tkey": "9bcbe58ca5e455947718e218ff98ead7e68208f7",
+ "words": [
+  {
+   "w": "Los",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "de",
+   "start": 0.232,
+   "end": 0.29
+  },
+  {
+   "w": "con",
+   "start": 0.337,
+   "end": 0.476
+  },
+  {
+   "w": "cebolla",
+   "start": 0.522,
+   "end": 0.964
+  },
+  {
+   "w": "dicen:",
+   "start": 1.068,
+   "end": 1.533
+  },
+  {
+   "w": "bien",
+   "start": 1.579,
+   "end": 1.8
+  },
+  {
+   "w": "pochada,",
+   "start": 1.858,
+   "end": 2.485
+  },
+  {
+   "w": "le",
+   "start": 2.647,
+   "end": 2.74
+  },
+  {
+   "w": "da",
+   "start": 2.775,
+   "end": 2.833
+  },
+  {
+   "w": "un",
+   "start": 2.868,
+   "end": 2.914
+  },
+  {
+   "w": "punto",
+   "start": 2.972,
+   "end": 3.262
+  },
+  {
+   "w": "dulce.",
+   "start": 3.309,
+   "end": 4.18
+  }
+ ],
+ "chars": 61
+}
