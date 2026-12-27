@@ -1,0 +1,315 @@
+{
+ "slug": "n04_flan_huevo",
+ "extra": true,
+ "name": "Flan de huevo sin agujeritos",
+ "theme": "FH",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 0,
+  "bpm": 96,
+  "timbre": "marimba",
+  "bells": 0.15,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Flan de huevo<br>*sin agujeritos*",
+   "sub": "liso y cremoso",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 0.95,
+     "gain": 0.28
+    },
+    {
+     "type": "whoosh",
+     "t": 1.9,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Flan de huevo casero: liso, cremoso y sin un solo agujerito."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<span class='no'>Así no</span>",
+   "title": "Lleno<br>*de agujeros*",
+   "titleSize": 112,
+   "illus": {
+    "type": "mal"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Los agujeros salen por batir de más o por demasiado calor."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El caramelo",
+   "title": "Hasta que esté<br>*ámbar*",
+   "titleSize": 108,
+   "illus": {
+    "type": "caramelo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.4,
+     "dur": 2.6,
+     "gain": 0.1
+    },
+    {
+     "type": "pour",
+     "at": 0.82,
+     "dur": 0.9,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Primero, el caramelo: cien gramos de azúcar a fuego medio, hasta que esté ámbar, y al molde.",
+   "chips": [
+    [
+     "🍬",
+     "<span><span class='n'>100</span> g de azúcar</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La mezcla",
+   "title": "Remueve,<br>*no batas*",
+   "titleSize": 112,
+   "illus": {
+    "type": "mezcla"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.12,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "at": 0.45,
+     "dur": 1.6,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Mezcla cuatro huevos con otros cien gramos de azúcar y medio litro de leche. Remueve suave, sin batir.",
+   "chips": [
+    [
+     "🥚",
+     "<span><span class='n'>4</span> huevos</span>"
+    ],
+    [
+     "🍬",
+     "<span><span class='n'>100</span> g azúcar</span>"
+    ],
+    [
+     "🥛",
+     "<span><span class='n'>½</span> litro</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al horno",
+   "title": "Al baño<br>*María*",
+   "titleSize": 112,
+   "illus": {
+    "type": "bano"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.3,
+     "dur": 2.4,
+     "gain": 0.22
+    },
+    {
+     "type": "ding",
+     "at": 0.95,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Al baño María, con agua caliente hasta media altura, y al horno: ciento sesenta grados, unos cincuenta minutos.",
+   "chips": [
+    [
+     "🌡️",
+     "<span><span class='n'>160</span> °C</span>"
+    ],
+    [
+     "⏱️",
+     "<span><span class='n'>50</span> min</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Que el agua<br>*no hierva*",
+   "titleSize": 108,
+   "illus": {
+    "type": "truco"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "boil",
+     "t": 0,
+     "dur": 1.5,
+     "gain": 0.22
+    },
+    {
+     "type": "ding",
+     "at": 0.62,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Que el agua no llegue a hervir: con calor suave, queda liso."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la nevera",
+   "title": "Mínimo <span class='n'>4</span> horas<br>*de frío*",
+   "titleSize": 104,
+   "illus": {
+    "type": "frio"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.9,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Deja que se temple y, a la nevera, cuatro horas como mínimo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Desmoldar",
+   "title": "Cuchillo, vuelta<br>*y arriba*",
+   "titleSize": 100,
+   "illus": {
+    "type": "alza"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "t": 0.3,
+     "gain": 0.22
+    },
+    {
+     "type": "clink",
+     "at": 0.42,
+     "gain": 0.25
+    },
+    {
+     "type": "splash",
+     "at": 0.72,
+     "gain": 0.12
+    }
+   ],
+   "vo": "Pasa un cuchillo por el borde, dale la vuelta y deja que caiga el caramelo."
+  },
+  {
+   "type": "cierre",
+   "title": "Liso, brillante<br>*y temblando*",
+   "sub": "el flan de siempre",
+   "subs": false,
+   "illus": {
+    "type": "cierre"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "clink",
+     "at": 0.4,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Liso, brillante y temblando: el flan de siempre."
+  }
+ ]
+}

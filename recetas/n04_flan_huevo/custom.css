@@ -1,0 +1,20 @@
+/* Flan de huevo (n04) — «ciruela»: morado de fondo para que salten el amarillo del huevo y el ámbar del caramelo.
+   Títulos en Fraunces crema, cursivas doradas, cifras en Inter 800. Imágenes 3D propias (3d/). Distintivo en y = 236. */
+.FH{background:radial-gradient(95% 52% at 50% 56%,#6E4190 0%,#3E2058 50%,#170A26 100%);color:#FFF6E6;--acc:#FFC45E}
+.FH #snow,.FH #progress{display:none}
+.FH .badge{display:inline-block;background:#FFF6E6;color:#3A1A52;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.FH .badge:has(.no){background:#D8402B;color:#FFF6E6}
+.FH .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 5px 26px rgba(18,4,30,.6)}
+.FH .title em{font-style:italic;font-weight:600;color:#FFC45E}
+.FH .chip{display:inline-flex;gap:14px;align-items:center;padding:15px 28px;border-radius:999px;background:#3A1A52;border:2px solid rgba(255,196,94,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
+.FH #subs span.box{background:rgba(26,10,40,.93);color:#FFF6E6}.FH #subs b.on{color:#FFC45E}
+.FH .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#3A1A52;background:#FFF6E6;padding:9px 18px;border-radius:999px}
+.FH .title.hk{font-size:112px;line-height:1.0}
+.FH .sub.hk{font:800 42px Inter;color:#3A1A52}
+.FH .sub.hk span{display:inline-block;background:#FFC45E;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(18,4,30,.45)}
+.FH .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.FH .title .n{font-size:.95em;letter-spacing:-3px}.FH .title.hk .n{font-size:1.12em;line-height:.8}
+canvas.v,svg.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.FH .title .n{margin-right:.10em}
+
+.FH .sub.hk span{line-height:1.25}.FH #sig span{background:#FFF6E6;border-radius:40px;padding:18px 44px;font-size:46px}
