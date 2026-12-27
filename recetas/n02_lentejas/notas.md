@@ -11,7 +11,31 @@ Modeladas y calculadas en local con Blender/Cycles (gratis, sin servicios de pag
 chorizo, zanahoria, patata, laurel, cuenco y plato de loza, vaso, cazo y batidora. **Las lentejas están colocadas con física**: 820 en la cazuela, 640 en el cuenco
 y más de un centenar en la cuchara, dejadas caer de verdad (`3d/sim/`). Están ampliadas respecto a la realidad para que se lean una a una.
 
-@@RESULTADO@@
+## Resultado
+- `n02_lentejas.mp4`: **85,1 s**, 1080×1920, 30 fps, H.264 + AAC. **213 palabras**, 14 escenas; voz desde 0,0 s.
+- Audio: **−14,1 LUFS** integrados, **pico real −1,8 dBTP**. Música `plantilla/music.py` (pluck, 100 bpm), volumen 0,20, sin contrabajo ni bombo.
+- Mezcla con `remezclar_voz.py . -5 200` (copia de n31_sopa_ajo; el máster de siempre va dentro):
+  `n02_lentejas.mp4 {"margen_db": 18.8, "graves_db": -10.4, "cumple": true}`
+- `control_cifras.py`: **cumple**.
+  ```
+  == n02_lentejas
+    2. pantalla: 1 | voz: —
+    3. pantalla: 4 persona, 300 g | voz: 4, 300 g
+    4. pantalla: 1, 2, 1, 1, 1 | voz: 2
+    5. pantalla: 1, 1 cucharadita | voz: 1 cucharadita
+    6. pantalla: 1, 1 | voz: —
+    7. pantalla: 2 | voz: 2
+    8. pantalla: 2, 45 min | voz: 45 min
+    10. pantalla: 3 | voz: 3
+    11. pantalla: 3 | voz: —
+    12. pantalla: 3 | voz: —
+    13. pantalla: 10 min | voz: 10 min
+    aviso · escena 4: sin unidad, pantalla 1, 2 y voz 2
+    → cumple
+  ```
+  Los 1, 2 y 3 sueltos de las escenas 2, 7, 8, 10, 11 y 12 son el número del error o de la solución. En la 4 y la 6, «1 cebolla», «1 patata»… son el «una» y el «un» de la voz.
+  A ojo, en los dibujos: relojes «45 min» y «10 min», 1 cucharadita de pimentón, 1 hoja de laurel. Los 300 g no se pesan en pantalla.
+- ElevenLabs: Laura López, **1.197 caracteres** (máximo 1.700), con `--voz-seca` antes; ninguna toma repetida. **No la he podido escuchar**: solo hay medidas.
 
 ## Los tres errores y quién los sostiene
 | # | Error | Solución | Fuentes |
@@ -52,7 +76,7 @@ sus 4,8 s), y el tercero, tras el segundo gancho.
 - **45 min** es para pardina (7 y 10); la 8 da 50, la 1 unos 35 y la 4 habla de 60–90 en general. El pie dice que se pruebe.
 - «Fuera del fuego» en la cazuela: las fuentes 1, 2 y 3 lo hacen en sartén aparte y la retiran; el gesto es el mismo.
 - «Hasta cubrirlo todo de sobra»: la 4 dice unos 5 cm por encima; la 7, litro y medio. No se da cifra.
-- Las fuentes 1 y 8 y otras citan a cocineros conocidos; solo se usan consejos generales que repiten varias. La receta de la 1 se atribuye a un chef: no se usa ni se nombra.
+- La fuente 1 (y alguna otra página encontrada) cita a cocineros conocidos; solo se usan consejos generales que repiten varias. La receta de la 1 se atribuye a un chef: no se usa ni se nombra.
 - ¡Hola! (500 g, 1 h, con huesos y morcilla) leída y no usada para cifras. Recetas de Rechupete no respondió en la URL probada.
 
 ## El plato
@@ -68,8 +92,42 @@ Lista de comprobación:
 - Interior a la vista: cucharada colmada desde el fotograma 0. ✔
 - Caliente: vapor, caldo que cae y gotas. ✔
 - Contraste: rojo, naranja y barro sobre verde botella, su complementario. ✔
-- Ancho: la boca de la cazuela ocupa ≈ 84 %; con las asas, ≈ 95 %. ✔
+- Ancho: la boca de la cazuela ocupa ≈ 86 %; con las asas, ≈ 96 %, sin tocar los bordes en el fotograma 0. ✔
 - ¿Me lo comería?: sí. Punto débil: el pimiento verde es algo vivo para llevar 45 min de cocción.
 - El mismo plato en el arranque y en el cierre. No se parece al de `idea_3errores_arroz` (cuenco azul, fondo marrón) ni repite sus frases, salvo «error uno/dos/tres».
 
-@@FINAL@@
+## Arranque
+- **Fotograma 0** (`arranque.png`; `miniatura.png`, sin textos): la cazuela llena y la cuchara que sube colmada de lentejas enteras, con una rodaja de chorizo y otra de zanahoria; el caldo cae en hilo; vapor.
+- Acercamiento de cámara y cuchara que sube desde el primer fotograma. **Primer corte a 1,35 s**, al primer plano de la cucharada.
+- Diferencia media de luminancia: 18,8 (0→1), 39,0 (1→2), 42,9 (0→2).
+- La incógnita («Este caldo no lleva harina. ¿Cómo espesa?») queda dicha antes de 2,5 s; el error 1 entra a 5,3 s.
+- Segundo gancho a 49,1 s (58 %), justo antes del error 3: va algo pasada la mitad porque antes la receta tiene que llegar a la cocción.
+
+## Escenas
+| # | s | Pantalla | Voz |
+|---|---|---|---|
+| 1 | 0.0 | Recetas de Navidad · Caldo espeso, *¿y sin harina?* · lentejas de toda la vida | Este caldo no lleva harina. ¿Cómo espesa? La respuesta, en el tercer error. |
+| 2 | 5.3 | Error 1 · Quemar *el pimentón* | Error uno: que se te queme el pimentón. Amarga todo el guiso. |
+| 3 | 9.4 | Las lentejas · Pardinas, *sin remojo* · 4 personas · 300 g | Vamos con la receta. Para cuatro: trescientos gramos de lenteja pardina, que es pequeña y no pide remojo. |
+| 4 | 16.3 | El sofrito · Verduras, *y el chorizo* · 1 cebolla · 1 zanahoria · 1 pimiento · 2 ajos · 1 chorizo | Pocha una cebolla, una zanahoria, un pimiento verde y dos ajos. Después, un chorizo en rodajas. |
+| 5 | 23.8 | Solución 1 · El pimentón, *fuera del fuego* · 1 cucharadita, dulce | Y ahora, el pimentón: aparta la cazuela del fuego, echa una cucharadita, y remueve. |
+| 6 | 29.8 | A la cazuela · Agua fría, *hasta cubrir* · 1 patata · 1 hoja de laurel | Enseguida, las lentejas, una patata en trozos, una hoja de laurel, y agua fría hasta cubrirlo todo. |
+| 7 | 37.9 | Error 2 · Cocerlas *a borbotones* | Error dos: cocerlas a borbotones. Con tanta fuerza, pierden la piel y se deshacen. |
+| 8 | 43.7 | Solución 2 · 45 min *a fuego suave* | Cuando rompa a hervir, baja el fuego. Cuarenta y cinco minutos, con un hervor suave. |
+| 9 | 49.1 | ¿Y cómo espesa, *si no hay harina?* | Y ahora, lo prometido: ¿cómo espesa, si no hay harina? |
+| 10 | 53.2 | Error 3 · Servirlas *con el caldo aguado* | Error tres: servirlas con el caldo aguado. Lo que espesa ya está en la cazuela. |
+| 11 | 58.7 | Solución 3 · Tritura *un cazo* · lentejas, patata y zanahoria | Saca un cazo de lentejas, con su patata y su zanahoria, y tritúralo hasta que sea un puré. |
+| 12 | 64.4 | Solución 3 · Y de vuelta *a la cazuela* | Devuélvelo a la cazuela, y dale un hervor suave. El caldo engorda, y las demás lentejas siguen enteras. |
+| 13 | 71.8 | Antes de servir · 10 min *de reposo* · tapadas y fuera del fuego | Ajusta de sal, tapa, y diez minutos de reposo fuera del fuego. |
+| 14 | 76.2 | Lentejas *de toda la vida* · Pásaselo a quien hace las lentejas en casa | Lentejas de toda la vida: enteras, con su chorizo y su caldo espeso. Pásaselo a quien hace las lentejas en casa. |
+
+## Bordes y textos
+- `control/bordes_cada_0.5s.jpg`: revisado entero. En los primeros planos (gancho, lentejas secas, «¿y cómo espesa?», final de la vuelta a la cazuela) la cazuela, el cuenco o el mango salen del encuadre a propósito; en la escena del pimentón, también el fogón y la tabla.
+- Nada pasa por detrás de títulos ni píldoras: por encima de y ≈ 650 lo que cae asoma por un fundido.
+- El subtítulo roza la base de la cazuela y, en los acercamientos a las lentejas secas y al guiso, algo de comida del borde de abajo.
+- Comparando un fotograma por segundo, ningún segundo queda quieto.
+- Licencia del dibujo: entre el pimentón y el agua, la cebolla y el ajo picados dejan de verse (se dan por deshechos).
+
+## Archivos
+Los del encargo, más `3d/` (escenas de Blender, posiciones de la física en `3d/sim/` y secuencias sin rótulos en `3d/clips/`), `gen.py` (escribe `receta.json`) y `remezclar_voz.py`. `master.py` va en la carpeta, pero el máster lo hace `remezclar_voz.py`.
+Para rehacer: `3d/render_todo.sh`, `3d/montar.py`, `plantilla/build.py --preview` y `3d/montar.sh`. Para no repetir el 3D, extrae `3d/clips/<escena>.mp4` a `build/clips/<escena>/%04d.jpg`.

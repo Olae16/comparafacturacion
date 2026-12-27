@@ -229,7 +229,7 @@ def s_volver():
         bm.to_mesh(cor); bm.free(); cor.update()
     def f(t):
         corta.t = t
-        en = seg(t, 0, .35); g = seg(t, .25, .55) * (1 - seg(t, 2.35, .4)); ou = seg(t, 2.6, .5); poner(V, 6 + 5.2 * g + 9 * (1 - en) + 20 * ou, 1.0, 9.0 + 5.8 * g, 0, -1.42 * g, 0); bpy.context.view_layer.update(); p = V.matrix_world @ Vector((-5.2, 0, 12.4)); on = seg(t, .7, .2) * (1 - seg(t, 2.2, .3))
+        en = seg(t, 0, .35); g = seg(t, .25, .55); ou = seg(t, 2.6, .5); poner(V, 6 + 5.2 * g + 9 * (1 - en) + 20 * ou, 1.0, 9.0 + 5.8 * g, 0, -1.42 * g, 0); bpy.context.view_layer.update(); p = V.matrix_world @ Vector((-5.2, 0, 12.4)); on = seg(t, .7, .2) * (1 - seg(t, 2.2, .3))
         corta(p.z); fh((p.x - .2, p.y, p.z + .1), ZL, t * .5, .8, on, .1) if on > .01 else (corta(p.z), fh((0, 0, -60), -61, t, .001, 0)); F1(-1 + 17.5 * seg(t, .95, 2.6)); w = seg(t, 2.9, 1.6)
         for q, x, y in zip(el, PUR, GUI): q.color = (*mixv(hexc(x), hexc(y), w), 1)
         cal.boil = .04 + .10 * seg(t, 2.2, .8); cal.anim(t); mv(t, 1.3); q = ez((t - 3.4) / 3.2); aa = -.4 * q; r_ = 47 - 17 * q; aim(c, (r_ * math.sin(aa), -r_ * math.cos(aa), 38 - 12 * q), (0, 0, 7.4 - 1.6 * q))
