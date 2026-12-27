@@ -1,0 +1,15 @@
+/* «¿Con cebolla o sin cebolla?» (idea I5 · prueba): dos colores, uno por bando, con el mismo peso. Títulos en Fraunces, etiquetas en Inter 800.
+   Sin distintivo de la serie: es un reel de prueba. Imágenes: 3D propio (carpeta 3d/). */
+.CB{background:#33202F;color:#FFF7E6;--acc:#FFCF55}
+.CB #snow,.CB #deco,.CB #progress{display:none}
+.CB .title{font:800 112px/1.02 Fraunces;letter-spacing:-1px;color:#FFF7E6;text-shadow:0 5px 22px rgba(0,0,0,.5);white-space:nowrap}
+.CB .title em{font-style:italic;font-weight:700;color:#FFCF55}
+.CB .title.hk{font-size:128px;line-height:1.0}
+.CB .title.fin{font-size:92px;line-height:1.1}
+.CB .title.fin::first-line{font-size:132px}
+.CB .eq{position:absolute;font:800 46px/1 Inter;letter-spacing:1px;color:#2A1420;background:#FFF3DC;padding:14px 28px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.35);white-space:nowrap}
+.CB .bnd{font:800 40px/1 Inter;letter-spacing:1px;color:#2A1420}
+.CB .bnd span{display:inline-block;background:#FFF3DC;padding:14px 32px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.CB .ch{position:absolute;font:800 44px/1 Inter;color:#2A1420;background:#FFCF55;padding:18px 30px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.4);white-space:nowrap}
+.CB #subs span.box{text-wrap:balance;background:rgba(28,12,22,.92);color:#FFF7E6}.CB #subs b.on{color:#FFCF55}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}

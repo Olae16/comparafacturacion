@@ -1,0 +1,62 @@
+{
+ "key": "5a5bdf08fbd07eb5eb80b2540332755626e04938",
+ "tkey": "eead412957dcf4aca1ecfe7d2ec5242beab05fb3",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "en",
+   "start": 0.163,
+   "end": 0.209
+  },
+  {
+   "w": "las",
+   "start": 0.255,
+   "end": 0.36
+  },
+  {
+   "w": "dos:",
+   "start": 0.406,
+   "end": 0.801
+  },
+  {
+   "w": "patata,",
+   "start": 1.068,
+   "end": 1.718
+  },
+  {
+   "w": "huevo",
+   "start": 1.823,
+   "end": 2.322
+  },
+  {
+   "w": "y",
+   "start": 2.461,
+   "end": 2.531
+  },
+  {
+   "w": "buen",
+   "start": 2.601,
+   "end": 2.763
+  },
+  {
+   "w": "aceite",
+   "start": 2.821,
+   "end": 3.193
+  },
+  {
+   "w": "de",
+   "start": 3.239,
+   "end": 3.297
+  },
+  {
+   "w": "oliva.",
+   "start": 3.32,
+   "end": 4.04
+  }
+ ],
+ "chars": 51
+}

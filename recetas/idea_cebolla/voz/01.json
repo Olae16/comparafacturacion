@@ -1,0 +1,67 @@
+{
+ "key": "98bc483cf5cccd336fd9088e8281927347ad8ad8",
+ "tkey": "110b81df04e182e1b7125308cd9459b29115f4ba",
+ "words": [
+  {
+   "w": "¿Con",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "cebolla",
+   "start": 0.36,
+   "end": 0.813
+  },
+  {
+   "w": "o",
+   "start": 0.952,
+   "end": 1.033
+  },
+  {
+   "w": "sin",
+   "start": 1.08,
+   "end": 1.219
+  },
+  {
+   "w": "cebolla?",
+   "start": 1.254,
+   "end": 1.8
+  },
+  {
+   "w": "La",
+   "start": 2.461,
+   "end": 2.577
+  },
+  {
+   "w": "tortilla",
+   "start": 2.624,
+   "end": 3.019
+  },
+  {
+   "w": "de",
+   "start": 3.065,
+   "end": 3.123
+  },
+  {
+   "w": "patatas,",
+   "start": 3.17,
+   "end": 3.762
+  },
+  {
+   "w": "en",
+   "start": 3.82,
+   "end": 3.936
+  },
+  {
+   "w": "dos",
+   "start": 3.994,
+   "end": 4.11
+  },
+  {
+   "w": "equipos.",
+   "start": 4.156,
+   "end": 5.062
+  }
+ ],
+ "chars": 67
+}
