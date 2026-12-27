@@ -20,8 +20,8 @@ S = [
  paso("El paso clave", f"{n('2')} horas y media,<br>*muy suave*", "tapa", "Por eso: tapa, y dos horas y media a fuego muy suave. Que apenas burbujee.", None, [e("clink", .15, .35), e("boil", .3, .15, durFrac=.6), e("ding", .85, .25)], 100),
  paso("Mientras tanto", f"Cada {n('30 min')},<br>*dales la vuelta*", "vuelta", "Cada treinta minutos, dales la vuelta. Y cuando falten los últimos treinta, una patata grande en trozos.", [("🥔", f"{n(1)}&nbsp;patata, al final")], [e("splash", .2, .22), e("pop", .75, .2), e("pop", .82, .2)], 96),
  paso("El punto", "¿Entra solo?<br>*Destapa y reduce*", "punto", "Pincha: si el tenedor entra solo, ya está. Destapa, sube un poco el fuego, y la salsa espesa y brilla.", None, [e("clink", .12, .25), e("boil", .45, .28, durFrac=.5), e("ding", .85, .25)], 94),
- {"type": "cierre", "title": "Codillo *guisado*,<br>del que pide pan", "chip": ["📌", "Guárdalo para el domingo"], "illus": {"type": "cierre"}, "subs": False, "sfx": [e("boil", None, .15, t=0, dur=3), e("ding", .7, .35)],
-  "vo": "Y así acaba: piel melosa, carne en hebras y una salsa que pide pan. Guárdalo para el domingo."}]
+ {"type": "cierre", "title": "Codillo *guisado*,<br>del que pide pan", "chip": ["📌", "Guárdalo para un día de frío"], "illus": {"type": "cierre"}, "subs": False, "sfx": [e("boil", None, .15, t=0, dur=3), e("ding", .7, .35)],
+  "vo": "Y así acaba: piel melosa, carne en hebras y una salsa que pide pan. Guárdalo para un día de frío."}]
 R = {"slug": "n03_codillo", "extra": True, "name": "Codillo guisado que se deshace", "theme": "CO", "timing": {"lead": .1, "tail": .15, "hookLead": 0.0, "endTail": 1.5},
      "voice": {"id": "yiWEefwu5z3DQCM79clN", "name": "Laura López", "settings": {"stability": .45, "style": .3, "speed": 1.1}}, "music": {"transpose": -2, "bpm": 96, "timbre": "pluck", "bells": .1, "pad": .5, "volume": .2}, "scenes": S}
 if __name__ == '__main__':

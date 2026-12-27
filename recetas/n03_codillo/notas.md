@@ -1,13 +1,13 @@
 # Codillo guisado que se deshace · n03, reel del feed (formato LARGO con más gancho)
 
-variación: ninguna (CLÁSICO) · petición: GUARDAR · arranque_zoom: SÍ
+variación: 4 · pregunta de gancho («¿Por qué se deshace así?») · petición: GUARDAR · arranque_zoom: SÍ
 
-Una sola petición, «Guárdalo para el domingo»: una vez en la voz y una en la pantalla, al cierre. El pie no lleva petición. Sin chefs, restaurantes, fechas ni promesas de salud.
+Una sola petición, «Guárdalo para un día de frío»: una vez en la voz y una en la pantalla, al cierre. El pie no lleva petición. Sin chefs, restaurantes, fechas ni promesas de salud.
 
 ## Resultado
-- `n03_codillo.mp4`: **76,4 s**, 1080×1920, 30 fps. **194 palabras**, 12 escenas; voz desde 0,0 s.
-- Audio: **−14,0 LUFS**, **pico real −1,7 dBTP**. Música `plantilla/music.py` (pluck, 96 bpm), volumen 0,20, sin contrabajo ni bombo. Mezcla con `remezclar_voz.py . -5 200` (lleva dentro el máster de siempre).
-- medir_voz: `n03_codillo.mp4 {"margen_db": 20.3, "graves_db": -10.1, "cumple": true}`
+- `n03_codillo.mp4`: **76,9 s**, 1080×1920, 30 fps. **197 palabras**, 12 escenas; voz desde 0,0 s.
+- Audio: **−14,2 LUFS**, **pico real −1,8 dBTP**. Música `plantilla/music.py` (pluck, 96 bpm), volumen 0,20, sin contrabajo ni bombo. Mezcla con `remezclar_voz.py . -5 200` (lleva dentro el máster de siempre).
+- medir_voz: `n03_codillo.mp4 {"margen_db": 21.1, "graves_db": -10.5, "cumple": true}`
 - control_cifras: **cumple**.
   ```
   3. pantalla: 4 persona, 2 | voz: 4 persona, 2
@@ -18,7 +18,7 @@ Una sola petición, «Guárdalo para el domingo»: una vez en la voz y una en la
   aviso · escena 10: sin unidad, pantalla 1 y voz 30
   ```
   El aviso no es incoherencia: el 1 es «una patata» y el segundo treinta, «los últimos treinta» minutos. En los dibujos: 2 codillos, 4 ajos, 1 hoja de laurel, relojes «2 horas y media» y «30 min».
-- ElevenLabs: Laura López, **1.079 caracteres** (máximo 1.700), con `--voz-seca` antes y sin repetir tomas. **No la he podido escuchar**: solo hay medidas.
+- ElevenLabs: Laura López, **1.176 caracteres** (1.079 + 97 del cambio de cierre) (máximo 1.700), con `--voz-seca` antes y solo se repitió la toma 12. **No la he podido escuchar**: solo hay medidas.
 
 ## Receta: codillo FRESCO
 Cazuela normal, 4 personas. No se desala; la sal es la normal. El pie avisa de que el salado o en salmuera hay que desalarlo antes.
@@ -77,7 +77,7 @@ Lista de comprobación:
 | 9 | 48.3 | El paso clave · 2 horas y media, muy suave | Por eso: tapa, y dos horas y media a fuego muy suave. Que apenas burbujee. |
 | 10 | 54.0 | Mientras tanto · Cada 30 min , dales la vuelta · 1 patata, al final | Cada treinta minutos, dales la vuelta. Y cuando falten los últimos treinta, una patata grande en trozos. |
 | 11 | 60.8 | El punto · ¿Entra solo? Destapa y reduce | Pincha: si el tenedor entra solo, ya está. Destapa, sube un poco el fuego, y la salsa espesa y brilla. |
-| 12 | 68.1 | Codillo guisado, del que pide pan · Guárdalo para el domingo | Y así acaba: piel melosa, carne en hebras y una salsa que pide pan. Guárdalo para el domingo. |
+| 12 | 68.1 | Codillo guisado, del que pide pan · Guárdalo para un día de frío | Y así acaba: piel melosa, carne en hebras y una salsa que pide pan. Guárdalo para un día de frío. |
 
 ## Bordes y textos
 - `control/bordes_cada_0.5s.jpg`, revisado entero. Lo que cae asoma por un fundido bajo los rótulos: nada pasa por encima de títulos ni píldoras.
@@ -87,3 +87,6 @@ Lista de comprobación:
 ## Archivos
 Imágenes: 3D propio con Blender/Cycles en local, sin servicios de pago ni IA de imagen. `3d/cod.py` (piezas nuevas), `3d/escenas.py`, `3d/clips/` (secuencias sin rótulos); utilidades de n02_lentejas y método del pollo al ajillo.
 Para rehacer: `3d/render_todo.sh`, `3d/montar.py`, `3d/montar.sh` y copiar `build/fin.mp4`.
+
+## Cambio del 27 dic (CEO)
+Cierre: «Guárdalo para un día de frío» en vez de «para el domingo» (era una referencia de fecha). Solo cambian la toma 12, la escena final y la mezcla; la imagen hasta el segundo 60,9 es idéntica. En la ficha va como variación 4, no como clásico.
