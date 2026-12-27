@@ -10,13 +10,11 @@ const SEQ = /*SEQ*/{"carne": 214, "cierre": 256, "detalle": 82, "dorar": 163, "e
 const load = n => { const k = SEQ[n]; if (!k) return []; if (!load[n]) load[n] = [...Array(k)].map((_, i) => { const im = new Image(); im.src = DIR + n + '/' + String(i + 1).padStart(4, '0') + '.jpg'; return im; }); return load[n]; };
 Object.keys(SEQ).forEach(load);
 const BAJA = {};   // píxeles que baja la imagen para que nada roce la píldora
-const LENTO = {}, LIMPIO = { carne: 'carne', dorar: 'carne', sofrito: 'carne', liquido: 'carne', tapa: 'carne', vuelta: 'carne' };
+const LENTO = {}, LIMPIO = { carne: [[0, 2.6, 0], [5.4, 9, 163]], dorar: [[4.1, 9, 125]], sofrito: [[0, 9, 0]], liquido: [[0, 9, 0]], tapa: [[0, 1.6, 0], [3.6, 9, 109]], vuelta: [[4.9, 9, 147]] };   // [desde, hasta, fotograma sin nada arriba]
 // la misma imagen con los 70 px de arriba fundidos (sin costura con el relleno)
 const _fa = new Map(); const fundirArriba = im => { if (!_fa.has(im)) { const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; const k = c.getContext('2d'); k.drawImage(im, 0, 0, 1080, 1920); k.globalCompositeOperation = 'destination-in'; const g = k.createLinearGradient(0, 0, 0, 1920); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(70 / 1920, 'rgba(0,0,0,1)'); k.fillStyle = g; k.fillRect(0, 0, 1080, 1920); _fa.set(im, c); } return _fa.get(im); };
 // ningún subtítulo se queda colgado sobre la escena siguiente
 window.ON_RENDER = () => { chunks.forEach(c => { const s = R.scenes.find(s => c.start >= s.start && c.start < s.end); if (s) c.hold = Math.min(c.hold, s.end - .02); }); window.ON_RENDER = null; };
-// el fondo limpio se retira cuando ya no cae nada: si no, al acercarse la cámara se nota el escalón
-const HASTA = {};
 function video(box) {
   const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); let last = null;
   // la imagen, con los bordes fundidos (8 px a los lados, 70 arriba y abajo) para que el relleno no deje costura
@@ -31,7 +29,7 @@ function video(box) {
       banda(im, 0, 0, 3, 1920, -80, Y, X + 160, h); banda(im, 1077, 0, 3, 1920, 1000 - X, Y, X + 160, h); banda(im, 0, 0, 1080, 30, -80, -80, 1240, Y + 160); banda(im, 0, 1890, 1080, 30, -80, Y + h - 80, 1240, 2080 - Y - h); x.drawImage(fundido(im, true), X, Y, w, h); return; }
      if (d) banda(im, 0, 0, 1080, 30, -80, -80, 1240, d + 160); x.drawImage(d ? fundido(im) : im, 0, d, 1080, 1920);
     // nada pasa por detrás de títulos ni píldoras: por encima de y ≈ 660 se pinta el fondo limpio, con un fundido
-    const L = LIMPIO[n] && load(LIMPIO[n]); const al = HASTA[n] ? 1 - eInOut(p(t, HASTA[n], .5)) : 1; if (al > 0 && L && L.length && L[0].complete) { y.globalCompositeOperation = 'source-over'; y.clearRect(0, 0, 1080, 1920); if (!d) y.drawImage(L[0], 0, 0, 1080, 1920); if (d) { y.filter = 'blur(26px)'; y.drawImage(L[0], 0, 0, 1080, 30, -80, -80, 1240, d + 160); y.filter = 'none'; y.drawImage(fundirArriba(L[0]), 0, d, 1080, 1920); } y.globalCompositeOperation = 'destination-in'; const g = y.createLinearGradient(0, 0, 0, 1920); [[0, 1], [70, 1], [n === 'tapa' ? 548 : 648, 1], [n === 'tapa' ? 610 : 700, 0], [1920, 0]].forEach(([o, a]) => g.addColorStop(o / 1920, `rgba(0,0,0,${a})`)); y.fillStyle = g; y.fillRect(0, 0, 1080, 1920); x.globalAlpha = al; x.drawImage(q, 0, 0); x.globalAlpha = 1; } };
+    const tr = (LIMPIO[n] || []).find(q => t >= q[0] && t < q[1]), al = 1; const L = tr && [S[tr[2]]]; if (L && L[0] && L[0].complete) { y.globalCompositeOperation = 'source-over'; y.clearRect(0, 0, 1080, 1920); if (!d) y.drawImage(L[0], 0, 0, 1080, 1920); if (d) { y.filter = 'blur(26px)'; y.drawImage(L[0], 0, 0, 1080, 30, -80, -80, 1240, d + 160); y.filter = 'none'; y.drawImage(fundirArriba(L[0]), 0, d, 1080, 1920); } y.globalCompositeOperation = 'destination-in'; const g = y.createLinearGradient(0, 0, 0, 1920); [[0, 1], [70, 1], [/tapa|dorar/.test(n) ? 556 : 648, 1], [/tapa|dorar/.test(n) ? 616 : 700, 0], [1920, 0]].forEach(([o, a]) => g.addColorStop(o / 1920, `rgba(0,0,0,${a})`)); y.fillStyle = g; y.fillRect(0, 0, 1080, 1920); x.globalAlpha = al; x.drawImage(q, 0, 0); x.globalAlpha = 1; } };
 }
 const svgOver = box => { const d = div(null, null, 'position:absolute;inset:0', box); d.innerHTML = '<svg viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden"><defs><filter id="fb" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="13"/></filter></defs></svg>'; return d.firstChild; };
 const vis = (e, k) => e.setAttribute('opacity', (clamp(k)).toFixed(3));
@@ -57,10 +55,10 @@ ILL.gancho = box => { under(box); const pil = box.parentNode.querySelector('.sub
 ILL.cierre = box => { under(box); const v = video(box), g = svgOver(box), a = vapor(g, 800, 190, [560, 720, 860]), st = [star(g, 640, 960, 38), star(g, 820, 1010, 34)]; return (lt, D, t) => { v('cierre', lt); a(t, 1.3); st.forEach((e, i) => e(lt, i * 2 + 1)); }; };
 // una escena con lo que lleve encima: vapor, aspa o tic (en la palabra que toca) y reloj
 const esc = (n, o = {}) => (box, i) => { under(box); const v = video(box), g = svgOver(box), s = scn(i), a = o.vapor ? vapor(g, o.base || 830, 190, o.xs) : null, m = o.marca ? mark(g, o.marca === 'ok') : null, tm = m ? at(s, o.en, o.nth || 0) : 0, c = o.reloj ? reloj(g, o.reloj, o.ry || 720, o.rx || 890, o.pie) : null, w = c ? at(s, o.re) : 0;
-  return (lt, D, t) => { v(n, lt); if (a) a(t, o.vapor * p(lt, o.desde || 0, .8) * (o.hasta ? 1 - p(lt, o.hasta, .4) : 1)); if (m) m(o.mx || 170, o.my || 760, p(lt, tm - .05, .4)); if (c) c(p(lt, w - .1, .35), eInOut(p(lt, w + .15, D - w - .7))); }; };
+  return (lt, D, t) => { v(n, lt * (o.vel || 1)); if (a) a(t, o.vapor * p(lt, o.desde || 0, .8) * (o.hasta ? 1 - p(lt, o.hasta, .4) : 1)); if (m) m(o.mx || 170, o.my || 760, p(lt, tm - .05, .4)); if (c) c(p(lt, w - .1, .35), eInOut(p(lt, w + .15, D - w - .7))); }; };
 ILL.error = esc('error', { vapor: 2.2, base: 780, marca: 'no', en: /^correoso/i });
 ILL.carne = esc('carne'); ILL.dorar = esc('dorar', { vapor: 1, desde: .6, hasta: 3.9, base: 760 }); ILL.sofrito = esc('sofrito', { vapor: .8, desde: 4.2 });
-ILL.liquido = esc('liquido', { vapor: 1.1, desde: 2.2, hasta: 3.6 }); ILL.giro = esc('giro', { vapor: 1, base: 760 });
+ILL.liquido = esc('liquido', { vapor: 1.1, desde: 2.2, hasta: 3.6 }); ILL.giro = esc('giro', { vapor: 1, base: 760, vel: .58 });
 ILL.porque = esc('porque', { marca: 'ok', en: /^suelta/i });
 ILL.tapa = esc('tapa', { reloj: '2', pie: 'horas', re: /^2/, ry: 740, rx: 160 });
 ILL.vuelta = esc('vuelta', { vapor: .9, reloj: '30', re: /^30/, ry: 790, rx: 160 });
