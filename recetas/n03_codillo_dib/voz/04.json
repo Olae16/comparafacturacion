@@ -1,0 +1,77 @@
+{
+ "key": "210c864cf708ec23622e7f0f9fc1e278fffe61d4",
+ "tkey": "1868d806e0867af9f6717f02bd8c467e98a9301f",
+ "words": [
+  {
+   "w": "Dóralos",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "en",
+   "start": 0.476,
+   "end": 0.522
+  },
+  {
+   "w": "aceite,",
+   "start": 0.58,
+   "end": 1.022
+  },
+  {
+   "w": "por",
+   "start": 1.08,
+   "end": 1.231
+  },
+  {
+   "w": "todos",
+   "start": 1.3,
+   "end": 1.544
+  },
+  {
+   "w": "los",
+   "start": 1.591,
+   "end": 1.707
+  },
+  {
+   "w": "lados,",
+   "start": 1.765,
+   "end": 2.252
+  },
+  {
+   "w": "hasta",
+   "start": 2.357,
+   "end": 2.601
+  },
+  {
+   "w": "que",
+   "start": 2.647,
+   "end": 2.717
+  },
+  {
+   "w": "la",
+   "start": 2.752,
+   "end": 2.81
+  },
+  {
+   "w": "piel",
+   "start": 2.856,
+   "end": 3.007
+  },
+  {
+   "w": "esté",
+   "start": 3.053,
+   "end": 3.216
+  },
+  {
+   "w": "tostada.",
+   "start": 3.262,
+   "end": 3.82
+  },
+  {
+   "w": "Sácalos.",
+   "start": 4.168,
+   "end": 5.062
+  }
+ ],
+ "chars": 80
+}

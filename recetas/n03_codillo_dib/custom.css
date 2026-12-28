@@ -1,0 +1,21 @@
+/* Codillo (n03, clásico + guardar) — azul noche, complementario de la carne dorada, la zanahoria y la cazuela roja.
+   Títulos en Fraunces crema, cursivas en ámbar, cifras en Inter 800. Imágenes: dibujo en canvas (carpeta src/). */
+.CO{background:#0f3f63;color:#FFF8EC;--acc:#FFC65A}
+.CO #snow{display:none}
+.CO .badge{display:inline-block;background:#FFC65A;color:#10283C;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,20,32,.35)}
+.CO .badge.no{background:#D43D22;color:#FFF8EC}
+.CO .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 4px 22px rgba(3,14,26,.7)}
+.CO .title em{font-style:italic;font-weight:700;color:#FFC65A}
+.CO .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:rgba(8,26,42,.88);border:2px solid rgba(255,198,90,.75);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.CO #progress{display:none}
+.CO #subs span.box{background:rgba(6,20,34,.93);color:#FFF8EC}.CO #subs b.on{color:#FFC65A}
+.CO .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#10283C;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.CO .title.hk{font-size:104px;line-height:1.0}
+.CO .sub.hk{font:800 42px Inter;color:#10283C}
+.CO .sub.hk span{display:inline-block;background:#FFC65A;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,16,26,.45)}
+.CO .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.CO .title .n{font-size:.92em}
+.CO .chip .n{letter-spacing:-1px}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.CO .badge .n{letter-spacing:0;font-size:36px}
+.CO .badge:has(.err){background:#D43D22;color:#FFF8EC}

@@ -1,0 +1,52 @@
+{
+ "key": "a49fbcf776a0822efb153b0bdf9ce0883e05fe8e",
+ "tkey": "60c572f20c3a7ad9b7551bf8c6e76b13fd7ded55",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.07
+  },
+  {
+   "w": "aquí",
+   "start": 0.151,
+   "end": 0.313
+  },
+  {
+   "w": "viene",
+   "start": 0.36,
+   "end": 0.569
+  },
+  {
+   "w": "lo",
+   "start": 0.604,
+   "end": 0.685
+  },
+  {
+   "w": "bueno.",
+   "start": 0.72,
+   "end": 1.068
+  },
+  {
+   "w": "¿Qué",
+   "start": 1.126,
+   "end": 1.405
+  },
+  {
+   "w": "pasa",
+   "start": 1.451,
+   "end": 1.649
+  },
+  {
+   "w": "ahí",
+   "start": 1.672,
+   "end": 1.765
+  },
+  {
+   "w": "dentro?",
+   "start": 1.811,
+   "end": 2.461
+  }
+ ],
+ "chars": 44
+}
