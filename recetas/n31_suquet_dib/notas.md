@@ -93,10 +93,23 @@ Lista de comprobación:
 - Caprabo da error 403; Recetas de Rechupete no se encontró en la URL probada.
 - Chefs: ninguna de las recetas usadas se atribuye a uno. Una búsqueda devolvió un guiso de salmón de una chef conocida: no se usa.
 
+## Retoque del pescado
+Antes y después, con los mismos instantes (0 · 3,5 · 73 · 17,8 s): `control/pescado_antes.png` y `control/pescado_despues.png`. Guion, voz, rótulos, cifras, pie, tiempos y música, sin tocar; 0 caracteres de ElevenLabs.
+- **Antes**: cada lasca era un prisma en tres cuartos, con la cara de arriba plana y muy blanca; parecían rebanadas de pan o tofu.
+- **Ahora**: pieza redondeada, de contorno irregular, partida por costuras curvas. Blanco nacarado con sombras cálidas y rosadas, base y bordes teñidos de caldo, hilos de caldo entre lascas, fibra que sigue la curva y brillo mojado.
+  Por el lado abierto se ve la cara interior, rosada y con fibra.
+- **Trozos de la cazuela**: siete piezas distintas (de 2 a 4 lascas, ancho, alto, sentido de la curva, separación), medio hundidas, con menisco y reflejo en el caldo; dos llevan salsa de la picada.
+- **Crudo**: las mismas piezas, en rosado y con más brillo. En la tabla van algo más pequeñas para que no se toquen.
+- **Dónde**: gancho (cazuela y primer plano), «¿por qué se deshace?», «5 min y al final», «Mueve la cazuela», «El punto», «Reposo» y cierre. Las migas de la escena del error, con el mismo color y sin aristas.
+- **Cuchara**: un 12 % más pequeña respecto a la cazuela.
+- **Patatas**: cara rota con escalón, grano de harina y canto que se desmiga. Cambian en todas las escenas de cazuela, porque comparten el dibujo.
+- **Prueba**: a tamaño completo, sí me lo comería y se lee pescado blanco en lascas. A 150 px se lee «lomo blanco en lascas con caldo naranja»; que es pescado lo remata el rótulo.
+- `control/plato_a.png` y `plato_b.png` son las propuestas de la primera versión, con el pescado antiguo.
+
 ## Lo más flojo del dibujo
-- Los trozos pequeños de rape de la cazuela son muy angulosos y repiten el mismo patrón de lascas.
-- Las migas de la escena del error recuerdan a almendra laminada si se paran.
-- El primer plano de la patata rota («sueltan almidón») es la escena menos vistosa.
+- Las lascas van todas en paralelo: el lomo entero sobre la cuchara tiene algo de pieza segmentada.
+- Las migas de la escena del error siguen recordando a almendra o pistacho si se paran.
+- El primer plano de la patata rota («sueltan almidón») es la escena menos vistosa; no se ha tocado.
 
 ## Bordes y textos
 - `control/bordes_cada_0.5s.jpg`. En los primeros planos (gancho, «por qué se deshace» y «el punto») la cazuela, la cuchara y el tenedor salen del encuadre a propósito; en «mueve la cazuela», los brazos entran por los lados.
