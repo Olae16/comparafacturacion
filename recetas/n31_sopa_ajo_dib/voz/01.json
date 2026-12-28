@@ -1,0 +1,67 @@
+{
+ "key": "c2a644407e63320e6e83151bb51715ba74063f4c",
+ "tkey": "7a9760acdd0927761febaa76dbd3a1ffc4cf58a6",
+ "words": [
+  {
+   "w": "Sopa",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "de",
+   "start": 0.418,
+   "end": 0.499
+  },
+  {
+   "w": "ajo",
+   "start": 0.557,
+   "end": 0.743
+  },
+  {
+   "w": "castellana,",
+   "start": 0.789,
+   "end": 1.451
+  },
+  {
+   "w": "de",
+   "start": 1.556,
+   "end": 1.625
+  },
+  {
+   "w": "las",
+   "start": 1.683,
+   "end": 1.788
+  },
+  {
+   "w": "que",
+   "start": 1.846,
+   "end": 1.916
+  },
+  {
+   "w": "reconfortan.",
+   "start": 1.974,
+   "end": 2.682
+  },
+  {
+   "w": "Y",
+   "start": 2.844,
+   "end": 2.926
+  },
+  {
+   "w": "que",
+   "start": 3.03,
+   "end": 3.111
+  },
+  {
+   "w": "no",
+   "start": 3.17,
+   "end": 3.262
+  },
+  {
+   "w": "amarga.",
+   "start": 3.286,
+   "end": 4.319
+  }
+ ],
+ "chars": 64
+}

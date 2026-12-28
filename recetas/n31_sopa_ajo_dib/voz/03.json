@@ -1,0 +1,82 @@
+{
+ "key": "af2a1cd5365c78619d7d7d2bf58dfcf03a894765",
+ "tkey": "f31f819a53eed49dba71363cf57a5ff1cc1e1ca8",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "w": "cuatro:",
+   "start": 0.279,
+   "end": 0.778
+  },
+  {
+   "w": "ocho",
+   "start": 1.126,
+   "end": 1.37
+  },
+  {
+   "w": "dientes",
+   "start": 1.416,
+   "end": 1.741
+  },
+  {
+   "w": "de",
+   "start": 1.788,
+   "end": 1.846
+  },
+  {
+   "w": "ajo",
+   "start": 1.904,
+   "end": 2.078
+  },
+  {
+   "w": "en",
+   "start": 2.101,
+   "end": 2.148
+  },
+  {
+   "w": "láminas",
+   "start": 2.206,
+   "end": 2.635
+  },
+  {
+   "w": "y",
+   "start": 2.74,
+   "end": 2.798
+  },
+  {
+   "w": "cuatro",
+   "start": 2.902,
+   "end": 3.204
+  },
+  {
+   "w": "cucharadas",
+   "start": 3.239,
+   "end": 3.75
+  },
+  {
+   "w": "de",
+   "start": 3.808,
+   "end": 3.866
+  },
+  {
+   "w": "aceite",
+   "start": 3.901,
+   "end": 4.226
+  },
+  {
+   "w": "de",
+   "start": 4.284,
+   "end": 4.331
+  },
+  {
+   "w": "oliva.",
+   "start": 4.354,
+   "end": 5.526
+  }
+ ],
+ "chars": 83
+}
