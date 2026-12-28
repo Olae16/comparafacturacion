@@ -1,0 +1,47 @@
+{
+ "key": "21d4505db8668b78bd365e5d5e24162544815dda",
+ "tkey": "ee90f054a31f216d776bbe67b5e158c21f25cb45",
+ "words": [
+  {
+   "w": "¿Lentejas,",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "w": "garbanzos",
+   "start": 0.743,
+   "end": 1.312
+  },
+  {
+   "w": "o",
+   "start": 1.393,
+   "end": 1.44
+  },
+  {
+   "w": "alubias?",
+   "start": 1.509,
+   "end": 2.024
+  },
+  {
+   "w": "Cada",
+   "start": 2.071,
+   "end": 2.315
+  },
+  {
+   "w": "una,",
+   "start": 2.419,
+   "end": 2.605
+  },
+  {
+   "w": "su",
+   "start": 2.628,
+   "end": 2.733
+  },
+  {
+   "w": "tiempo.",
+   "start": 2.779,
+   "end": 3.181
+  }
+ ],
+ "chars": 52
+}

@@ -1,0 +1,55 @@
+// ================= 4 · montaje =================
+// en los subtítulos, las cifras van con número y unidad, igual que en la pantalla
+const NUMS = { 'cuarenta y cinco a sesenta minutos': '45 a 60 min', 'quince a veinte minutos': '15 a 20 min', 'ocho a doce horas': '8 a 12 h', 'noventa a ciento veinte minutos': '90 a 120 min', 'veinte a veinticinco minutos': '20 a 25 min', 'veinticinco a treinta minutos': '25 a 30 min' };
+const lim = w => w.toLowerCase().replace(/[.,:;]/g, '');
+R.scenes.forEach(s => { s.vw = s.words || []; const o = []; for (let i = 0; i < s.vw.length;) { let hit = null; for (const k in NUMS) { const q = k.split(' '); if (q.every((w, j) => s.vw[i + j] && lim(s.vw[i + j].w) === w)) hit = [k, q.length]; } if (hit) { const z = s.vw[i + hit[1] - 1], f = /[.,:;]$/.exec(z.w); o.push({ w: NUMS[hit[0]].replace(/ /g, '\u00a0') + (f ? f[0] : ''), start: s.vw[i].start, end: z.end }); i += hit[1]; } else o.push(s.vw[i++]); } s.words = o; if (s.type === 'prueba') { const z = o[o.length - 1]; z.end = Math.min(z.end, s.end - .62); } if (s.illus) s.illus.scene = s; });
+const at = (s, re, n = 0) => { const w = s.vw.filter(w => re.test(w.w))[n]; return w ? w.start - s.start : 1e9; };
+const lienzo = box => { box.parentNode.insertBefore(box, box.parentNode.firstChild); const x = cv(); x.canvas.style.cssText = 'position:absolute;left:0;top:0'; box.appendChild(x.canvas); return x; };
+const memo = {}, sp = (k, fn) => memo[k] || (memo[k] = capa(fn, 0));
+const FON = { trio: ['#7A3A5E', '#4C2140', '#260E22'], len: ['#3F7F5E', '#1F513D', '#0C2A20'], gar: ['#A33B45', '#6E1F2C', '#360B14'], alu: ['#2F76A6', '#184A70', '#0A263E'] };
+const fondo = k => sp('fondo' + k, x => { const [a, b, c] = FON[k]; x.fillStyle = LG(x, 0, 0, 0, 1920, [[0, b], [.45, hexMix(a, b, .55)], [.66, b], [1, c]]); x.fillRect(0, 0, 1080, 1920); x.fillStyle = RG(x, 420, 760, 820, [[0, hexA(a, .85)], [1, hexA(a, 0)]]); x.fillRect(0, 0, 1080, 1920); con(x, () => { x.scale(1, .34); x.fillStyle = RG(x, 540, 3880, 760, [[0, hexA(hexMix(a, '#FFE2B0', .3), .42)], [1, hexA(a, 0)]]); x.fillRect(0, 2700, 1080, 2300); }); x.fillStyle = RG(x, 1000, 1640, 560, [[0, 'rgba(255,190,110,.12)'], [1, 'rgba(255,190,110,0)']]); x.fillRect(0, 0, 1080, 1920); });
+
+// ---- el trío: composición del arranque y del cierre ----
+const TRIO = [['len', { cx: 278, cy: 850, rx: 242, ry: 96, H: 176, loza: 'crema' }, 17], ['gar', { cx: 802, cy: 850, rx: 242, ry: 96, H: 176, loza: 'verde' }, 21], ['alu', { cx: 540, cy: 1088, rx: 318, ry: 128, H: 226, loza: 'teja' }, 26]];
+const trioGuiso = x => TRIO.forEach(([k, c, s], i) => guiso(x, k, c, s, { ...GUARN[k], seed: i + 3 }));
+const CB = { cx: 540, cy: 930, rx: 455, ry: 190, H: 330, loza: 'teja' };
+const CZOOM = { k: 1.34, ox: 540, oy: 1330 };
+const cierreP = () => sp('cierreP', x => { x.translate(CZOOM.ox, CZOOM.oy); x.scale(CZOOM.k, CZOOM.k); x.translate(-CZOOM.ox, -CZOOM.oy); trioGuiso(x); });
+['trio', 'len', 'gar', 'alu'].forEach(fondo); sp('trioG', trioGuiso); cierreP();
+// cuchara con alubias: sale del cuenco de delante
+const CUCHARADA = pinta(700, 320, x => { x.translate(150, 170); x.drawImage(PALA, -110, -100); con(x, () => { x.scale(1.05, 1); [[-52, 6, 3], [-6, 12, 8], [30, 2, 1], [-34, -16, 12], [8, -18, 5], [-14, -2, 15]].forEach(([a, b, i]) => pon(x, 'alu', 1, i, a, b, 30)); }); hoja(x, 4, -30, 17, .6); });
+function cucharada(x, X, Y, ang, gotas, t) { con(x, () => { x.translate(X, Y); x.rotate(rad(ang)); x.drawImage(CUCHARADA, -150, -170); }); if (gotas) for (let i = 0; i < 4; i++) { const u = (t * 1.25 + i * .27) % 1; x.fillStyle = `rgba(222,140,58,${.95 * (1 - u * .4)})`; elip(x, X - 40 + i * 17, Y + 52 + u * u * 190, 5, 8); x.fill(); } }
+function cae(x, k, s, X, w, Y0, Y1, t, n, seed, t1 = 9) { const G = RNG(seed); for (let i = 0; i < n; i++) { const ph = (i * .618 + G() * .12) % 1, sp1 = .5 + G() * .12, u = (t / sp1 + ph + 5) % 1, naz = t - u * sp1; const a = ((i * .3247 + G() * .3 + seed * .2) % 1) - .5, rot = G() * 9, id = Math.floor(G() * 99); if (naz > t1) continue; const Y = lerp(Y0, Y1, .42 * u + .58 * u * u); x.globalAlpha = Math.min(1, u * 6); pon(x, k, 0, id, X + a * w * (.6 + .4 * u), Y, s * TAM[k], rot + u * 4 * (a > 0 ? 1 : -1)); } x.globalAlpha = 1; }
+function rebota(x, k, s, c, t, n, seed) { const G = RNG(seed); for (let i = 0; i < n; i++) { const u = ((t + 3) * (1.7 + G() * .5) + G()) % 1, d = G() < .5 ? -1 : 1, vx = d * (40 + G() * 110), h = 40 + G() * 75; const X = c.cx + (G() - .5) * c.rx * .5 + vx * u, Y = c.cy - 4 * h * u * (1 - u) + (G() - .3) * c.ry * .5; pon(x, k, 0, i * 3, X, Y, s * TAM[k], u * 5 * d); } }
+ILL.gancho = box => { const x = lienzo(box), T1 = 1.5; return (lt, D, t) => { x.drawImage(fondo('trio'), 0, 0);
+  if (lt < T1) TRIO.forEach(([k, c, s], i) => { const f = lerp(.34, 1, eOut(p(lt, -.1, 1.45))); seco(x, k, c, f, s); cae(x, k, s, c.cx, c.rx * .72, 530, c.cy + c.ry * .1 - f * 30, lt, 34, 7 + i); rebota(x, k, s, c, lt, 7, 20 + i); });
+  else { const u = lt - T1; x.drawImage(sp('trioG'), 0, 0); const e = eOut(p(u, -.1, .8)); cucharada(x, lerp(560, 600, e), lerp(1040, 840, e), -24 + 4 * Math.sin(u * 2), true, t); vapor(x, [200, 340, 730, 880], 820, 520, t, .85); vapor(x, [400, 700], 1040, 700, t, .55); } }; };
+ILL.prueba = box => { const x = lienzo(box); return (lt, D, t) => { x.drawImage(fondo('trio'), 0, 0); x.drawImage(cierreP(), 0, 0); const e = eInOut(p(lt, .05, .75)), m = Math.sin(lt * 2.3) * 5; con(x, () => { const X = lerp(560, 590, e), Y = lerp(1010, 800, e) + m; x.translate(X, Y); x.scale(1.32, 1.32); x.translate(-X, -Y); cucharada(x, X, Y, -24, true, t); }); vapor(x, [330, 540, 740], 950, 560, t, .75); }; };
+
+// ---- una escena por legumbre: remojo · olla normal · olla rápida ----
+const REM = { len: { cx: 540, cy: 960, rx: 400, ry: 158, H: 300, loza: 'crema' }, gar: { cx: 540, cy: 960, rx: 400, ry: 158, H: 300, loza: 'verde' }, alu: { cx: 540, cy: 960, rx: 400, ry: 158, H: 300, loza: 'teja' } }, GS = { len: 34, gar: 40, alu: 40 };
+const fijas = k => { sp('rem' + k, x => cuenco(x, REM[k])); sp('olla', x => { ollaCuerpo(x); ollaBoca(x); }); sp('rapida', x => { ollaCuerpo(x); tapa(x); }); };
+ILL.legumbre = (box, o) => { const x = lienzo(box), k = o.k, s = o.scene, c = REM[k], n = at(s, /^normal/i) - .42, r = at(s, /^r[áa]pida/i) - .3, g = GS[k]; fijas(k); s.cortes = [0, n, r];
+  return (lt, D, t) => { x.drawImage(fondo(k), 0, 0); const b = lt < n ? 0 : lt < r ? 1 : 2; if (s._cifras) s._cifras(b, lt - s.cortes[b]);
+    if (b === 0) { x.drawImage(memo['rem' + k], 0, 0);
+      if (k === 'len') { const f = lerp(.45, 1, eOut(p(lt, -.1, 1.7))); dentroC(x, c, () => monton(x, k, 0, c.cx, c.cy + lerp(60, 8, f), c.rx * lerp(.78, .93, f), c.ry * lerp(.78, .93, f), c.ry * .6 * f, g)); filo(x, c); cae(x, k, g, c.cx, 380, 690, c.cy - 40 * f, lt, 46, 3, 1.75); if (lt < 2.1) rebota(x, k, g, c, lt, 7, 5); }
+      else { const h = eInOut(p(lt, .15, 1.5)), cre = lerp(.86, 1.06, eInOut(p(lt, .9, 2.2))), Y = lerp(74, 14, h), q = lerp(.8, .925, h); dentroC(x, c, () => { monton(x, k, 0, c.cx, c.cy + 74 - 14 * cre, c.rx * .77, c.ry * .74, 10 * cre, g, 1, cre, (a, d, j) => Math.sin(t * 2 + j * 20) * 1.6); if (lt > .12) agua(x, c.cx, c.cy + Y, c.rx * q, c.ry * q, t, Math.min(1, p(lt, .12, .35))); }); filo(x, c);
+        const k0 = p(lt, 1.55, .3), k1 = p(lt, .02, .22), sal = eInOut(p(lt, 1.7, .35)); chorro(x, 742, 800, 690, c.cy + Y + 6, 40, '#BFE4F2', t, k0, k1); if (k1 >= 1 && k0 < 1) ondas(x, 690, c.cy + Y + 8, 74, '#BFE4F2', t); if (sal < 1) { x.globalAlpha = 1 - sal; jarra(x, 744 + 90 * sal, 800 - 20 * sal, lerp(44, 14, p(lt, 1.5, .3)), .72, -1); x.globalAlpha = 1; } } }
+    else if (b === 1) { const u = lt - n, L = { cx: OL.cx, cy: OL.cy + 30, rx: OL.rx - 14, ry: OL.ry - 10 }, [c0, c1] = CALDO[k], an = t * 2.1, wx = L.cx - 110 + Math.cos(an) * 120, wy = L.cy + 14 + Math.sin(an) * 44; x.drawImage(memo.olla, 0, 0);
+      con(x, () => { elip(x, OL.cx, OL.cy, OL.rx - 7, OL.ry - 6); x.clip(); liquido(x, L.cx, L.cy, L.rx, L.ry, hexMix(c0, c1, .25), t, { remolino: .3, enmedio: () => { monton(x, k, 1, L.cx, L.cy + 6, L.rx * .98, L.ry * .97, 3, g * .82, 5, 1, (a, d, j) => Math.sin(t * 7 + j * 40 + a * 5) * 6); x.fillStyle = hexA(hexMix(c0, c1, .4), .3); x.fillRect(L.cx - L.rx, L.cy - L.ry, L.rx * 2, L.ry * 2); } }); burbujas(x, { ...L, rx: L.rx * .9, ry: L.ry * .86 }, t, .8, c0); });
+      con(x, () => { x.save(); x.beginPath(); x.rect(0, 0, 1080, wy + 16); x.clip(); x.translate(wx, wy); x.rotate(rad(-47)); x.scale(.83, .83); x.drawImage(PALA, -110, -100); x.restore(); x.strokeStyle = 'rgba(255,232,190,.8)'; x.lineWidth = 4; elip(x, wx + 12, wy + 8, 62, 18, 0, 0, PI); x.stroke(); });
+      vapor(x, [330, 500, 690], OL.cy - 40, 660, t, Math.min(1, u * 3 + .3)); }
+    else { const u = lt - r, tm = Math.sin(t * 46) * 1.5; x.drawImage(memo.rapida, tm, Math.sin(t * 39) * 1.1); con(x, () => { x.translate(tm, 0); valvula(x, OL.cx, OL.cy - 150, eOut(p(u, 0, .35))); }); chorroVapor(x, OL.cx + 6, OL.cy - 206, t, .55 + .45 * p(u, .1, .3)); } }; };
+const gui = q => q.replace('–', '<span class="g">–</span>');
+const GRANDE = (b, i) => `<div class="et">${b[0]}</div><div class="ci ${b[2] ? '' : 'tx'}">${gui(b[1])}${b[2] ? `<small>${b[2]}</small>` : ''}</div>`;
+SCENES.gancho = SCENES.prueba = ({ s, add, el }) => { add(md(s.title), 'c title hk', 'top:236px', { at: 0, instant: true }); };
+SCENES.legumbre = ({ s, add, el }) => { add(s.title, 'c title lg', 'top:236px', { at: 0, instant: true }); const E = s.cifras.map((b, i) => div('a c gr ' + s.k, GRANDE(b, i), 'top:384px', el));
+  s._cifras = (b, u) => E.forEach((d, i) => { d.style.opacity = i === b ? 1 : 0; if (i === b) { const q = b === 0 && u < .02 ? 0 : p(u, 0, .28); d.style.transform = `scale(${lerp(1.07, 1, eOut(q)).toFixed(4)})`; } }); };
+
+// ---- la tabla: entra en 0,35 s y se queda quieta ----
+const mini = (k, loza) => pinta(230, 190, x => guiso(x, k, { cx: 115, cy: 66, rx: 106, ry: 44, H: 82, loza, sinSombra: 1 }, k === 'len' ? 9.5 : k === 'gar' ? 11 : 12, { ...GUARN[k], seed: 4 }));
+SCENES.tabla = ({ s, el }) => { const w = div('a tb', null, 'inset:0', el); div('tt', s.title, null, w); div('ts', 'legumbres secas: cuánto se cuecen', null, w);
+  R.scenes.filter(q => q.type === 'legumbre').forEach((q, i) => { const f = div('fila ' + q.k, null, `top:${420 + i * 306}px`, w), h = div('fh', `<span>${q.title}</span>`, null, f); const m = mini(q.k, { len: 'crema', gar: 'verde', alu: 'teja' }[q.k]); m.className = 'mn'; f.appendChild(m); const c = div('fc', null, null, f); q.cifras.forEach(b => div('cd', `<i>${b[0]}</i>${b[2] ? `<b>${gui(b[1])}</b><u>${b[2]}</u>` : `<b class="no">No hace<br>falta</b>`}`, null, c)); });
+  div('tf', 'En la rápida, desde que coge presión.<br>Prueba antes de apagar.', null, w); s._tb = w; };
+ILL.tabla = (box, o) => { const x = lienzo(box); x.drawImage(fondo('trio'), 0, 0); return lt => { const w = o.scene._tb, q = p(lt, 0, .35); w.style.opacity = 1; w.style.transform = q < 1 ? `translateY(${((1 - eOut(q)) * 46).toFixed(2)}px)` : 'none'; }; };
+window.__leg = { cv, fondo, memo, guiso, vapor, cucharada, GUARN }; // para sacar control/plato_a y plato_b

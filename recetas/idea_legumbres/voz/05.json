@@ -1,0 +1,42 @@
+{
+ "key": "57e37a179d41d4b1237490a7623302e4d28f013f",
+ "tkey": "8d019deda8e1eed0a36c7fddb9e6a2f2291f7e8e",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.104
+  },
+  {
+   "w": "antes",
+   "start": 0.174,
+   "end": 0.395
+  },
+  {
+   "w": "de",
+   "start": 0.43,
+   "end": 0.476
+  },
+  {
+   "w": "apagar,",
+   "start": 0.499,
+   "end": 0.929
+  },
+  {
+   "w": "prueba",
+   "start": 0.987,
+   "end": 1.289
+  },
+  {
+   "w": "siempre",
+   "start": 1.335,
+   "end": 1.637
+  },
+  {
+   "w": "una.",
+   "start": 1.695,
+   "end": 1.976
+  }
+ ],
+ "chars": 38
+}

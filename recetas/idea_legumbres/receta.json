@@ -1,0 +1,240 @@
+{
+ "slug": "idea_legumbres",
+ "extra": true,
+ "name": "Cuánto se cuecen las legumbres",
+ "theme": "LE",
+ "timing": {
+  "lead": 0.08,
+  "tail": 0.16,
+  "hookLead": 0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 108,
+  "timbre": "marimba",
+  "bells": 0.05,
+  "pad": 0.45,
+  "volume": 0.21
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "Legumbres:<br>*cada una, su tiempo*",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "crunch",
+     "t": 0.6,
+     "gain": 0.2
+    },
+    {
+     "type": "whoosh",
+     "t": 1.45,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 2.9,
+     "gain": 0.2
+    }
+   ],
+   "vo": "¿Lentejas, garbanzos o alubias? Cada una, su tiempo."
+  },
+  {
+   "type": "legumbre",
+   "k": "len",
+   "title": "Lentejas",
+   "cifras": [
+    [
+     "Remojo",
+     "No hace falta"
+    ],
+    [
+     "Olla normal",
+     "45–60",
+     "min"
+    ],
+    [
+     "Olla rápida",
+     "15–20",
+     "min"
+    ]
+   ],
+   "illus": {
+    "type": "legumbre",
+    "k": "len"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "t": 0.2,
+     "gain": 0.22
+    },
+    {
+     "type": "boil",
+     "at": 0.32,
+     "dur": 2.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Lentejas: sin remojo. En olla normal, de cuarenta y cinco a sesenta minutos. En la rápida, de quince a veinte minutos."
+  },
+  {
+   "type": "legumbre",
+   "k": "gar",
+   "title": "Garbanzos",
+   "cifras": [
+    [
+     "Remojo",
+     "8–12",
+     "h"
+    ],
+    [
+     "Olla normal",
+     "90–120",
+     "min"
+    ],
+    [
+     "Olla rápida",
+     "20–25",
+     "min"
+    ]
+   ],
+   "illus": {
+    "type": "legumbre",
+    "k": "gar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "dur": 1.6,
+     "gain": 0.25
+    },
+    {
+     "type": "boil",
+     "at": 0.36,
+     "dur": 2.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Garbanzos: de ocho a doce horas de remojo. En olla normal, de noventa a ciento veinte minutos. En la rápida, de veinte a veinticinco minutos."
+  },
+  {
+   "type": "legumbre",
+   "k": "alu",
+   "title": "Alubias",
+   "cifras": [
+    [
+     "Remojo",
+     "8–12",
+     "h"
+    ],
+    [
+     "Olla normal",
+     "90–120",
+     "min"
+    ],
+    [
+     "Olla rápida",
+     "25–30",
+     "min"
+    ]
+   ],
+   "illus": {
+    "type": "legumbre",
+    "k": "alu"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "dur": 1.6,
+     "gain": 0.25
+    },
+    {
+     "type": "boil",
+     "at": 0.36,
+     "dur": 2.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Alubias: otra vez, de ocho a doce horas de remojo. En olla normal, de noventa a ciento veinte minutos. En la rápida, de veinticinco a treinta minutos."
+  },
+  {
+   "type": "prueba",
+   "title": "Prueba una<br>*antes de apagar*",
+   "illus": {
+    "type": "prueba"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Y antes de apagar, prueba siempre una."
+  },
+  {
+   "type": "tabla",
+   "title": "Haz captura",
+   "illus": {
+    "type": "tabla"
+   },
+   "subs": false,
+   "minDur": 5.6,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "t": 0.3,
+     "gain": 0.28
+    }
+   ],
+   "vo": "Haz captura: aquí tienes la tabla entera."
+  }
+ ]
+}
