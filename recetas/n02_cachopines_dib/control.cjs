@@ -1,0 +1,6 @@
+// imágenes sin rótulos: las dos propuestas del plato y la miniatura (node control.cjs)
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
+(async () => { const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1080, height: 1920 } }); pg.on('pageerror', e => console.error(e.stack)); await pg.addInitScript(`window.RECIPE = ${fs.readFileSync(__dirname + '/build/data.json', 'utf8')};`); await pg.goto('file://' + path.join(__dirname, '../plantilla/engine.html')); await pg.evaluate(() => document.fonts.ready);
+  await pg.addStyleTag({ content: '.rn,.title,.sub,.badge,.chip,#subs{visibility:hidden!important}' });
+  for (const [t, f] of [[0, 'miniatura.png'], [2.9, 'control/plato_a.png']]) { await pg.evaluate(t => { render(t); document.querySelectorAll('.sub.hk').forEach(e => e.style.display = 'none'); }, t); await pg.screenshot({ path: __dirname + '/' + f }); }
+  await pg.evaluate(() => { const c = [...document.querySelectorAll('canvas.v')].find(c => c.closest('#deco') === null && c.offsetParent !== null), x = c.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, 1080, 1920); PLB(x); }); await pg.screenshot({ path: __dirname + '/control/plato_b.png' }); await b.close(); })();

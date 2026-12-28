@@ -1,0 +1,20 @@
+/* Cachopines de lomo — verde botella, para que salten el dorado del empanado y el queso. Títulos en Fraunces crema, cursivas en ámbar,
+   cifras en Inter 800. Las imágenes son dibujo propio (custom.js). */
+.CH{background:#0B4A36;color:#FFF8EC;--acc:#FFC65A}
+.CH #snow{display:none}
+.CH .badge{display:inline-block;background:#FFC65A;color:#06281C;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,18,12,.35)}
+.CH .badge.no{background:#D43D22;color:#FFF8EC}
+.CH .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 4px 22px rgba(2,24,16,.7)}
+.CH .title em{font-style:italic;font-weight:700;color:#FFC65A}
+.CH .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:rgba(4,36,26,.88);border:2px solid rgba(255,198,90,.75);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.CH #progress{display:none}
+.CH #subs span.box{text-wrap:balance;background:rgba(3,28,20,.94);color:#FFF8EC}.CH #subs b.on{color:#FFC65A}
+.CH .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#06281C;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.CH .title.hk{font-size:104px;line-height:1.0}
+.CH .sub.hk{font:800 42px Inter;color:#06281C}
+.CH .sub.hk span{display:inline-block;background:#FFC65A;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,18,12,.45)}
+.CH .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.CH .title .n{font-size:.92em}
+.CH .chip .n{letter-spacing:-1px}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+
