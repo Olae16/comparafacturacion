@@ -1,0 +1,77 @@
+{
+ "key": "784558aca99d5936c9d4fa63341695843947f0d6",
+ "tkey": "3b5de6857a9e1806a4eb5ebe140d78de43713660",
+ "words": [
+  {
+   "w": "Espinacas",
+   "start": 0.0,
+   "end": 0.639
+  },
+  {
+   "w": "a",
+   "start": 0.697,
+   "end": 0.72
+  },
+  {
+   "w": "la",
+   "start": 0.766,
+   "end": 0.824
+  },
+  {
+   "w": "crema",
+   "start": 0.859,
+   "end": 1.115
+  },
+  {
+   "w": "gratinadas:",
+   "start": 1.161,
+   "end": 1.881
+  },
+  {
+   "w": "costra",
+   "start": 2.067,
+   "end": 2.403
+  },
+  {
+   "w": "dorada",
+   "start": 2.45,
+   "end": 2.728
+  },
+  {
+   "w": "por",
+   "start": 2.775,
+   "end": 2.891
+  },
+  {
+   "w": "fuera",
+   "start": 2.949,
+   "end": 3.228
+  },
+  {
+   "w": "y",
+   "start": 3.297,
+   "end": 3.355
+  },
+  {
+   "w": "mucha",
+   "start": 3.425,
+   "end": 3.715
+  },
+  {
+   "w": "crema",
+   "start": 3.75,
+   "end": 4.017
+  },
+  {
+   "w": "por",
+   "start": 4.063,
+   "end": 4.191
+  },
+  {
+   "w": "dentro.",
+   "start": 4.238,
+   "end": 5.48
+  }
+ ],
+ "chars": 82
+}

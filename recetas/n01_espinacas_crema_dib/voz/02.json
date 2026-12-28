@@ -1,0 +1,77 @@
+{
+ "key": "495b2e1ccd425c52c52663bbc0307bc900f5b1f3",
+ "tkey": "6b3e712048ad472c47d633cb4142607e1890639c",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "w": "fallo",
+   "start": 0.244,
+   "end": 0.476
+  },
+  {
+   "w": "de",
+   "start": 0.534,
+   "end": 0.604
+  },
+  {
+   "w": "siempre",
+   "start": 0.639,
+   "end": 0.998
+  },
+  {
+   "w": "es",
+   "start": 1.022,
+   "end": 1.091
+  },
+  {
+   "w": "no",
+   "start": 1.161,
+   "end": 1.254
+  },
+  {
+   "w": "escurrirlas:",
+   "start": 1.277,
+   "end": 2.02
+  },
+  {
+   "w": "sueltan",
+   "start": 2.078,
+   "end": 2.438
+  },
+  {
+   "w": "agua",
+   "start": 2.519,
+   "end": 2.786
+  },
+  {
+   "w": "y",
+   "start": 2.891,
+   "end": 2.972
+  },
+  {
+   "w": "la",
+   "start": 3.042,
+   "end": 3.111
+  },
+  {
+   "w": "crema",
+   "start": 3.158,
+   "end": 3.448
+  },
+  {
+   "w": "queda",
+   "start": 3.506,
+   "end": 3.715
+  },
+  {
+   "w": "aguada.",
+   "start": 3.738,
+   "end": 4.783
+  }
+ ],
+ "chars": 76
+}
