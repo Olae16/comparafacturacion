@@ -1,0 +1,10 @@
+// render en paralelo (mismo resultado que plantilla/render.cjs): node render.cjs <procesos> | node render.cjs prev t1,t2,… <salida>
+const { chromium } = require('playwright'), { spawn, execFileSync } = require('child_process'), fs = require('fs'), path = require('path');
+const B = path.join(__dirname, 'build'), data = fs.readFileSync(B + '/data.json', 'utf8'), FPS = 30;
+const abrir = async () => { const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 }); pg.on('pageerror', e => console.error('ERR', e.stack)); await pg.addInitScript(`window.RECIPE = ${data};`); await pg.goto('file://' + path.join(__dirname, '../plantilla/engine.html')); await pg.evaluate(() => document.fonts.ready); return [b, pg]; };
+(async () => {
+  if (process.argv[2] === 'prev') { const [b, pg] = await abrir(); for (const t of process.argv[3].split(',').map(Number)) { await pg.evaluate(t => render(t), t); await pg.screenshot({ path: `${process.argv[4]}_${t}.png` }); } return b.close(); }
+  const N = +process.argv[2] || 4, total = Math.round(JSON.parse(data).total * FPS);
+  await Promise.all([...Array(N)].map(async (_, k) => { const [b, pg] = await abrir(), a = Math.round(total * k / N), z = Math.round(total * (k + 1) / N), ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', `${B}/p${k}.mp4`], { stdio: ['pipe', 'inherit', 'inherit'] }); for (let i = a; i < z; i++) { await pg.evaluate(t => render(t), i / FPS); const f = await pg.screenshot({ type: 'jpeg', quality: 95 }); if (!ff.stdin.write(f)) await new Promise(r => ff.stdin.once('drain', r)); } ff.stdin.end(); await new Promise(r => ff.on('close', r)); await b.close(); console.log('tramo', k, a, z); }));
+  fs.writeFileSync(B + '/l.txt', [...Array(N)].map((_, k) => `file 'p${k}.mp4'`).join('\n')); execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', B + '/l.txt', '-c', 'copy', B + '/video.mp4']);
+})();
