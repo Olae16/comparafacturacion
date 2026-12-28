@@ -1,0 +1,67 @@
+{
+ "key": "0de1b8cdca054210eba8d379b30adfc0b58cfb37",
+ "tkey": "8113d52ce0c263283bc8436a4d6fe756aa695278",
+ "words": [
+  {
+   "w": "Ajusta",
+   "start": 0.0,
+   "end": 0.488
+  },
+  {
+   "w": "de",
+   "start": 0.534,
+   "end": 0.615
+  },
+  {
+   "w": "sal,",
+   "start": 0.662,
+   "end": 1.057
+  },
+  {
+   "w": "tapa,",
+   "start": 1.219,
+   "end": 1.637
+  },
+  {
+   "w": "y",
+   "start": 1.741,
+   "end": 1.846
+  },
+  {
+   "w": "diez",
+   "start": 1.904,
+   "end": 2.067
+  },
+  {
+   "w": "minutos",
+   "start": 2.125,
+   "end": 2.461
+  },
+  {
+   "w": "de",
+   "start": 2.508,
+   "end": 2.554
+  },
+  {
+   "w": "reposo",
+   "start": 2.612,
+   "end": 2.961
+  },
+  {
+   "w": "fuera",
+   "start": 3.019,
+   "end": 3.262
+  },
+  {
+   "w": "del",
+   "start": 3.309,
+   "end": 3.402
+  },
+  {
+   "w": "fuego.",
+   "start": 3.46,
+   "end": 4.18
+  }
+ ],
+ "chars": 62
+}

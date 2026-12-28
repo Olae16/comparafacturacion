@@ -1,0 +1,5 @@
+// las dos propuestas del plato (a: cazuela de barro; b: plato hondo de loza) y la miniatura (fotograma 0 sin texto): node hacer_platos.cjs
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), { execFileSync } = require('child_process'), H = path.join(__dirname, '..');
+(async () => { const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1080, height: 1920 } }); await pg.addInitScript(`window.RECIPE = ${fs.readFileSync(H + '/build/data.json', 'utf8')};`); await pg.goto('file://' + path.join(H, '../plantilla/engine.html'));
+  await pg.addStyleTag({ content: '.rn,.title,.sub,#subs{visibility:hidden!important}' }); await pg.evaluate(() => render(0)); await pg.screenshot({ path: H + '/miniatura.png' }); await pg.screenshot({ path: H + '/control/plato_a.png' }); await pg.evaluate(() => render(5)); await pg.screenshot({ path: H + '/control/plato_b.png' }); await b.close();
+  for (const p of 'ab') execFileSync('convert', [`${H}/control/plato_${p}.png`, '-resize', '150x', `${H}/control/plato_${p}_150.png`]); })();

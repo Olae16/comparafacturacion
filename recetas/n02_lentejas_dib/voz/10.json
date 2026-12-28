@@ -1,0 +1,82 @@
+{
+ "key": "d770d955a3c9e0aafe7023f99f12551e3de9af22",
+ "tkey": "54b15055cf1b5b790098f84d3445afa2b7a00a11",
+ "words": [
+  {
+   "w": "Error",
+   "start": 0.0,
+   "end": 0.348
+  },
+  {
+   "w": "tres:",
+   "start": 0.406,
+   "end": 0.766
+  },
+  {
+   "w": "servirlas",
+   "start": 0.871,
+   "end": 1.37
+  },
+  {
+   "w": "con",
+   "start": 1.428,
+   "end": 1.544
+  },
+  {
+   "w": "el",
+   "start": 1.591,
+   "end": 1.66
+  },
+  {
+   "w": "caldo",
+   "start": 1.707,
+   "end": 1.962
+  },
+  {
+   "w": "aguado.",
+   "start": 1.997,
+   "end": 2.508
+  },
+  {
+   "w": "Lo",
+   "start": 2.694,
+   "end": 2.821
+  },
+  {
+   "w": "que",
+   "start": 2.868,
+   "end": 2.937
+  },
+  {
+   "w": "espesa",
+   "start": 2.961,
+   "end": 3.332
+  },
+  {
+   "w": "ya",
+   "start": 3.39,
+   "end": 3.471
+  },
+  {
+   "w": "está",
+   "start": 3.495,
+   "end": 3.657
+  },
+  {
+   "w": "en",
+   "start": 3.692,
+   "end": 3.738
+  },
+  {
+   "w": "la",
+   "start": 3.785,
+   "end": 3.843
+  },
+  {
+   "w": "cazuela.",
+   "start": 3.878,
+   "end": 5.201
+  }
+ ],
+ "chars": 79
+}

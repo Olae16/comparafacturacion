@@ -1,0 +1,82 @@
+{
+ "key": "79b1469a78f0ab48cbf41431518b96d152da9a4c",
+ "tkey": "92ddb1038fae443ce7ec5fa6aa401efd9b3a921b",
+ "words": [
+  {
+   "w": "Cuando",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "w": "rompa",
+   "start": 0.395,
+   "end": 0.673
+  },
+  {
+   "w": "a",
+   "start": 0.708,
+   "end": 0.731
+  },
+  {
+   "w": "hervir,",
+   "start": 0.755,
+   "end": 1.231
+  },
+  {
+   "w": "baja",
+   "start": 1.37,
+   "end": 1.614
+  },
+  {
+   "w": "el",
+   "start": 1.637,
+   "end": 1.683
+  },
+  {
+   "w": "fuego.",
+   "start": 1.741,
+   "end": 2.148
+  },
+  {
+   "w": "Cuarenta",
+   "start": 2.287,
+   "end": 2.728
+  },
+  {
+   "w": "y",
+   "start": 2.763,
+   "end": 2.786
+  },
+  {
+   "w": "cinco",
+   "start": 2.821,
+   "end": 3.065
+  },
+  {
+   "w": "minutos,",
+   "start": 3.111,
+   "end": 3.611
+  },
+  {
+   "w": "con",
+   "start": 3.657,
+   "end": 3.808
+  },
+  {
+   "w": "un",
+   "start": 3.866,
+   "end": 3.924
+  },
+  {
+   "w": "hervor",
+   "start": 3.947,
+   "end": 4.214
+  },
+  {
+   "w": "suave.",
+   "start": 4.284,
+   "end": 5.062
+  }
+ ],
+ "chars": 84
+}
