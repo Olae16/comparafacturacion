@@ -7,11 +7,21 @@ Aquí solo cambia la imagen: todo está dibujado en canvas 2D (`dibujo/*.js`, qu
 «Guárdalo para Año Nuevo» sale una sola vez, en voz y en pantalla, en el cierre; el pie no lleva fecha ni petición.
 
 ## Resultado
-- `n31_suquet_dib.mp4`: **@DUR@**, 1080×1920, 30 fps, H.264 + AAC. **222 palabras**, 15 escenas; voz desde 0,0 s. (La versión en 3D dura 86,3 s.)
-- Audio: **@LUFS@ LUFS** integrados, **pico real @PICO@ dBTP**. Mezcla: `remezclar_voz.py . -4 200`, como en la versión en 3D (el máster va dentro).
-- `medir_voz.py`: `@VOZ@`
+- `n31_suquet_dib.mp4`: **86,3 s**, 1080×1920, 30 fps, H.264 + AAC. **222 palabras**, 15 escenas; voz desde 0,0 s. (La versión en 3D dura 86,3 s.)
+- Audio: **−14,1 LUFS** integrados, **pico real −1,9 dBTP**. Mezcla: `remezclar_voz.py . -4 200`, como en la versión en 3D (el máster va dentro).
+- `medir_voz.py`: `n31_suquet_dib.mp4 {"margen_db": 19.9, "graves_db": -10.4, "cumple": true}`
 - `control_cifras.py`:
-@CIF@
+  ```
+  == n31_suquet_dib
+    4. pantalla: 4 persona, 800 g | voz: 4, 800 g
+    5. pantalla: 1, 2, 2 | voz: 2, 2
+    6. pantalla: 4 | voz: 4
+    7. pantalla: 20 min, 600 ml | voz: 600 ml, 20 min
+    8. pantalla: 30 g, 2 | voz: 30 g, 2
+    11. pantalla: 5 min | voz: 5 min
+    aviso · escena 5: sin unidad, pantalla 1, 2 y voz 2
+    → cumple
+  ```
   El aviso de la escena 5 es «1 cebolla» en pantalla y «una cebolla» en la voz: es lo mismo. A ojo, en los dibujos: relojes «20 min» y «5 min»; 1 cebolla, 2 dientes de ajo
   y 2 tomates en la tabla; 4 patatas; 2 dientes de ajo en el mortero. Los 800 g y los 30 g no se pesan en pantalla.
 - ElevenLabs: **0 caracteres** (`--voz-seca`: «se gastarían 0 caracteres»).
@@ -38,7 +48,7 @@ Lista de comprobación:
 ## Arranque
 - **Fotograma 0** (`arranque.png`; `miniatura.png`, sin textos): cazuela llena y cuchara levantando el lomo de rape abierto en lascas, con salsa de picada, patatas y perejil.
 - Acercamiento de cámara y lascas que se separan desde el primer fotograma. **Primer corte a 1,4 s**, al primer plano del lomo.
-- Diferencia media de luminancia: @LUM@.
+- Diferencia media de luminancia: 18,8 (0→1), 47,9 (1→2), 52,6 (0→2), sobre 255.
 
 ## Escenas
 | # | s | Pantalla | Voz |
