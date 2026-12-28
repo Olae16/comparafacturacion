@@ -129,7 +129,7 @@ function pan(x, o) {
 function ajo(x, cx, cy, s, rot, seed, tono = .5, o = {}) {
   const R = RNG(seed), k = o.k ?? .62, an = .6 + R() * .16, cu = (R() - .5) * .3, T = [['#FFFCEE', '#F3E6C2', '#CDB27C', '#A98C55'], ['#FFF4BC', '#FFC23A', '#D9801A', '#8E4C0C'], ['#8E5426', '#5E2F12', '#3A1A0A', '#241006']], m0 = i => tono < .5 ? mez(T[0][i], T[1][i], tono * 2) : mez(T[1][i], T[2][i], tono * 2 - 1);
   const f = (d = 0) => { x.beginPath(); const Z = (u, v) => { const c = Math.cos(rot), q = Math.sin(rot); return [cx + (u * c - v * q) * s, cy + (u * q + v * c) * s * k + d]; }, L = [[1.2, cu - .28], [.78, .1 + cu], [.42, an * .98], [-.35, an * 1.12], [-1.02, an * .55], [-1, -an * .42], [-.3, -an * .58], [.5, -an * .5]]; const A = L.map(q => Z(q[0], q[1])), mm = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; let q0 = mm(A[7], A[0]); x.moveTo(q0[0], q0[1]); A.forEach((a, i) => { const q = mm(a, A[(i + 1) % 8]); x.quadraticCurveTo(a[0], a[1], q[0], q[1]); }); x.closePath(); return Z; };
-  const m = i => i === 0 && o.dor ? mez(m0(0), m0(1), .62 * clamp(tono * 2)) : m0(i);
+  const m = i => i === 0 && tono <= .6 ? mez(m0(0), m0(1), .62 * (o.dor ?? .45) * clamp(tono * 2)) : m0(i);
   if (!o.sinSombra) { x.fillStyle = 'rgba(60,14,2,.5)'; con(x, () => { x.translate(s * .13, s * .16); f(s * .1); x.fill(); }); }
   x.fillStyle = m(3); f(s * .15); x.fill(); const Z = f(); const g = s * 1.06;
   x.fillStyle = RG(x, cx, cy, g, [[0, m(0)], [.5, mez(m(0), m(1), .22)], [.78, m(1)], [1, m(2)]], cx - s * .12, cy - s * .08); x.fill();
