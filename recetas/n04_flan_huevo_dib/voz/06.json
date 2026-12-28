@@ -1,0 +1,67 @@
+{
+ "key": "425ae048f62bad15fd55cc9ba3355b02eedff4cb",
+ "tkey": "ccfdfae6cde4a61129fc924e5687439dcf1c5035",
+ "words": [
+  {
+   "w": "Que",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "el",
+   "start": 0.163,
+   "end": 0.221
+  },
+  {
+   "w": "agua",
+   "start": 0.279,
+   "end": 0.464
+  },
+  {
+   "w": "no",
+   "start": 0.511,
+   "end": 0.604
+  },
+  {
+   "w": "llegue",
+   "start": 0.627,
+   "end": 0.859
+  },
+  {
+   "w": "a",
+   "start": 0.894,
+   "end": 0.917
+  },
+  {
+   "w": "hervir:",
+   "start": 0.952,
+   "end": 1.428
+  },
+  {
+   "w": "con",
+   "start": 1.683,
+   "end": 1.834
+  },
+  {
+   "w": "calor",
+   "start": 1.881,
+   "end": 2.101
+  },
+  {
+   "w": "suave,",
+   "start": 2.159,
+   "end": 2.531
+  },
+  {
+   "w": "queda",
+   "start": 2.612,
+   "end": 2.844
+  },
+  {
+   "w": "liso.",
+   "start": 2.891,
+   "end": 3.855
+  }
+ ],
+ "chars": 60
+}

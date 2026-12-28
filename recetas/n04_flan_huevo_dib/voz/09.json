@@ -1,0 +1,47 @@
+{
+ "key": "8f1068b07ee427788008d712f3bdfaf7e2e2398d",
+ "tkey": "52ee8d87c6f6d56fa034c3930919faa7a2ba897e",
+ "words": [
+  {
+   "w": "Liso,",
+   "start": 0.0,
+   "end": 0.534
+  },
+  {
+   "w": "brillante",
+   "start": 0.592,
+   "end": 1.08
+  },
+  {
+   "w": "y",
+   "start": 1.103,
+   "end": 1.126
+  },
+  {
+   "w": "temblando:",
+   "start": 1.173,
+   "end": 1.834
+  },
+  {
+   "w": "el",
+   "start": 2.241,
+   "end": 2.357
+  },
+  {
+   "w": "flan",
+   "start": 2.415,
+   "end": 2.612
+  },
+  {
+   "w": "de",
+   "start": 2.659,
+   "end": 2.74
+  },
+  {
+   "w": "siempre.",
+   "start": 2.786,
+   "end": 3.483
+  }
+ ],
+ "chars": 48
+}

@@ -1,0 +1,82 @@
+{
+ "key": "5716e2b95547e6711dde99d344d08c564d94a564",
+ "tkey": "f2b8d1f86ade9c7031b1d0020b08dff1acd7bcc1",
+ "words": [
+  {
+   "w": "Pasa",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "un",
+   "start": 0.337,
+   "end": 0.383
+  },
+  {
+   "w": "cuchillo",
+   "start": 0.441,
+   "end": 0.813
+  },
+  {
+   "w": "por",
+   "start": 0.859,
+   "end": 0.964
+  },
+  {
+   "w": "el",
+   "start": 0.998,
+   "end": 1.045
+  },
+  {
+   "w": "borde,",
+   "start": 1.091,
+   "end": 1.556
+  },
+  {
+   "w": "dale",
+   "start": 1.904,
+   "end": 2.171
+  },
+  {
+   "w": "la",
+   "start": 2.218,
+   "end": 2.299
+  },
+  {
+   "w": "vuelta",
+   "start": 2.345,
+   "end": 2.728
+  },
+  {
+   "w": "y",
+   "start": 2.868,
+   "end": 2.949
+  },
+  {
+   "w": "deja",
+   "start": 3.007,
+   "end": 3.193
+  },
+  {
+   "w": "que",
+   "start": 3.251,
+   "end": 3.332
+  },
+  {
+   "w": "caiga",
+   "start": 3.379,
+   "end": 3.622
+  },
+  {
+   "w": "el",
+   "start": 3.646,
+   "end": 3.704
+  },
+  {
+   "w": "caramelo.",
+   "start": 3.762,
+   "end": 4.876
+  }
+ ],
+ "chars": 75
+}
