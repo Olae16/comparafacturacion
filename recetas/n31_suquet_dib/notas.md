@@ -96,19 +96,21 @@ Lista de comprobación:
 ## Retoque del pescado
 Antes y después, con los mismos instantes (0 · 3,5 · 73 · 17,8 s): `control/pescado_antes.png` y `control/pescado_despues.png`. Guion, voz, rótulos, cifras, pie, tiempos y música, sin tocar; 0 caracteres de ElevenLabs.
 - **Antes**: cada lasca era un prisma en tres cuartos, con la cara de arriba plana y muy blanca; parecían rebanadas de pan o tofu.
-- **Ahora**: pieza redondeada, de contorno irregular, partida por costuras curvas. Blanco nacarado con sombras cálidas y rosadas, base y bordes teñidos de caldo, hilos de caldo entre lascas, fibra que sigue la curva y brillo mojado.
-  Por el lado abierto se ve la cara interior, rosada y con fibra.
-- **Trozos de la cazuela**: siete piezas distintas (de 2 a 4 lascas, ancho, alto, sentido de la curva, separación), medio hundidas, con menisco y reflejo en el caldo; dos llevan salsa de la picada.
-- **Crudo**: las mismas piezas, en rosado y con más brillo. En la tabla van algo más pequeñas para que no se toquen.
-- **Dónde**: gancho (cazuela y primer plano), «¿por qué se deshace?», «5 min y al final», «Mueve la cazuela», «El punto», «Reposo» y cierre. Las migas de la escena del error, con el mismo color y sin aristas.
+- **Primera vuelta**: pieza redondeada partida en unas diez lascas paralelas; tenía silueta de oruga. Se rehízo entera.
+- **Ahora, el lomo de la cuchara**: taco de contorno firme e irregular, con corte limpio a la izquierda, sin reborde. Cuerpo liso y nacarado, con vetas suaves y una sola grieta corta; ninguna línea cruza la pieza de arriba abajo.
+  Por la derecha se abren en abanico tres lascas grandes y desiguales, con la fibra a lo largo y el canto teñido de caldo.
+- **Trozos de la cazuela**: siete piezas distintas. Tres medallones tumbados, con vetas en círculo (dos con el hueso central), y cuatro tacos de lado, con una grieta como mucho. Medio hundidos, con menisco y reflejo; dos llevan salsa de la picada.
+- **Crudo**: las mismas piezas sin grietas, lisas, rosadas y brillantes. En la tabla van algo más pequeñas para que no se toquen.
+- **Dónde**: gancho (cazuela y primer plano), «¿por qué se deshace?», «5 min y al final», «Mueve la cazuela», «El punto», «Reposo» y cierre.
+- **Migas del error**: trocitos de lasca planos, blancos y de contorno roto. El tenedor de «El punto» se corrió 14 px para pinchar en las lascas.
 - **Cuchara**: un 12 % más pequeña respecto a la cazuela.
 - **Patatas**: cara rota con escalón, grano de harina y canto que se desmiga. Cambian en todas las escenas de cazuela, porque comparten el dibujo.
-- **Prueba**: a tamaño completo, sí me lo comería y se lee pescado blanco en lascas. A 150 px se lee «lomo blanco en lascas con caldo naranja»; que es pescado lo remata el rótulo.
+- **Prueba**: fotograma 0 y primer plano, a tamaño completo, a 300 px y a 150 px: se lee un taco de pescado blanco que se abre en lascas. No sale oruga, larva ni gamba.
 - `control/plato_a.png` y `plato_b.png` son las propuestas de la primera versión, con el pescado antiguo.
 
 ## Lo más flojo del dibujo
-- Las lascas van todas en paralelo: el lomo entero sobre la cuchara tiene algo de pieza segmentada.
-- Las migas de la escena del error siguen recordando a almendra o pistacho si se paran.
+- Los medallones con hueso, vistos muy pequeños, pueden recordar a una rodaja de cebolla o de champiñón.
+- Las migas del error son muy blancas y algo angulosas: paradas, parecen virutas.
 - El primer plano de la patata rota («sueltan almidón») es la escena menos vistosa; no se ha tocado.
 
 ## Bordes y textos

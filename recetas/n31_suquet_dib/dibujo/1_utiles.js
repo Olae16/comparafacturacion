@@ -26,67 +26,76 @@ const mezcla = (a, b, k) => hexMix(a, b, clamp(k));
 const HOJA = [1, 2, 3, 4].map(s => lienzo(46, 40, 2.4, x => { const r = azar(s + 50), P = []; for (let i = 0; i < 16; i++) { const a = i / 16 * TAU, k = (i % 2 ? .62 : 1) * r(.8, 1.05); P.push([23 + Math.cos(a) * 19 * k, 20 + Math.sin(a) * (s % 2 ? 12 : 15) * k]); } const q = suave(P); x.fillStyle = gl(x, 5, 3, 38, 36, [0, '#7CC63F'], [.5, '#3F9A2C'], [1, '#1F6A22']); x.fill(q); linea(x, q, '#1C5A1E', 1.6); linea(x, suave([[7, 25], [22, 20], [39, 14]], 1), 'rgba(214,245,150,.75)', 1.6); }));
 const perejil = (x, px, py, s, rot, i = 0) => pon(x, HOJA[Math.abs(i) % 4], px, py, { s, r: rot });
 
-// ---------- RAPE: pieza redondeada, partida en lascas curvas y húmedas ----------
-// Cada lasca es una hoja gruesa y blanda: sube desde el caldo, se curva hacia la izquierda y se vence hacia atrás. No hay caras planas ni aristas.
-const TONO = { hecho: { f: ['#FFFEFA', '#FFF8EC', '#FBE8D3', '#F2C090', '#E1883A'], d: ['#F0CDB4', '#D79C78', '#B96A3A'], b: '#A8663F', g: '208,136,92', som: '210,128,84', per: '222,226,222', cal: 1 },
-  crudo: { f: ['#FFF9F6', '#FDECE7', '#F8D8D1', '#EFBFB8', '#E0A29C'], d: ['#F2C2B8', '#DD9C92', '#BE776F'], b: '#A8635C', g: '214,134,126', som: '208,122,118', per: '240,226,234', cal: 0 } };
-// base de la lasca en (c.bx, c.by). o.ini / o.fin: extremos redondos de la pieza; o.dir = -1: curvada al otro lado
-const lasca = (seed, w, h, tipo = 'hecho', o = {}) => { const M = 56, W = w + 2 * M + 40, H = h + 2 * M; const c = lienzo(W, H, o.k || 3, x => { const C = TONO[tipo], r = azar(seed), N = 9, dir = o.dir || 1, bul = o.bul ?? h * .09, lean = o.lean ?? h * .09, X0 = M + 14, YB = H - M, YT = M;
-  const mir = X => dir > 0 ? X : W - X, eje = v => lean * Math.pow(1 - v, 1.7) - bul * Math.sin(PI * Math.pow(v, .85));
-  const f1 = r(0, 6), f2 = r(0, 6), on = v => (2.4 * Math.sin(v * 7 + f1) + 1.5 * Math.sin(v * 16 + f2)) * Math.min(1, w / 60), L = [], D = [];
-  for (let i = 0; i <= N; i++) { const v = i / N, cap = Math.pow(1 - v, 7), pie = Math.pow(v, 7); L.push([mir(X0 + eje(v) + on(v) + cap * w * .07 + pie * w * .12 - (o.ini ? w * .20 * Math.sin(PI * v) - w * .16 * cap - w * .16 * pie : 0)), lerp(YT, YB, v) + cap * h * .07]); D.push([mir(X0 + w + eje(v) + on(v + .4) - cap * w * .06 - pie * w * .12 + (o.fin ? w * .30 * Math.sin(PI * Math.pow(v, .8)) + bul * .9 * Math.sin(PI * v) - w * .16 * cap - w * .12 * pie : 0)), lerp(YT, YB, v) + cap * h * (o.fin ? .14 : .05)]); }
-  const en = (u, v) => { const k = clamp(v) * N, i = Math.min(N - 1, Math.floor(k)), g = k - i; return [lerp(lerp(L[i][0], L[i + 1][0], g), lerp(D[i][0], D[i + 1][0], g), u), lerp(lerp(L[i][1], L[i + 1][1], g), lerp(D[i][1], D[i + 1][1], g), u)]; }, tira = (u, a, b, n = 7, j = 0) => suave([...Array(n)].map((_, i) => { const q = en(u, lerp(a, b, i / (n - 1))); return [q[0] + r(-j, j), q[1]]; }), 1);
-  const cap = [.12, .36, .62, .87].map(u => { const q = en(u, 0); return [q[0], q[1] - h * .05 - r(0, h * .035)]; }), bajo = [.75, .4].map(u => { const q = en(u, 1); return [q[0], q[1] + r(2, 7)]; });
-  // cara interior, la que se ve cuando la lasca se separa: rosada, mojada, con la fibra a la vista
-  if (!o.fin) { const g = w * .26 + 8, E = D.map(([a, b], i) => { const v = i / N; return [a + dir * g * Math.pow(Math.sin(PI * clamp(.12 + v * .8)), .7), b + 7 * (1 - v)]; }), q = suave([...D, ...E.reverse()]); x.fillStyle = gl(x, 0, YT, 0, YB, [0, C.d[0]], [.55, C.d[1]], [1, C.d[2]]); x.fill(q); dentro(x, q, () => { for (let i = 0; i < 17; i++) { const v = r(.03, .97), a = en(1, v), b = [a[0] + dir * g, a[1] + r(4, 11)]; linea(x, suave([a, [(a[0] + b[0]) / 2, a[1] + r(5, 9)], b], 1), i % 2 ? `rgba(${C.g},.45)` : 'rgba(255,244,232,.55)', r(1, 2.4)); } blur(x, 3, () => linea(x, suave(D, 1), `rgba(${C.som},.6)`, 9)); }); linea(x, q, C.b, 1.4); }
-  const q = suave([...L.slice().reverse(), ...cap, ...D, ...bajo]);
-  x.fillStyle = gl(x, X0 + w * .3, YT, X0 + w * .62, YB, [0, C.f[0]], [.34, C.f[1]], [.64, C.f[2]], [.87, C.f[3]], [1, C.f[4]]); x.fill(q);
-  dentro(x, q, () => {
-    // redondez: sombra rosada hacia la derecha y por abajo, luz en la cresta
-    const izq = dir > 0 ? 0 : 1, der = 1 - izq;
-    blur(x, w * .11, () => { linea(x, tira(der, 0, 1), `rgba(${C.som},.50)`, w * .32); }); blur(x, w * .05, () => linea(x, tira(der, .02, 1), `rgba(${C.som},.50)`, w * .12));
-    if (o.ini && dir > 0 || o.fin && dir < 0) blur(x, 7, () => linea(x, tira(izq, .35, 1), `rgba(${C.som},.34)`, w * .2));
-    blur(x, 7, () => { x.fillStyle = `rgba(${C.per},.42)`; for (let i = 0; i < 2; i++) { const e = en(r(.3, .8), r(.2, .6)); x.fill(eli(...e, w * r(.10, .2), h * r(.07, .15), .2)); } x.fillStyle = `rgba(${C.g},.22)`; for (let i = 0; i < 3; i++) { const e = en(r(.15, .85), r(.12, .75)); x.fill(eli(...e, w * r(.12, .26), h * r(.05, .12), -.4)); } });
-    // fibra: hilos finos que siguen la curva
-    for (let i = 0; i < Math.round(w * .42); i++) { const a = r(.02, .75), e = a + r(.12, .4); linea(x, tira(r(.06, .95), a, Math.min(e, .98), 5, .6), i % 5 < 2 ? `rgba(${C.g},${r(.14, .32).toFixed(2)})` : `rgba(255,255,255,${r(.25, .6).toFixed(2)})`, r(.8, 2)); }
-    // costuras a medias: la lasca empieza a partirse
-    (o.cost || (w > 58 ? [[r(.5, .66), 0, r(.4, .62)]] : [])).forEach(([u, a, b]) => { const s = tira(u, a, b, 7, 1.2); blur(x, 3, () => linea(x, s, `rgba(${C.som},.55)`, 8)); linea(x, s, `rgba(${C.g},.85)`, 1.9); x.save(); x.translate(2.6, .8); linea(x, s, 'rgba(255,252,244,.9)', 2.2); x.restore(); });
-    if (C.cal) { blur(x, h * .035, () => { x.fillStyle = 'rgba(236,122,34,.55)'; x.fill(mancha(en(.5, 1)[0], YB + h * .01, w * .8, h * r(.10, .17), 10, .3, r)); }); blur(x, 3, () => { linea(x, tira(der - (der - .5) * .16, r(.4, .55), 1), 'rgba(232,124,40,.42)', w * .09); }); }
-    if (C.cal) for (let i = 0; i < 4; i++) { const uu = r(.10, .92), v0 = r(.34, .72); blur(x, 2.4, () => linea(x, tira(uu, v0, .98), `rgba(240,140,52,${r(.26, .48).toFixed(2)})`, w * r(.04, .11))); }
-    blur(x, 2.2, () => linea(x, tira(izq + (izq ? -.09 : .09), .10, .74), 'rgba(255,255,255,.92)', w * .06));
-  });
-  linea(x, q, `rgba(${C.som},.75)`, 1.3); linea(x, suave([L[2], L[1], L[0], ...cap, D[0], D[1]], 1), C.b, 2); if (o.ini || o.fin) linea(x, suave(o.ini ? L : D, 1), C.b, 2);
-  // brillo mojado, con la forma de la lasca
-  const u0 = dir > 0 ? .30 : .66; blur(x, 1.3, () => { linea(x, tira(u0, .07, .22, 5), 'rgba(255,255,255,.97)', w * .10); linea(x, tira(u0 - .03, .28, .33, 4), 'rgba(255,255,255,.92)', w * .06); if (w > 50) linea(x, tira(u0 + .26, .05, .11, 4), 'rgba(255,255,255,.8)', w * .05); if (!C.cal) linea(x, tira(u0 + .1, .44, .56, 4), 'rgba(255,255,255,.75)', w * .05); });
-  }); c.bx = dir2(o.dir, W, w, M); c.by = H - M; return c; };
-function dir2(d, W, w, M) { return (d || 1) > 0 ? M + 14 + w / 2 : W - (M + 14 + w / 2); }
-const SEG = [[51, 74, 128, { ini: 1 }], [52, 104, 176, { cost: [[.46, 0, .78]] }], [53, 122, 202, { cost: [[.64, 0, .5], [.30, .5, 1]] }], [54, 128, 206, { cost: [[.40, 0, .66], [.72, 0, .34], [.68, .62, 1]] }], [55, 66, 184], [57, 92, 146, { fin: 1 }]].map(([s, w, h, o]) => ({ c: lasca(s, w, h, 'hecho', o), w, h }));
-const FIN = [lasca(61, 34, 158, 'hecho', { bul: 18 }), lasca(62, 30, 172, 'hecho', { bul: 14 })];
+// ---------- RAPE: taco firme y nacarado, con pocas lascas grandes; medallones y tacos en la cazuela ----------
+const TONO = { hecho: { f: ['#FFFEFA', '#FFF9EE', '#FBEAD6', '#F2C595', '#E08A3E'], c: ['#FFFFFC', '#FFF6E9', '#F6DCC2'], b: '#A8663F', g: '208,140,100', som: '206,128,88', per: '224,228,222', cal: 1 },
+  crudo: { f: ['#FFF8F5', '#FDE9E4', '#F8D3CC', '#F0BBB4', '#E2A29C'], c: ['#FFF6F3', '#FCE3DD', '#F2C3BB'], b: '#A8635C', g: '214,134,126', som: '206,118,114', per: '244,230,236', cal: 0 } };
+// pinta carne dentro de un contorno q; [bx, by, bw, bh] es su caja. o.cara: superficie de corte, más clara y plana
+const carne = (x, q, [bx, by, bw, bh], C, r, o = {}) => { const m = Math.min(bw, bh), F = o.cara ? [C.c[0], C.c[0], C.c[1], C.c[2], C.cal ? C.f[3] : C.c[2]] : C.f; x.fillStyle = gl(x, bx + bw * .3, by, bx + bw * .55, by + bh, [0, F[0]], [.32, F[1]], [.62, F[2]], [.88, F[3]], [1, F[4]]); x.fill(q);
+  dentro(x, q, () => { const k = o.cara ? .55 : 1;
+    blur(x, m * .11, () => { x.save(); x.translate(-m * .05, -m * .06); linea(x, q, `rgba(${C.som},${(.62 * k).toFixed(2)})`, m * .22); x.restore(); });
+    blur(x, 7, () => { for (let i = 0; i < 4; i++) { x.fillStyle = i % 2 ? `rgba(${C.per},.30)` : `rgba(${C.g},.15)`; x.fill(eli(bx + bw * r(.2, .8), by + bh * r(.2, .7), bw * r(.06, .15), bh * r(.05, .12), r(-.4, .2))); } });
+    if (o.vetas) o.vetas(x);
+    if (C.cal) blur(x, bh * .035, () => { x.fillStyle = 'rgba(236,126,38,.50)'; x.fill(mancha(bx + bw * .5, by + bh, bw * .62, bh * .13, 12, .3, r)); });
+    blur(x, m * .035 + 1, () => { x.save(); x.translate(m * .05, m * .055); linea(x, q, `rgba(255,255,255,${o.cara ? .7 : .95})`, m * .07); x.restore(); }); });
+  linea(x, q, C.b, o.lw || 1.9); };
+// veta suave: hilo rosado con su luz al lado; nunca cruza la pieza entera
+const veta = (x, P, C, a = .4, w = 1.8) => { const s = suave(P, 1); blur(x, 1.1, () => linea(x, s, `rgba(${C.g},${a})`, w)); x.save(); x.translate(.6, 2.2); linea(x, s, `rgba(255,255,255,${Math.min(.9, a * 1.6).toFixed(2)})`, w * .9); x.restore(); };
+const grieta = (x, P, C, w = 4) => { const s = suave(P, 1), Q = P.map(([a, b], i) => [a + w * Math.sin(PI * (1 - i / (P.length - 1)) * .5 + .1), b + 1]); blur(x, 4, () => linea(x, s, `rgba(${C.som},.6)`, w * 3)); x.fillStyle = C.cal ? 'rgba(196,96,40,.85)' : 'rgba(188,92,88,.75)'; x.fill(suave([...P, ...Q.slice().reverse()])); x.save(); x.translate(w * 1.1 + 1.5, 1); linea(x, s, 'rgba(255,255,250,.95)', 2.6); x.restore(); };
+const jugo = (x, L) => blur(x, 1.2, () => L.forEach(([a, b, c, d, e, f = .95]) => { x.fillStyle = `rgba(255,255,255,${f})`; x.fill(eli(a, b, c, d, e)); }));
+// contorno firme: polígono de esquinas blandas y lados un poco irregulares
+const firme = (P, r, j = 3) => suave(P.flatMap((a, i) => { const b = P[(i + 1) % P.length]; return [.13, .38, .64, .87].map(k => [lerp(a[0], b[0], k) + r(-j, j), lerp(a[1], b[1], k) + r(-j, j)]); }));
+// cara del corte: un plano algo más claro, sin reborde, con la fibra vista de punta
+const corte = (x, q, P, C, r, d = 1) => dentro(x, q, () => { const F = suave(P), xs = P.map(p => p[0]), ys = P.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys); blur(x, 4, () => { x.save(); x.translate(d * 5, 2); x.fillStyle = `rgba(${C.som},.34)`; x.fill(F); x.restore(); }); blur(x, 1.4, () => { x.fillStyle = gl(x, 0, y0, 0, y1, [0, C.c[0]], [.5, C.c[1]], [.85, C.c[2]], [1, C.cal ? C.f[3] : C.c[2]]); x.fill(F); });
+  dentro(x, F, () => { for (let i = 0; i < 26; i++) { const a = r(x0, x1), b = r(y0, y1); linea(x, suave([[a, b], [a + r(3, 7), b + r(-3, 1)], [a + r(8, 14), b + r(-3, 3)]], 1), i % 2 ? `rgba(${C.g},.30)` : 'rgba(255,255,255,.8)', 1.5); } }); });
+// lasca grande y suelta: hoja gruesa, rota por arriba, con la fibra a lo largo. Pivota en su base
+const lascaG = (seed, w, h, S, tipo = 'hecho') => { const M = 40, c = lienzo(w + 2 * M, h + 2 * M, 3, x => { const C = TONO[tipo], r = azar(seed); x.translate(M + w / 2, M + h); const Z = S.map(([a, b]) => [a * w, b * h]), q = firme(Z, r, 2.4), g = firme(Z.map(([a, b]) => [a + 13, b + 7]), azar(seed), 2.4);
+  x.fillStyle = gl(x, 0, -h, 0, 0, [0, '#F8DCC2'], [.6, '#E6AC7E'], [1, '#CC7830']); x.fill(g); linea(x, g, C.b, 1.7);
+  carne(x, q, [-w / 2, -h, w, h], C, r, { vetas: () => { for (let i = 0; i < 22; i++) { const u = r(-.42, .42), a = r(.06, .55), e = a + r(.12, .36); linea(x, suave([0, .5, 1].map(k => { const v = lerp(a, e, k); return [u * w * (.55 + .6 * v) - 8 * Math.sin(PI * v), -h * v]; }), 1), i % 3 ? 'rgba(255,255,255,.75)' : `rgba(${C.g},.42)`, r(1.2, 2.4)); } } });
+  jugo(x, [[-w * .20, -h * .72, w * .05, h * .09, .16], [-w * .22, -h * .52, w * .03, h * .03, 0, .85], [w * .14, -h * .82, w * .08, h * .018, .1, .8]]); }); c.bx = M + w / 2; c.by = M + h; return c; };
+const LG = [lascaG(71, 122, 200, [[-.26, 0], [-.44, -.40], [-.50, -.78], [-.22, -.96], [.02, -.90], [.26, -1], [.50, -.72], [.40, -.34], [.24, 0]]), lascaG(72, 96, 172, [[-.22, 0], [-.42, -.44], [-.36, -.88], [-.04, -1], [.40, -.86], [.50, -.50], [.28, 0]]), lascaG(73, 116, 146, [[-.20, 0], [-.42, -.38], [-.50, -.74], [-.16, -.88], [.12, -1], [.46, -.82], [.42, -.36], [.22, 0]])];
 const hoja = (x, c) => x.drawImage(c, -c.bx, -c.by, c.W, c.H);
-// ab (0-1) dobla el lomo y separa las lascas por arriba. Base en (0,0); unos 460 de ancho cerrado
-const lomo = (x, ab, t = 0) => { const sol = 22, tot = SEG.reduce((a, s) => a + s.w - sol, 0); let X = -tot / 2 - 4; const hue = [0, .10, .30, 2.2, .62, .30];
-  let ac = 0; const gs = SEG.map((_, i) => { ac += (hue[i] || 0) * 30 * ab; return ac; }), g0 = ac / 2;
-  SEG.forEach((S, i) => { const px = X + S.w / 2 + gs[i] - g0, u = (i - 2.5) / 2.5; X += S.w - sol;
-    if (i === 3 && ab > .3) FIN.forEach((f, j) => { x.save(); x.translate(px - S.w / 2 - 38 * ab + j * 21 * ab, 4 - j * 2); x.rotate((j ? .10 : -.05) * ab + .006 * Math.sin(t * 2 + j)); x.globalAlpha *= clamp((ab - .3) * 6); hoja(x, f); x.restore(); });
-    x.save(); x.translate(px, -8 * u * u + 6); x.rotate(u * (.05 + .15 * ab) + .004 * Math.sin(t * 2.3 + i));
-    if (i) blur(x, 7, () => { x.fillStyle = `rgba(158,74,38,${(.16 + .32 * ab).toFixed(2)})`; x.fill(eli(-S.w * .46 - 8, -S.h * .44, 12 + 9 * ab, S.h * .42)); });
-    hoja(x, S.c); if (i === 1) perejil(x, 6, -S.h * .80, .5, .4, 1); if (i === 2) x.drawImage(SALSA, -104, -S.h - 30, 190, 205); if (i === 4) perejil(x, 8, -S.h * .84, .55, 1.2, 3); if (i === 3) { perejil(x, 16, -S.h * .9, .45, 2.4, 0); perejil(x, -14, -S.h * .55, .38, .9, 2); } x.restore(); }); };
+// el cuerpo: a la izquierda, corte limpio; a la derecha, la rotura de donde se sueltan las lascas
+const CUERPO = (() => { const c = lienzo(480, 330, 3, x => { const C = TONO.hecho, r = azar(77); x.translate(280, 270);
+  const S = [[-176, 6], [-214, -44], [-224, -138], [-168, -176], [-72, -214], [22, -208], [66, -178], [52, -128], [70, -84], [58, -30], [70, 6], [-50, 12]], q = firme(S, r, 3);
+  carne(x, q, [-224, -214, 294, 226], C, r, { lw: 2.1, vetas: () => { for (let i = 0; i < 34; i++) { const a = r(-150, 40), v = r(.08, .80), b = -204 + 200 * v, l = r(22, 48); linea(x, suave([[a + 10, b], [a + 1, b + l * .5], [a + 1, b + l]], 1), i % 3 ? 'rgba(255,255,255,.55)' : `rgba(${C.g},.17)`, r(1.4, 3)); }
+    [[[-104, -200], [-122, -172], [-126, -140], [-118, -112]], [[-34, -44], [-44, -70], [-42, -96]], [[20, -70], [10, -44], [14, -22]], [[-88, -78], [-92, -52], [-84, -30]]].forEach((P, i) => { const s = suave(P, 1); blur(x, 5, () => linea(x, s, `rgba(${C.som},.34)`, 11)); veta(x, P, C, i ? .38 : .55, 2.2); });
+    blur(x, 4, () => [[-60, -120, -10], [34, -110, -8]].forEach(([a, b, d]) => linea(x, suave([[a, b], [a + d, b + 50], [a + d + 4, b + 104]], 1), 'rgba(240,140,52,.50)', 11))); } });
+  corte(x, q, [[-176, 10], [-222, -44], [-232, -140], [-206, -160], [-178, -150], [-162, -96], [-158, -40], [-150, 10]], C, r);
+  dentro(x, q, () => grieta(x, [[-10, -222], [-28, -186], [-30, -150], [-18, -112]], C, 9)); linea(x, q, C.b, 2.1);
+  jugo(x, [[-196, -84, 3, 8, .05, .85], [-122, -186, 30, 6, -.38], [-74, -203, 8, 3.2, -.2, .9], [30, -190, 15, 4, .2, .95], [-206, -112, 3.6, 20, .08], [-70, -150, 5, 17, .16, .85], [-140, -132, 4, 12, .1, .8]]); }); c.bx = 280; c.by = 270; return c; })();
+// ab (0-1) abre las tres lascas en abanico por la derecha. Base en (0,0)
+const lomo = (x, ab, t = 0) => { x.save(); x.translate(-26, 6); const k = clamp(ab / 1.1, 0, 1.4);
+  hoja(x, CUERPO);
+  [[0, 66, 0, -.02, .20, 14], [1, 100, 2, .16, .62, 26], [2, 128, 4, .42, 1.06, 34]].forEach(([i, px, py, a0, a1, dx]) => { x.save(); x.translate(px + dx * k, py); x.rotate(lerp(a0, a1, k) + .006 * Math.sin(t * 2.1 + i)); blur(x, 8, () => { x.fillStyle = `rgba(150,62,20,${(.34 + .12 * clamp(k)).toFixed(2)})`; x.fill(eli(-22, -LG[i].by * .36, 34, LG[i].by * .34)); }); hoja(x, LG[i]); if (i === 0) perejil(x, 14, -150, .5, 1.2, 3); x.restore(); });
+  x.drawImage(SALSA, -150, -240, 178, 184); perejil(x, -142, -96, .5, .4, 1); perejil(x, -20, -62, .44, 2.4, 0); x.restore(); };
 // un hilo de salsa con picada que resbala por el lomo
 const SALSA = lienzo(230, 230, 3, x => { const r = azar(91), q = suave([[22, 70], [52, 50], [58, 26], [104, 20], [128, 6], [176, 16], [212, 14], [206, 44], [186, 62], [176, 84], [178, 118], [169, 132], [160, 116], [158, 88], [142, 78], [126, 92], [127, 168], [117, 190], [107, 170], [106, 98], [90, 82], [70, 86], [66, 106], [57, 116], [49, 102], [44, 86]]);
   x.save(); x.translate(3, 5); x.fillStyle = 'rgba(150,60,14,.35)'; x.fill(q); x.restore(); x.fillStyle = gl(x, 20, 10, 170, 200, [0, 'rgba(255,184,74,.94)'], [.5, 'rgba(243,132,34,.95)'], [1, 'rgba(212,86,14,.96)']); x.fill(q);
   dentro(x, q, () => { blur(x, 3, () => { x.translate(4, 5); linea(x, q, 'rgba(255,232,160,.8)', 6); }); for (let i = 0; i < 46; i++) { const px = r(20, 210), py = r(16, 90); x.fillStyle = ['#FFE3A6', '#D9963F', '#B9661C', '#5EA536'][i % 4]; x.fill(eli(px, py, r(3, 6), r(2, 4), r(0, 3))); linea(x, eli(px, py + 1, 4, 3, 0, .3, 2.6), 'rgba(120,46,6,.45)', 1.2); } });
   linea(x, q, '#B8500F', 1.8); brillo(x, 92, 36, 22, 4, -.2, .9, 1.4); brillo(x, 170, 28, 14, 3, -.1, .8, 1.4); brillo(x, 117, 168, 3.4, 11, 0, .95, 1); brillo(x, 169, 114, 3, 8, 0, .9, 1); brillo(x, 57, 98, 2.6, 6, 0, .9, 1); });
-// trozo de la cazuela: medallones de dos a cuatro lascas; cada uno con su ancho, su alto, su giro y su lado abierto
-const TAC = [ // semilla, ancho, alto, reparto de lascas, separación por lasca, sentido, vencimiento, salsa [x, y, tamaño, giro]
-  [31, 176, 104, [.30, .44, .26], [0, 0, 12], 1, .10, [34, 58, 104, .06]], [32, 138, 90, [.64, .36], [0, 8], -1, .13, 0], [33, 188, 98, [.20, .30, .32, .18], [0, 12, 0, 0], 1, .06, 0], [34, 150, 112, [.42, .58], [0, 5], 1, .15, 0],
-  [35, 172, 92, [.44, .22, .34], [0, 0, 14], -1, .09, [58, 58, 92, -.14]], [36, 128, 84, [.36, .64], [0, 3], 1, .05, 0], [37, 166, 108, [.24, .50, .26], [0, 7, 0], -1, .12, 0]], MG = 75;
-const taco = ([seed, W, H, rep, sep, dir, len, sal], tipo) => { const n = rep.length, r = azar(seed); let a = 0; const ls = rep.map((q, i) => { const w = W * q + (n > 1 ? 18 : 0), m = (a + q / 2) * 2 - 1, h = H * (n > 1 ? 1.08 - .20 * m * m : 1.06) * r(.95, 1.05), X = MG + W * (a + q / 2) + sep.slice(0, i + 1).reduce((p, c) => p + c, 0) - sep.reduce((p, c) => p + c, 0) / 2; a += q;
-    return { X, m, h, w, c: lasca(seed * 10 + i, w, h, tipo, { k: 2.6, dir, lean: h * len, bul: h * r(.07, .13), ini: i === 0, fin: i === n - 1, ...(n === 1 ? { cost: [[.36, 0, .66], [.68, 0, .8]] } : {}) }) }; }), ord = dir > 0 ? ls : ls.map((l, i) => { return l; });
-  if (dir < 0) { // curvado al otro lado: el principio de la pieza queda a la derecha
-    ls.forEach(l => { l.X = W + 2 * MG - l.X; }); }
-  const c = lienzo(W + 2 * MG, H + 90, 2.6, x => { ord.forEach((L, i) => { x.save(); x.translate(L.X, H + 74 - 6 * L.m * L.m); x.rotate(dir * L.m * .08); if (i) blur(x, 5, () => { x.fillStyle = 'rgba(158,74,38,.34)'; x.fill(eli(-dir * (L.w * .46 + 4), -L.h * .45, 8, L.h * .40)); }); hoja(x, L.c); x.restore(); });
-    if (sal && tipo === 'hecho') { x.save(); x.translate(MG + sal[0], sal[1]); x.rotate(sal[3]); x.drawImage(SALSA, 0, 0, sal[2], sal[2] * .86); x.restore(); } }); c.pez = W; return c; };
-const TACOS = TAC.map(a => ({ h: taco(a, 'hecho'), c: taco(a, 'crudo') }));
+// piezas de la cazuela y de la tabla. 'med': medallón tumbado, con la cara redonda del corte; 'taco': de lado, con la cara de corte a un lado (cara: -1 izq., 1 der., 0 ninguna)
+const TAC = [
+  { s: 31, W: 176, H: 112, P: [[-.80, 0], [-1, .40], [-.94, .82], [-.40, 1], [.30, .96], [.74, .84], [1, .46], [.84, .04]], K: [[-.8, -.05], [-1.05, .4], [-1, .86], [-.74, .84], [-.62, .4], [-.60, -.05]], v: [[.05, .56, .28], [.62, .78, .30]], gr: [[.70, .55, .06]], j: [[-.30, .90, .09, -.12]], sal: [88, 58, 92, .04] },
+  { s: 32, W: 148, H: 96, med: 1, hueso: 1 },
+  { s: 33, W: 190, H: 104, P: [[-.84, .02], [-1, .34], [-.78, .70], [-.30, .82], [.24, 1], [.82, .92], [1, .50], [.90, 0]], K: [[.92, -.05], [1.05, .5], [.88, .96], [.70, .88], [.62, .4], [.70, -.05]], v: [[-.52, .60, .30], [.12, .50, .30]], gr: [[.34, .52, -.05]], j: [[.30, .89, .09, .02]] },
+  { s: 34, W: 160, H: 108, med: 1, hueso: 1, gr: 1 },
+  { s: 35, W: 150, H: 118, P: [[-.74, 0], [-.96, .46], [-.70, .92], [-.10, 1], [.52, .84], [1, .62], [.92, .20], [.60, 0]], v: [[-.36, .50, .30], [.42, .64, .32]], gr: [[.44, .46, .10]], j: [[-.36, .88, .08, -.1]], sal: [60, 60, 84, -.12] },
+  { s: 36, W: 132, H: 92, P: [[-.70, 0], [-1, .30], [-.86, .74], [-.20, .90], [.36, 1], [.90, .72], [1, .28], [.66, 0]], v: [[-.20, .54, .30]], gr: [[.60, .5, .10]], j: [[-.40, .72, .08, -.2]] },
+  { s: 37, W: 158, H: 100, med: 1, hueso: 0 }], MG = 75;
+const taco = (e, tipo) => { const { s, W, H } = e, C = TONO[tipo], crudo = tipo === 'crudo'; const c = lienzo(W + 2 * MG, H + 90, 2.6, x => { const r = azar(s * 3), cx = MG + W / 2, B = H + 74;
+  if (e.med) { const ry = H * .36, cy = B - H + ry + 6, al = H - 2 * ry + 2, f1 = r(0, 6), R = a => 1 + .05 * Math.sin(2 * a + f1) + .04 * Math.sin(3 * a + f1 * 2) + r(-.018, .018), n = 18, T = [...Array(n)].map((_, i) => { const a = i / n * TAU, k = R(a); return [cx + Math.cos(a) * W * .5 * k, cy + Math.sin(a) * ry * k]; }), top = suave(T);
+    const lado = suave([T[n - 1], T[0], ...T.slice(1, n / 2).map(p => [cx + (p[0] - cx) * .97, p[1] + al * r(.92, 1.06)]), T[n / 2], T[n / 2 + 1], T[n * .75 | 0]]); carne(x, lado, [cx - W / 2, cy, W, ry + al], C, r, { vetas: () => { for (let i = 0; i < 9; i++) { const a = cx + W * r(-.42, .4), b = cy + ry * .7 + r(4, al); linea(x, suave([[a, b], [a + 12, b + 2], [a + r(18, 34), b]], 1), 'rgba(255,255,255,.5)', 1.8); } } });
+    carne(x, top, [cx - W / 2, cy - ry, W, 2 * ry], C, r, { cara: 1, lw: 1.6, vetas: () => { [[.74, .3, 1.7], [.76, 2.4, 3.9], [.72, 4.5, 5.7], [.48, 1.3, 2.7], [.46, 3.6, 5]].forEach(([k, a, b]) => veta(x, [...Array(7)].map((_, i) => { const t = lerp(a, b, i / 6); return [cx + Math.cos(t) * W * .5 * k + r(-1, 1), cy + Math.sin(t) * ry * k + r(-1, 1)]; }), C, crudo ? .30 : .38, 1.8));
+      if (e.gr && !crudo) grieta(x, [[cx + W * .44, cy - ry * .42], [cx + W * .30, cy - ry * .22], [cx + W * .15, cy - ry * .16]], C, 5); } });
+    if (e.hueso) { blur(x, 3, () => { x.fillStyle = `rgba(${C.som},.5)`; x.fill(eli(cx - 3, cy + 1, 15, 9)); }); x.fillStyle = gl(x, cx - 12, cy - 7, cx + 8, cy + 8, [0, '#FFFDF2'], [1, '#E3C79E']); const h = eli(cx - 4, cy - 1, 11, 6.6); x.fill(h); linea(x, h, '#B98A5C', 1.3); x.fillStyle = crudo ? '#C98A80' : '#C48C5C'; x.fill(eli(cx - 4, cy - 1, 4.2, 2.5)); }
+    jugo(x, [[cx - W * .24, cy - ry * .60, W * .10, 3.2, -.22], [cx - W * .08, cy - ry * .74, W * .03, 2.4, -.1, .9], [cx + W * .20, cy + ry * .46, W * .07, 2.8, -.2, .75], [cx - W * .30, cy + ry * .9 + al * .3, W * .06, 3, .25, .8]]); if (crudo) jugo(x, [[cx + W * .1, cy - ry * .55, W * .08, 2.8, .05, .85]]);
+  } else { const Z = e.P.map(([u, v]) => [cx + u * W * .5, B - v * H]), q = firme(Z, r, 2.2);
+    carne(x, q, [cx - W / 2, B - H, W, H], C, r, { vetas: () => { for (let i = 0; i < 26; i++) { const a = cx + W * r(-.4, .42), b = B - H * r(.25, .95), l = r(9, 20); linea(x, suave([[a + 6, b], [a, b + l * .5], [a, b + l]], 1), i % 3 ? 'rgba(255,255,255,.5)' : `rgba(${C.g},.16)`, r(1.2, 2.6)); } e.v.forEach(([u, v, l]) => { const X = cx + u * W * .5, Y = B - v * H, P = [[X + 5, Y], [X - 3, Y + l * H * .5], [X, Y + l * H]]; blur(x, 4, () => linea(x, suave(P, 1), `rgba(${C.som},.30)`, 8)); veta(x, P, C, crudo ? .30 : .42, 1.9); }); } });
+    if (e.K) corte(x, q, e.K.map(([u, v]) => [cx + u * W * .5, B - v * H]), C, r, e.K[0][0] < 0 ? 1 : -1);
+    if (!crudo) dentro(x, q, () => e.gr.forEach(([u, l, d]) => { const X = MG + W * u, y0 = B - H * 1.04; grieta(x, [[X, y0], [X - W * .05, y0 + H * l * .4], [X - W * .04, y0 + H * l * .75], [X + W * d, y0 + H * l]], C, 7); })); linea(x, q, C.b, 1.9);
+    e.j.forEach(([u, v, a, rot]) => jugo(x, [[cx + u * W * .5, B - v * H, W * a, 3.4, rot], [cx + u * W * .5 + W * a * 1.7, B - v * H + 4, W * a * .25, 2.4, rot, .9]])); if (crudo) jugo(x, [[cx, B - H * .56, W * .07, 3, .05, .8], [cx - W * .24, B - H * .5, 3, H * .10, .1, .8]]); }
+  if (e.sal && !crudo) { x.save(); x.translate(MG + e.sal[0] - 20, e.sal[1]); x.rotate(e.sal[3]); x.drawImage(SALSA, 0, 0, e.sal[2], e.sal[2] * .86); x.restore(); } }); c.pez = W; return c; };
+const TACOS = TAC.map(e => ({ h: taco(e, 'hecho'), c: taco(e, 'crudo') }));
 
 // ---------- PATATA CHASCADA: rotura harinosa, cantos blandos y deshechos ----------
 const patata = (seed, W, H, alto) => lienzo(W + 30, H + alto + 30, 2.6, x => { const r = azar(seed), cx = W / 2 + 15, cy = H / 2 + 13, m = 5 + seed % 2, A = [...Array(m)].map((_, i) => { const a = (i + r(-.28, .28)) / m * TAU + seed; return [cx + Math.cos(a) * W * .5 * r(.84, 1.0), cy + Math.sin(a) * H * .5 * r(.84, 1.08)]; });
