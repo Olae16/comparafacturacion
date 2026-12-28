@@ -1,0 +1,42 @@
+{
+ "key": "c1e3651008670276fd9d267000929af147e253e8",
+ "tkey": "b08fb42a4d5aa2c2a2aef14ca032d7bf5cfba2e3",
+ "words": [
+  {
+   "w": "Almendra",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "picada",
+   "start": 0.488,
+   "end": 0.778
+  },
+  {
+   "w": "por",
+   "start": 0.824,
+   "end": 0.94
+  },
+  {
+   "w": "encima,",
+   "start": 0.975,
+   "end": 1.451
+  },
+  {
+   "w": "y",
+   "start": 1.556,
+   "end": 1.602
+  },
+  {
+   "w": "a",
+   "start": 1.66,
+   "end": 1.683
+  },
+  {
+   "w": "cortar.",
+   "start": 1.73,
+   "end": 2.368
+  }
+ ],
+ "chars": 39
+}
