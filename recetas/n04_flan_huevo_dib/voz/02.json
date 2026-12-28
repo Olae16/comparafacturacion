@@ -1,0 +1,62 @@
+{
+ "key": "bf3a5f3121c7bd40a5fea04c0c4b4e6379ad3ceb",
+ "tkey": "0650cd448d3715a2be20388186accd86dc646c3e",
+ "words": [
+  {
+   "w": "Los",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "agujeros",
+   "start": 0.232,
+   "end": 0.65
+  },
+  {
+   "w": "salen",
+   "start": 0.673,
+   "end": 0.906
+  },
+  {
+   "w": "por",
+   "start": 0.964,
+   "end": 1.08
+  },
+  {
+   "w": "batir",
+   "start": 1.126,
+   "end": 1.382
+  },
+  {
+   "w": "de",
+   "start": 1.428,
+   "end": 1.498
+  },
+  {
+   "w": "más",
+   "start": 1.556,
+   "end": 1.811
+  },
+  {
+   "w": "o",
+   "start": 1.95,
+   "end": 2.009
+  },
+  {
+   "w": "por",
+   "start": 2.067,
+   "end": 2.171
+  },
+  {
+   "w": "demasiado",
+   "start": 2.229,
+   "end": 2.682
+  },
+  {
+   "w": "calor.",
+   "start": 2.728,
+   "end": 3.576
+  }
+ ],
+ "chars": 58
+}

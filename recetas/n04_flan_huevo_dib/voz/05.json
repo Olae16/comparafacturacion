@@ -1,0 +1,97 @@
+{
+ "key": "e0f3fc0d416d65b3ab06bd7db3d9db73d5d681f9",
+ "tkey": "2ffae4ff4bb34eeaf9c66351022f132705674511",
+ "words": [
+  {
+   "w": "Al",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "baño",
+   "start": 0.244,
+   "end": 0.464
+  },
+  {
+   "w": "María,",
+   "start": 0.499,
+   "end": 0.998
+  },
+  {
+   "w": "con",
+   "start": 1.138,
+   "end": 1.312
+  },
+  {
+   "w": "agua",
+   "start": 1.382,
+   "end": 1.556
+  },
+  {
+   "w": "caliente",
+   "start": 1.591,
+   "end": 1.974
+  },
+  {
+   "w": "hasta",
+   "start": 1.997,
+   "end": 2.171
+  },
+  {
+   "w": "media",
+   "start": 2.218,
+   "end": 2.438
+  },
+  {
+   "w": "altura,",
+   "start": 2.461,
+   "end": 2.972
+  },
+  {
+   "w": "y",
+   "start": 3.228,
+   "end": 3.297
+  },
+  {
+   "w": "al",
+   "start": 3.379,
+   "end": 3.46
+  },
+  {
+   "w": "horno:",
+   "start": 3.506,
+   "end": 3.913
+  },
+  {
+   "w": "ciento",
+   "start": 4.017,
+   "end": 4.389
+  },
+  {
+   "w": "sesenta",
+   "start": 4.447,
+   "end": 4.807
+  },
+  {
+   "w": "grados,",
+   "start": 4.853,
+   "end": 5.422
+  },
+  {
+   "w": "unos",
+   "start": 5.584,
+   "end": 5.793
+  },
+  {
+   "w": "cincuenta",
+   "start": 5.84,
+   "end": 6.269
+  },
+  {
+   "w": "minutos.",
+   "start": 6.316,
+   "end": 7.616
+  }
+ ],
+ "chars": 111
+}
