@@ -1,0 +1,74 @@
+ 0.0 s limpio
+ 0.5 s limpio
+ 1.0 s limpio
+ 1.5 s limpio
+ 2.0 s limpio
+ 2.5 s limpio
+ 3.0 s limpio
+ 3.5 s limpio
+ 4.0 s limpio
+ 4.5 s limpio
+ 5.0 s limpio
+ 5.5 s limpio
+ 6.0 s limpio
+ 6.5 s limpio
+ 7.0 s limpio
+ 7.5 s limpio
+ 8.0 s limpio
+ 8.5 s limpio
+ 9.0 s limpio
+ 9.5 s limpio
+10.0 s limpio
+10.5 s limpio
+11.0 s limpio
+11.5 s limpio
+12.0 s limpio
+12.5 s limpio
+13.0 s limpio
+13.5 s limpio
+14.0 s limpio
+14.5 s limpio
+15.0 s limpio
+15.5 s limpio
+16.0 s limpio
+16.5 s limpio
+17.0 s limpio
+17.5 s limpio
+18.0 s limpio
+18.5 s limpio
+19.0 s limpio
+19.5 s limpio
+20.0 s limpio
+20.5 s limpio
+21.0 s limpio
+21.5 s limpio
+22.0 s limpio
+22.5 s limpio
+23.0 s limpio
+23.5 s limpio
+24.0 s limpio
+24.5 s limpio
+25.0 s limpio
+25.5 s limpio
+26.0 s limpio
+26.5 s limpio
+27.0 s limpio
+27.5 s limpio
+28.0 s limpio
+28.5 s limpio
+29.0 s izq 578-906; dcha 578-854
+29.5 s izq 578-906; dcha 562-854
+30.0 s izq 578-906; dcha 558-854
+30.5 s izq 578-906; dcha 552-854
+31.0 s dcha 836-836
+31.5 s limpio
+32.0 s limpio
+32.5 s limpio
+33.0 s limpio
+33.5 s limpio
+34.0 s limpio
+34.5 s limpio
+35.0 s limpio
+35.5 s limpio
+36.0 s limpio
+dif. luminancia 0-1, 1-2, 0-2: 9.4 11.9 11.3

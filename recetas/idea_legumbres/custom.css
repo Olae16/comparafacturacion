@@ -1,0 +1,28 @@
+/* Legumbres (idea I6, tabla para guardar). Un color por legumbre: verde, granate y azul; el trío y la tabla, sobre berenjena.
+   Títulos en Fraunces crema, cifras enormes en Inter 800. Sin distintivo (es una prueba). */
+.LE{background:#4C2140;color:#FFF6E6;--acc:#FFC861}
+.LE #snow,.LE #progress{display:none}
+.LE .title{font:800 104px/1.03 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 4px 24px rgba(20,4,14,.55)}
+.LE .title em{font-style:italic;font-weight:700;color:#FFC861}
+.LE .title.lg{font-size:124px;line-height:1}
+.LE #subs span.box{background:rgba(28,8,22,.93);color:#FFF6E6}.LE #subs b.on{color:#FFC861}
+.gr .et{display:inline-block;background:#FFC861;color:#2A1020;font:800 46px/1 Inter;padding:15px 34px 17px;border-radius:999px;box-shadow:0 6px 22px rgba(10,2,8,.35)}
+.gr .ci{font:800 204px/1 Inter;letter-spacing:-9px;margin-top:10px;color:#fff;text-shadow:0 8px 30px rgba(10,2,8,.5);white-space:nowrap}
+.gr .ci small{font:800 92px/1 Inter;letter-spacing:-2px;margin-left:26px;color:#FFC861}
+.gr .ci.tx{font-size:128px;letter-spacing:-5px;margin-top:34px}
+.tb>*{position:absolute}
+.tb .tt{left:64px;top:236px;font:800 92px/1 Fraunces;color:#FFF6E6;white-space:nowrap}
+.tb .ts{left:68px;top:348px;font:700 38px/1 Inter;color:#FFC861}
+.fila{left:64px;width:866px;height:288px;background:#FFF9EC;border-radius:34px;overflow:hidden;box-shadow:0 12px 36px rgba(20,4,14,.4)}
+.fila>*{position:absolute}
+.fh{left:0;right:0;top:0;height:92px;color:#fff;font:800 62px/86px Fraunces;padding-left:196px}
+.len .fh{background:#1F5A43}.gar .fh{background:#8A2836}.alu .fh{background:#1B557F}
+.mn{left:22px;top:2px;width:150px;height:124px}
+.fc{left:0;right:0;top:92px;bottom:0;display:flex;padding:0 8px}
+.cd{flex:1;text-align:center;color:#2A1020;padding-top:42px;position:relative}.cd+.cd{border-left:3px solid #EADCC0}
+.cd i{display:block;font:800 32px/1 Inter;color:#6B5344;margin-bottom:6px}
+.cd b{font:800 70px/1 Inter;letter-spacing:-4px;display:block;white-space:nowrap}
+.cd b.no{font-size:42px;line-height:1.04;letter-spacing:-1px;padding-top:4px}
+.cd u{font:800 32px/1 Inter;text-decoration:none;color:#6B5344;display:block;margin-top:0}
+.tb .tf{left:64px;width:866px;top:1346px;text-align:center;font:700 36px/1.3 Inter;color:#FFF6E6}
+.g{margin:0 .055em 0 .1em;letter-spacing:0}
