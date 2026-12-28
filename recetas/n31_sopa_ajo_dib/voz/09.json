@@ -1,0 +1,52 @@
+{
+ "key": "9fc31c6fa072701f803a7b220e607a8fb770c5d8",
+ "tkey": "58d56a62499c1c9be0912831262cbf150fa1eead",
+ "words": [
+  {
+   "w": "Síguenos:",
+   "start": 0.0,
+   "end": 0.673
+  },
+  {
+   "w": "la",
+   "start": 0.964,
+   "end": 1.057
+  },
+  {
+   "w": "de",
+   "start": 1.103,
+   "end": 1.161
+  },
+  {
+   "w": "mañana,",
+   "start": 1.207,
+   "end": 1.765
+  },
+  {
+   "w": "el",
+   "start": 1.881,
+   "end": 1.985
+  },
+  {
+   "w": "pastel",
+   "start": 2.043,
+   "end": 2.322
+  },
+  {
+   "w": "de",
+   "start": 2.357,
+   "end": 2.403
+  },
+  {
+   "w": "patata",
+   "start": 2.45,
+   "end": 2.74
+  },
+  {
+   "w": "gratinado.",
+   "start": 2.775,
+   "end": 3.622
+  }
+ ],
+ "chars": 54
+}

@@ -26,55 +26,80 @@ const mezcla = (a, b, k) => hexMix(a, b, clamp(k));
 const HOJA = [1, 2, 3, 4].map(s => lienzo(46, 40, 2.4, x => { const r = azar(s + 50), P = []; for (let i = 0; i < 16; i++) { const a = i / 16 * TAU, k = (i % 2 ? .62 : 1) * r(.8, 1.05); P.push([23 + Math.cos(a) * 19 * k, 20 + Math.sin(a) * (s % 2 ? 12 : 15) * k]); } const q = suave(P); x.fillStyle = gl(x, 5, 3, 38, 36, [0, '#7CC63F'], [.5, '#3F9A2C'], [1, '#1F6A22']); x.fill(q); linea(x, q, '#1C5A1E', 1.6); linea(x, suave([[7, 25], [22, 20], [39, 14]], 1), 'rgba(214,245,150,.75)', 1.6); }));
 const perejil = (x, px, py, s, rot, i = 0) => pon(x, HOJA[Math.abs(i) % 4], px, py, { s, r: rot });
 
-// ---------- RAPE: el lomo, hecho de lascas gruesas ----------
-// Cada lasca es un bloque en tres cuartos: cara de delante (nacarada, curva), lomo de arriba y, a la derecha, la cara por la que se separa.
-const TONO = { hecho: { f: ['#FFFFFC', '#FCF4E7', '#EFCDA4', '#E0904E'], t: ['#FFFFFF', '#FFF9EE'], d: ['#FBE9D2', '#E9BE96', '#C97C46'], b: '#A5693C', g: '190,124,78', cal: 1 }, crudo: { f: ['#FFFEFC', '#FAF0EC', '#EFD9D3', '#D9B5AD'], t: ['#FFFFFF', '#FBF2EE'], d: ['#F7E6E1', '#E9CCC5', '#CDA097'], b: '#94706A', g: '186,136,128', cal: 0 } };
-const lasca = (seed, w, h, dx, dy, tipo = 'hecho', o = {}) => lienzo(w + dx + 60, h + dy + 50, o.k || 3, x => { const C = TONO[tipo], r = azar(seed), X0 = 30, YB = h + dy + 25, YT = YB - h, cv = o.cv ?? 15, j = o.j ?? 2.2, N = 7;
-  const L = [], D = []; for (let i = 0; i <= N; i++) { const v = i / N, e = 7 * Math.pow(v, 6) + 4 * Math.pow(1 - v, 5); L.push([X0 - cv * Math.sin(PI * v) + e + r(-1, 1), lerp(YT, YB, v)]); D.push([X0 + w - cv * Math.sin(PI * v) - e + r(-j, j), lerp(YT, YB, v) + (i === N ? -2 : 0)]); }
-  const al = [L[0][0] + dx, L[0][1] - dy], ar = [D[0][0] + dx, D[0][1] - dy];
-  // cara de separación (derecha), en sombra cálida y con la fibra tumbada
-  const E = D.map(([a, b], i) => [a + dx * (1 - .10 * Math.pow(i / N, 3)) + r(-j, j), b - dy * (1 - .12 * i / N) + r(-1, 1)]), sep = suave([...D, ...E.slice().reverse()]);
-  x.fillStyle = gl(x, 0, YT - dy, dx, YB, [0, C.d[0]], [.5, C.d[1]], [1, C.d[2]]); x.fill(sep); dentro(x, sep, () => { for (let i = 0; i < 13; i++) { const v = (i + r(.2, .8)) / 13, k = v * N, i0 = Math.min(N - 1, Math.floor(k)), g = k - i0, p = [lerp(D[i0][0], D[i0 + 1][0], g), lerp(D[i0][1], D[i0 + 1][1], g)], q = [lerp(E[i0][0], E[i0 + 1][0], g), lerp(E[i0][1], E[i0 + 1][1], g)]; linea(x, suave([p, [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2 + 5], q], 1), i % 2 ? `rgba(${C.g},.42)` : 'rgba(255,255,255,.62)', r(1.4, 2.8)); } }); linea(x, sep, C.b, 2);
-  // lomo de arriba
-  const m = 5, bor = [...Array(m + 1)].map((_, i) => [lerp(al[0], ar[0], i / m), lerp(al[1], ar[1], i / m) + r(-4, 4) - 9 * Math.sin(PI * i / m) + 5]), arr = suave([[L[0][0] + 2, L[0][1] + 8], ...bor, [D[0][0], D[0][1] + 8], [(L[0][0] + D[0][0]) / 2, L[0][1] + 14]]);
-  x.fillStyle = gl(x, X0, YT - dy, X0 + w, YT + 10, [0, C.t[0]], [1, C.t[1]]); x.fill(arr); linea(x, arr, C.b, 2.2);
-  // cara de delante
-  const fr = suave([...L.slice().reverse(), [(L[0][0] + D[0][0]) / 2, YT - 7], ...D, [(L[N][0] + D[N][0]) / 2, YB + 6]]); x.fillStyle = gl(x, X0, YT, X0 + w * .5, YB + 4, [0, C.f[0]], [.45, C.f[1]], [.8, C.f[2]], [1, C.f[3]]); x.fill(fr); linea(x, fr, C.b, 2);
-  // el canto entre las dos caras es redondo: se borra la raya
-  const todo = new Path2D(); todo.addPath(arr); todo.addPath(fr); x.save(); x.clip(todo, 'nonzero'); (() => { blur(x, 3.4, () => { x.fillStyle = C.t[0]; x.fill(poli([[L[0][0] + 7, YT + 8], [L[0][0] + 15, YT - 13], [D[0][0] + 1, YT - 13], [D[0][0] - 7, YT + 8]])); }); })(); x.restore();
-  dentro(x, fr, () => { x.fillStyle = gl(x, X0 + w - cv, 0, X0 + w * .35, 0, [0, `rgba(${C.g},.40)`], [.5, `rgba(${C.g},.10)`], [1, `rgba(${C.g},0)`]); x.fillRect(0, YT + 6, w + 90, h + 20);
-    for (let i = 0; i < 9; i++) { const u = (i + r(.2, .8)) / 9, a = r(.12, .45), e = a + r(.2, .45), Q = [...Array(5)].map((_, q) => { const v = lerp(a, e, q / 4); return [X0 + w * u - cv * Math.sin(PI * v) + r(-.8, .8), lerp(YT, YB, v)]; }); linea(x, suave(Q, 1), i % 2 ? `rgba(${C.g},.22)` : 'rgba(255,255,255,.7)', r(1, 2)); }
-    for (const u of [.36, .66]) { if (w < 40) break; const Q = [...Array(7)].map((_, q) => { const v = lerp(.05, .93, q / 6); return [X0 + w * u + 4 * v - cv * 1.1 * Math.sin(PI * v) + r(-1.2, 1.2), lerp(YT, YB, v)]; }); linea(x, suave(Q, 1), `rgba(${C.g},.50)`, 1.8); x.save(); x.translate(2.6, 0); linea(x, suave(Q, 1), 'rgba(255,255,255,.95)', 2.4); x.restore(); }
-    blur(x, 2, () => linea(x, suave(L.map(([a, b]) => [a + 7, b]).slice(1, 6), 1), 'rgba(255,255,255,.95)', 6));   // filo de luz
-    if (C.cal) blur(x, 4, () => { x.fillStyle = 'rgba(240,126,34,.46)'; x.fill(mancha(X0 + w * r(.2, .8), YB - h * .04, w * .7, h * r(.12, .22), 9, .3, r)); }); });
-  if (w > 40) brillo(x, X0 + w * .30 + dx * .3, YT - dy * .36, w * .17, dy * .10, -.12, .98, 1.4); brillo(x, X0 + w * .22 - cv * .6, YT + h * .30, w * .06, h * .11, .08, .98, 1.3); if (w > 40) brillo(x, X0 + w * .32 - cv * .8, YT + h * .47, w * .035, h * .035, 0, .9, 1);
-  if (C.cal) dentro(x, arr, () => blur(x, 5, () => { x.fillStyle = `rgba(236,150,72,${r(.16, .34).toFixed(2)})`; x.fill(mancha(X0 + w * r(.2, 1) + dx * .6, YT - dy * r(.5, .95), w * r(.2, .5), dy * r(.1, .24), 8, .4, r)); }));
-});
-const SEG = [[51, 70, 96], [52, 76, 138], [53, 92, 162], [54, 104, 170], [55, 74, 150], [56, 78, 112]].map(([s, w, h]) => ({ c: lasca(s, w, h, 40, 64), w, h }));
-const FIN = [lasca(61, 26, 128, 30, 50, 'hecho', { cv: 12, j: 3 }), lasca(62, 24, 142, 30, 50, 'hecho', { cv: 12, j: 3 })];
-// ab (0-1) dobla el lomo y separa las lascas por arriba. Base en (0,0); unos 480 de ancho cerrado
-const lomo = (x, ab, t = 0) => { const tot = SEG.reduce((a, s) => a + s.w - 7, 0); let X = -tot / 2 - 20; const hue = [0, .02, .12, 2.7, .8, .06];
+// ---------- RAPE: pieza redondeada, partida en lascas curvas y húmedas ----------
+// Cada lasca es una hoja gruesa y blanda: sube desde el caldo, se curva hacia la izquierda y se vence hacia atrás. No hay caras planas ni aristas.
+const TONO = { hecho: { f: ['#FFFEFA', '#FFF8EC', '#FBE8D3', '#F2C090', '#E1883A'], d: ['#F0CDB4', '#D79C78', '#B96A3A'], b: '#A8663F', g: '208,136,92', som: '210,128,84', per: '222,226,222', cal: 1 },
+  crudo: { f: ['#FFF9F6', '#FDECE7', '#F8D8D1', '#EFBFB8', '#E0A29C'], d: ['#F2C2B8', '#DD9C92', '#BE776F'], b: '#A8635C', g: '214,134,126', som: '208,122,118', per: '240,226,234', cal: 0 } };
+// base de la lasca en (c.bx, c.by). o.ini / o.fin: extremos redondos de la pieza; o.dir = -1: curvada al otro lado
+const lasca = (seed, w, h, tipo = 'hecho', o = {}) => { const M = 56, W = w + 2 * M + 40, H = h + 2 * M; const c = lienzo(W, H, o.k || 3, x => { const C = TONO[tipo], r = azar(seed), N = 9, dir = o.dir || 1, bul = o.bul ?? h * .09, lean = o.lean ?? h * .09, X0 = M + 14, YB = H - M, YT = M;
+  const mir = X => dir > 0 ? X : W - X, eje = v => lean * Math.pow(1 - v, 1.7) - bul * Math.sin(PI * Math.pow(v, .85));
+  const f1 = r(0, 6), f2 = r(0, 6), on = v => (2.4 * Math.sin(v * 7 + f1) + 1.5 * Math.sin(v * 16 + f2)) * Math.min(1, w / 60), L = [], D = [];
+  for (let i = 0; i <= N; i++) { const v = i / N, cap = Math.pow(1 - v, 7), pie = Math.pow(v, 7); L.push([mir(X0 + eje(v) + on(v) + cap * w * .07 + pie * w * .12 - (o.ini ? w * .20 * Math.sin(PI * v) - w * .16 * cap - w * .16 * pie : 0)), lerp(YT, YB, v) + cap * h * .07]); D.push([mir(X0 + w + eje(v) + on(v + .4) - cap * w * .06 - pie * w * .12 + (o.fin ? w * .30 * Math.sin(PI * Math.pow(v, .8)) + bul * .9 * Math.sin(PI * v) - w * .16 * cap - w * .12 * pie : 0)), lerp(YT, YB, v) + cap * h * (o.fin ? .14 : .05)]); }
+  const en = (u, v) => { const k = clamp(v) * N, i = Math.min(N - 1, Math.floor(k)), g = k - i; return [lerp(lerp(L[i][0], L[i + 1][0], g), lerp(D[i][0], D[i + 1][0], g), u), lerp(lerp(L[i][1], L[i + 1][1], g), lerp(D[i][1], D[i + 1][1], g), u)]; }, tira = (u, a, b, n = 7, j = 0) => suave([...Array(n)].map((_, i) => { const q = en(u, lerp(a, b, i / (n - 1))); return [q[0] + r(-j, j), q[1]]; }), 1);
+  const cap = [.12, .36, .62, .87].map(u => { const q = en(u, 0); return [q[0], q[1] - h * .05 - r(0, h * .035)]; }), bajo = [.75, .4].map(u => { const q = en(u, 1); return [q[0], q[1] + r(2, 7)]; });
+  // cara interior, la que se ve cuando la lasca se separa: rosada, mojada, con la fibra a la vista
+  if (!o.fin) { const g = w * .26 + 8, E = D.map(([a, b], i) => { const v = i / N; return [a + dir * g * Math.pow(Math.sin(PI * clamp(.12 + v * .8)), .7), b + 7 * (1 - v)]; }), q = suave([...D, ...E.reverse()]); x.fillStyle = gl(x, 0, YT, 0, YB, [0, C.d[0]], [.55, C.d[1]], [1, C.d[2]]); x.fill(q); dentro(x, q, () => { for (let i = 0; i < 17; i++) { const v = r(.03, .97), a = en(1, v), b = [a[0] + dir * g, a[1] + r(4, 11)]; linea(x, suave([a, [(a[0] + b[0]) / 2, a[1] + r(5, 9)], b], 1), i % 2 ? `rgba(${C.g},.45)` : 'rgba(255,244,232,.55)', r(1, 2.4)); } blur(x, 3, () => linea(x, suave(D, 1), `rgba(${C.som},.6)`, 9)); }); linea(x, q, C.b, 1.4); }
+  const q = suave([...L.slice().reverse(), ...cap, ...D, ...bajo]);
+  x.fillStyle = gl(x, X0 + w * .3, YT, X0 + w * .62, YB, [0, C.f[0]], [.34, C.f[1]], [.64, C.f[2]], [.87, C.f[3]], [1, C.f[4]]); x.fill(q);
+  dentro(x, q, () => {
+    // redondez: sombra rosada hacia la derecha y por abajo, luz en la cresta
+    const izq = dir > 0 ? 0 : 1, der = 1 - izq;
+    blur(x, w * .11, () => { linea(x, tira(der, 0, 1), `rgba(${C.som},.50)`, w * .32); }); blur(x, w * .05, () => linea(x, tira(der, .02, 1), `rgba(${C.som},.50)`, w * .12));
+    if (o.ini && dir > 0 || o.fin && dir < 0) blur(x, 7, () => linea(x, tira(izq, .35, 1), `rgba(${C.som},.34)`, w * .2));
+    blur(x, 7, () => { x.fillStyle = `rgba(${C.per},.42)`; for (let i = 0; i < 2; i++) { const e = en(r(.3, .8), r(.2, .6)); x.fill(eli(...e, w * r(.10, .2), h * r(.07, .15), .2)); } x.fillStyle = `rgba(${C.g},.22)`; for (let i = 0; i < 3; i++) { const e = en(r(.15, .85), r(.12, .75)); x.fill(eli(...e, w * r(.12, .26), h * r(.05, .12), -.4)); } });
+    // fibra: hilos finos que siguen la curva
+    for (let i = 0; i < Math.round(w * .42); i++) { const a = r(.02, .75), e = a + r(.12, .4); linea(x, tira(r(.06, .95), a, Math.min(e, .98), 5, .6), i % 5 < 2 ? `rgba(${C.g},${r(.14, .32).toFixed(2)})` : `rgba(255,255,255,${r(.25, .6).toFixed(2)})`, r(.8, 2)); }
+    // costuras a medias: la lasca empieza a partirse
+    (o.cost || (w > 58 ? [[r(.5, .66), 0, r(.4, .62)]] : [])).forEach(([u, a, b]) => { const s = tira(u, a, b, 7, 1.2); blur(x, 3, () => linea(x, s, `rgba(${C.som},.55)`, 8)); linea(x, s, `rgba(${C.g},.85)`, 1.9); x.save(); x.translate(2.6, .8); linea(x, s, 'rgba(255,252,244,.9)', 2.2); x.restore(); });
+    if (C.cal) { blur(x, h * .035, () => { x.fillStyle = 'rgba(236,122,34,.55)'; x.fill(mancha(en(.5, 1)[0], YB + h * .01, w * .8, h * r(.10, .17), 10, .3, r)); }); blur(x, 3, () => { linea(x, tira(der - (der - .5) * .16, r(.4, .55), 1), 'rgba(232,124,40,.42)', w * .09); }); }
+    if (C.cal) for (let i = 0; i < 4; i++) { const uu = r(.10, .92), v0 = r(.34, .72); blur(x, 2.4, () => linea(x, tira(uu, v0, .98), `rgba(240,140,52,${r(.26, .48).toFixed(2)})`, w * r(.04, .11))); }
+    blur(x, 2.2, () => linea(x, tira(izq + (izq ? -.09 : .09), .10, .74), 'rgba(255,255,255,.92)', w * .06));
+  });
+  linea(x, q, `rgba(${C.som},.75)`, 1.3); linea(x, suave([L[2], L[1], L[0], ...cap, D[0], D[1]], 1), C.b, 2); if (o.ini || o.fin) linea(x, suave(o.ini ? L : D, 1), C.b, 2);
+  // brillo mojado, con la forma de la lasca
+  const u0 = dir > 0 ? .30 : .66; blur(x, 1.3, () => { linea(x, tira(u0, .07, .22, 5), 'rgba(255,255,255,.97)', w * .10); linea(x, tira(u0 - .03, .28, .33, 4), 'rgba(255,255,255,.92)', w * .06); if (w > 50) linea(x, tira(u0 + .26, .05, .11, 4), 'rgba(255,255,255,.8)', w * .05); if (!C.cal) linea(x, tira(u0 + .1, .44, .56, 4), 'rgba(255,255,255,.75)', w * .05); });
+  }); c.bx = dir2(o.dir, W, w, M); c.by = H - M; return c; };
+function dir2(d, W, w, M) { return (d || 1) > 0 ? M + 14 + w / 2 : W - (M + 14 + w / 2); }
+const SEG = [[51, 74, 128, { ini: 1 }], [52, 104, 176, { cost: [[.46, 0, .78]] }], [53, 122, 202, { cost: [[.64, 0, .5], [.30, .5, 1]] }], [54, 128, 206, { cost: [[.40, 0, .66], [.72, 0, .34], [.68, .62, 1]] }], [55, 66, 184], [57, 92, 146, { fin: 1 }]].map(([s, w, h, o]) => ({ c: lasca(s, w, h, 'hecho', o), w, h }));
+const FIN = [lasca(61, 34, 158, 'hecho', { bul: 18 }), lasca(62, 30, 172, 'hecho', { bul: 14 })];
+const hoja = (x, c) => x.drawImage(c, -c.bx, -c.by, c.W, c.H);
+// ab (0-1) dobla el lomo y separa las lascas por arriba. Base en (0,0); unos 460 de ancho cerrado
+const lomo = (x, ab, t = 0) => { const sol = 22, tot = SEG.reduce((a, s) => a + s.w - sol, 0); let X = -tot / 2 - 4; const hue = [0, .10, .30, 2.2, .62, .30];
   let ac = 0; const gs = SEG.map((_, i) => { ac += (hue[i] || 0) * 30 * ab; return ac; }), g0 = ac / 2;
-  SEG.forEach((S, i) => { const px = X + S.w / 2 + gs[i] - g0, u = (i - 2.5) / 2.5; X += S.w - 7; if (i === 3 && ab > .3) FIN.forEach((f, j) => { x.save(); x.translate(px - S.w / 2 - 34 * ab + j * 19 * ab, 6 - j * 2); x.rotate((j ? .10 : -.07) * ab + .006 * Math.sin(t * 2 + j)); x.globalAlpha *= clamp((ab - .3) * 6); x.drawImage(f, -14 - 30, -[128, 142][j] - 50 - 25, f.W, f.H); x.restore(); }); x.save(); x.translate(px, 10 * u * u * -1.6 + 6); x.rotate(u * (.05 + .17 * ab) + .004 * Math.sin(t * 2.3 + i)); 
-    if (i) blur(x, 7, () => { x.fillStyle = `rgba(150,74,30,${(.30 + .28 * ab).toFixed(2)})`; x.fill(eli(-S.w * .44, -S.h * .52, 13 + 10 * ab, S.h * .5)); });
-    x.drawImage(S.c, -S.w / 2 - 30, -S.h - 64 - 25, S.c.W, S.c.H); if (i === 1) perejil(x, 6, -S.h - 24, .6, .4, 1); if (i === 2) x.drawImage(SALSA, -96, -S.h - 66, 176, 190); if (i === 4) { perejil(x, 14, -S.h - 30, .7, 1.2, 3); } if (i === 3) perejil(x, 26, -S.h - 34, .55, 2.4, 0); x.restore(); }); };
+  SEG.forEach((S, i) => { const px = X + S.w / 2 + gs[i] - g0, u = (i - 2.5) / 2.5; X += S.w - sol;
+    if (i === 3 && ab > .3) FIN.forEach((f, j) => { x.save(); x.translate(px - S.w / 2 - 38 * ab + j * 21 * ab, 4 - j * 2); x.rotate((j ? .10 : -.05) * ab + .006 * Math.sin(t * 2 + j)); x.globalAlpha *= clamp((ab - .3) * 6); hoja(x, f); x.restore(); });
+    x.save(); x.translate(px, -8 * u * u + 6); x.rotate(u * (.05 + .15 * ab) + .004 * Math.sin(t * 2.3 + i));
+    if (i) blur(x, 7, () => { x.fillStyle = `rgba(158,74,38,${(.16 + .32 * ab).toFixed(2)})`; x.fill(eli(-S.w * .46 - 8, -S.h * .44, 12 + 9 * ab, S.h * .42)); });
+    hoja(x, S.c); if (i === 1) perejil(x, 6, -S.h * .80, .5, .4, 1); if (i === 2) x.drawImage(SALSA, -104, -S.h - 30, 190, 205); if (i === 4) perejil(x, 8, -S.h * .84, .55, 1.2, 3); if (i === 3) { perejil(x, 16, -S.h * .9, .45, 2.4, 0); perejil(x, -14, -S.h * .55, .38, .9, 2); } x.restore(); }); };
 // un hilo de salsa con picada que resbala por el lomo
 const SALSA = lienzo(230, 230, 3, x => { const r = azar(91), q = suave([[22, 70], [52, 50], [58, 26], [104, 20], [128, 6], [176, 16], [212, 14], [206, 44], [186, 62], [176, 84], [178, 118], [169, 132], [160, 116], [158, 88], [142, 78], [126, 92], [127, 168], [117, 190], [107, 170], [106, 98], [90, 82], [70, 86], [66, 106], [57, 116], [49, 102], [44, 86]]);
   x.save(); x.translate(3, 5); x.fillStyle = 'rgba(150,60,14,.35)'; x.fill(q); x.restore(); x.fillStyle = gl(x, 20, 10, 170, 200, [0, 'rgba(255,184,74,.94)'], [.5, 'rgba(243,132,34,.95)'], [1, 'rgba(212,86,14,.96)']); x.fill(q);
   dentro(x, q, () => { blur(x, 3, () => { x.translate(4, 5); linea(x, q, 'rgba(255,232,160,.8)', 6); }); for (let i = 0; i < 46; i++) { const px = r(20, 210), py = r(16, 90); x.fillStyle = ['#FFE3A6', '#D9963F', '#B9661C', '#5EA536'][i % 4]; x.fill(eli(px, py, r(3, 6), r(2, 4), r(0, 3))); linea(x, eli(px, py + 1, 4, 3, 0, .3, 2.6), 'rgba(120,46,6,.45)', 1.2); } });
   linea(x, q, '#B8500F', 1.8); brillo(x, 92, 36, 22, 4, -.2, .9, 1.4); brillo(x, 170, 28, 14, 3, -.1, .8, 1.4); brillo(x, 117, 168, 3.4, 11, 0, .95, 1); brillo(x, 169, 114, 3, 8, 0, .9, 1); brillo(x, 57, 98, 2.6, 6, 0, .9, 1); });
-// trozo de la cazuela: tres o cuatro lascas aún juntas
-const taco = (seed, W, H, tipo = 'hecho') => { const n = 3 - (seed % 3 === 0), r = azar(seed), w = W / n, ls = [...Array(n)].map((_, i) => { const u = Math.abs((i + .5) / n - .5) * 2, h = H * (1 - .34 * u * u) * r(.96, 1.04); return { c: lasca(seed * 10 + i, w + 6, h, 30, 46, tipo, { cv: 9, k: 2.6, j: 1.4 }), h }; });
-  return lienzo(W + 70, H + 90, 2.6, x => ls.forEach((L, i) => { const u = ((i + .5) / n - .5) * 2, px = 30 + w * i; x.save(); x.translate(px + w / 2, H + 74 - 7 * u * u); x.rotate(u * .07); x.drawImage(L.c, -w / 2 - 3 - 30, -L.h - 46 - 25, L.c.W, L.c.H); x.restore(); })); };
-const TACOS = [[31, 158, 92], [32, 146, 86], [33, 168, 96], [34, 150, 84], [35, 160, 94], [36, 142, 82], [37, 164, 90]].map(a => ({ h: taco(...a, 'hecho'), c: taco(...a, 'crudo') }));
+// trozo de la cazuela: medallones de dos a cuatro lascas; cada uno con su ancho, su alto, su giro y su lado abierto
+const TAC = [ // semilla, ancho, alto, reparto de lascas, separación por lasca, sentido, vencimiento, salsa [x, y, tamaño, giro]
+  [31, 176, 104, [.30, .44, .26], [0, 0, 12], 1, .10, [34, 58, 104, .06]], [32, 138, 90, [.64, .36], [0, 8], -1, .13, 0], [33, 188, 98, [.20, .30, .32, .18], [0, 12, 0, 0], 1, .06, 0], [34, 150, 112, [.42, .58], [0, 5], 1, .15, 0],
+  [35, 172, 92, [.44, .22, .34], [0, 0, 14], -1, .09, [58, 58, 92, -.14]], [36, 128, 84, [.36, .64], [0, 3], 1, .05, 0], [37, 166, 108, [.24, .50, .26], [0, 7, 0], -1, .12, 0]], MG = 75;
+const taco = ([seed, W, H, rep, sep, dir, len, sal], tipo) => { const n = rep.length, r = azar(seed); let a = 0; const ls = rep.map((q, i) => { const w = W * q + (n > 1 ? 18 : 0), m = (a + q / 2) * 2 - 1, h = H * (n > 1 ? 1.08 - .20 * m * m : 1.06) * r(.95, 1.05), X = MG + W * (a + q / 2) + sep.slice(0, i + 1).reduce((p, c) => p + c, 0) - sep.reduce((p, c) => p + c, 0) / 2; a += q;
+    return { X, m, h, w, c: lasca(seed * 10 + i, w, h, tipo, { k: 2.6, dir, lean: h * len, bul: h * r(.07, .13), ini: i === 0, fin: i === n - 1, ...(n === 1 ? { cost: [[.36, 0, .66], [.68, 0, .8]] } : {}) }) }; }), ord = dir > 0 ? ls : ls.map((l, i) => { return l; });
+  if (dir < 0) { // curvado al otro lado: el principio de la pieza queda a la derecha
+    ls.forEach(l => { l.X = W + 2 * MG - l.X; }); }
+  const c = lienzo(W + 2 * MG, H + 90, 2.6, x => { ord.forEach((L, i) => { x.save(); x.translate(L.X, H + 74 - 6 * L.m * L.m); x.rotate(dir * L.m * .08); if (i) blur(x, 5, () => { x.fillStyle = 'rgba(158,74,38,.34)'; x.fill(eli(-dir * (L.w * .46 + 4), -L.h * .45, 8, L.h * .40)); }); hoja(x, L.c); x.restore(); });
+    if (sal && tipo === 'hecho') { x.save(); x.translate(MG + sal[0], sal[1]); x.rotate(sal[3]); x.drawImage(SALSA, 0, 0, sal[2], sal[2] * .86); x.restore(); } }); c.pez = W; return c; };
+const TACOS = TAC.map(a => ({ h: taco(a, 'hecho'), c: taco(a, 'crudo') }));
 
-// ---------- PATATA CHASCADA: caras rotas, con grano ----------
-const patata = (seed, W, H, alto, o = {}) => lienzo(W + 30, H + alto + 30, 2.6, x => { const r = azar(seed), cx = W / 2 + 15, cy = H / 2 + 13, n = 5 + seed % 3, A = [...Array(n)].map((_, i) => (i + r(-.34, .34)) / n * TAU + r(0, .3)), roto = (a, b, m = 5, j = 3) => { const L = [a]; for (let i = 1; i < m; i++) L.push([lerp(a[0], b[0], i / m) + r(-j, j), lerp(a[1], b[1], i / m) + r(-j, j)]); return L; };
-  const T = A.map(a => [cx + Math.cos(a) * W * .5 * r(.86, 1.06), cy + Math.sin(a) * H * .5 * r(.78, 1.12)]), B = T.map(p => [cx + (p[0] - cx) * .92 + r(-3, 3), p[1] + alto * r(.8, 1.08)]);
-  const top = poli(T.flatMap((p, i) => roto(p, T[(i + 1) % n])));
-  for (let i = 0; i < n; i++) { const j = (i + 1) % n, m = (T[i][1] + T[j][1]) / 2; if ((T[i][0] - T[j][0]) < 4) continue; const q = poli([...roto(T[i], T[j]), ...roto(T[j], B[j], 3), ...roto(B[j], B[i]), ...roto(B[i], T[i], 3)]), u = clamp(((T[i][0] + T[j][0]) / 2 - cx) / W + .5); x.fillStyle = gl(x, 0, m, 0, m + alto, [0, mezcla('#F0C04C', '#C98A22', u)], [1, mezcla('#D6912B', '#A25A12', u)]); x.fill(q); linea(x, q, '#935410', 1.8); dentro(x, q, () => { for (let k = 0; k < 12; k++) { x.fillStyle = k % 2 ? 'rgba(255,232,150,.4)' : 'rgba(140,76,14,.20)'; x.fill(eli(r(T[j][0], T[i][0]), m + r(0, alto), r(1, 2.6), r(.8, 1.8))); } }); }
-  x.fillStyle = gl(x, cx - W * .4, cy - H * .5, cx + W * .4, cy + H * .5, [0, '#FFF3B4'], [.45, '#FBDD78'], [1, '#EBB23E']); x.fill(top);
-  dentro(x, top, () => { for (let k = 0; k < 34; k++) { x.fillStyle = k % 2 ? 'rgba(255,253,224,.7)' : 'rgba(206,138,32,.26)'; x.fill(eli(cx + r(-W / 2, W / 2), cy + r(-H / 2, H / 2), r(1, 3), r(.8, 2))); } const Q = roto([cx - W * .4, cy + r(-5, 9)], [cx + W * .42, cy + r(-9, 7)], 7, 6); linea(x, suave(Q, 1), 'rgba(196,124,24,.55)', 3); x.save(); x.translate(-1, -3); linea(x, suave(Q, 1), 'rgba(255,255,236,.85)', 2.4); x.restore(); blur(x, 3, () => { x.translate(3, 4); linea(x, top, 'rgba(255,255,235,.9)', 6); }); brillo(x, cx - W * .2, cy - H * .2, W * .11, H * .06, -.3, .85, 1.8); });
-  linea(x, top, '#A8661A', 2);
+// ---------- PATATA CHASCADA: rotura harinosa, cantos blandos y deshechos ----------
+const patata = (seed, W, H, alto) => lienzo(W + 30, H + alto + 30, 2.6, x => { const r = azar(seed), cx = W / 2 + 15, cy = H / 2 + 13, m = 5 + seed % 2, A = [...Array(m)].map((_, i) => { const a = (i + r(-.28, .28)) / m * TAU + seed; return [cx + Math.cos(a) * W * .5 * r(.84, 1.0), cy + Math.sin(a) * H * .5 * r(.84, 1.08)]; });
+  const T = A.flatMap((a, i) => { const b = A[(i + 1) % m]; return [.06, .3, .52, .74, .94].map(k => [Math.max(5, Math.min(W + 25, lerp(a[0], b[0], k) + r(-3.4, 3.4))), lerp(a[1], b[1], k) + r(-3, 3)]); }), top = suave(T), n = T.length;
+  const xs = T.map(p => p[0]), x0 = Math.min(...xs), x1 = Math.max(...xs), ab = T.filter(p => p[1] > cy - H * .12).sort((a, b) => b[0] - a[0]), cuerpo = suave([[x1 - 1, ab[0][1] - 4], ...ab.map(p => [cx + (p[0] - cx) * .92 + r(-2, 2), p[1] + alto * r(.95, 1.03)]), [x0 + 1, ab[ab.length - 1][1] - 4]]);
+  x.fillStyle = gl(x, cx - W * .45, cy, cx + W * .45, cy + alto + H * .3, [0, '#F0BE4A'], [.5, '#DE9F34'], [1, '#B06A1C']); x.fill(cuerpo);
+  dentro(x, cuerpo, () => { blur(x, 6, () => { x.fillStyle = 'rgba(214,96,20,.5)'; x.fill(eli(cx, cy + H * .5 + alto, W * .5, alto * .6)); }); for (let k = 0; k < 40; k++) { x.fillStyle = k % 2 ? 'rgba(255,228,140,.5)' : 'rgba(150,84,16,.25)'; x.fill(eli(cx + r(-W / 2, W / 2), cy + r(0, H * .5 + alto), r(1, 3), r(.8, 2))); } }); linea(x, cuerpo, '#965812', 1.8);
+  x.fillStyle = gl(x, cx - W * .4, cy - H * .5, cx + W * .4, cy + H * .5, [0, '#FFEFA6'], [.5, '#FBD869'], [1, '#EBB43C']); x.fill(top);
+  dentro(x, top, () => { // la rotura: un escalón, hoyos blandos y grano de harina
+    const g = r(-.5, .5), Q = [...Array(8)].map((_, q) => { const u = q / 7 - .5; return [cx + W * u, cy + H * (g * u + .10) + r(-6, 6)]; }), s = suave(Q, 1); blur(x, 5, () => { x.save(); x.translate(2, 8); linea(x, s, 'rgba(192,120,24,.55)', 13); x.restore(); }); linea(x, suave(Q.slice(1, 7), 1), 'rgba(255,250,214,.9)', 2.6);
+    blur(x, 5, () => { for (let i = 0; i < 5; i++) { x.fillStyle = i % 2 ? 'rgba(206,136,34,.34)' : 'rgba(255,252,222,.75)'; x.fill(eli(cx + r(-W * .38, W * .38), cy + r(-H * .36, H * .3), W * r(.07, .14), H * r(.06, .12), r(-.5, .5))); } });
+    for (let k = 0; k < 70; k++) { x.fillStyle = k % 3 ? 'rgba(255,252,222,.7)' : 'rgba(200,132,34,.32)'; x.fill(eli(cx + r(-W / 2, W / 2), cy + r(-H / 2, H / 2), r(.8, 2.4), r(.7, 1.7), r(0, 3))); } blur(x, 3, () => { x.save(); x.translate(3, 4); linea(x, top, 'rgba(255,253,226,.9)', 6); x.restore(); }); });
+  linea(x, top, '#B4761E', 1.5); for (let k = 0; k < 14; k++) { const p = ab[Math.floor(r(0, ab.length - .01))]; x.fillStyle = k % 3 ? '#FFEDA8' : '#E2AC44'; x.fill(eli(p[0] + r(-4, 4), p[1] + r(-1, 7), r(1.6, 3.8), r(1.2, 2.8), r(0, 3))); }
+  brillo(x, cx - W * .18, cy - H * .24, W * .10, H * .05, -.2, .8, 1.6);
 });
-const PATS = [[41, 134, 84, 30], [42, 146, 74, 26], [43, 112, 86, 34], [44, 138, 92, 26], [45, 124, 70, 32], [46, 150, 88, 28], [47, 108, 66, 28], [48, 130, 78, 30]].map(a => patata(...a));
+const PATS = [[41, 134, 84, 30], [42, 146, 74, 26], [43, 112, 86, 34], [44, 138, 92, 26], [45, 124, 70, 32], [52, 150, 88, 28], [47, 108, 66, 28], [48, 130, 78, 30]].map(a => patata(...a));

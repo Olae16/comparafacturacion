@@ -1,0 +1,77 @@
+{
+ "key": "25010b43d075e9480e73f4770758af2e4befe1c7",
+ "tkey": "09f57a2dcf432a71513b22e0fc918d19e073f9e1",
+ "words": [
+  {
+   "w": "Casca",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "cuatro",
+   "start": 0.441,
+   "end": 0.743
+  },
+  {
+   "w": "huevos",
+   "start": 0.778,
+   "end": 1.045
+  },
+  {
+   "w": "en",
+   "start": 1.103,
+   "end": 1.149
+  },
+  {
+   "w": "la",
+   "start": 1.196,
+   "end": 1.254
+  },
+  {
+   "w": "sopa:",
+   "start": 1.312,
+   "end": 1.718
+  },
+  {
+   "w": "unos",
+   "start": 2.183,
+   "end": 2.438
+  },
+  {
+   "w": "cuatro",
+   "start": 2.519,
+   "end": 2.833
+  },
+  {
+   "w": "minutos,",
+   "start": 2.879,
+   "end": 3.587
+  },
+  {
+   "w": "hasta",
+   "start": 4.052,
+   "end": 4.319
+  },
+  {
+   "w": "que",
+   "start": 4.365,
+   "end": 4.458
+  },
+  {
+   "w": "cuaje",
+   "start": 4.505,
+   "end": 4.772
+  },
+  {
+   "w": "la",
+   "start": 4.818,
+   "end": 4.888
+  },
+  {
+   "w": "clara.",
+   "start": 4.934,
+   "end": 6.037
+  }
+ ],
+ "chars": 78
+}
