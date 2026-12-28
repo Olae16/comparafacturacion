@@ -1,0 +1,3 @@
+#!/bin/bash
+# hoja de fotogramas: hoja.sh salida.jpg t1 t2…
+cd "$(dirname "$0")/.." && bash dibujo/junta.sh && python3 dibujo/datos.py >/dev/null; o=$1; shift; IFS=,; node dibujo/ver.cjs build/data.json build/v "$*" | grep -v ms; IFS=' '; f=(); for t in "$@"; do f+=(build/v$t.png); done; montage "${f[@]}" -tile ${COL:-6}x -geometry ${ANCHO:-480}x+3+3 $o

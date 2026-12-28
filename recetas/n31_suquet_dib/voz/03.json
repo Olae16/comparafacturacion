@@ -1,0 +1,57 @@
+{
+ "key": "f516b71ade434cef35e09647a16c06eba11e7bac",
+ "tkey": "f551626b16ae62bbd33bc77d053c73dd88a704f7",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "suquet",
+   "start": 0.255,
+   "end": 0.662
+  },
+  {
+   "w": "es",
+   "start": 0.801,
+   "end": 0.929
+  },
+  {
+   "w": "un",
+   "start": 1.01,
+   "end": 1.08
+  },
+  {
+   "w": "guiso",
+   "start": 1.126,
+   "end": 1.335
+  },
+  {
+   "w": "marinero",
+   "start": 1.393,
+   "end": 1.788
+  },
+  {
+   "w": "de",
+   "start": 1.823,
+   "end": 1.881
+  },
+  {
+   "w": "la",
+   "start": 1.916,
+   "end": 1.985
+  },
+  {
+   "w": "costa",
+   "start": 2.043,
+   "end": 2.345
+  },
+  {
+   "w": "catalana.",
+   "start": 2.38,
+   "end": 3.251
+  }
+ ],
+ "chars": 52
+}

@@ -1,0 +1,9 @@
+#!/bin/bash
+# render en 4 tramos en paralelo -> build/video.mp4
+cd "$(dirname "$0")/.." && bash dibujo/junta.sh && python3 dibujo/datos.py && cat > build/tramo.cjs <<'J'
+const { chromium } = require('playwright'); const { spawn } = require('child_process'); const fs = require('fs'), path = require('path');
+(async () => { const [k, K] = process.argv.slice(2).map(Number); const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => console.error('ERR', e.message)); await p.addInitScript(`window.RECIPE=${fs.readFileSync(__dirname + '/data.json', 'utf8')};`); await p.goto('file://' + path.resolve(__dirname, '../../plantilla/engine.html')); await p.evaluate(() => document.fonts.ready);
+const n = Math.round(await p.evaluate(() => TOTAL) * 30), a = Math.floor(n * k / K), z = Math.floor(n * (k + 1) / K); const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', `${__dirname}/t${k}.mp4`], { stdio: ['pipe', 'inherit', 'inherit'] });
+for (let i = a; i < z; i++) { await p.evaluate(t => render(t), i / 30); const buf = await p.screenshot({ type: 'jpeg', quality: 95 }); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); if ((i - a) % 200 === 0) console.log(k, i - a, '/', z - a); } ff.stdin.end(); await new Promise(r => ff.on('close', r)); await b.close(); })();
+J
+K=${1:-8}; rm -f build/t?.mp4 build/l.txt; seq 0 $((K-1)) | xargs -P 4 -I{} node build/tramo.cjs {} $K; for i in $(seq 0 $((K-1))); do echo "file 't$i.mp4'" >> build/l.txt; done; ffmpeg -y -loglevel error -f concat -safe 0 -i build/l.txt -c copy build/video.mp4; ffprobe -v error -count_packets -show_entries stream=nb_read_packets,duration -of csv build/video.mp4

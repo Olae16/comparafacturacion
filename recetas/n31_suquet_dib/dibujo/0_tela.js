@@ -1,0 +1,1 @@
+const tela = box => { const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.className = 'v'; box.appendChild(c); const x = c.getContext('2d'); x.lineJoin = x.lineCap = 'round'; return x; };

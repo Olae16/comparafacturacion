@@ -1,0 +1,4 @@
+// fotogramas sueltos a PNG: node ver.cjs data.json salida_ t1,t2…
+const { chromium } = require('playwright'); const fs = require('fs'), path = require('path');
+(async () => { const [d, out, ts, ex] = process.argv.slice(2); const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => { console.error('ERR', e.message, (e.stack||'').slice(0,400)); }); await p.addInitScript(`window.RECIPE=${fs.readFileSync(d, 'utf8')};`); await p.goto('file://' + path.resolve(__dirname, '../../plantilla/engine.html')); await p.evaluate(() => document.fonts.ready); if (ex) await p.evaluate(ex);
+for (const t of ts.split(',')) { const a = Date.now(); await p.evaluate(t => render(t), +t); await p.screenshot({ path: `${out}${t}.png` }); console.log(t, Date.now() - a, 'ms'); } await b.close(); })();
