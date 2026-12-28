@@ -1,0 +1,21 @@
+/* Potaje (n04, variación 4 «pregunta de gancho» + guardar) — estilo «granate»: vino tinto con loza crema y esmalte turquesa, que separan el naranja del
+   caldo y el verde. Títulos en Fraunces crema, cursivas en ámbar, cifras en Inter 800. Imágenes: canvas (custom.js). */
+.PO{background:#74152A;color:#FFF8EC;--acc:#FFC95E}
+.PO #snow{display:none}
+.PO .badge{display:inline-block;background:#FFC95E;color:#3A0A16;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,20,32,.35)}
+.PO .badge.no{background:#D43D22;color:#FFF8EC}
+.PO .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EC;text-shadow:0 4px 22px rgba(40,0,10,.7)}
+.PO .title em{font-style:italic;font-weight:700;color:#FFC95E}
+.PO .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:rgba(48,6,16,.88);border:2px solid rgba(255,198,90,.75);font:600 38px Inter;color:#FFF8EC;white-space:nowrap}
+.PO #progress{display:none}
+.PO #subs span.box{background:rgba(42,5,14,.93);color:#FFF8EC}.PO #subs b.on{color:#FFC95E}
+.PO .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#3A0A16;background:#FFF8EC;padding:9px 18px;border-radius:999px}
+.PO .title.hk{font-size:97px;line-height:1.0}
+.PO .sub.hk{font:800 42px Inter;color:#3A0A16}
+.PO .sub.hk span{display:inline-block;background:#FFC95E;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(0,16,26,.45)}
+.PO .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-3px}
+.PO .title .n{font-size:.92em}
+.PO .chip .n{letter-spacing:-1px}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.PO .badge .n{letter-spacing:0;font-size:36px}
+.PO .badge:has(.err){background:#D43D22;color:#FFF8EC}

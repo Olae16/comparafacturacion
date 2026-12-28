@@ -1,0 +1,82 @@
+{
+ "key": "37f0e073ebbbe769cbdbab3b94f771357a256385",
+ "tkey": "39b384d356d2ace2dcdb4662a8ee69bc3b454c2c",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "error:",
+   "start": 0.221,
+   "end": 0.65
+  },
+  {
+   "w": "falta",
+   "start": 1.057,
+   "end": 1.335
+  },
+  {
+   "w": "caldo",
+   "start": 1.382,
+   "end": 1.66
+  },
+  {
+   "w": "a",
+   "start": 1.718,
+   "end": 1.741
+  },
+  {
+   "w": "media",
+   "start": 1.788,
+   "end": 2.043
+  },
+  {
+   "w": "cocción,",
+   "start": 2.09,
+   "end": 2.543
+  },
+  {
+   "w": "y",
+   "start": 2.647,
+   "end": 2.717
+  },
+  {
+   "w": "echas",
+   "start": 2.786,
+   "end": 2.984
+  },
+  {
+   "w": "un",
+   "start": 3.053,
+   "end": 3.111
+  },
+  {
+   "w": "chorro",
+   "start": 3.158,
+   "end": 3.425
+  },
+  {
+   "w": "de",
+   "start": 3.483,
+   "end": 3.541
+  },
+  {
+   "w": "agua",
+   "start": 3.599,
+   "end": 3.762
+  },
+  {
+   "w": "del",
+   "start": 3.796,
+   "end": 3.901
+  },
+  {
+   "w": "grifo.",
+   "start": 3.936,
+   "end": 4.644
+  }
+ ],
+ "chars": 75
+}

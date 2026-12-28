@@ -1,0 +1,107 @@
+{
+ "key": "0ca5c587b4e546388991211baba374959594ba5b",
+ "tkey": "29fa82c0def076054da0fea8d999a9232c0faa79",
+ "words": [
+  {
+   "w": "Potaje",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "de",
+   "start": 0.464,
+   "end": 0.522
+  },
+  {
+   "w": "garbanzos",
+   "start": 0.569,
+   "end": 0.987
+  },
+  {
+   "w": "con",
+   "start": 1.045,
+   "end": 1.149
+  },
+  {
+   "w": "bacalao",
+   "start": 1.196,
+   "end": 1.591
+  },
+  {
+   "w": "y",
+   "start": 1.649,
+   "end": 1.672
+  },
+  {
+   "w": "espinacas:",
+   "start": 1.707,
+   "end": 2.368
+  },
+  {
+   "w": "tiernos,",
+   "start": 2.624,
+   "end": 3.158
+  },
+  {
+   "w": "y",
+   "start": 3.239,
+   "end": 3.297
+  },
+  {
+   "w": "con",
+   "start": 3.379,
+   "end": 3.506
+  },
+  {
+   "w": "caldo",
+   "start": 3.564,
+   "end": 3.808
+  },
+  {
+   "w": "para",
+   "start": 3.855,
+   "end": 4.005
+  },
+  {
+   "w": "mojar",
+   "start": 4.04,
+   "end": 4.284
+  },
+  {
+   "w": "pan.",
+   "start": 4.342,
+   "end": 4.667
+  },
+  {
+   "w": "Guárdalo",
+   "start": 5.016,
+   "end": 5.445
+  },
+  {
+   "w": "para",
+   "start": 5.48,
+   "end": 5.631
+  },
+  {
+   "w": "un",
+   "start": 5.666,
+   "end": 5.712
+  },
+  {
+   "w": "día",
+   "start": 5.77,
+   "end": 5.921
+  },
+  {
+   "w": "de",
+   "start": 5.968,
+   "end": 6.026
+  },
+  {
+   "w": "cuchara.",
+   "start": 6.072,
+   "end": 7.059
+  }
+ ],
+ "chars": 114
+}

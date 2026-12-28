@@ -1,0 +1,509 @@
+{
+ "slug": "n04_potaje",
+ "extra": true,
+ "name": "Potaje de garbanzos con bacalao y espinacas",
+ "theme": "PO",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 100,
+  "timbre": "marimba",
+  "bells": 0.1,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "¿Por qué se te quedan<br>*duros los garbanzos?*",
+   "sub": "potaje con bacalao y espinacas",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "gain": 0.18,
+     "t": 0,
+     "dur": 3
+    },
+    {
+     "type": "clink",
+     "gain": 0.2,
+     "t": 0.1
+    },
+    {
+     "type": "whoosh",
+     "gain": 0.3,
+     "t": 1.25
+    }
+   ],
+   "vo": "¿Por qué se te quedan duros los garbanzos? En este potaje salen tiernos, y la clave está en el agua."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<i class='err'></i>El error",
+   "title": "Un chorro de agua<br>*del grifo*",
+   "titleSize": 96,
+   "illus": {
+    "type": "error"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0,
+     "gain": 0.2,
+     "durFrac": 0.5
+    },
+    {
+     "type": "pour",
+     "at": 0.55,
+     "gain": 0.3,
+     "durFrac": 0.35
+    }
+   ],
+   "vo": "El error: falta caldo a media cocción, y echas un chorro de agua del grifo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Los garbanzos",
+   "title": "<span class='n'>8–12 h</span><br>*en remojo*",
+   "titleSize": 104,
+   "illus": {
+    "type": "remojo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.15,
+     "gain": 0.25,
+     "durFrac": 0.3
+    },
+    {
+     "type": "splash",
+     "at": 0.5,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Vamos con el potaje. Para cuatro: trescientos gramos de garbanzos secos, en remojo de ocho a doce horas.",
+   "chips": [
+    [
+     "🥣",
+     "<span class='n'>4</span>&nbsp;personas · <span class='n'>300 g</span> secos"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la cazuela",
+   "title": "Con el agua<br>*ya caliente*",
+   "titleSize": 100,
+   "illus": {
+    "type": "agua"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0,
+     "gain": 0.2,
+     "durFrac": 0.9
+    },
+    {
+     "type": "splash",
+     "at": 0.3,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Escúrrelos, y a la cazuela, con una hoja de laurel. El agua, ya caliente.",
+   "chips": [
+    [
+     "🌿",
+     "<span class='n'>1</span>&nbsp;hoja de laurel"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "En olla normal",
+   "title": "<span class='n'>90–120 min</span><br>*a fuego suave*",
+   "titleSize": 100,
+   "illus": {
+    "type": "cocer"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.05,
+     "gain": 0.2,
+     "durFrac": 0.9
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cuando hierva, baja el fuego. En olla normal, de noventa a ciento veinte minutos, hasta que estén tiernos."
+  },
+  {
+   "type": "giro",
+   "title": "Falta caldo.<br>*¿Y ahora, qué?*",
+   "illus": {
+    "type": "giro"
+   },
+   "subs": false,
+   "minDur": 2.4,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.5,
+     "t": 0
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "¿Y si a media cocción falta caldo?"
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La clave",
+   "title": "Agua, sí,<br>*pero hirviendo*",
+   "titleSize": 100,
+   "illus": {
+    "type": "clave"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "ice",
+     "at": 0.12,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "at": 0.72,
+     "gain": 0.3,
+     "durFrac": 0.22
+    },
+    {
+     "type": "boil",
+     "at": 0.75,
+     "gain": 0.25,
+     "durFrac": 0.25
+    }
+   ],
+   "vo": "El agua fría corta la cocción, y el garbanzo ya no se ablanda: por eso queda duro. Échala siempre hirviendo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Mientras, el sofrito",
+   "title": "El pimentón,<br>*fuera del fuego*",
+   "titleSize": 96,
+   "illus": {
+    "type": "sofrito"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.08,
+     "gain": 0.24,
+     "durFrac": 0.6
+    },
+    {
+     "type": "clink",
+     "at": 0.7,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Mientras, el sofrito: una cebolla y dos ajos. Aparta la sartén del fuego, y una cucharada de pimentón dulce.",
+   "chips": [
+    [
+     "🧅",
+     "<span class='n'>1</span>&nbsp;cebolla · <span class='n'>2</span>&nbsp;ajos"
+    ],
+    [
+     "🌶️",
+     "<span class='n'>1</span>&nbsp;cucharada de pimentón"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Para espesar",
+   "title": "Un majado<br>*de pan y ajo*",
+   "titleSize": 100,
+   "illus": {
+    "type": "majado"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.4,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "at": 0.6,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "at": 0.78,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Para espesar, un majado: una rebanada de pan frito y un ajo frito, al mortero.",
+   "chips": [
+    [
+     "🍞",
+     "<span class='n'>1</span>&nbsp;rebanada · <span class='n'>1</span>&nbsp;ajo"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Todo junto",
+   "title": "Y las espinacas,<br>*a puñados*",
+   "titleSize": 100,
+   "illus": {
+    "type": "juntar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.2,
+     "gain": 0.22
+    },
+    {
+     "type": "splash",
+     "at": 0.4,
+     "gain": 0.2
+    },
+    {
+     "type": "boil",
+     "at": 0.3,
+     "gain": 0.18,
+     "durFrac": 0.6
+    }
+   ],
+   "vo": "Todo a la cazuela: el sofrito, el majado, y doscientos cincuenta gramos de espinacas.",
+   "chips": [
+    [
+     "🥬",
+     "<span class='n'>250 g</span> de espinacas"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al final",
+   "title": "El bacalao,<br>*<span class='n'>5 min</span>*",
+   "titleSize": 104,
+   "illus": {
+    "type": "bacalao"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.35,
+     "gain": 0.22
+    },
+    {
+     "type": "splash",
+     "at": 0.48,
+     "gain": 0.2
+    },
+    {
+     "type": "boil",
+     "at": 0.3,
+     "gain": 0.18,
+     "durFrac": 0.65
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "El bacalao, ya desalado, va al final: trescientos gramos, en tacos grandes. Cinco minutos a fuego bajo.",
+   "chips": [
+    [
+     "🐟",
+     "<span class='n'>300 g</span> ya desalado"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Sin cuchara",
+   "title": "Mueve la cazuela<br>*por las asas*",
+   "titleSize": 96,
+   "illus": {
+    "type": "mover"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "whoosh",
+     "at": 0.45,
+     "gain": 0.2
+    },
+    {
+     "type": "clink",
+     "at": 0.7,
+     "gain": 0.22
+    }
+   ],
+   "vo": "No lo remuevas: mueve la cazuela por las asas. Así llega entero, y se abre en lascas."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Antes de servir",
+   "title": "Sal, y huevo<br>*cocido*",
+   "titleSize": 100,
+   "illus": {
+    "type": "huevo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.65,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Prueba de sal, y por encima, dos huevos cocidos.",
+   "chips": [
+    [
+     "🥚",
+     "<span class='n'>2</span>&nbsp;huevos cocidos"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "cierre",
+   "title": "Potaje, y los<br>*garbanzos, tiernos*",
+   "chip": [
+    "🔖",
+    "Guárdalo para un día de cuchara"
+   ],
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "gain": 0.15,
+     "t": 0,
+     "dur": 3
+    },
+    {
+     "type": "ding",
+     "at": 0.62,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Potaje de garbanzos con bacalao y espinacas: tiernos, y con caldo para mojar pan. Guárdalo para un día de cuchara."
+  }
+ ]
+}

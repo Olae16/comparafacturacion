@@ -1,0 +1,92 @@
+{
+ "key": "15b341ec607f00ba15f0d23f006a2693a94d1a20",
+ "tkey": "6b7590750e103b04b39eb856f25f3acd95932b91",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "bacalao,",
+   "start": 0.186,
+   "end": 0.639
+  },
+  {
+   "w": "ya",
+   "start": 0.673,
+   "end": 0.778
+  },
+  {
+   "w": "desalado,",
+   "start": 0.824,
+   "end": 1.416
+  },
+  {
+   "w": "va",
+   "start": 1.451,
+   "end": 1.533
+  },
+  {
+   "w": "al",
+   "start": 1.567,
+   "end": 1.625
+  },
+  {
+   "w": "final:",
+   "start": 1.672,
+   "end": 2.09
+  },
+  {
+   "w": "trescientos",
+   "start": 2.438,
+   "end": 2.984
+  },
+  {
+   "w": "gramos,",
+   "start": 3.019,
+   "end": 3.518
+  },
+  {
+   "w": "en",
+   "start": 3.576,
+   "end": 3.704
+  },
+  {
+   "w": "tacos",
+   "start": 3.762,
+   "end": 3.994
+  },
+  {
+   "w": "grandes.",
+   "start": 4.029,
+   "end": 4.563
+  },
+  {
+   "w": "Cinco",
+   "start": 4.783,
+   "end": 5.05
+  },
+  {
+   "w": "minutos",
+   "start": 5.097,
+   "end": 5.468
+  },
+  {
+   "w": "a",
+   "start": 5.526,
+   "end": 5.55
+  },
+  {
+   "w": "fuego",
+   "start": 5.596,
+   "end": 5.828
+  },
+  {
+   "w": "bajo.",
+   "start": 5.875,
+   "end": 6.594
+  }
+ ],
+ "chars": 103
+}

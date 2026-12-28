@@ -1,0 +1,92 @@
+{
+ "key": "47bcfb141076737021ed7bac7e54b5e486132ba2",
+ "tkey": "c9e7d2d397ecf143ef2ca8e75ca7c40b6c44a69f",
+ "words": [
+  {
+   "w": "No",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "lo",
+   "start": 0.197,
+   "end": 0.255
+  },
+  {
+   "w": "remuevas:",
+   "start": 0.325,
+   "end": 0.952
+  },
+  {
+   "w": "mueve",
+   "start": 1.207,
+   "end": 1.463
+  },
+  {
+   "w": "la",
+   "start": 1.509,
+   "end": 1.579
+  },
+  {
+   "w": "cazuela",
+   "start": 1.625,
+   "end": 1.985
+  },
+  {
+   "w": "por",
+   "start": 2.032,
+   "end": 2.148
+  },
+  {
+   "w": "las",
+   "start": 2.194,
+   "end": 2.31
+  },
+  {
+   "w": "asas.",
+   "start": 2.368,
+   "end": 2.798
+  },
+  {
+   "w": "Así",
+   "start": 2.984,
+   "end": 3.228
+  },
+  {
+   "w": "llega",
+   "start": 3.262,
+   "end": 3.483
+  },
+  {
+   "w": "entero,",
+   "start": 3.506,
+   "end": 3.947
+  },
+  {
+   "w": "y",
+   "start": 4.029,
+   "end": 4.11
+  },
+  {
+   "w": "se",
+   "start": 4.18,
+   "end": 4.261
+  },
+  {
+   "w": "abre",
+   "start": 4.307,
+   "end": 4.493
+  },
+  {
+   "w": "en",
+   "start": 4.516,
+   "end": 4.563
+  },
+  {
+   "w": "lascas.",
+   "start": 4.621,
+   "end": 5.387
+  }
+ ],
+ "chars": 85
+}

@@ -1,0 +1,42 @@
+{
+ "key": "53fc452a3427f81fafad5b1fa5b70d47f456df81",
+ "tkey": "b4039f3331a00d0f9f88e0fc271d14e68ffb0a47",
+ "words": [
+  {
+   "w": "¿Y",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "si",
+   "start": 0.255,
+   "end": 0.325
+  },
+  {
+   "w": "a",
+   "start": 0.372,
+   "end": 0.395
+  },
+  {
+   "w": "media",
+   "start": 0.43,
+   "end": 0.639
+  },
+  {
+   "w": "cocción",
+   "start": 0.685,
+   "end": 0.975
+  },
+  {
+   "w": "falta",
+   "start": 1.022,
+   "end": 1.254
+  },
+  {
+   "w": "caldo?",
+   "start": 1.3,
+   "end": 2.043
+  }
+ ],
+ "chars": 34
+}

@@ -1,0 +1,77 @@
+{
+ "key": "4b873a2bc5433ce6dad1b78cdee52ea73a98e698",
+ "tkey": "7a0ca02ee85d82bdc04be0bbd27ffeca452388e6",
+ "words": [
+  {
+   "w": "Todo",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "a",
+   "start": 0.337,
+   "end": 0.36
+  },
+  {
+   "w": "la",
+   "start": 0.383,
+   "end": 0.453
+  },
+  {
+   "w": "cazuela:",
+   "start": 0.499,
+   "end": 1.08
+  },
+  {
+   "w": "el",
+   "start": 1.335,
+   "end": 1.44
+  },
+  {
+   "w": "sofrito,",
+   "start": 1.498,
+   "end": 2.148
+  },
+  {
+   "w": "el",
+   "start": 2.218,
+   "end": 2.345
+  },
+  {
+   "w": "majado,",
+   "start": 2.415,
+   "end": 3.146
+  },
+  {
+   "w": "y",
+   "start": 3.332,
+   "end": 3.402
+  },
+  {
+   "w": "doscientos",
+   "start": 3.46,
+   "end": 3.994
+  },
+  {
+   "w": "cincuenta",
+   "start": 4.029,
+   "end": 4.458
+  },
+  {
+   "w": "gramos",
+   "start": 4.493,
+   "end": 4.772
+  },
+  {
+   "w": "de",
+   "start": 4.818,
+   "end": 4.865
+  },
+  {
+   "w": "espinacas.",
+   "start": 4.888,
+   "end": 6.084
+  }
+ ],
+ "chars": 85
+}

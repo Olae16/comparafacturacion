@@ -1,0 +1,82 @@
+{
+ "key": "586310d3ac180120cce0e86b4e353b8bda0c90eb",
+ "tkey": "1c41eb275d7d45edcaf09cd57579da35658ff4fb",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "espesar,",
+   "start": 0.232,
+   "end": 0.836
+  },
+  {
+   "w": "un",
+   "start": 0.998,
+   "end": 1.091
+  },
+  {
+   "w": "majado:",
+   "start": 1.138,
+   "end": 1.683
+  },
+  {
+   "w": "una",
+   "start": 1.974,
+   "end": 2.148
+  },
+  {
+   "w": "rebanada",
+   "start": 2.206,
+   "end": 2.601
+  },
+  {
+   "w": "de",
+   "start": 2.647,
+   "end": 2.717
+  },
+  {
+   "w": "pan",
+   "start": 2.775,
+   "end": 2.914
+  },
+  {
+   "w": "frito",
+   "start": 2.984,
+   "end": 3.379
+  },
+  {
+   "w": "y",
+   "start": 3.564,
+   "end": 3.622
+  },
+  {
+   "w": "un",
+   "start": 3.68,
+   "end": 3.75
+  },
+  {
+   "w": "ajo",
+   "start": 3.808,
+   "end": 3.947
+  },
+  {
+   "w": "frito,",
+   "start": 4.005,
+   "end": 4.423
+  },
+  {
+   "w": "al",
+   "start": 4.505,
+   "end": 4.609
+  },
+  {
+   "w": "mortero.",
+   "start": 4.667,
+   "end": 5.619
+  }
+ ],
+ "chars": 78
+}
