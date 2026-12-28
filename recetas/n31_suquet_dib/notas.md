@@ -48,7 +48,7 @@ Lista de comprobación:
 ## Arranque
 - **Fotograma 0** (`arranque.png`; `miniatura.png`, sin textos): cazuela llena y cuchara levantando el lomo de rape abierto en lascas, con salsa de picada, patatas y perejil.
 - Acercamiento de cámara y lascas que se separan desde el primer fotograma. **Primer corte a 1,4 s**, al primer plano del lomo.
-- Diferencia media de luminancia: 17,5 (0→1), 42,8 (1→2), 46,6 (0→2), sobre 255.
+- Diferencia media de luminancia: 17,3 (0→1), 40,6 (1→2), 44,1 (0→2), sobre 255.
 
 ## Escenas
 | # | s | Pantalla | Voz |
