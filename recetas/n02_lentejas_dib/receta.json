@@ -1,0 +1,477 @@
+{
+ "slug": "n02_lentejas_dib",
+ "extra": true,
+ "name": "Lentejas de toda la vida",
+ "theme": "LE",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 0,
+  "bpm": 100,
+  "timbre": "pluck",
+  "bells": 0.1,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Caldo espeso,<br>*¿y sin harina?*",
+   "sub": "lentejas de toda la vida",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "gain": 0.18,
+     "t": 0,
+     "dur": 3
+    },
+    {
+     "type": "clink",
+     "gain": 0.2,
+     "t": 0.15
+    },
+    {
+     "type": "whoosh",
+     "gain": 0.3,
+     "t": 1.3
+    }
+   ],
+   "vo": "Este caldo no lleva harina. ¿Cómo espesa? La respuesta, en el tercer error."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<i class='err'></i>Error <span class='n'>1</span>",
+   "title": "Quemar<br>*el pimentón*",
+   "titleSize": 100,
+   "illus": {
+    "type": "error1"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "gain": 0.28,
+     "durFrac": 0.8
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Error uno: que se te queme el pimentón. Amarga todo el guiso."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Las lentejas",
+   "title": "Pardinas,<br>*sin remojo*",
+   "titleSize": 100,
+   "illus": {
+    "type": "pardina"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.15,
+     "gain": 0.25,
+     "durFrac": 0.5
+    }
+   ],
+   "vo": "Vamos con la receta. Para cuatro: trescientos gramos de lenteja pardina, que es pequeña y no pide remojo.",
+   "chips": [
+    [
+     "🥣",
+     "<span class='n'>4</span>&nbsp;personas · <span class='n'>300 g</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El sofrito",
+   "title": "Verduras,<br>*y el chorizo*",
+   "titleSize": 100,
+   "illus": {
+    "type": "sofrito"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.1,
+     "gain": 0.22,
+     "durFrac": 0.85
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Pocha una cebolla, una zanahoria, un pimiento verde y dos ajos. Después, un chorizo en rodajas.",
+   "chips": [
+    [
+     "🥕",
+     "<span class='n'>1</span> cebolla · <span class='n'>1</span> zanahoria"
+    ],
+    [
+     "🧄",
+     "<span class='n'>1</span> pimiento · <span class='n'>2</span> ajos · <span class='n'>1</span> chorizo"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Solución <span class='n'>1</span>",
+   "title": "El pimentón,<br>*fuera del fuego*",
+   "titleSize": 96,
+   "illus": {
+    "type": "pimenton"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.35,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Y ahora, el pimentón: aparta la cazuela del fuego, echa una cucharadita, y remueve.",
+   "chips": [
+    [
+     "🌶️",
+     "<span class='n'>1</span>&nbsp;cucharadita, dulce"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la cazuela",
+   "title": "Agua fría,<br>*hasta cubrir*",
+   "titleSize": 100,
+   "illus": {
+    "type": "agua"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.1,
+     "gain": 0.2
+    },
+    {
+     "type": "splash",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "at": 0.55,
+     "gain": 0.28,
+     "durFrac": 0.4
+    }
+   ],
+   "vo": "Enseguida, las lentejas, una patata en trozos, una hoja de laurel, y agua fría hasta cubrirlo todo.",
+   "chips": [
+    [
+     "🥔",
+     "<span class='n'>1</span>&nbsp;patata · <span class='n'>1</span>&nbsp;hoja de laurel"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<i class='err'></i>Error <span class='n'>2</span>",
+   "title": "Cocerlas<br>*a borbotones*",
+   "titleSize": 100,
+   "illus": {
+    "type": "error2"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0,
+     "gain": 0.42,
+     "durFrac": 0.95
+    },
+    {
+     "type": "pop",
+     "at": 0.7,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Error dos: cocerlas a borbotones. Con tanta fuerza, pierden la piel y se deshacen."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Solución <span class='n'>2</span>",
+   "title": "<span class='n'>45 min</span><br>*a fuego suave*",
+   "titleSize": 104,
+   "illus": {
+    "type": "suave"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.05,
+     "gain": 0.2,
+     "durFrac": 0.9
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cuando rompa a hervir, baja el fuego. Cuarenta y cinco minutos, con un hervor suave."
+  },
+  {
+   "type": "giro",
+   "title": "¿Y cómo espesa,<br>*si no hay harina?*",
+   "illus": {
+    "type": "giro"
+   },
+   "subs": false,
+   "minDur": 2.4,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.5,
+     "t": 0
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y ahora, lo prometido: ¿cómo espesa, si no hay harina?"
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<i class='err'></i>Error <span class='n'>3</span>",
+   "title": "Servirlas<br>*con el caldo aguado*",
+   "titleSize": 94,
+   "illus": {
+    "type": "error3"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.1,
+     "gain": 0.25,
+     "durFrac": 0.5
+    },
+    {
+     "type": "pop",
+     "at": 0.55,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Error tres: servirlas con el caldo aguado. Lo que espesa ya está en la cazuela."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Solución <span class='n'>3</span>",
+   "title": "Tritura<br>*un cazo*",
+   "titleSize": 108,
+   "illus": {
+    "type": "triturar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.15,
+     "gain": 0.22
+    },
+    {
+     "type": "sizzle",
+     "at": 0.6,
+     "gain": 0.25,
+     "durFrac": 0.35
+    }
+   ],
+   "vo": "Saca un cazo de lentejas, con su patata y su zanahoria, y tritúralo hasta que sea un puré.",
+   "chips": [
+    [
+     "🥄",
+     "lentejas, patata y zanahoria"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Solución <span class='n'>3</span>",
+   "title": "Y de vuelta<br>*a la cazuela*",
+   "titleSize": 100,
+   "illus": {
+    "type": "volver"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "at": 0.08,
+     "gain": 0.25,
+     "durFrac": 0.3
+    },
+    {
+     "type": "boil",
+     "at": 0.4,
+     "gain": 0.2,
+     "durFrac": 0.55
+    },
+    {
+     "type": "ding",
+     "at": 0.75,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Devuélvelo a la cazuela, y dale un hervor suave. El caldo engorda, y las demás lentejas siguen enteras."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Antes de servir",
+   "title": "<span class='n'>10 min</span><br>*de reposo*",
+   "titleSize": 108,
+   "illus": {
+    "type": "reposo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.35,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Ajusta de sal, tapa, y diez minutos de reposo fuera del fuego.",
+   "chips": [
+    [
+     "🍲",
+     "tapadas y fuera del fuego"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "cierre",
+   "title": "Lentejas<br>*de toda la vida*",
+   "chip": [
+    "💬",
+    "Pásaselo a quien hace las lentejas en casa"
+   ],
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "gain": 0.15,
+     "t": 0,
+     "dur": 3
+    },
+    {
+     "type": "ding",
+     "at": 0.62,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Lentejas de toda la vida: enteras, con su chorizo y su caldo espeso. Pásaselo a quien hace las lentejas en casa."
+  }
+ ]
+}

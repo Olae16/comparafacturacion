@@ -1,0 +1,32 @@
+{
+ "key": "e0a2964754db43ccf73e483ac10f0adba37a4c6e",
+ "tkey": "c6cfd1ed287cba589b14202ae80c0361a3772380",
+ "words": [
+  {
+   "w": "Bien",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "fría,",
+   "start": 0.29,
+   "end": 0.673
+  },
+  {
+   "w": "córtala",
+   "start": 0.778,
+   "end": 1.138
+  },
+  {
+   "w": "en",
+   "start": 1.161,
+   "end": 1.207
+  },
+  {
+   "w": "rectángulos.",
+   "start": 1.265,
+   "end": 2.136
+  }
+ ],
+ "chars": 34
+}

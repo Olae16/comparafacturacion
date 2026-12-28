@@ -1,0 +1,327 @@
+{
+ "slug": "n03_leche_frita_dib",
+ "extra": true,
+ "name": "Leche frita con ½ litro de leche",
+ "theme": "LF",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 100,
+  "timbre": "marimba",
+  "bells": 0.15,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Leche frita<br>*con <span class='n'>½</span> litro de leche*",
+   "sub": "costra fina, pura crema",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 0.95,
+     "gain": 0.28
+    },
+    {
+     "type": "crunch",
+     "t": 1.0,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 1.9,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 3.3,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Leche frita con medio litro de leche: costra fina por fuera y pura crema por dentro."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<span class='no'>Así no</span>",
+   "title": "Crema floja,<br>*se rompe*",
+   "titleSize": 108,
+   "illus": {
+    "type": "mal"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "splash",
+     "at": 0.35,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Si se te rompe, a la crema le faltó espesar o enfriar."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La leche",
+   "title": "Con canela<br>*y limón*",
+   "titleSize": 112,
+   "illus": {
+    "type": "infus"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "t": 1.6,
+     "dur": 1.6,
+     "gain": 0.12
+    }
+   ],
+   "vo": "Calienta la leche con canela en rama, piel de limón y setenta gramos de azúcar. Guarda un vasito en frío.",
+   "chips": [
+    [
+     "🥄",
+     "<span><span class='n'>70</span> g de azúcar</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Que espese<br>*de verdad*",
+   "titleSize": 112,
+   "illus": {
+    "type": "espesa"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "at": 0.3,
+     "dur": 1.6,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.93,
+     "gain": 0.22
+    }
+   ],
+   "vo": "En ese vasito, disuelve cincuenta gramos de maicena, échala al cazo y remueve a fuego suave hasta que espese mucho.",
+   "chips": [
+    [
+     "🌽",
+     "<span><span class='n'>50</span> g de maicena</span>"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la nevera",
+   "title": "Mínimo <span class='n'>4</span> horas<br>*de frío*",
+   "titleSize": 104,
+   "illus": {
+    "type": "frio"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.9,
+     "gain": 0.3
+    }
+   ],
+   "vo": "A una fuente, tapada, y a la nevera: cuatro horas como mínimo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El corte",
+   "title": "En rectángulos",
+   "titleSize": 112,
+   "illus": {
+    "type": "corta"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "at": 0.25,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "at": 0.5,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "at": 0.75,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Bien fría, córtala en rectángulos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El rebozado",
+   "title": "Harina<br>*y huevo*",
+   "titleSize": 112,
+   "illus": {
+    "type": "reb"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.25,
+     "gain": 0.25
+    },
+    {
+     "type": "splash",
+     "at": 0.72,
+     "gain": 0.18
+    }
+   ],
+   "vo": "Pásalos por harina y por huevo batido."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la sartén",
+   "title": "Hasta que<br>*se doren*",
+   "titleSize": 112,
+   "illus": {
+    "type": "sarten"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.05,
+     "durFrac": 0.95,
+     "gain": 0.24
+    }
+   ],
+   "vo": "Fríelos en aceite caliente hasta que se doren por los dos lados."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Aún calientes",
+   "title": "Azúcar<br>*y canela*",
+   "titleSize": 112,
+   "illus": {
+    "type": "azucar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Y, aún calientes, azúcar y canela por encima."
+  },
+  {
+   "type": "cierre",
+   "title": "Mira cómo<br>*tiembla*",
+   "sub": "Síguenos: la de mañana,<br>un potaje de cuchara",
+   "subs": false,
+   "illus": {
+    "type": "cierre"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "clink",
+     "at": 0.45,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Mira cómo tiembla por dentro. Síguenos: la de mañana, un potaje de cuchara."
+  }
+ ]
+}

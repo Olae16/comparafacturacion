@@ -1,0 +1,87 @@
+{
+ "key": "38c999003a3aaeb3bc0b079117ce3a7b817c038a",
+ "tkey": "8fdcc5241928a6f10de5cf15cbf266e8e2917c3e",
+ "words": [
+  {
+   "w": "Leche",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "frita",
+   "start": 0.348,
+   "end": 0.627
+  },
+  {
+   "w": "con",
+   "start": 0.673,
+   "end": 0.778
+  },
+  {
+   "w": "medio",
+   "start": 0.813,
+   "end": 1.033
+  },
+  {
+   "w": "litro",
+   "start": 1.068,
+   "end": 1.3
+  },
+  {
+   "w": "de",
+   "start": 1.347,
+   "end": 1.405
+  },
+  {
+   "w": "leche:",
+   "start": 1.44,
+   "end": 1.904
+  },
+  {
+   "w": "costra",
+   "start": 2.159,
+   "end": 2.543
+  },
+  {
+   "w": "fina",
+   "start": 2.589,
+   "end": 2.833
+  },
+  {
+   "w": "por",
+   "start": 2.879,
+   "end": 3.019
+  },
+  {
+   "w": "fuera",
+   "start": 3.077,
+   "end": 3.437
+  },
+  {
+   "w": "y",
+   "start": 3.576,
+   "end": 3.657
+  },
+  {
+   "w": "pura",
+   "start": 3.773,
+   "end": 4.029
+  },
+  {
+   "w": "crema",
+   "start": 4.075,
+   "end": 4.342
+  },
+  {
+   "w": "por",
+   "start": 4.389,
+   "end": 4.516
+  },
+  {
+   "w": "dentro.",
+   "start": 4.574,
+   "end": 5.573
+  }
+ ],
+ "chars": 84
+}

@@ -1,0 +1,92 @@
+{
+ "key": "a6b010ad28215984bfe5a03c38126829d282f982",
+ "tkey": "af8ee0ce4842635324aec4926873fdfd33f8141e",
+ "words": [
+  {
+   "w": "Enseguida,",
+   "start": 0.0,
+   "end": 0.801
+  },
+  {
+   "w": "las",
+   "start": 1.091,
+   "end": 1.242
+  },
+  {
+   "w": "lentejas,",
+   "start": 1.312,
+   "end": 2.043
+  },
+  {
+   "w": "una",
+   "start": 2.206,
+   "end": 2.415
+  },
+  {
+   "w": "patata",
+   "start": 2.473,
+   "end": 2.833
+  },
+  {
+   "w": "en",
+   "start": 2.856,
+   "end": 2.902
+  },
+  {
+   "w": "trozos,",
+   "start": 2.961,
+   "end": 3.587
+  },
+  {
+   "w": "una",
+   "start": 3.75,
+   "end": 3.994
+  },
+  {
+   "w": "hoja",
+   "start": 4.04,
+   "end": 4.249
+  },
+  {
+   "w": "de",
+   "start": 4.296,
+   "end": 4.354
+  },
+  {
+   "w": "laurel,",
+   "start": 4.4,
+   "end": 4.957
+  },
+  {
+   "w": "y",
+   "start": 5.213,
+   "end": 5.317
+  },
+  {
+   "w": "agua",
+   "start": 5.433,
+   "end": 5.642
+  },
+  {
+   "w": "fría",
+   "start": 5.7,
+   "end": 5.991
+  },
+  {
+   "w": "hasta",
+   "start": 6.06,
+   "end": 6.339
+  },
+  {
+   "w": "cubrirlo",
+   "start": 6.397,
+   "end": 6.803
+  },
+  {
+   "w": "todo.",
+   "start": 6.85,
+   "end": 7.848
+  }
+ ],
+ "chars": 99
+}
