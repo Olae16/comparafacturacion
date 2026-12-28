@@ -1,0 +1,72 @@
+{
+ "key": "3e25ee316b5ec741327aee16b697264ccba6cc16",
+ "tkey": "f8f94e8d088611129873d6fe0b868d8fe598ed7b",
+ "words": [
+  {
+   "w": "Queso",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "w": "rallado",
+   "start": 0.395,
+   "end": 0.766
+  },
+  {
+   "w": "y",
+   "start": 0.824,
+   "end": 0.848
+  },
+  {
+   "w": "al",
+   "start": 0.882,
+   "end": 0.964
+  },
+  {
+   "w": "horno:",
+   "start": 1.01,
+   "end": 1.509
+  },
+  {
+   "w": "doscientos",
+   "start": 1.672,
+   "end": 2.218
+  },
+  {
+   "w": "grados,",
+   "start": 2.252,
+   "end": 2.786
+  },
+  {
+   "w": "veinte",
+   "start": 2.972,
+   "end": 3.274
+  },
+  {
+   "w": "minutos,",
+   "start": 3.32,
+   "end": 3.889
+  },
+  {
+   "w": "hasta",
+   "start": 3.913,
+   "end": 4.133
+  },
+  {
+   "w": "que",
+   "start": 4.18,
+   "end": 4.249
+  },
+  {
+   "w": "se",
+   "start": 4.284,
+   "end": 4.365
+  },
+  {
+   "w": "dore.",
+   "start": 4.423,
+   "end": 5.108
+  }
+ ],
+ "chars": 79
+}
