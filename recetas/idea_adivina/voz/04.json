@@ -1,0 +1,37 @@
+{
+ "key": "3122ab0bfaf70dd646f221d8a2111ba7316e9ff4",
+ "tkey": "2852b65d1b60d861f86c350382e0ef957bc75f8c",
+ "words": [
+  {
+   "w": "¿Natillas?",
+   "start": 0.0,
+   "end": 0.917
+  },
+  {
+   "w": "¿Flan?",
+   "start": 0.952,
+   "end": 1.591
+  },
+  {
+   "w": "Aún",
+   "start": 1.997,
+   "end": 2.252
+  },
+  {
+   "w": "no",
+   "start": 2.276,
+   "end": 2.334
+  },
+  {
+   "w": "lo",
+   "start": 2.38,
+   "end": 2.45
+  },
+  {
+   "w": "digas.",
+   "start": 2.485,
+   "end": 3.251
+  }
+ ],
+ "chars": 34
+}

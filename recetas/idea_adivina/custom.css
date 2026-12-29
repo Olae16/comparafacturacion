@@ -1,0 +1,14 @@
+/* Adivina el plato (idea I7) — verde botella: ni barro, ni caramelo, ni amarillo de fondo, para no adelantar la solución.
+   Títulos en Fraunces crema, contador en Inter 800 siempre en y = 236. Sin distintivo (es una prueba). */
+.AD{background:#0D453E;color:#FFF7E8;--acc:#FFCF5C}
+.AD #snow,.AD #progress{display:none}
+.AD .title{font:800 128px/1.0 Fraunces;letter-spacing:-1.5px;color:#FFF7E8;text-shadow:0 5px 26px rgba(2,22,20,.65)}
+.AD .title em{font-style:italic;font-weight:700;color:#FFCF5C}
+.AD #subs span.box{background:rgba(3,30,27,.94);color:#FFF7E8}.AD #subs b.on{color:#FFCF5C}
+.cont{position:absolute;left:0;right:0;top:230px;text-align:center;z-index:5}
+.cont>div{display:inline-flex;align-items:center;gap:22px;background:#FFF7E8;color:#0B3A34;border-radius:999px;padding:13px 32px;font:700 36px/1 Inter;box-shadow:0 8px 26px rgba(2,22,20,.4)}
+.cont b{font-weight:800;font-size:44px}
+.cont .pt{display:inline-flex;gap:11px}.cont i{width:20px;height:20px;border-radius:50%;background:#BFD0C8}
+.cont i.on{background:#D9482B}
+.cont.sol>div{background:#FFCF5C}.cont.sol i.on{background:#0B3A34}
+.AD .scene{opacity:1!important}

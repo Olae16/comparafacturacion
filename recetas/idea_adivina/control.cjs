@@ -1,0 +1,3 @@
+// miniatura: fotograma 0 sin rótulos (node control.cjs)
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
+(async () => { const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1080, height: 1920 } }); await pg.addInitScript(`window.RECIPE = ${fs.readFileSync(__dirname + '/build/data.json', 'utf8')};`); await pg.goto('file://' + path.join(__dirname, '../plantilla/engine.html')); await pg.evaluate(() => document.fonts.ready); await pg.addStyleTag({ content: '.title,.cont,#subs{visibility:hidden!important}' }); await pg.evaluate(() => render(0)); await pg.screenshot({ path: __dirname + '/miniatura.png' }); await b.close(); })();

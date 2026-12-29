@@ -1,0 +1,57 @@
+{
+ "key": "a497e1d3b92bb97d73a8d4a4b4aa4d6371601db3",
+ "tkey": "34650a7a998f61495febc3a04eaa011e874f8f2f",
+ "words": [
+  {
+   "w": "Seis",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "w": "pistas.",
+   "start": 0.348,
+   "end": 0.917
+  },
+  {
+   "w": "¿A",
+   "start": 0.964,
+   "end": 1.184
+  },
+  {
+   "w": "la",
+   "start": 1.242,
+   "end": 1.3
+  },
+  {
+   "w": "cuántas",
+   "start": 1.347,
+   "end": 1.66
+  },
+  {
+   "w": "lo",
+   "start": 1.707,
+   "end": 1.788
+  },
+  {
+   "w": "sacas?",
+   "start": 1.834,
+   "end": 2.299
+  },
+  {
+   "w": "Pista",
+   "start": 2.705,
+   "end": 3.019
+  },
+  {
+   "w": "uno:",
+   "start": 3.088,
+   "end": 3.448
+  },
+  {
+   "w": "leche.",
+   "start": 3.669,
+   "end": 4.319
+  }
+ ],
+ "chars": 54
+}

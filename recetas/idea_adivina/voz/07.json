@@ -1,0 +1,62 @@
+{
+ "key": "e438aefaf48703c5733cd3863dbfe757ba8c30b6",
+ "tkey": "13beccba85d3202a6b3d596f87e06bbf2f315e3e",
+ "words": [
+  {
+   "w": "¿Ya",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "lo",
+   "start": 0.221,
+   "end": 0.29
+  },
+  {
+   "w": "tienes?",
+   "start": 0.337,
+   "end": 0.824
+  },
+  {
+   "w": "La",
+   "start": 1.08,
+   "end": 1.219
+  },
+  {
+   "w": "seis",
+   "start": 1.265,
+   "end": 1.463
+  },
+  {
+   "w": "lo",
+   "start": 1.521,
+   "end": 1.602
+  },
+  {
+   "w": "decide:",
+   "start": 1.649,
+   "end": 2.09
+  },
+  {
+   "w": "más",
+   "start": 2.148,
+   "end": 2.334
+  },
+  {
+   "w": "azúcar,",
+   "start": 2.392,
+   "end": 2.844
+  },
+  {
+   "w": "quemándose",
+   "start": 2.879,
+   "end": 3.367
+  },
+  {
+   "w": "encima.",
+   "start": 3.39,
+   "end": 4.04
+  }
+ ],
+ "chars": 64
+}

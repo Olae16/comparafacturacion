@@ -1,0 +1,8 @@
+// sin rótulos: node control/hacer_platos.cjs <expresión JS que pinta en x> <salida> [escala]
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path');
+(async () => { const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1080, height: 1920 } }); pg.on('pageerror', e => console.error(e.stack)); pg.on('console', m => console.log(m.text()));
+  const J = path.join(__dirname, '../src'), src = fs.readdirSync(J).filter(f => /^[abc]_/.test(f)).sort().map(f => fs.readFileSync(J + '/' + f, 'utf8')).join('\n');
+  const eng = 'const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));const lerp=(a,b,t)=>a+(b-a)*t;const eOut=t=>1-Math.pow(1-t,3);const eInOut=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;const eBack=t=>1+2.5*Math.pow(t-1,3)+1.5*Math.pow(t-1,2);const p=(t,a,d)=>clamp((t-a)/d);const hexMix=(a,b,t)=>{const pa=[1,3,5].map(i=>parseInt(a.substr(i,2),16)),pb=[1,3,5].map(i=>parseInt(b.substr(i,2),16));return "#"+pa.map((v,i)=>Math.round(lerp(v,pb[i],t)).toString(16).padStart(2,"0")).join("")};';
+  await pg.setContent('<style>*{margin:0}</style><body></body>');
+  for (let i = 2; i < process.argv.length; i += 2) { const t0 = Date.now(); await pg.evaluate(async c => { document.body.innerHTML = ''; await new Promise(r => { const s = document.createElement('script'); s.textContent = c; document.head.appendChild(s); r(); }); }, `{${eng}\n${src}\nconst x=cv();document.body.appendChild(x.canvas);const t=.4;x.fillStyle=RG(x,540,960,1100,[[0,'#1F7F70'],[.5,'#0F5149'],[1,'#062A27']]);x.fillRect(0,0,1080,1920);${process.argv[i]}}`); await pg.screenshot({ path: process.argv[i + 1] }); console.log(process.argv[i + 1], Date.now() - t0); }
+  await b.close(); })();

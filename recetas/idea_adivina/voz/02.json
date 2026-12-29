@@ -1,0 +1,37 @@
+{
+ "key": "3bb283a34468fbb89c2c315ea0d2572691537236",
+ "tkey": "ae050c0a3a6ac45f049aa2b597a2dc11e3f65567",
+ "words": [
+  {
+   "w": "Pista",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "w": "dos:",
+   "start": 0.395,
+   "end": 0.755
+  },
+  {
+   "w": "yemas,",
+   "start": 1.01,
+   "end": 1.579
+  },
+  {
+   "w": "solo",
+   "start": 1.718,
+   "end": 1.962
+  },
+  {
+   "w": "las",
+   "start": 2.009,
+   "end": 2.125
+  },
+  {
+   "w": "yemas.",
+   "start": 2.171,
+   "end": 2.926
+  }
+ ],
+ "chars": 33
+}

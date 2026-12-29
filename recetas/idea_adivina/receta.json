@@ -1,0 +1,224 @@
+{
+ "slug": "idea_adivina",
+ "extra": true,
+ "name": "Adivina el plato",
+ "theme": "AD",
+ "timing": {
+  "lead": 0.08,
+  "tail": 0.14,
+  "hookLead": 0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.08
+  }
+ },
+ "music": {
+  "transpose": 3,
+  "bpm": 112,
+  "timbre": "pluck",
+  "bells": 0.05,
+  "pad": 0.4,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Pista 1 de 6",
+   "title": "Adivina *el plato*",
+   "illus": {
+    "type": "leche"
+   },
+   "vo": "Seis pistas. ¿A la cuántas lo sacas? Pista uno: leche.",
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0,
+     "dur": 1.95,
+     "gain": 0.28
+    },
+    {
+     "type": "splash",
+     "t": 2.25,
+     "gain": 0.22
+    },
+    {
+     "type": "splash",
+     "t": 3.09,
+     "gain": 0.22
+    },
+    {
+     "type": "splash",
+     "t": 3.93,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "type": "pista",
+   "badge": "Pista 2 de 6",
+   "title": "Yemas",
+   "illus": {
+    "type": "yemas"
+   },
+   "vo": "Pista dos: yemas, solo las yemas.",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.75,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "type": "pista",
+   "badge": "Pista 3 de 6",
+   "title": "Azúcar",
+   "illus": {
+    "type": "azucar"
+   },
+   "vo": "Pista tres: azúcar.",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.1,
+     "dur": 1.6,
+     "gain": 0.15
+    }
+   ]
+  },
+  {
+   "type": "duda",
+   "badge": "Pista 3 de 6",
+   "title": "¿Natillas?<br>*¿Flan?*",
+   "illus": {
+    "type": "duda"
+   },
+   "vo": "¿Natillas? ¿Flan? Aún no lo digas.",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.1,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.9,
+     "gain": 0.3
+    }
+   ]
+  },
+  {
+   "type": "pista",
+   "badge": "Pista 4 de 6",
+   "title": "Piel de limón<br>*y canela*",
+   "illus": {
+    "type": "limon"
+   },
+   "vo": "Pista cuatro: piel de limón y canela en rama.",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "t": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "at": 0.7,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "type": "pista",
+   "badge": "Pista 5 de 6",
+   "title": "Maicena",
+   "illus": {
+    "type": "maicena"
+   },
+   "vo": "Pista cinco: maicena, para espesar.",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "dur": 1.5,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "type": "ultima",
+   "badge": "Pista 6 de 6",
+   "title": "Más azúcar,<br>*quemado encima*",
+   "illus": {
+    "type": "quema"
+   },
+   "vo": "¿Ya lo tienes? La seis lo decide: más azúcar, quemándose encima.",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "durFrac": 0.97,
+     "gain": 0.3
+    }
+   ],
+   "minDur": 5.5
+  },
+  {
+   "type": "solucion",
+   "badge": "Solución",
+   "title": "Crema catalana",
+   "illus": {
+    "type": "crema"
+   },
+   "vo": "¡Crema catalana! Se rompe el caramelo, y debajo está la crema, suave, con su limón y su canela.",
+   "sfx": [
+    {
+     "type": "ding",
+     "t": 0.02,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "t": 1.43,
+     "gain": 0.5
+    }
+   ]
+  }
+ ]
+}

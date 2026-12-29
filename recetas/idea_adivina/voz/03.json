@@ -1,0 +1,22 @@
+{
+ "key": "95aaf8e0e18385daa6ae6096b9696c7dcafca169",
+ "tkey": "a20290b48baf61be418d74f803000a2a337db628",
+ "words": [
+  {
+   "w": "Pista",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "w": "tres:",
+   "start": 0.383,
+   "end": 0.801
+  },
+  {
+   "w": "azúcar.",
+   "start": 0.998,
+   "end": 1.997
+  }
+ ],
+ "chars": 19
+}
