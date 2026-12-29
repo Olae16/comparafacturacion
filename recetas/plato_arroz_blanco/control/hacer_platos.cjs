@@ -1,0 +1,4 @@
+// miniatura (fotograma 0 sin texto) y las dos propuestas del plato (a = cuchara, b = tenedor): node hacer_platos.cjs
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), H = path.join(__dirname, '..');
+(async () => { const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1080, height: 1920 } }); await pg.addInitScript(`window.RECIPE = ${fs.readFileSync(H + '/build/data.json', 'utf8')};`); await pg.goto('file://' + path.join(H, '../plantilla/engine.html'));
+  await pg.addStyleTag({ content: '.title,.sub,#subs{visibility:hidden!important}' }); await pg.evaluate(() => render(0)); await pg.screenshot({ path: H + '/miniatura.png' }); await pg.screenshot({ path: H + '/control/plato_a.png' }); await pg.evaluate(() => render(2.3)); await pg.screenshot({ path: H + '/control/plato_b.png' }); await b.close(); })();

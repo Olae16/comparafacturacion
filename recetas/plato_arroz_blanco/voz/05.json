@@ -1,0 +1,57 @@
+{
+ "key": "8be2a663f471d3fa87ed24c67d6c68aeaf545968",
+ "tkey": "1242aa4d6af487b1ede874505d8bff82b26dcc4b",
+ "words": [
+  {
+   "w": "Cuatrocientos",
+   "start": 0.0,
+   "end": 0.697
+  },
+  {
+   "w": "mililitros",
+   "start": 0.755,
+   "end": 1.242
+  },
+  {
+   "w": "de",
+   "start": 1.289,
+   "end": 1.347
+  },
+  {
+   "w": "agua,",
+   "start": 1.416,
+   "end": 1.811
+  },
+  {
+   "w": "sal",
+   "start": 1.95,
+   "end": 2.252
+  },
+  {
+   "w": "y",
+   "start": 2.415,
+   "end": 2.473
+  },
+  {
+   "w": "una",
+   "start": 2.531,
+   "end": 2.694
+  },
+  {
+   "w": "hoja",
+   "start": 2.74,
+   "end": 2.926
+  },
+  {
+   "w": "de",
+   "start": 2.972,
+   "end": 3.019
+  },
+  {
+   "w": "laurel.",
+   "start": 3.065,
+   "end": 4.087
+  }
+ ],
+ "chars": 59
+}

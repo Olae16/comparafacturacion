@@ -1,0 +1,67 @@
+{
+ "key": "3f0af4c59e7dc36497c563081b4584ddb578d5d1",
+ "tkey": "e6165a7fbbd11188ec0bdc103d920232d3da90c0",
+ "words": [
+  {
+   "w": "Arroz",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "blanco",
+   "start": 0.325,
+   "end": 0.639
+  },
+  {
+   "w": "suelto,",
+   "start": 0.685,
+   "end": 1.126
+  },
+  {
+   "w": "sin",
+   "start": 1.196,
+   "end": 1.37
+  },
+  {
+   "w": "que",
+   "start": 1.405,
+   "end": 1.474
+  },
+  {
+   "w": "se",
+   "start": 1.521,
+   "end": 1.602
+  },
+  {
+   "w": "pegue.",
+   "start": 1.649,
+   "end": 2.032
+  },
+  {
+   "w": "En",
+   "start": 2.438,
+   "end": 2.566
+  },
+  {
+   "w": "cazuela",
+   "start": 2.612,
+   "end": 3.042
+  },
+  {
+   "w": "y",
+   "start": 3.158,
+   "end": 3.239
+  },
+  {
+   "w": "sin",
+   "start": 3.297,
+   "end": 3.425
+  },
+  {
+   "w": "aparatos.",
+   "start": 3.471,
+   "end": 4.505
+  }
+ ],
+ "chars": 65
+}

@@ -1,0 +1,281 @@
+{
+ "slug": "plato_arroz_blanco",
+ "extra": true,
+ "name": "Arroz blanco suelto",
+ "theme": "AB",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.14,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -2,
+  "bpm": 100,
+  "timbre": "pluck",
+  "bells": 0,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "Arroz blanco<br>*suelto*",
+   "sub": "sin que se pegue",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "t": 0.05,
+     "gain": 0.22
+    },
+    {
+     "type": "whoosh",
+     "t": 1.3,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 1.45,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Arroz blanco suelto, sin que se pegue. En cazuela y sin aparatos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El arroz",
+   "title": "<span class='n'>200</span> g de basmati,<br>*de grano largo*",
+   "titleSize": 88,
+   "illus": {
+    "type": "arroz"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "t": 0.3,
+     "gain": 0.18
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Doscientos gramos de arroz basmati, de grano largo, que queda más suelto."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Lávalo",
+   "title": "Hasta que el agua<br>*salga clara*",
+   "titleSize": 92,
+   "illus": {
+    "type": "lavar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.1,
+     "gain": 0.24,
+     "dur": 3.2
+    }
+   ],
+   "vo": "Lávalo hasta que el agua salga clara: así se va el almidón que lo pega."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la cazuela",
+   "title": "Dora el ajo<br>*y rehoga el arroz*",
+   "titleSize": 92,
+   "illus": {
+    "type": "ajo"
+   },
+   "etq": [
+    "<span class='n'>2</span> dientes de ajo",
+    "<span class='n'>1</span> minuto"
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "gain": 0.26,
+     "dur": 4.6
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.25
+    }
+   ],
+   "vo": "En la cazuela, aceite y dos dientes de ajo. Cuando se doren, el arroz bien escurrido, un minuto."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El agua",
+   "title": "<span class='n'>400</span> ml<br>*sal y laurel*",
+   "titleSize": 104,
+   "illus": {
+    "type": "agua"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.1,
+     "gain": 0.28,
+     "dur": 2.0
+    },
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cuatrocientos mililitros de agua, sal y una hoja de laurel."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al hervir",
+   "title": "<span class='n'>10</span> minutos<br>*tapado, al mínimo*",
+   "titleSize": 92,
+   "illus": {
+    "type": "tapar",
+    "txt": "10 min"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "boil",
+     "t": 0.1,
+     "gain": 0.28,
+     "dur": 2.4
+    },
+    {
+     "type": "clink",
+     "t": 1.0,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Cuando hierva, tapa y baja el fuego al mínimo: diez minutos, sin destapar ni remover. Si lo remueves, suelta almidón."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Fuera del fuego",
+   "title": "<span class='n'>5</span> minutos más,<br>*sin destapar*",
+   "titleSize": 92,
+   "illus": {
+    "type": "reposo",
+    "txt": "5 min"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Apaga y déjalo cinco minutos más, sin destapar: el vapor termina de hacerlo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Y al final",
+   "title": "Ahuécalo<br>*con un tenedor*",
+   "titleSize": 96,
+   "illus": {
+    "type": "tenedor"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.2
+    },
+    {
+     "type": "clink",
+     "at": 0.6,
+     "gain": 0.18
+    }
+   ],
+   "vo": "Ahuécalo con un tenedor, con suavidad."
+  },
+  {
+   "type": "cierre",
+   "title": "Cada grano,<br>*por su lado*",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "minDur": 3.4,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.22
+    },
+    {
+     "type": "ding",
+     "at": 0.55,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Y a la mesa: cada grano, por su lado."
+  }
+ ]
+}

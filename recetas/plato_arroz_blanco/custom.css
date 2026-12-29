@@ -1,0 +1,15 @@
+/* Arroz blanco suelto (P4, prueba) — «verde botella, barro y mostaza»: el fondo verde oscuro y el barro naranja hacen saltar el blanco del arroz.
+   Títulos en DM Serif Display, cifras en Inter 800. Todas las imágenes son dibujo propio (custom.js). */
+.AB{background:#0C3A31;color:#FFF6E2;--acc:#FFCB5C}
+.AB #snow,.AB #progress{display:none}
+.AB .badge{display:inline-block;background:#D0602A;color:#FFF8EA;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:14px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.AB .c .badge{margin-top:-14px}
+.AB .title{font:400 98px/1.05 'DM Serif Display';color:#FFF8EA;text-shadow:0 4px 24px rgba(2,20,14,.65)}
+.AB .title em{font-style:italic;color:#FFCB5C}
+.AB .title.hk{font-size:126px;line-height:.95}
+.AB .sub.hk{font:800 44px Inter;color:#173A30}
+.AB .sub.hk span{display:inline-block;background:#FFCB5C;padding:12px 36px;border-radius:999px;box-shadow:0 8px 26px rgba(2,20,14,.45)}
+.AB .etq>span{display:inline-block;padding:12px 30px;border-radius:999px;background:#FFF8EA;color:#173A30;font:800 40px Inter;white-space:nowrap;box-shadow:0 8px 24px rgba(2,20,14,.45)}
+.AB #subs span.box{background:rgba(6,30,24,.94);color:#FFF8EA}.AB #subs b.on{color:#FFCB5C}
+.AB .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-2px;font-size:.92em}
+.AB .etq .n{font-size:1em;letter-spacing:0}

@@ -1,0 +1,72 @@
+{
+ "key": "a859cd8ad8206c5660d4cb8098eb5c88104cb1fb",
+ "tkey": "28761edd69620eeeb0738a238f9170efe021e4e8",
+ "words": [
+  {
+   "w": "Apaga",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "w": "y",
+   "start": 0.499,
+   "end": 0.522
+  },
+  {
+   "w": "déjalo",
+   "start": 0.569,
+   "end": 0.894
+  },
+  {
+   "w": "cinco",
+   "start": 0.94,
+   "end": 1.242
+  },
+  {
+   "w": "minutos",
+   "start": 1.289,
+   "end": 1.66
+  },
+  {
+   "w": "más,",
+   "start": 1.718,
+   "end": 2.009
+  },
+  {
+   "w": "sin",
+   "start": 2.113,
+   "end": 2.287
+  },
+  {
+   "w": "destapar:",
+   "start": 2.322,
+   "end": 2.902
+  },
+  {
+   "w": "el",
+   "start": 3.251,
+   "end": 3.367
+  },
+  {
+   "w": "vapor",
+   "start": 3.413,
+   "end": 3.692
+  },
+  {
+   "w": "termina",
+   "start": 3.762,
+   "end": 4.122
+  },
+  {
+   "w": "de",
+   "start": 4.168,
+   "end": 4.214
+  },
+  {
+   "w": "hacerlo.",
+   "start": 4.238,
+   "end": 5.155
+  }
+ ],
+ "chars": 76
+}

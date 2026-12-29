@@ -1,0 +1,97 @@
+{
+ "key": "d9fb1edf7b05951d9c95f63fd10888072dc73eb1",
+ "tkey": "e09f8cc3bae1dccfbd366fbf8d96321b816e8e02",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "la",
+   "start": 0.221,
+   "end": 0.279
+  },
+  {
+   "w": "cazuela,",
+   "start": 0.325,
+   "end": 0.871
+  },
+  {
+   "w": "aceite",
+   "start": 1.057,
+   "end": 1.579
+  },
+  {
+   "w": "y",
+   "start": 1.741,
+   "end": 1.823
+  },
+  {
+   "w": "dos",
+   "start": 1.892,
+   "end": 2.02
+  },
+  {
+   "w": "dientes",
+   "start": 2.055,
+   "end": 2.334
+  },
+  {
+   "w": "de",
+   "start": 2.368,
+   "end": 2.438
+  },
+  {
+   "w": "ajo.",
+   "start": 2.496,
+   "end": 2.868
+  },
+  {
+   "w": "Cuando",
+   "start": 3.158,
+   "end": 3.46
+  },
+  {
+   "w": "se",
+   "start": 3.518,
+   "end": 3.611
+  },
+  {
+   "w": "doren,",
+   "start": 3.669,
+   "end": 4.18
+  },
+  {
+   "w": "el",
+   "start": 4.342,
+   "end": 4.458
+  },
+  {
+   "w": "arroz",
+   "start": 4.516,
+   "end": 4.76
+  },
+  {
+   "w": "bien",
+   "start": 4.818,
+   "end": 4.969
+  },
+  {
+   "w": "escurrido,",
+   "start": 5.027,
+   "end": 5.619
+  },
+  {
+   "w": "un",
+   "start": 5.724,
+   "end": 5.805
+  },
+  {
+   "w": "minuto.",
+   "start": 5.84,
+   "end": 6.641
+  }
+ ],
+ "chars": 96
+}

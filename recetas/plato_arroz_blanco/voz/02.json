@@ -1,0 +1,67 @@
+{
+ "key": "d139a8a4993569bb504eb1fd5868b9434dfdc307",
+ "tkey": "ea1d2216475846081f5c6706920cfbbbb4c521e4",
+ "words": [
+  {
+   "w": "Doscientos",
+   "start": 0.0,
+   "end": 0.592
+  },
+  {
+   "w": "gramos",
+   "start": 0.639,
+   "end": 0.929
+  },
+  {
+   "w": "de",
+   "start": 0.964,
+   "end": 1.01
+  },
+  {
+   "w": "arroz",
+   "start": 1.033,
+   "end": 1.254
+  },
+  {
+   "w": "basmati,",
+   "start": 1.289,
+   "end": 1.881
+  },
+  {
+   "w": "de",
+   "start": 2.02,
+   "end": 2.101
+  },
+  {
+   "w": "grano",
+   "start": 2.148,
+   "end": 2.403
+  },
+  {
+   "w": "largo,",
+   "start": 2.461,
+   "end": 2.856
+  },
+  {
+   "w": "que",
+   "start": 2.995,
+   "end": 3.1
+  },
+  {
+   "w": "queda",
+   "start": 3.158,
+   "end": 3.367
+  },
+  {
+   "w": "más",
+   "start": 3.425,
+   "end": 3.541
+  },
+  {
+   "w": "suelto.",
+   "start": 3.576,
+   "end": 4.458
+  }
+ ],
+ "chars": 73
+}
