@@ -1,0 +1,306 @@
+{
+ "slug": "plato_pollo_freidora",
+ "extra": true,
+ "name": "Muslos de pollo en freidora de aire",
+ "theme": "PF",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.14,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 106,
+  "timbre": "marimba",
+  "bells": 0.0,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "Muslos de pollo<br>*en freidora de aire*",
+   "sub": "piel crujiente, carne jugosa",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "t": 0.15,
+     "gain": 0.4
+    },
+    {
+     "type": "sizzle",
+     "t": 0.0,
+     "dur": 1.4,
+     "gain": 0.2
+    },
+    {
+     "type": "whoosh",
+     "t": 1.4,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "t": 3.0,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Muslos de pollo en la freidora de aire: la piel cruje y la carne queda jugosa."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La pieza",
+   "title": "Jamoncitos,<br>*con hueso y piel*",
+   "titleSize": 100,
+   "illus": {
+    "type": "pieza"
+   },
+   "chips": [
+    [
+     "⚖️",
+     "<span>unos <span class='n'>120</span> g cada uno</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "t": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.72,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Compra jamoncitos, con hueso y piel, de unos ciento veinte gramos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Bien secos,<br>*piel más dorada*",
+   "titleSize": 100,
+   "illus": {
+    "type": "secar"
+   },
+   "chips": [
+    [
+     "🧻",
+     "con papel de cocina"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.3,
+     "gain": 0.2
+    }
+   ],
+   "vo": "El truco: sécalos muy bien con papel. Con la piel seca se doran mejor."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El adobo",
+   "title": "Para <span class='n'>4</span><br>*jamoncitos*",
+   "titleSize": 100,
+   "illus": {
+    "type": "adobo"
+   },
+   "etq": [
+    "<span class='n'>1</span> cucharada · aceite de oliva",
+    "<span class='n'>1</span> cucharadita · pimentón",
+    "<span class='n'>1</span> cucharadita · ajo en polvo"
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.42,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.65,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Para cuatro: una cucharada de aceite, una cucharadita de pimentón, otra de ajo en polvo, sal y pimienta."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la cesta",
+   "title": "Con espacio,<br>*sin amontonar*",
+   "titleSize": 100,
+   "illus": {
+    "type": "cesta"
+   },
+   "chips": [
+    [
+     "💨",
+     "que pase el aire"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "t": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.6,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.9,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 1.2,
+     "gain": 0.3
+    }
+   ],
+   "vo": "A la cesta, sin amontonar: el aire tiene que pasar entre ellos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La cocción",
+   "title": "<span class='n'>200 °C</span>,<br>*<span class='n'>25</span> minutos*",
+   "titleSize": 108,
+   "illus": {
+    "type": "coccion"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "durFrac": 0.95,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Doscientos grados, veinticinco minutos. Y a mitad, dales la vuelta."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El punto",
+   "title": "Nada rosa<br>*junto al hueso*",
+   "titleSize": 100,
+   "illus": {
+    "type": "punto"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Pincha junto al hueso: nada rosa y el jugo claro. Con termómetro, setenta y cuatro grados."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Ojo",
+   "title": "Mira el punto<br>*y ajusta*",
+   "titleSize": 104,
+   "illus": {
+    "type": "ajusta"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "durFrac": 0.9,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Cada freidora es distinta: mira el punto y ajusta."
+  },
+  {
+   "type": "cierre",
+   "title": "Cruje por fuera,<br>*jugoso por dentro*",
+   "sub": "<span class='n'>2</span> minutos de reposo y limón",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "minDur": 4.2,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "at": 0.45,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Dos minutos de reposo, un chorrito de limón, y a la mesa."
+  }
+ ]
+}

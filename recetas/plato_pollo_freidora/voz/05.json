@@ -1,0 +1,67 @@
+{
+ "key": "e00ea66e0f43976489c0560265bec06b96eb7bf7",
+ "tkey": "5a6be6703d29f95c4559a4a128af729b02e6e860",
+ "words": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.104
+  },
+  {
+   "w": "la",
+   "start": 0.174,
+   "end": 0.244
+  },
+  {
+   "w": "cesta,",
+   "start": 0.29,
+   "end": 0.662
+  },
+  {
+   "w": "sin",
+   "start": 0.697,
+   "end": 0.848
+  },
+  {
+   "w": "amontonar:",
+   "start": 0.894,
+   "end": 1.509
+  },
+  {
+   "w": "el",
+   "start": 1.8,
+   "end": 1.939
+  },
+  {
+   "w": "aire",
+   "start": 1.985,
+   "end": 2.194
+  },
+  {
+   "w": "tiene",
+   "start": 2.229,
+   "end": 2.45
+  },
+  {
+   "w": "que",
+   "start": 2.485,
+   "end": 2.554
+  },
+  {
+   "w": "pasar",
+   "start": 2.601,
+   "end": 2.833
+  },
+  {
+   "w": "entre",
+   "start": 2.879,
+   "end": 3.111
+  },
+  {
+   "w": "ellos.",
+   "start": 3.135,
+   "end": 3.762
+  }
+ ],
+ "chars": 63
+}

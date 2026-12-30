@@ -1,0 +1,62 @@
+{
+ "key": "ec308cbcefd3bd99d05c4d75d5bf1f24b672f496",
+ "tkey": "fb5342a47e88324cd70293a9e9f9dfef82c4fc7f",
+ "words": [
+  {
+   "w": "Compra",
+   "start": 0.0,
+   "end": 0.348
+  },
+  {
+   "w": "jamoncitos,",
+   "start": 0.395,
+   "end": 1.138
+  },
+  {
+   "w": "con",
+   "start": 1.173,
+   "end": 1.312
+  },
+  {
+   "w": "hueso",
+   "start": 1.358,
+   "end": 1.602
+  },
+  {
+   "w": "y",
+   "start": 1.637,
+   "end": 1.66
+  },
+  {
+   "w": "piel,",
+   "start": 1.718,
+   "end": 2.136
+  },
+  {
+   "w": "de",
+   "start": 2.357,
+   "end": 2.426
+  },
+  {
+   "w": "unos",
+   "start": 2.461,
+   "end": 2.647
+  },
+  {
+   "w": "ciento",
+   "start": 2.694,
+   "end": 3.007
+  },
+  {
+   "w": "veinte",
+   "start": 3.053,
+   "end": 3.309
+  },
+  {
+   "w": "gramos.",
+   "start": 3.344,
+   "end": 4.458
+  }
+ ],
+ "chars": 66
+}

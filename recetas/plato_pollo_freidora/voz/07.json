@@ -1,0 +1,87 @@
+{
+ "key": "3a131c28a7f52af93763b0997766a4cfc6f64e65",
+ "tkey": "a61a3c0bd5010179f09bce8bd667ac319ea77caa",
+ "words": [
+  {
+   "w": "Pincha",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "junto",
+   "start": 0.453,
+   "end": 0.72
+  },
+  {
+   "w": "al",
+   "start": 0.755,
+   "end": 0.813
+  },
+  {
+   "w": "hueso:",
+   "start": 0.871,
+   "end": 1.358
+  },
+  {
+   "w": "nada",
+   "start": 1.649,
+   "end": 1.904
+  },
+  {
+   "w": "rosa",
+   "start": 1.962,
+   "end": 2.241
+  },
+  {
+   "w": "y",
+   "start": 2.299,
+   "end": 2.322
+  },
+  {
+   "w": "el",
+   "start": 2.357,
+   "end": 2.415
+  },
+  {
+   "w": "jugo",
+   "start": 2.473,
+   "end": 2.67
+  },
+  {
+   "w": "claro.",
+   "start": 2.717,
+   "end": 3.216
+  },
+  {
+   "w": "Con",
+   "start": 3.506,
+   "end": 3.669
+  },
+  {
+   "w": "termómetro,",
+   "start": 3.715,
+   "end": 4.377
+  },
+  {
+   "w": "setenta",
+   "start": 4.435,
+   "end": 4.865
+  },
+  {
+   "w": "y",
+   "start": 4.888,
+   "end": 4.911
+  },
+  {
+   "w": "cuatro",
+   "start": 4.957,
+   "end": 5.248
+  },
+  {
+   "w": "grados.",
+   "start": 5.271,
+   "end": 6.084
+  }
+ ],
+ "chars": 90
+}

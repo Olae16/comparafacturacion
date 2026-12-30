@@ -1,0 +1,67 @@
+{
+ "key": "eeff5da8abcebebe6604081489aa8598296ff317",
+ "tkey": "fad651e93f7e7d878321b28faede4643fd8f6353",
+ "words": [
+  {
+   "w": "Dos",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "w": "minutos",
+   "start": 0.255,
+   "end": 0.58
+  },
+  {
+   "w": "de",
+   "start": 0.615,
+   "end": 0.662
+  },
+  {
+   "w": "reposo,",
+   "start": 0.72,
+   "end": 1.289
+  },
+  {
+   "w": "un",
+   "start": 1.393,
+   "end": 1.486
+  },
+  {
+   "w": "chorrito",
+   "start": 1.533,
+   "end": 1.892
+  },
+  {
+   "w": "de",
+   "start": 1.939,
+   "end": 1.985
+  },
+  {
+   "w": "limón,",
+   "start": 2.02,
+   "end": 2.496
+  },
+  {
+   "w": "y",
+   "start": 2.717,
+   "end": 2.775
+  },
+  {
+   "w": "a",
+   "start": 2.821,
+   "end": 2.844
+  },
+  {
+   "w": "la",
+   "start": 2.879,
+   "end": 2.949
+  },
+  {
+   "w": "mesa.",
+   "start": 3.007,
+   "end": 3.529
+  }
+ ],
+ "chars": 57
+}

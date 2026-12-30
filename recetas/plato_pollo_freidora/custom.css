@@ -1,0 +1,16 @@
+/* Muslos de pollo en freidora de aire (p5, prueba) — verde botella y amarillo limón, que hacen saltar el dorado del pollo.
+   Títulos en Fraunces crema, cursivas en limón, cifras en Inter 800. Dibujo propio en canvas (src/). Sin distintivo de Navidad. */
+.PF{background:#135742;color:#FFF9EA;--acc:#FFD24A}
+.PF #snow,.PF #progress{display:none}
+.PF .badge{display:inline-block;background:#FFD24A;color:#0B2C20;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.PF .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF9EA;text-shadow:0 4px 24px rgba(2,22,14,.65)}
+.PF .title em{font-style:italic;font-weight:700;color:#FFD24A}
+.PF .title.hk{font-size:108px;line-height:1.02}
+.PF .chip,.PF .etq>span{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#0A2D21;border:2px solid rgba(255,210,74,.75);font:700 38px Inter;color:#FFF9EA;white-space:nowrap}
+.PF .etq>span{display:inline-block;padding:11px 28px;box-shadow:0 6px 20px rgba(2,22,14,.45)}
+.PF #subs span.box{background:rgba(5,26,18,.93);color:#FFF9EA}.PF #subs b.on{color:#FFD24A}
+.PF .sub.hk{font:800 42px Inter;color:#0B2C20}
+.PF .sub.hk>span{display:inline-block;background:#FFD24A;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(2,22,14,.45)}
+.PF .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.PF .title .n .g{letter-spacing:0;font-size:.8em}
+.PF .title .n{font-size:.92em;letter-spacing:-3px}
