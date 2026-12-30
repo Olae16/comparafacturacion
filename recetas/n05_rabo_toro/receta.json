@@ -1,0 +1,419 @@
+{
+ "slug": "n05_rabo_toro",
+ "extra": true,
+ "name": "Rabo de toro estofado",
+ "theme": "RT",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.15,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -3,
+  "bpm": 92,
+  "timbre": "pluck",
+  "bells": 0.1,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Se gana antes<br>*de echar el vino*",
+   "sub": "rabo de toro estofado",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "gain": 0.16,
+     "t": 0,
+     "dur": 3
+    },
+    {
+     "type": "clink",
+     "gain": 0.2,
+     "t": 0.1
+    },
+    {
+     "type": "whoosh",
+     "gain": 0.3,
+     "t": 1.3
+    }
+   ],
+   "vo": "Este rabo de toro se gana antes de echar el vino. ¿Sabes cuándo?"
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<i class='err'></i>Así no",
+   "title": "Toda la carne<br>*de golpe*",
+   "titleSize": 104,
+   "illus": {
+    "type": "no"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.12,
+     "gain": 0.25
+    },
+    {
+     "type": "boil",
+     "at": 0.25,
+     "gain": 0.35,
+     "durFrac": 0.7
+    },
+    {
+     "type": "pop",
+     "at": 0.72,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Así no: toda la carne de golpe. Suelta agua, y en vez de dorarse, se cuece."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "<i class='ok'></i>Así sí",
+   "title": "Por tandas<br>*y con sitio*",
+   "titleSize": 104,
+   "illus": {
+    "type": "si"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.05,
+     "gain": 0.32,
+     "durFrac": 0.9
+    },
+    {
+     "type": "ding",
+     "at": 0.72,
+     "gain": 0.28
+    }
+   ],
+   "vo": "Así sí: por tandas, con sitio, hasta que quede bien tostada. De ahí sale el sabor de la salsa."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La carne",
+   "title": "Kilo y medio,<br>*en rodajas*",
+   "titleSize": 100,
+   "illus": {
+    "type": "carne"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.28,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "at": 0.36,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Para cuatro personas, kilo y medio de rabo en rodajas, de toro o de vaca. Sal, pimienta y un poco de harina.",
+   "chips": [
+    [
+     "🥩",
+     "<span class='n'>4</span>&nbsp;personas · toro o vaca"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El sofrito",
+   "title": "En ese aceite,<br>*la verdura*",
+   "titleSize": 100,
+   "illus": {
+    "type": "sofrito"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "at": 0.12,
+     "gain": 0.24,
+     "durFrac": 0.8
+    },
+    {
+     "type": "pop",
+     "at": 0.35,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "at": 0.5,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Dórala y sácala. En ese mismo aceite, dos cebollas, un puerro, tres zanahorias y cuatro ajos, hasta que estén blandos.",
+   "chips": [
+    [
+     "🥕",
+     "<span class='n'>2</span> cebollas · <span class='n'>1</span> puerro · <span class='n'>3</span> zanahorias · <span class='n'>4</span> ajos"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El líquido",
+   "title": "Vino, caldo<br>*y laurel*",
+   "titleSize": 100,
+   "illus": {
+    "type": "liquido"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.1,
+     "gain": 0.22
+    },
+    {
+     "type": "pour",
+     "at": 0.28,
+     "gain": 0.28,
+     "durFrac": 0.25
+    },
+    {
+     "type": "pour",
+     "at": 0.6,
+     "gain": 0.28,
+     "durFrac": 0.2
+    }
+   ],
+   "vo": "Vuelve la carne, con setecientos cincuenta mililitros de vino tinto, quinientos mililitros de caldo y dos hojas de laurel.",
+   "chips": [
+    [
+     "🍷",
+     "<span class='n'>750 ml</span> de vino · <span class='n'>500 ml</span> de caldo"
+    ]
+   ],
+   "chipsTop": 560
+  },
+  {
+   "type": "giro",
+   "title": "¿Por qué<br>*tantas horas?*",
+   "illus": {
+    "type": "giro"
+   },
+   "subs": false,
+   "minDur": 2.6,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y ahora, lo que no admite prisas. ¿Por qué tantas horas?"
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El porqué",
+   "title": "El colágeno<br>*se hace gelatina*",
+   "titleSize": 96,
+   "illus": {
+    "type": "porque"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.35,
+     "gain": 0.16,
+     "durFrac": 0.6
+    },
+    {
+     "type": "ding",
+     "at": 0.62,
+     "gain": 0.28
+    }
+   ],
+   "vo": "Porque el rabo tiene mucho colágeno. A fuego suave y con tiempo, se hace gelatina: la carne queda melosa y la salsa coge cuerpo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El paso clave",
+   "title": "<span class='n'>3</span> horas,<br>*que solo tiemble*",
+   "titleSize": 100,
+   "illus": {
+    "type": "tapa"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.38,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.1,
+     "gain": 0.22,
+     "durFrac": 0.35
+    },
+    {
+     "type": "ding",
+     "at": 0.75,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Cuando hierva, quita la espuma, tapa y baja el fuego al mínimo: tres horas. Que tiemble, sin borbotones."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El punto",
+   "title": "Manda el hueso,<br>*no el reloj*",
+   "titleSize": 96,
+   "illus": {
+    "type": "punto"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "clink",
+     "at": 0.3,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.62,
+     "gain": 0.28
+    }
+   ],
+   "vo": "¿Cómo sabes que está? Tira de la carne con un tenedor. Si se separa del hueso sin esfuerzo, lista. Si se resiste, más tiempo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La salsa",
+   "title": "Tritura<br>*y que brille*",
+   "titleSize": 100,
+   "illus": {
+    "type": "salsa"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.12,
+     "gain": 0.2
+    },
+    {
+     "type": "boil",
+     "at": 0.45,
+     "gain": 0.28,
+     "durFrac": 0.5
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Saca la carne y unas zanahorias, y tritura lo demás. Un último hervor, y brilla."
+  },
+  {
+   "type": "cierre",
+   "title": "Se suelta sola<br>*del hueso*",
+   "chip": [
+    "",
+    "Síguenos: torrijas con el roscón que sobra"
+   ],
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "boil",
+     "gain": 0.15,
+     "t": 0,
+     "dur": 3
+    },
+    {
+     "type": "ding",
+     "at": 0.55,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Y así llega a la mesa: melosa, con su salsa y unas patatas fritas. Síguenos: la de mañana, torrijas con el roscón que sobra."
+  }
+ ]
+}

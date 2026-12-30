@@ -1,0 +1,102 @@
+{
+ "key": "668321ef0cf7b6465dc56c82f91c8560048668f8",
+ "tkey": "6bc4ebce3c8b2db19df9d53158f09ddf23a18c1e",
+ "words": [
+  {
+   "w": "Vuelve",
+   "start": 0.0,
+   "end": 0.348
+  },
+  {
+   "w": "la",
+   "start": 0.395,
+   "end": 0.464
+  },
+  {
+   "w": "carne,",
+   "start": 0.522,
+   "end": 0.952
+  },
+  {
+   "w": "con",
+   "start": 1.01,
+   "end": 1.138
+  },
+  {
+   "w": "setecientos",
+   "start": 1.184,
+   "end": 1.776
+  },
+  {
+   "w": "cincuenta",
+   "start": 1.811,
+   "end": 2.241
+  },
+  {
+   "w": "mililitros",
+   "start": 2.299,
+   "end": 2.786
+  },
+  {
+   "w": "de",
+   "start": 2.821,
+   "end": 2.879
+  },
+  {
+   "w": "vino",
+   "start": 2.926,
+   "end": 3.123
+  },
+  {
+   "w": "tinto,",
+   "start": 3.17,
+   "end": 3.715
+  },
+  {
+   "w": "quinientos",
+   "start": 3.936,
+   "end": 4.435
+  },
+  {
+   "w": "mililitros",
+   "start": 4.493,
+   "end": 5.004
+  },
+  {
+   "w": "de",
+   "start": 5.039,
+   "end": 5.097
+  },
+  {
+   "w": "caldo",
+   "start": 5.143,
+   "end": 5.503
+  },
+  {
+   "w": "y",
+   "start": 5.793,
+   "end": 5.875
+  },
+  {
+   "w": "dos",
+   "start": 5.944,
+   "end": 6.072
+  },
+  {
+   "w": "hojas",
+   "start": 6.13,
+   "end": 6.339
+  },
+  {
+   "w": "de",
+   "start": 6.374,
+   "end": 6.42
+  },
+  {
+   "w": "laurel.",
+   "start": 6.467,
+   "end": 7.338
+  }
+ ],
+ "chars": 122
+}

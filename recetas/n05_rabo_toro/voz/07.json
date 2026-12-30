@@ -1,0 +1,62 @@
+{
+ "key": "9fcfb89cdbfd26d76bd8787a1022292843b2cfbb",
+ "tkey": "f3493064b3f853a99afc2c0813f5fc396a8cbe4c",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "ahora,",
+   "start": 0.139,
+   "end": 0.453
+  },
+  {
+   "w": "lo",
+   "start": 0.488,
+   "end": 0.58
+  },
+  {
+   "w": "que",
+   "start": 0.615,
+   "end": 0.685
+  },
+  {
+   "w": "no",
+   "start": 0.731,
+   "end": 0.778
+  },
+  {
+   "w": "admite",
+   "start": 0.801,
+   "end": 1.091
+  },
+  {
+   "w": "prisas.",
+   "start": 1.138,
+   "end": 1.649
+  },
+  {
+   "w": "¿Por",
+   "start": 1.939,
+   "end": 2.148
+  },
+  {
+   "w": "qué",
+   "start": 2.194,
+   "end": 2.264
+  },
+  {
+   "w": "tantas",
+   "start": 2.31,
+   "end": 2.589
+  },
+  {
+   "w": "horas?",
+   "start": 2.635,
+   "end": 3.39
+  }
+ ],
+ "chars": 56
+}
