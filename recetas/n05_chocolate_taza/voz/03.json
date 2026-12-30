@@ -1,0 +1,67 @@
+{
+ "key": "64f39d8f4f615845c95be5d2c9d1bc02f12792d6",
+ "tkey": "1780f487306d1716b434c66c23660d3f7bc32f95",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "chocolate,",
+   "start": 0.186,
+   "end": 0.801
+  },
+  {
+   "w": "de",
+   "start": 0.871,
+   "end": 0.952
+  },
+  {
+   "w": "tableta,",
+   "start": 1.01,
+   "end": 1.567
+  },
+  {
+   "w": "del",
+   "start": 1.672,
+   "end": 1.8
+  },
+  {
+   "w": "de",
+   "start": 1.846,
+   "end": 1.892
+  },
+  {
+   "w": "postres.",
+   "start": 1.95,
+   "end": 2.543
+  },
+  {
+   "w": "Trocéalo",
+   "start": 2.728,
+   "end": 3.251
+  },
+  {
+   "w": "y",
+   "start": 3.297,
+   "end": 3.32
+  },
+  {
+   "w": "se",
+   "start": 3.379,
+   "end": 3.46
+  },
+  {
+   "w": "fundirá",
+   "start": 3.506,
+   "end": 3.866
+  },
+  {
+   "w": "antes.",
+   "start": 3.901,
+   "end": 4.644
+  }
+ ],
+ "chars": 70
+}

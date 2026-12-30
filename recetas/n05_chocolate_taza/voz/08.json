@@ -1,0 +1,57 @@
+{
+ "key": "c09c73725cecb97b3d320f5e868d51ab7d22b6ad",
+ "tkey": "c6fc53f71496cb8c4b81fe551b51f6a2e9ca8a84",
+ "words": [
+  {
+   "w": "¿Cubre",
+   "start": 0.0,
+   "end": 0.348
+  },
+  {
+   "w": "la",
+   "start": 0.383,
+   "end": 0.441
+  },
+  {
+   "w": "cuchara?",
+   "start": 0.488,
+   "end": 1.057
+  },
+  {
+   "w": "Ya",
+   "start": 1.242,
+   "end": 1.37
+  },
+  {
+   "w": "está.",
+   "start": 1.393,
+   "end": 1.823
+  },
+  {
+   "w": "A",
+   "start": 2.229,
+   "end": 2.287
+  },
+  {
+   "w": "la",
+   "start": 2.345,
+   "end": 2.415
+  },
+  {
+   "w": "taza,",
+   "start": 2.473,
+   "end": 2.914
+  },
+  {
+   "w": "bien",
+   "start": 2.972,
+   "end": 3.146
+  },
+  {
+   "w": "caliente.",
+   "start": 3.193,
+   "end": 4.04
+  }
+ ],
+ "chars": 53
+}

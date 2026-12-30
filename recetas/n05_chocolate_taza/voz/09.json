@@ -1,0 +1,37 @@
+{
+ "key": "237f6df3ad5b8a2b6d14dad74e8f460fc1e7c219",
+ "tkey": "b2da7b799859099736ae0ae266f53e74aac02bf3",
+ "words": [
+  {
+   "w": "Mándaselo",
+   "start": 0.0,
+   "end": 0.499
+  },
+  {
+   "w": "a",
+   "start": 0.522,
+   "end": 0.546
+  },
+  {
+   "w": "quien",
+   "start": 0.58,
+   "end": 0.708
+  },
+  {
+   "w": "trae",
+   "start": 0.743,
+   "end": 0.882
+  },
+  {
+   "w": "el",
+   "start": 0.94,
+   "end": 0.987
+  },
+  {
+   "w": "roscón.",
+   "start": 1.022,
+   "end": 1.718
+  }
+ ],
+ "chars": 33
+}

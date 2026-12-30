@@ -1,0 +1,92 @@
+{
+ "key": "3d97f2e8e2d6dc9f840eaac9b93607ba85e2d3bb",
+ "tkey": "5ae4f3fae3ebe4e63b0954fa3dbf8aea16a85725",
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "litro",
+   "start": 0.221,
+   "end": 0.464
+  },
+  {
+   "w": "de",
+   "start": 0.511,
+   "end": 0.557
+  },
+  {
+   "w": "leche",
+   "start": 0.592,
+   "end": 0.813
+  },
+  {
+   "w": "entera,",
+   "start": 0.848,
+   "end": 1.393
+  },
+  {
+   "w": "cuatrocientos",
+   "start": 1.614,
+   "end": 2.287
+  },
+  {
+   "w": "gramos",
+   "start": 2.322,
+   "end": 2.624
+  },
+  {
+   "w": "de",
+   "start": 2.67,
+   "end": 2.728
+  },
+  {
+   "w": "chocolate",
+   "start": 2.786,
+   "end": 3.239
+  },
+  {
+   "w": "negro",
+   "start": 3.286,
+   "end": 3.611
+  },
+  {
+   "w": "y",
+   "start": 3.796,
+   "end": 3.878
+  },
+  {
+   "w": "quince",
+   "start": 3.982,
+   "end": 4.296
+  },
+  {
+   "w": "gramos",
+   "start": 4.331,
+   "end": 4.621
+  },
+  {
+   "w": "de",
+   "start": 4.667,
+   "end": 4.714
+  },
+  {
+   "w": "maicena.",
+   "start": 4.772,
+   "end": 5.306
+  },
+  {
+   "w": "Nada",
+   "start": 5.654,
+   "end": 5.875
+  },
+  {
+   "w": "más.",
+   "start": 5.921,
+   "end": 6.641
+  }
+ ],
+ "chars": 103
+}
