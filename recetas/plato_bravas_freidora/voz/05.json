@@ -1,0 +1,52 @@
+{
+ "key": "221c43218d4b4fa9f96f2f294f55ea5268e67b4f",
+ "tkey": "5e06a24f8c5f8ab344b4293a3e4248b9f7734e8f",
+ "words": [
+  {
+   "w": "A",
+   "start": 0.0,
+   "end": 0.07
+  },
+  {
+   "w": "la",
+   "start": 0.128,
+   "end": 0.197
+  },
+  {
+   "w": "cesta,",
+   "start": 0.244,
+   "end": 0.569
+  },
+  {
+   "w": "sin",
+   "start": 0.604,
+   "end": 0.743
+  },
+  {
+   "w": "amontonar:",
+   "start": 0.778,
+   "end": 1.393
+  },
+  {
+   "w": "doscientos",
+   "start": 1.579,
+   "end": 2.101
+  },
+  {
+   "w": "grados,",
+   "start": 2.136,
+   "end": 2.67
+  },
+  {
+   "w": "veinte",
+   "start": 2.833,
+   "end": 3.135
+  },
+  {
+   "w": "minutos.",
+   "start": 3.181,
+   "end": 4.087
+  }
+ ],
+ "chars": 61
+}

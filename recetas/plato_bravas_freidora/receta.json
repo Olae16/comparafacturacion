@@ -1,0 +1,393 @@
+{
+ "slug": "plato_bravas_freidora",
+ "extra": true,
+ "name": "Patatas bravas en freidora de aire",
+ "theme": "BR",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.1,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": -1,
+  "bpm": 110,
+  "timbre": "pluck",
+  "bells": 0.0,
+  "pad": 0.45,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "Patatas bravas<br>*en freidora de aire*",
+   "sub": "crujientes, con brava casera",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "pour",
+     "t": 0,
+     "dur": 0.9,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 0.88,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.95,
+     "dur": 0.9,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "t": 2.05,
+     "gain": 0.4
+    },
+    {
+     "type": "pour",
+     "t": 3.5,
+     "dur": 1.3,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Patatas bravas en la freidora de aire: crujientes por fuera y tiernas por dentro."
+  },
+  {
+   "type": "step",
+   "badge": "El corte",
+   "title": "<span class='n'>4</span> patatas,<br>*trozos irregulares*",
+   "illus": {
+    "type": "corte"
+   },
+   "chips": [
+    [
+     "🔪",
+     "de un bocado"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "knife",
+     "t": 0.5,
+     "gain": 0.4
+    },
+    {
+     "type": "knife",
+     "t": 1.3,
+     "gain": 0.4
+    },
+    {
+     "type": "knife",
+     "t": 2.1,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Corta cuatro patatas medianas en trozos irregulares, de un bocado.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "El remojo",
+   "title": "<span class='n'>30</span> minutos<br>*en agua fría*",
+   "illus": {
+    "type": "remojo"
+   },
+   "chips": [
+    [
+     "💧",
+     "sueltan almidón"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "t": 0.3,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "t": 0.9,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Treinta minutos en agua fría: sueltan almidón y quedan más crujientes.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "El secado",
+   "title": "Bien secas<br>*y aliñadas*",
+   "illus": {
+    "type": "secado"
+   },
+   "chips": [
+    [
+     "🫒",
+     "<span><span class='n'>1</span> cucharada de aceite y sal</span>"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "at": 0.55,
+     "dur": 1.2,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Sécalas muy bien y mézclalas con una cucharada de aceite y sal.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "La freidora",
+   "title": "<span class='n'>200 °C</span>,<br>*<span class='n'>20</span> minutos*",
+   "illus": {
+    "type": "freir"
+   },
+   "nota": "Cada freidora es distinta: mira el punto y ajusta",
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.08,
+     "gain": 0.28
+    },
+    {
+     "type": "pop",
+     "at": 0.14,
+     "gain": 0.28
+    },
+    {
+     "type": "pop",
+     "at": 0.2,
+     "gain": 0.28
+    },
+    {
+     "type": "pop",
+     "at": 0.26,
+     "gain": 0.28
+    },
+    {
+     "type": "sizzle",
+     "at": 0.45,
+     "dur": 2.2,
+     "gain": 0.3
+    }
+   ],
+   "vo": "A la cesta, sin amontonar: doscientos grados, veinte minutos.",
+   "trick": true,
+   "titleSize": 100
+  },
+  {
+   "type": "step",
+   "badge": "El meneo",
+   "title": "Agita la cesta<br>*cada <span class='n'>5</span> minutos*",
+   "illus": {
+    "type": "agitar"
+   },
+   "chips": [
+    [
+     "✨",
+     "se doran por igual"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "crunch",
+     "t": 0.35,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "t": 0.95,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "t": 1.55,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Y cada cinco minutos, agita la cesta.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "La brava",
+   "title": "Un ajo, aceite<br>*y harina*",
+   "illus": {
+    "type": "roux"
+   },
+   "etq": [
+    "<span class='n'>2</span> cucharadas · aceite de oliva",
+    "<span class='n'>1</span> cucharada · harina"
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "durFrac": 0.9,
+     "gain": 0.28
+    }
+   ],
+   "vo": "La brava: sofríe un ajo en dos cucharadas de aceite y tuesta una cucharada de harina.",
+   "trick": true,
+   "titleSize": 100
+  },
+  {
+   "type": "step",
+   "badge": "El truco",
+   "title": "Pimentón,<br>*fuera del fuego*",
+   "illus": {
+    "type": "pimenton"
+   },
+   "etq": [
+    "<span class='n'>1</span> cucharadita de dulce",
+    "<span class='n'>½</span> de picante"
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pop",
+     "at": 0.35,
+     "gain": 0.28
+    },
+    {
+     "type": "pop",
+     "at": 0.65,
+     "gain": 0.28
+    }
+   ],
+   "vo": "Fuera del fuego, una cucharadita de pimentón dulce y media de picante: así no se quema.",
+   "trick": true,
+   "titleSize": 100
+  },
+  {
+   "type": "step",
+   "badge": "El caldo",
+   "title": "<span class='n'>250 ml</span> de caldo,<br>*<span class='n'>10</span> minutos*",
+   "illus": {
+    "type": "caldo"
+   },
+   "chips": [
+    [
+     "🥄",
+     "sin dejar de remover"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "dur": 1.6,
+     "gain": 0.35
+    },
+    {
+     "type": "boil",
+     "at": 0.5,
+     "dur": 2,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Doscientos cincuenta mililitros de caldo y diez minutos removiendo, hasta que espese.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "cierre",
+   "title": "Salsa por encima<br>*y a la mesa*",
+   "sub": "recién hechas, crujen más",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "minDur": 4.4,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.35
+    },
+    {
+     "type": "pour",
+     "t": 0.3,
+     "dur": 1.8,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "at": 0.62,
+     "gain": 0.4
+    }
+   ],
+   "vo": "Salsa por encima, y a la mesa recién hechas."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "74b9a49a17ff47b99f38c649c9e7b24ab6b8b527",
+ "tkey": "ee404cb89a5fb1c0975ad8ccd4a3010fb3454423",
+ "words": [
+  {
+   "w": "Doscientos",
+   "start": 0.0,
+   "end": 0.546
+  },
+  {
+   "w": "cincuenta",
+   "start": 0.569,
+   "end": 0.987
+  },
+  {
+   "w": "mililitros",
+   "start": 1.045,
+   "end": 1.509
+  },
+  {
+   "w": "de",
+   "start": 1.556,
+   "end": 1.614
+  },
+  {
+   "w": "caldo",
+   "start": 1.672,
+   "end": 1.939
+  },
+  {
+   "w": "y",
+   "start": 1.985,
+   "end": 2.009
+  },
+  {
+   "w": "diez",
+   "start": 2.055,
+   "end": 2.264
+  },
+  {
+   "w": "minutos",
+   "start": 2.322,
+   "end": 2.67
+  },
+  {
+   "w": "removiendo,",
+   "start": 2.728,
+   "end": 3.471
+  },
+  {
+   "w": "hasta",
+   "start": 3.587,
+   "end": 3.866
+  },
+  {
+   "w": "que",
+   "start": 3.913,
+   "end": 3.982
+  },
+  {
+   "w": "espese.",
+   "start": 4.005,
+   "end": 4.969
+  }
+ ],
+ "chars": 85
+}

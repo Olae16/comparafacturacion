@@ -1,0 +1,42 @@
+{
+ "key": "2a07c497008b421891fd04b0e4a0b885c8a4ea18",
+ "tkey": "a126944a0aeb1bbabb2cb268636c178d61187d8c",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "w": "cada",
+   "start": 0.163,
+   "end": 0.348
+  },
+  {
+   "w": "cinco",
+   "start": 0.395,
+   "end": 0.639
+  },
+  {
+   "w": "minutos,",
+   "start": 0.685,
+   "end": 1.207
+  },
+  {
+   "w": "agita",
+   "start": 1.289,
+   "end": 1.579
+  },
+  {
+   "w": "la",
+   "start": 1.614,
+   "end": 1.683
+  },
+  {
+   "w": "cesta.",
+   "start": 1.73,
+   "end": 2.647
+  }
+ ],
+ "chars": 37
+}

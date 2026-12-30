@@ -1,0 +1,16 @@
+/* Patatas bravas en freidora de aire (p6, prueba) — azul de azulejo de bar y naranja de pimentón, que hacen saltar el dorado.
+   Títulos en Fraunces crema, cursivas en naranja, cifras en Inter 800. Dibujo propio en canvas (src/). Sin distintivo de Navidad. */
+.BR{background:#1B3A8C;color:#FFF9EA;--acc:#FFB23E}
+.BR #snow,.BR #progress{display:none}
+.BR .badge{display:inline-block;background:#FFB23E;color:#101F52;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.BR .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF9EA;text-shadow:0 4px 24px rgba(6,12,44,.65)}
+.BR .title em{font-style:italic;font-weight:700;color:#FFB23E}
+.BR .title.hk{font-size:108px;line-height:1.02}
+.BR .chip,.BR .etq>span{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#0D1C50;border:2px solid rgba(255,178,62,.8);font:700 38px Inter;color:#FFF9EA;white-space:nowrap}
+.BR .etq>span.nt{font-size:33px;padding:13px 24px}
+.BR .etq>span{display:inline-block;padding:11px 28px;box-shadow:0 6px 20px rgba(6,12,44,.45)}
+.BR #subs span.box{background:rgba(9,18,56,.94);color:#FFF9EA}.BR #subs b.on{color:#FFB23E}
+.BR .sub.hk{font:800 42px Inter;color:#101F52}
+.BR .sub.hk>span{display:inline-block;background:#FFB23E;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(6,12,44,.45)}
+.BR .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.BR .title .n{font-size:.92em;letter-spacing:-3px}

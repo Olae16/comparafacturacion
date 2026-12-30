@@ -1,0 +1,62 @@
+{
+ "key": "464e757c7b24e73ab273f6555821a93f119b4cd4",
+ "tkey": "8f46065575debbdfe166f0d56b918e6f2ebf85e1",
+ "words": [
+  {
+   "w": "Treinta",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "minutos",
+   "start": 0.43,
+   "end": 0.801
+  },
+  {
+   "w": "en",
+   "start": 0.859,
+   "end": 0.917
+  },
+  {
+   "w": "agua",
+   "start": 0.975,
+   "end": 1.149
+  },
+  {
+   "w": "fría:",
+   "start": 1.196,
+   "end": 1.66
+  },
+  {
+   "w": "sueltan",
+   "start": 2.009,
+   "end": 2.357
+  },
+  {
+   "w": "almidón",
+   "start": 2.415,
+   "end": 2.844
+  },
+  {
+   "w": "y",
+   "start": 3.03,
+   "end": 3.1
+  },
+  {
+   "w": "quedan",
+   "start": 3.181,
+   "end": 3.413
+  },
+  {
+   "w": "más",
+   "start": 3.448,
+   "end": 3.611
+  },
+  {
+   "w": "crujientes.",
+   "start": 3.634,
+   "end": 4.644
+  }
+ ],
+ "chars": 70
+}

@@ -1,0 +1,67 @@
+{
+ "key": "f35e5d59cb6bedee8021355b49d3f4de77fab407",
+ "tkey": "dc75a35eba7455e6ccce12534fae1410ff3c9081",
+ "words": [
+  {
+   "w": "Sécalas",
+   "start": 0.0,
+   "end": 0.395
+  },
+  {
+   "w": "muy",
+   "start": 0.441,
+   "end": 0.569
+  },
+  {
+   "w": "bien",
+   "start": 0.604,
+   "end": 0.824
+  },
+  {
+   "w": "y",
+   "start": 1.08,
+   "end": 1.161
+  },
+  {
+   "w": "mézclalas",
+   "start": 1.231,
+   "end": 1.695
+  },
+  {
+   "w": "con",
+   "start": 1.753,
+   "end": 1.858
+  },
+  {
+   "w": "una",
+   "start": 1.916,
+   "end": 2.032
+  },
+  {
+   "w": "cucharada",
+   "start": 2.067,
+   "end": 2.496
+  },
+  {
+   "w": "de",
+   "start": 2.543,
+   "end": 2.589
+  },
+  {
+   "w": "aceite",
+   "start": 2.624,
+   "end": 2.937
+  },
+  {
+   "w": "y",
+   "start": 2.972,
+   "end": 2.995
+  },
+  {
+   "w": "sal.",
+   "start": 3.042,
+   "end": 4.319
+  }
+ ],
+ "chars": 63
+}

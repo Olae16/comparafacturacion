@@ -1,0 +1,57 @@
+{
+ "key": "e0f40152e77fff4b241f4d85b5eedea9be2d8bd4",
+ "tkey": "6e5b52cdcf3bdad11b82b5ab3ea08e931ce565d2",
+ "words": [
+  {
+   "w": "Corta",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "w": "cuatro",
+   "start": 0.372,
+   "end": 0.627
+  },
+  {
+   "w": "patatas",
+   "start": 0.673,
+   "end": 1.033
+  },
+  {
+   "w": "medianas",
+   "start": 1.091,
+   "end": 1.451
+  },
+  {
+   "w": "en",
+   "start": 1.509,
+   "end": 1.556
+  },
+  {
+   "w": "trozos",
+   "start": 1.602,
+   "end": 1.892
+  },
+  {
+   "w": "irregulares,",
+   "start": 1.939,
+   "end": 2.624
+  },
+  {
+   "w": "de",
+   "start": 2.728,
+   "end": 2.798
+  },
+  {
+   "w": "un",
+   "start": 2.844,
+   "end": 2.902
+  },
+  {
+   "w": "bocado.",
+   "start": 2.937,
+   "end": 4.04
+  }
+ ],
+ "chars": 66
+}
