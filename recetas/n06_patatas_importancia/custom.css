@@ -1,0 +1,17 @@
+/* Patatas a la importancia (n06) — «verde perejil»: fondo verde para que salten el dorado y la cazuela azul. Títulos en Fraunces crema, cursivas doradas, cifras en Inter 800. Distintivo en y = 236. */
+.PI{background:radial-gradient(95% 52% at 50% 56%,#58862F 0%,#28501C 50%,#0B1C0A 100%);color:#FFF6E6;--acc:#FFC76B}
+.PI #snow,.PI #progress{display:none}
+.PI .badge{display:inline-block;background:#FFC76B;color:#1D2A08;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.PI .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF6E6;text-shadow:0 4px 24px rgba(8,14,2,.6)}
+.PI .title em{font-style:italic;font-weight:700;color:#FFC76B}
+.PI .chip,.PI .etq>span{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#22330C;border:2px solid rgba(255,199,107,.75);font:700 38px Inter;color:#FFF6E6;white-space:nowrap}
+.PI .etq>span{display:inline-block;font-size:36px;padding:12px 24px;box-shadow:0 6px 20px rgba(8,14,2,.4)}
+.PI .etq.grande>span{font-size:38px;padding:9px 26px}
+.PI #subs span.box{background:rgba(14,22,5,.93);color:#FFF6E6}.PI #subs b.on{color:#FFC76B}
+.PI .rn{position:absolute;left:54px;top:236px;font:800 24px Inter;letter-spacing:3px;text-transform:uppercase;color:#1D2A08;background:#FFF6E6;padding:9px 18px;border-radius:999px}
+.PI .title.hk{font-size:120px;line-height:1.0}
+.PI .sub.hk{font:800 42px Inter;color:#1D2A08}
+.PI .sub.hk span{display:inline-block;background:#FFC76B;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(8,14,2,.45)}
+.PI .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.PI .title .n{font-size:.92em;letter-spacing:-3px}
+canvas.v{position:absolute;left:0;top:0;width:1080px;height:1920px}

@@ -1,0 +1,72 @@
+{
+ "key": "4dfae0c9e6a9834f4a0dce84f0f11a749c8047b7",
+ "tkey": "a6ed37213fec6b01508bb8e41eb9bd39b35b7b2f",
+ "words": [
+  {
+   "w": "Fríelas",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "w": "solo",
+   "start": 0.488,
+   "end": 0.743
+  },
+  {
+   "w": "hasta",
+   "start": 0.789,
+   "end": 0.987
+  },
+  {
+   "w": "que",
+   "start": 1.033,
+   "end": 1.103
+  },
+  {
+   "w": "se",
+   "start": 1.149,
+   "end": 1.231
+  },
+  {
+   "w": "doren:",
+   "start": 1.277,
+   "end": 1.695
+  },
+  {
+   "w": "por",
+   "start": 1.916,
+   "end": 2.067
+  },
+  {
+   "w": "dentro",
+   "start": 2.113,
+   "end": 2.403
+  },
+  {
+   "w": "se",
+   "start": 2.45,
+   "end": 2.531
+  },
+  {
+   "w": "terminan",
+   "start": 2.577,
+   "end": 2.972
+  },
+  {
+   "w": "en",
+   "start": 3.019,
+   "end": 3.065
+  },
+  {
+   "w": "la",
+   "start": 3.111,
+   "end": 3.17
+  },
+  {
+   "w": "salsa.",
+   "start": 3.228,
+   "end": 3.947
+  }
+ ],
+ "chars": 68
+}

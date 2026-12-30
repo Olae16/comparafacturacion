@@ -1,0 +1,92 @@
+{
+ "key": "3e4aa29d0d46151eacd6df5a4b2eabbad117877d",
+ "tkey": "0a55029ac3bd19b39c1594cf953ae9613212ae4a",
+ "words": [
+  {
+   "w": "Cien",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "mililitros",
+   "start": 0.372,
+   "end": 0.859
+  },
+  {
+   "w": "de",
+   "start": 0.894,
+   "end": 0.94
+  },
+  {
+   "w": "vino",
+   "start": 0.987,
+   "end": 1.149
+  },
+  {
+   "w": "blanco,",
+   "start": 1.184,
+   "end": 1.741
+  },
+  {
+   "w": "dos",
+   "start": 1.927,
+   "end": 2.09
+  },
+  {
+   "w": "minutos",
+   "start": 2.159,
+   "end": 2.508
+  },
+  {
+   "w": "de",
+   "start": 2.554,
+   "end": 2.601
+  },
+  {
+   "w": "hervor,",
+   "start": 2.624,
+   "end": 3.065
+  },
+  {
+   "w": "y",
+   "start": 3.355,
+   "end": 3.437
+  },
+  {
+   "w": "entran",
+   "start": 3.506,
+   "end": 3.738
+  },
+  {
+   "w": "las",
+   "start": 3.785,
+   "end": 3.878
+  },
+  {
+   "w": "patatas,",
+   "start": 3.936,
+   "end": 4.528
+  },
+  {
+   "w": "con",
+   "start": 4.876,
+   "end": 5.027
+  },
+  {
+   "w": "caldo",
+   "start": 5.085,
+   "end": 5.317
+  },
+  {
+   "w": "hasta",
+   "start": 5.341,
+   "end": 5.526
+  },
+  {
+   "w": "cubrirlas.",
+   "start": 5.573,
+   "end": 6.316
+  }
+ ],
+ "chars": 103
+}

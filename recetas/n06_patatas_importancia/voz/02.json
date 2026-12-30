@@ -1,0 +1,82 @@
+{
+ "key": "3e4993c74742d0e32f1790b971af9c513a6cdb84",
+ "tkey": "317b86c41a47209db1e431ff0859bb594cccd0af",
+ "words": [
+  {
+   "w": "Corta",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "w": "ochocientos",
+   "start": 0.337,
+   "end": 0.871
+  },
+  {
+   "w": "gramos",
+   "start": 0.906,
+   "end": 1.196
+  },
+  {
+   "w": "de",
+   "start": 1.231,
+   "end": 1.289
+  },
+  {
+   "w": "patata",
+   "start": 1.335,
+   "end": 1.707
+  },
+  {
+   "w": "en",
+   "start": 1.73,
+   "end": 1.776
+  },
+  {
+   "w": "rodajas",
+   "start": 1.834,
+   "end": 2.229
+  },
+  {
+   "w": "de",
+   "start": 2.276,
+   "end": 2.334
+  },
+  {
+   "w": "un",
+   "start": 2.403,
+   "end": 2.508
+  },
+  {
+   "w": "centímetro,",
+   "start": 2.543,
+   "end": 3.239
+  },
+  {
+   "w": "sécalas",
+   "start": 3.425,
+   "end": 3.843
+  },
+  {
+   "w": "bien",
+   "start": 3.889,
+   "end": 4.122
+  },
+  {
+   "w": "y",
+   "start": 4.307,
+   "end": 4.412
+  },
+  {
+   "w": "échales",
+   "start": 4.493,
+   "end": 4.83
+  },
+  {
+   "w": "sal.",
+   "start": 4.865,
+   "end": 5.526
+  }
+ ],
+ "chars": 91
+}

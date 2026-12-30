@@ -1,0 +1,72 @@
+{
+ "key": "7f2fa16099c4f5bb530143cb83cb2e5f88fc49b2",
+ "tkey": "dc7e63b2eb4fa95038525327966b4777ba0b4b6d",
+ "words": [
+  {
+   "w": "Fuego",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "w": "suave,",
+   "start": 0.383,
+   "end": 0.836
+  },
+  {
+   "w": "treinta",
+   "start": 0.917,
+   "end": 1.254
+  },
+  {
+   "w": "minutos.",
+   "start": 1.3,
+   "end": 1.858
+  },
+  {
+   "w": "El",
+   "start": 2.206,
+   "end": 2.334
+  },
+  {
+   "w": "rebozado",
+   "start": 2.403,
+   "end": 2.879
+  },
+  {
+   "w": "se",
+   "start": 2.937,
+   "end": 2.995
+  },
+  {
+   "w": "empapa",
+   "start": 3.019,
+   "end": 3.379
+  },
+  {
+   "w": "y",
+   "start": 3.402,
+   "end": 3.437
+  },
+  {
+   "w": "va",
+   "start": 3.483,
+   "end": 3.541
+  },
+  {
+   "w": "espesando",
+   "start": 3.564,
+   "end": 4.017
+  },
+  {
+   "w": "la",
+   "start": 4.075,
+   "end": 4.145
+  },
+  {
+   "w": "salsa.",
+   "start": 4.191,
+   "end": 4.923
+  }
+ ],
+ "chars": 76
+}

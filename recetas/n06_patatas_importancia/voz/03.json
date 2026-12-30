@@ -1,0 +1,52 @@
+{
+ "key": "e2f4aed87d6b22112cde11f5b760a7f457713ae9",
+ "tkey": "980916cbc69cbfc549769342eb5d75d78de5e31e",
+ "words": [
+  {
+   "w": "Pásalas",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "w": "por",
+   "start": 0.464,
+   "end": 0.58
+  },
+  {
+   "w": "harina",
+   "start": 0.615,
+   "end": 0.964
+  },
+  {
+   "w": "y,",
+   "start": 1.312,
+   "end": 1.44
+  },
+  {
+   "w": "después,",
+   "start": 1.474,
+   "end": 1.939
+  },
+  {
+   "w": "por",
+   "start": 1.997,
+   "end": 2.171
+  },
+  {
+   "w": "dos",
+   "start": 2.218,
+   "end": 2.345
+  },
+  {
+   "w": "huevos",
+   "start": 2.403,
+   "end": 2.659
+  },
+  {
+   "w": "batidos.",
+   "start": 2.705,
+   "end": 3.576
+  }
+ ],
+ "chars": 54
+}

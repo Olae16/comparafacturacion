@@ -1,0 +1,72 @@
+{
+ "key": "307e64ec77138d5640a1c60ebb360ff872e0527f",
+ "tkey": "55c2cb80fd6a8153568b39583c931b4686007d2e",
+ "words": [
+  {
+   "w": "Patatas",
+   "start": 0.0,
+   "end": 0.43
+  },
+  {
+   "w": "a",
+   "start": 0.488,
+   "end": 0.511
+  },
+  {
+   "w": "la",
+   "start": 0.546,
+   "end": 0.592
+  },
+  {
+   "w": "importancia:",
+   "start": 0.615,
+   "end": 1.405
+  },
+  {
+   "w": "rebozadas,",
+   "start": 2.043,
+   "end": 2.705
+  },
+  {
+   "w": "tiernas",
+   "start": 2.763,
+   "end": 3.262
+  },
+  {
+   "w": "y",
+   "start": 3.367,
+   "end": 3.425
+  },
+  {
+   "w": "en",
+   "start": 3.483,
+   "end": 3.529
+  },
+  {
+   "w": "una",
+   "start": 3.587,
+   "end": 3.715
+  },
+  {
+   "w": "salsa",
+   "start": 3.773,
+   "end": 4.063
+  },
+  {
+   "w": "para",
+   "start": 4.11,
+   "end": 4.261
+  },
+  {
+   "w": "mojar",
+   "start": 4.296,
+   "end": 4.528
+  },
+  {
+   "w": "pan.",
+   "start": 4.586,
+   "end": 5.294
+  }
+ ],
+ "chars": 75
+}

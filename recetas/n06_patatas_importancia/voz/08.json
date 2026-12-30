@@ -1,0 +1,77 @@
+{
+ "key": "02ae6295160df85036b20f3d9053cba2934cd2ec",
+ "tkey": "009656b0dab07d6ad08aaa7cb81128b21c1acd1b",
+ "words": [
+  {
+   "w": "El",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "w": "truco:",
+   "start": 0.221,
+   "end": 0.685
+  },
+  {
+   "w": "nada",
+   "start": 1.091,
+   "end": 1.312
+  },
+  {
+   "w": "de",
+   "start": 1.358,
+   "end": 1.428
+  },
+  {
+   "w": "cuchara.",
+   "start": 1.474,
+   "end": 1.997
+  },
+  {
+   "w": "Mueve",
+   "start": 2.403,
+   "end": 2.694
+  },
+  {
+   "w": "la",
+   "start": 2.74,
+   "end": 2.81
+  },
+  {
+   "w": "cazuela",
+   "start": 2.856,
+   "end": 3.204
+  },
+  {
+   "w": "por",
+   "start": 3.251,
+   "end": 3.367
+  },
+  {
+   "w": "las",
+   "start": 3.413,
+   "end": 3.541
+  },
+  {
+   "w": "asas",
+   "start": 3.599,
+   "end": 3.913
+  },
+  {
+   "w": "y",
+   "start": 4.052,
+   "end": 4.133
+  },
+  {
+   "w": "llegan",
+   "start": 4.156,
+   "end": 4.423
+  },
+  {
+   "w": "enteras.",
+   "start": 4.47,
+   "end": 5.341
+  }
+ ],
+ "chars": 74
+}
