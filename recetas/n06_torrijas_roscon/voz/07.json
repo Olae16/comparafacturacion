@@ -1,0 +1,62 @@
+{
+ "key": "ff7283541145363b5df76da71f85365fb1e5cd41",
+ "tkey": "6094ff48a4976d2fc4d0e98271a9b2fa81ded6b3",
+ "words": [
+  {
+   "w": "Escúrrelas",
+   "start": 0.0,
+   "end": 0.743
+  },
+  {
+   "w": "y",
+   "start": 0.848,
+   "end": 0.894
+  },
+  {
+   "w": "termina",
+   "start": 0.964,
+   "end": 1.324
+  },
+  {
+   "w": "con",
+   "start": 1.37,
+   "end": 1.486
+  },
+  {
+   "w": "azúcar.",
+   "start": 1.533,
+   "end": 1.997
+  },
+  {
+   "w": "¿Un",
+   "start": 2.218,
+   "end": 2.438
+  },
+  {
+   "w": "hilo",
+   "start": 2.461,
+   "end": 2.624
+  },
+  {
+   "w": "de",
+   "start": 2.67,
+   "end": 2.717
+  },
+  {
+   "w": "almíbar?",
+   "start": 2.74,
+   "end": 3.274
+  },
+  {
+   "w": "Mejor",
+   "start": 4.017,
+   "end": 4.307
+  },
+  {
+   "w": "todavía.",
+   "start": 4.365,
+   "end": 5.201
+  }
+ ],
+ "chars": 68
+}

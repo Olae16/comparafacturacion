@@ -1,0 +1,132 @@
+{
+ "key": "4f6bea7449d8f6f1fbf81a37fa0481b2cb36be5b",
+ "tkey": "249c71a53c36e87ab95d7b71eb7fed9a030ab29e",
+ "words": [
+  {
+   "w": "Calienta",
+   "start": 0.0,
+   "end": 0.476
+  },
+  {
+   "w": "medio",
+   "start": 0.534,
+   "end": 0.755
+  },
+  {
+   "w": "litro",
+   "start": 0.789,
+   "end": 1.01
+  },
+  {
+   "w": "de",
+   "start": 1.057,
+   "end": 1.115
+  },
+  {
+   "w": "leche",
+   "start": 1.161,
+   "end": 1.382
+  },
+  {
+   "w": "con",
+   "start": 1.428,
+   "end": 1.556
+  },
+  {
+   "w": "canela,",
+   "start": 1.602,
+   "end": 2.194
+  },
+  {
+   "w": "piel",
+   "start": 2.357,
+   "end": 2.566
+  },
+  {
+   "w": "de",
+   "start": 2.612,
+   "end": 2.659
+  },
+  {
+   "w": "limón",
+   "start": 2.705,
+   "end": 3.077
+  },
+  {
+   "w": "y",
+   "start": 3.239,
+   "end": 3.309
+  },
+  {
+   "w": "solo",
+   "start": 3.379,
+   "end": 3.599
+  },
+  {
+   "w": "dos",
+   "start": 3.646,
+   "end": 3.773
+  },
+  {
+   "w": "cucharadas",
+   "start": 3.831,
+   "end": 4.284
+  },
+  {
+   "w": "de",
+   "start": 4.319,
+   "end": 4.365
+  },
+  {
+   "w": "azúcar:",
+   "start": 4.4,
+   "end": 4.911
+  },
+  {
+   "w": "el",
+   "start": 5.259,
+   "end": 5.364
+  },
+  {
+   "w": "roscón",
+   "start": 5.422,
+   "end": 5.828
+  },
+  {
+   "w": "ya",
+   "start": 5.898,
+   "end": 6.002
+  },
+  {
+   "w": "es",
+   "start": 6.026,
+   "end": 6.072
+  },
+  {
+   "w": "dulce.",
+   "start": 6.13,
+   "end": 6.594
+  },
+  {
+   "w": "Y",
+   "start": 6.815,
+   "end": 6.873
+  },
+  {
+   "w": "que",
+   "start": 6.954,
+   "end": 7.024
+  },
+  {
+   "w": "se",
+   "start": 7.07,
+   "end": 7.129
+  },
+  {
+   "w": "enfríe.",
+   "start": 7.152,
+   "end": 8.127
+  }
+ ],
+ "chars": 128
+}

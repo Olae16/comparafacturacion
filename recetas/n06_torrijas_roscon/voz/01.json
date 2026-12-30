@@ -1,0 +1,72 @@
+{
+ "key": "5cb9904233120d1197483b72df827ee54d3c97b2",
+ "tkey": "ad642bb1cc5b24d7db47ea022070d6b4d870f258",
+ "words": [
+  {
+   "w": "¿Te",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "ha",
+   "start": 0.255,
+   "end": 0.302
+  },
+  {
+   "w": "sobrado",
+   "start": 0.337,
+   "end": 0.685
+  },
+  {
+   "w": "roscón?",
+   "start": 0.743,
+   "end": 1.265
+  },
+  {
+   "w": "Hazlo",
+   "start": 1.556,
+   "end": 1.823
+  },
+  {
+   "w": "torrijas:",
+   "start": 1.881,
+   "end": 2.519
+  },
+  {
+   "w": "doradas",
+   "start": 2.601,
+   "end": 2.961
+  },
+  {
+   "w": "por",
+   "start": 3.019,
+   "end": 3.135
+  },
+  {
+   "w": "fuera",
+   "start": 3.193,
+   "end": 3.437
+  },
+  {
+   "w": "y",
+   "start": 3.46,
+   "end": 3.483
+  },
+  {
+   "w": "jugosas",
+   "start": 3.529,
+   "end": 3.959
+  },
+  {
+   "w": "por",
+   "start": 4.017,
+   "end": 4.145
+  },
+  {
+   "w": "dentro.",
+   "start": 4.203,
+   "end": 4.83
+  }
+ ],
+ "chars": 78
+}

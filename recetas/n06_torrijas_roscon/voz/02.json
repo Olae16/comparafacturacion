@@ -1,0 +1,72 @@
+{
+ "key": "c8d8e08ab5dc7862c0de0244ecf94606aae52114",
+ "tkey": "3c52823b224804e422e98c09a05ec4734c0b5d09",
+ "words": [
+  {
+   "w": "Quita",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "w": "la",
+   "start": 0.36,
+   "end": 0.418
+  },
+  {
+   "w": "figurita",
+   "start": 0.464,
+   "end": 0.882
+  },
+  {
+   "w": "y",
+   "start": 0.94,
+   "end": 0.975
+  },
+  {
+   "w": "el",
+   "start": 1.01,
+   "end": 1.068
+  },
+  {
+   "w": "haba,",
+   "start": 1.115,
+   "end": 1.44
+  },
+  {
+   "w": "y",
+   "start": 1.625,
+   "end": 1.695
+  },
+  {
+   "w": "corta",
+   "start": 1.776,
+   "end": 2.043
+  },
+  {
+   "w": "seis",
+   "start": 2.09,
+   "end": 2.276
+  },
+  {
+   "w": "rodajas",
+   "start": 2.334,
+   "end": 2.705
+  },
+  {
+   "w": "de",
+   "start": 2.763,
+   "end": 2.821
+  },
+  {
+   "w": "dos",
+   "start": 2.868,
+   "end": 2.984
+  },
+  {
+   "w": "centímetros.",
+   "start": 3.019,
+   "end": 4.133
+  }
+ ],
+ "chars": 69
+}

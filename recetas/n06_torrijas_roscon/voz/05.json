@@ -1,0 +1,32 @@
+{
+ "key": "36a7876fd599cbc708687cd5b7370ab9a04aff17",
+ "tkey": "f16535adf9ea1e865858c35a295fa74d0e4aaef1",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "w": "por",
+   "start": 0.383,
+   "end": 0.511
+  },
+  {
+   "w": "dos",
+   "start": 0.557,
+   "end": 0.685
+  },
+  {
+   "w": "huevos",
+   "start": 0.731,
+   "end": 0.998
+  },
+  {
+   "w": "batidos.",
+   "start": 1.045,
+   "end": 1.904
+  }
+ ],
+ "chars": 30
+}

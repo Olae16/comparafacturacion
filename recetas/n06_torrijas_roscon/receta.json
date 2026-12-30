@@ -1,0 +1,357 @@
+{
+ "slug": "n06_torrijas_roscon",
+ "extra": true,
+ "name": "Torrijas con el roscón que sobra",
+ "theme": "TR",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.12,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 100,
+  "timbre": "musicbox",
+  "bells": 0.14,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "badge": "Recetas de Navidad",
+   "title": "Torrijas<br>*de roscón*",
+   "sub": "con el roscón que sobra",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "clink",
+     "gain": 0.25,
+     "t": 0.1
+    },
+    {
+     "type": "whoosh",
+     "gain": 0.3,
+     "t": 0.85
+    },
+    {
+     "type": "pour",
+     "gain": 0.22,
+     "t": 1.0,
+     "dur": 0.9
+    },
+    {
+     "type": "whoosh",
+     "gain": 0.2,
+     "t": 2.1
+    }
+   ],
+   "vo": "¿Te ha sobrado roscón? Hazlo torrijas: doradas por fuera y jugosas por dentro."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Antes de cortar",
+   "title": "Quita la figurita<br>*y el haba*",
+   "titleSize": 100,
+   "illus": {
+    "type": "corte"
+   },
+   "chips": [
+    [
+     "🔪",
+     "<span><span class='n'>6</span> rodajas de <span class='n'>2</span> cm</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.35,
+     "t": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.3,
+     "at": 0.16
+    },
+    {
+     "type": "pop",
+     "gain": 0.3,
+     "at": 0.3
+    },
+    {
+     "type": "knife",
+     "gain": 0.3,
+     "at": 0.55
+    },
+    {
+     "type": "knife",
+     "gain": 0.25,
+     "at": 0.75
+    }
+   ],
+   "vo": "Quita la figurita y el haba, y corta seis rodajas de dos centímetros."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La leche",
+   "title": "Menos azúcar:<br>*ya es dulce*",
+   "titleSize": 104,
+   "illus": {
+    "type": "leche"
+   },
+   "chips": [
+    [
+     "🥛",
+     "<span><span class='n'>½</span> litro</span>"
+    ],
+    [
+     "🥄",
+     "<span><span class='n'>2</span> cucharadas de azúcar</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.35,
+     "t": 0
+    },
+    {
+     "type": "pop",
+     "gain": 0.25,
+     "at": 0.25
+    },
+    {
+     "type": "pop",
+     "gain": 0.25,
+     "at": 0.36
+    },
+    {
+     "type": "ding",
+     "gain": 0.22,
+     "at": 0.9
+    }
+   ],
+   "vo": "Calienta medio litro de leche con canela, piel de limón y solo dos cucharadas de azúcar: el roscón ya es dulce. Y que se enfríe."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El truco",
+   "title": "Vuelta y vuelta,<br>*y fuera*",
+   "titleSize": 106,
+   "illus": {
+    "type": "remojo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.35,
+     "t": 0
+    },
+    {
+     "type": "splash",
+     "gain": 0.25,
+     "at": 0.2
+    },
+    {
+     "type": "splash",
+     "gain": 0.25,
+     "at": 0.42
+    },
+    {
+     "type": "ding",
+     "gain": 0.22,
+     "at": 0.9
+    }
+   ],
+   "vo": "El truco, el remojo: vuelta y vuelta. El roscón es más tierno que el pan y, si se pasa, se rompe."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El rebozado",
+   "title": "Por huevo<br>*batido*",
+   "titleSize": 112,
+   "illus": {
+    "type": "huevo"
+   },
+   "chips": [
+    [
+     "🥚",
+     "<span><span class='n'>2</span> huevos</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.35,
+     "t": 0
+    },
+    {
+     "type": "splash",
+     "gain": 0.2,
+     "at": 0.35
+    }
+   ],
+   "vo": "Ahora, por dos huevos batidos."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "A la sartén",
+   "title": "Hasta que<br>*se doren*",
+   "titleSize": 112,
+   "illus": {
+    "type": "sarten"
+   },
+   "chips": [
+    [
+     "⚠️",
+     "<span>Si humea, apaga el fuego</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.35,
+     "t": 0
+    },
+    {
+     "type": "sizzle",
+     "gain": 0.32,
+     "t": 0.1,
+     "durFrac": 0.95
+    }
+   ],
+   "vo": "Y a la sartén, en aceite caliente, hasta que se doren por los dos lados. Si humea, apaga el fuego."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El final",
+   "title": "Azúcar<br>*y a la mesa*",
+   "titleSize": 112,
+   "illus": {
+    "type": "final"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "gain": 0.35,
+     "t": 0
+    },
+    {
+     "type": "ice",
+     "gain": 0.15,
+     "at": 0.25
+    },
+    {
+     "type": "pour",
+     "gain": 0.26,
+     "at": 0.5,
+     "dur": 1.6
+    }
+   ],
+   "vo": "Escúrrelas y termina con azúcar. ¿Un hilo de almíbar? Mejor todavía."
+  },
+  {
+   "type": "cierre",
+   "title": "¿El roscón, solo<br>*o relleno?*",
+   "chip": [
+    "💬",
+    "Dilo con una palabra"
+   ],
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "minDur": 3.0,
+   "sfx": [
+    {
+     "type": "clink",
+     "gain": 0.25,
+     "t": 0.1
+    },
+    {
+     "type": "pop",
+     "gain": 0.3,
+     "t": 0.45
+    }
+   ],
+   "vo": "Y a ti, el roscón, ¿te gusta solo o relleno?"
+  },
+  {
+   "type": "captura",
+   "title": "Haz captura",
+   "subs": false,
+   "minDur": 4.2,
+   "illus": {
+    "type": "nada"
+   },
+   "sfx": [
+    {
+     "type": "clink",
+     "gain": 0.25,
+     "t": 0.05
+    }
+   ],
+   "items": [
+    [
+     "<span class='n'>6</span> rodajas",
+     "roscón sin relleno, de <span class='n'>2</span> cm"
+    ],
+    [
+     "<span class='n'>½</span> litro",
+     "leche"
+    ],
+    [
+     "<span class='n'>2</span> cdas.",
+     "azúcar para la leche"
+    ],
+    [
+     "<span class='n'>2</span>",
+     "huevos"
+    ],
+    [
+     "Aroma",
+     "canela y piel de limón"
+    ],
+    [
+     "Para freír",
+     "aceite de oliva suave"
+    ],
+    [
+     "Al final",
+     "azúcar o almíbar"
+    ]
+   ],
+   "pasos": [
+    "Quita la figurita y el haba",
+    "Leche con aromas, ya fría",
+    "Remojo corto: vuelta y vuelta",
+    "Huevo, sartén y azúcar"
+   ],
+   "foot": "Lleva gluten, huevo y leche",
+   "vo": "Haz captura: aquí lo tienes todo."
+  }
+ ]
+}
