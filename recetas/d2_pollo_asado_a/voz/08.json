@@ -1,0 +1,72 @@
+{
+ "key": "4328387a191109180476a90fac4ecfa306ffa02c",
+ "tkey": "e60b93ebbc260a3caebbd0b20cd245ee01dbeede",
+ "words": [
+  {
+   "w": "Diez",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "w": "minutos",
+   "start": 0.267,
+   "end": 0.592
+  },
+  {
+   "w": "de",
+   "start": 0.639,
+   "end": 0.685
+  },
+  {
+   "w": "reposo",
+   "start": 0.743,
+   "end": 1.103
+  },
+  {
+   "w": "antes",
+   "start": 1.149,
+   "end": 1.393
+  },
+  {
+   "w": "de",
+   "start": 1.428,
+   "end": 1.486
+  },
+  {
+   "w": "cortar,",
+   "start": 1.533,
+   "end": 2.009
+  },
+  {
+   "w": "y",
+   "start": 2.264,
+   "end": 2.322
+  },
+  {
+   "w": "el",
+   "start": 2.38,
+   "end": 2.45
+  },
+  {
+   "w": "jugo",
+   "start": 2.508,
+   "end": 2.763
+  },
+  {
+   "w": "se",
+   "start": 2.821,
+   "end": 2.914
+  },
+  {
+   "w": "queda",
+   "start": 2.961,
+   "end": 3.146
+  },
+  {
+   "w": "dentro.",
+   "start": 3.204,
+   "end": 3.947
+  }
+ ],
+ "chars": 66
+}

@@ -1,0 +1,32 @@
+{
+ "key": "56b45c7c619379657c5feb4a427aaeba4313e5f1",
+ "tkey": "6ae05ada7be9109730a72e40f25a59e2552398e5",
+ "words": [
+  {
+   "w": "Y",
+   "start": 0.0,
+   "end": 0.104
+  },
+  {
+   "w": "ahora,",
+   "start": 0.186,
+   "end": 0.569
+  },
+  {
+   "w": "escucha",
+   "start": 0.627,
+   "end": 1.115
+  },
+  {
+   "w": "cómo",
+   "start": 1.161,
+   "end": 1.347
+  },
+  {
+   "w": "cruje.",
+   "start": 1.393,
+   "end": 2.043
+  }
+ ],
+ "chars": 28
+}

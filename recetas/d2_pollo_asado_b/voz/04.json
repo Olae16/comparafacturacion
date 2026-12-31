@@ -1,0 +1,52 @@
+{
+ "key": "27a4ea6e1238dac10caed89a11f4c3bc4aabe47f",
+ "tkey": "f9df45b0cd1057b13ff39927c0ec1d0b6cf05b80",
+ "words": [
+  {
+   "w": "Debajo,",
+   "start": 0.0,
+   "end": 0.615
+  },
+  {
+   "w": "cuatro",
+   "start": 0.673,
+   "end": 0.952
+  },
+  {
+   "w": "patatas",
+   "start": 0.998,
+   "end": 1.347
+  },
+  {
+   "w": "en",
+   "start": 1.405,
+   "end": 1.451
+  },
+  {
+   "w": "rodajas:",
+   "start": 1.509,
+   "end": 2.148
+  },
+  {
+   "w": "recogen",
+   "start": 2.496,
+   "end": 2.879
+  },
+  {
+   "w": "todo",
+   "start": 2.937,
+   "end": 3.123
+  },
+  {
+   "w": "el",
+   "start": 3.146,
+   "end": 3.193
+  },
+  {
+   "w": "jugo.",
+   "start": 3.251,
+   "end": 3.947
+  }
+ ],
+ "chars": 56
+}

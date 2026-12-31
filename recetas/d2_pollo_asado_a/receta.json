@@ -1,0 +1,289 @@
+{
+ "slug": "d2_pollo_asado_a",
+ "extra": true,
+ "name": "Pollo asado con patatas",
+ "theme": "PA",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.14,
+  "hookLead": 0.0,
+  "endTail": 1.4
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 0,
+  "bpm": 104,
+  "timbre": "marimba",
+  "bells": 0.0,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "Piel que cruje,<br>*pechuga jugosa*",
+   "sub": "pollo asado con patatas",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "crunch",
+     "t": 0.0,
+     "gain": 0.45
+    },
+    {
+     "type": "knife",
+     "t": 0.3,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 1.55,
+     "gain": 0.25
+    },
+    {
+     "type": "crunch",
+     "t": 2.1,
+     "gain": 0.35
+    }
+   ],
+   "vo": "La piel cruje y la pechuga suelta su jugo: así se asa un pollo con patatas."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Antes del horno",
+   "title": "Seco por fuera,<br>*piel crujiente*",
+   "titleSize": 100,
+   "illus": {
+    "type": "secar"
+   },
+   "chips": [
+    [
+     "🧻",
+     "con papel, sin lavarlo"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.4,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Primero, no lo laves. Sécalo muy bien con papel: cuanto más seca la piel, más cruje."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El aliño",
+   "title": "Sal y aceite,<br>*por todas partes*",
+   "titleSize": 100,
+   "illus": {
+    "type": "alinar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "at": 0.55,
+     "dur": 1.2,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Sal por dentro y por fuera, y un chorro de aceite."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La cama",
+   "title": "<span class='n'>4</span> patatas,<br>*en rodajas*",
+   "titleSize": 100,
+   "illus": {
+    "type": "cama"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.3,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.6,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.9,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 1.2,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Debajo, cuatro patatas en rodajas: recogen todo el jugo."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "Al horno",
+   "title": "<span class='n'>200 °C</span>,<br>*<span class='n'>80</span> minutos*",
+   "titleSize": 108,
+   "illus": {
+    "type": "horno"
+   },
+   "chips": [
+    [
+     "⚖️",
+     "<span>pollo de <span class='n'>1,5</span> kg</span>"
+    ]
+   ],
+   "chipsTop": 560,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 0.6,
+     "gain": 0.25
+    },
+    {
+     "type": "sizzle",
+     "at": 0.45,
+     "durFrac": 0.5,
+     "gain": 0.25
+    }
+   ],
+   "vo": "El pollo encima, con la pechuga hacia arriba. Si pesa kilo y medio, ochenta minutos a doscientos grados."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El final",
+   "title": "Últimos <span class='n'>10</span> min,<br>*más fuerte*",
+   "titleSize": 100,
+   "illus": {
+    "type": "fuerte"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0.1,
+     "durFrac": 0.95,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Los últimos diez minutos, sube el horno: ahí la piel se pone crujiente."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "El punto",
+   "title": "Jugo claro,<br>*nada rosa*",
+   "titleSize": 100,
+   "illus": {
+    "type": "punto"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.8,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Pincha lo más gordo del muslo: jugo claro, y nada rosa junto al hueso."
+  },
+  {
+   "type": "step",
+   "trick": true,
+   "badge": "La espera",
+   "title": "<span class='n'>10</span> minutos<br>*de reposo*",
+   "titleSize": 100,
+   "illus": {
+    "type": "reposo"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "ding",
+     "at": 0.75,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Diez minutos de reposo antes de cortar, y el jugo se queda dentro."
+  },
+  {
+   "type": "cierre",
+   "title": "Y ahora…<br>*que cruja*",
+   "sub": "pollo asado con patatas",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "minDur": 4.0,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "crunch",
+     "t": 0.9,
+     "gain": 0.5
+    },
+    {
+     "type": "knife",
+     "t": 1.1,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Y ahora, escucha cómo cruje."
+  }
+ ]
+}
