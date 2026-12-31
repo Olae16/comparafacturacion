@@ -61,7 +61,7 @@ ILL.adobo = (box, o) => { const x = lienzo(box), s = o.scene, T = [at(s, /ajo/) 
     MIG.forEach(m => { const c = p(lt, T[m.q] + m.d * .7, .3); if (c <= 0 || m.u * W8 < F - 20) return; E.miga(x, X0 + m.u * W8, lerp(668, Y0 + m.v * Lc, c * c), m.q, m.r + (1 - c) * 4, m.e); });
     const ka = p(lt, ta, .75); if (ka > 0 && lt < tb + 1.9) { const L = []; for (let i = 0; i <= 60 * ka; i++) { const u = i / 60; if (u * W8 > F - 10) L.push([X0 + 30 + u * (W8 - 60), Y0 + 170 + Math.sin(u * 22) * 90]); } if (L.length > 2) E.aceite(x, L); if (ka < 1 && L.length) { const e = L[L.length - 1]; E.chorro(x, e[0], 640, e[1]); } }
     if (k > 0) { con(x, () => { x.beginPath(); x.moveTo(X0 - 90, Y0 - 60); for (let i = 0; i <= 24; i++) { const v = i / 24; x.lineTo(X0 + F + Math.sin(v * 9 + 1) * 16 + (hs(i, 6, 2) - .5) * 26, Y0 - 60 + v * (Lc + 90)); } x.lineTo(X0 - 90, Y0 + Lc + 40); x.closePath(); x.clip(); con(x, () => { x.translate(X0, Y0); pon(x, E.losa('adobada', 8, 1.25, 0, 0)); }); });
-      if (k < 1) E.pincel(x, X0 + F + 4, Y0 + 170 + Math.sin(k * 34) * 118, rad(32 + 8 * Math.sin(k * 34)), 1); } });
+      if (k < 1) E.pincel(x, X0 + F + 4, Y0 + 170 + Math.sin(k * 34) * 118, rad(60 + 6 * Math.sin(k * 34)), 1); } });
   E.ajo(x, 150, 1252, 40, -.4); E.rama(x, 900, 1262, 84, .1, 6); }); };
 
 // ---- el aluminio: se extiende de izquierda a derecha ----
@@ -83,7 +83,7 @@ ILL.destapar = (box, o) => { const x = lienzo(box); return (lt, D, t) => cuadro(
 // ---- dorar ----
 ILL.dorar = (box, o) => { const x = lienzo(box), s = o.scene, td = at(s, /sin/) - .1; return (lt, D, t) => cuadro(x, () => { const kb = p(lt, .05, 1.5), m = ss(p(lt, td, D - td - .7)); E.resistencia(x, .25 + .75 * p(lt, td - .4, .8) + .06 * Math.sin(t * 9)); enFuente(x, 'palida', { st2: 'dorada', mez: m, asoma: lerp(40, 70, m), baja: .03 * m });
   E.ajo(x, 150, 1252, 40, -.4); E.rama(x, 900, 1262, 84, .1, 6); for (let i = 0; i < 16; i++) { const h = (t * (1.1 + hs(i, 3, 9)) + hs(i, 4, 9)) % 1; E.burbuja(x, 190 + hs(i, 5, 9) * 700, 1244 + hs(i, 6, 9) * 16, 5 + 9 * h, (1 - h) * (.3 + .7 * m)); }
-  if (kb < 1) { const X = lerp(200, 900, kb); E.pincel(x, X, 1060 + Math.sin(kb * 26) * 110, rad(32 + 8 * Math.sin(kb * 26)), 0); for (let i = 0; i < 3; i++) { const h = (t * 1.6 + i / 3) % 1; E.gota(x, X - 14 + i * 12, 1090 + Math.sin(kb * 26) * 110 + h * h * 70, 7, 1 - h); } } E.vapor(x, [260, 540, 820], 900, 700, t, .5); }); };
+  if (kb < 1) { const X = lerp(200, 900, kb); E.pincel(x, X, 1060 + Math.sin(kb * 26) * 110, rad(60 + 6 * Math.sin(kb * 26)), 0); for (let i = 0; i < 3; i++) { const h = (t * 1.6 + i / 3) % 1; E.gota(x, X - 14 + i * 12, 1090 + Math.sin(kb * 26) * 110 + h * h * 70, 7, 1 - h); } } E.vapor(x, [260, 540, 820], 900, 700, t, .5); }); };
 
 // ---- la señal: la carne se encoge y el hueso gira y se suelta ----
 ILL.senal = (box, o) => { const x = lienzo(box), s = o.scene, a = at(s, /carne/), g = at(s, /giras/) - .25, z = at(s, /suelta/); return (lt, D, t) => cuadro(x, () => { x.drawImage(E.tabla(), 0, 0); E.charco(x, 540, 1300, 400, 44); E.sombraCarne(x, 540, 1296, 330, 34);
