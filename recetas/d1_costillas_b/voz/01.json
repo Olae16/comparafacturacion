@@ -1,0 +1,57 @@
+{
+ "key": "922aeed3add241197c6937f139b7d37afc661b8a",
+ "tkey": "9e07191297e0fe655c2731db8648b708d3996b66",
+ "words": [
+  {
+   "w": "Costillas",
+   "start": 0.0,
+   "end": 0.569
+  },
+  {
+   "w": "al",
+   "start": 0.627,
+   "end": 0.708
+  },
+  {
+   "w": "horno,",
+   "start": 0.743,
+   "end": 1.126
+  },
+  {
+   "w": "tan",
+   "start": 1.289,
+   "end": 1.474
+  },
+  {
+   "w": "tiernas",
+   "start": 1.544,
+   "end": 1.904
+  },
+  {
+   "w": "que",
+   "start": 1.95,
+   "end": 2.02
+  },
+  {
+   "w": "el",
+   "start": 2.043,
+   "end": 2.101
+  },
+  {
+   "w": "hueso",
+   "start": 2.159,
+   "end": 2.415
+  },
+  {
+   "w": "sale",
+   "start": 2.461,
+   "end": 2.682
+  },
+  {
+   "w": "solo.",
+   "start": 2.717,
+   "end": 3.483
+  }
+ ],
+ "chars": 55
+}

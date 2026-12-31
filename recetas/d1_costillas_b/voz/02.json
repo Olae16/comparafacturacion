@@ -1,0 +1,72 @@
+{
+ "key": "4c60583fc67a753f3d399f68a43503f002fe6f75",
+ "tkey": "66481df8b24ad3fdbf8e3dfebb3e8f2007d74848",
+ "words": [
+  {
+   "w": "Un",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "w": "kilo",
+   "start": 0.244,
+   "end": 0.43
+  },
+  {
+   "w": "y",
+   "start": 0.453,
+   "end": 0.476
+  },
+  {
+   "w": "medio",
+   "start": 0.522,
+   "end": 0.789
+  },
+  {
+   "w": "de",
+   "start": 0.824,
+   "end": 0.882
+  },
+  {
+   "w": "costillar.",
+   "start": 0.94,
+   "end": 1.625
+  },
+  {
+   "w": "Quítale",
+   "start": 1.985,
+   "end": 2.426
+  },
+  {
+   "w": "la",
+   "start": 2.473,
+   "end": 2.531
+  },
+  {
+   "w": "telilla",
+   "start": 2.589,
+   "end": 2.937
+  },
+  {
+   "w": "de",
+   "start": 3.007,
+   "end": 3.065
+  },
+  {
+   "w": "debajo:",
+   "start": 3.111,
+   "end": 3.692
+  },
+  {
+   "w": "queda",
+   "start": 3.855,
+   "end": 4.098
+  },
+  {
+   "w": "correosa.",
+   "start": 4.156,
+   "end": 5.062
+  }
+ ],
+ "chars": 75
+}

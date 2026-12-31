@@ -1,0 +1,14 @@
+/* Costillas al horno (d1, prueba de dibujo) — petróleo frío que hace saltar el asado y ámbar de miel. Idéntico en A y en B. */
+.CO{background:#0F4550;color:#FFF8EA;--acc:#FFC44D}
+.CO #snow,.CO #progress{display:none}
+.CO .badge{display:inline-block;background:#FFC44D;color:#0A3540;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.CO .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8EA;text-shadow:0 4px 24px rgba(2,20,26,.65)}
+.CO .title em{font-style:italic;font-weight:700;color:#FFC44D}
+.CO .title.hk{font-size:132px;line-height:1.0}
+.CO .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#072A33;border:2px solid rgba(255,196,77,.8);font:700 38px Inter;color:#FFF8EA;white-space:nowrap}
+.CO #subs span.box{background:rgba(4,26,32,.94);color:#FFF8EA}.CO #subs b.on{color:#FFC44D}
+.CO .sub.hk{font:800 42px Inter;color:#0A3540}
+.CO .sub.hk>span{display:inline-block;background:#FFC44D;padding:13px 34px;border-radius:999px;box-shadow:0 8px 26px rgba(2,20,26,.45)}
+.CO .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.CO .title .n{font-size:.92em;letter-spacing:-3px;margin-right:.07em}
+.mota{position:absolute;border-radius:50%;background:#FFD98C}

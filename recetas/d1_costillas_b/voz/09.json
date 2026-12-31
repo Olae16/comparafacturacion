@@ -1,0 +1,57 @@
+{
+ "key": "7e433b6986059aee869dff0c7f0afd92a7a44a48",
+ "tkey": "4afb3da944ccbfcd5ecaebb3b4624b00df222842",
+ "words": [
+  {
+   "w": "Diez",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "w": "minutos",
+   "start": 0.302,
+   "end": 0.65
+  },
+  {
+   "w": "de",
+   "start": 0.685,
+   "end": 0.743
+  },
+  {
+   "w": "reposo,",
+   "start": 0.801,
+   "end": 1.358
+  },
+  {
+   "w": "y",
+   "start": 1.498,
+   "end": 1.556
+  },
+  {
+   "w": "a",
+   "start": 1.614,
+   "end": 1.637
+  },
+  {
+   "w": "comerlas",
+   "start": 1.683,
+   "end": 2.101
+  },
+  {
+   "w": "con",
+   "start": 2.148,
+   "end": 2.241
+  },
+  {
+   "w": "las",
+   "start": 2.276,
+   "end": 2.368
+  },
+  {
+   "w": "manos.",
+   "start": 2.426,
+   "end": 3.111
+  }
+ ],
+ "chars": 51
+}

@@ -1,0 +1,67 @@
+{
+ "key": "83103b074128f4b823cc1cb44dfce40b5f861632",
+ "tkey": "9bdf8a3f180fb2aceb0e8c84fb6da5ab2a636bce",
+ "words": [
+  {
+   "w": "Píntalo",
+   "start": 0.0,
+   "end": 0.522
+  },
+  {
+   "w": "con",
+   "start": 0.557,
+   "end": 0.673
+  },
+  {
+   "w": "su",
+   "start": 0.72,
+   "end": 0.836
+  },
+  {
+   "w": "jugo",
+   "start": 0.882,
+   "end": 1.3
+  },
+  {
+   "w": "y,",
+   "start": 1.37,
+   "end": 1.451
+  },
+  {
+   "w": "sin",
+   "start": 1.474,
+   "end": 1.614
+  },
+  {
+   "w": "tapar,",
+   "start": 1.66,
+   "end": 2.009
+  },
+  {
+   "w": "veinte",
+   "start": 2.032,
+   "end": 2.334
+  },
+  {
+   "w": "minutos",
+   "start": 2.38,
+   "end": 2.74
+  },
+  {
+   "w": "a",
+   "start": 2.81,
+   "end": 2.844
+  },
+  {
+   "w": "doscientos",
+   "start": 2.879,
+   "end": 3.332
+  },
+  {
+   "w": "grados.",
+   "start": 3.367,
+   "end": 4.087
+  }
+ ],
+ "chars": 69
+}

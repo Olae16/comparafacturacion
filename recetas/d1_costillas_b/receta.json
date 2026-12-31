@@ -1,0 +1,330 @@
+{
+ "slug": "d1_costillas_b",
+ "extra": true,
+ "name": "Costillas de cerdo al horno",
+ "theme": "CO",
+ "timing": {
+  "lead": 0.12,
+  "tail": 0.14,
+  "hookLead": 0.0,
+  "endTail": 1.5
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.08
+  }
+ },
+ "music": {
+  "transpose": -3,
+  "bpm": 104,
+  "timbre": "pluck",
+  "bells": 0.0,
+  "pad": 0.45,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "El hueso<br>*sale solo*",
+   "sub": "costillas al horno",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "pop",
+     "t": 0.55,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "t": 1.62,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 2.5,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0,
+     "dur": 3,
+     "gain": 0.12
+    }
+   ],
+   "vo": "Costillas al horno, tan tiernas que el hueso sale solo."
+  },
+  {
+   "type": "step",
+   "badge": "La carne",
+   "title": "<span class='n'>1</span> kilo y medio<br>*de costillar*",
+   "illus": {
+    "type": "telilla"
+   },
+   "chips": [
+    [
+     "🥩",
+     "fuera la telilla de debajo"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "crunch",
+     "t": 2.3,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Un kilo y medio de costillar. Quítale la telilla de debajo: queda correosa.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "El adobo",
+   "title": "Ajo, pimentón<br>*y orégano*",
+   "illus": {
+    "type": "adobo"
+   },
+   "chips": [
+    [
+     "❄️",
+     "<span><span class='n'>2</span> horas en la nevera</span>"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "splash",
+     "t": 0.3,
+     "gain": 0.15
+    },
+    {
+     "type": "splash",
+     "t": 1.4,
+     "gain": 0.15
+    }
+   ],
+   "vo": "Úntalo con ajo, pimentón, orégano, aceite y sal, y dos horas en la nevera.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "El truco",
+   "title": "Tapado<br>*con aluminio*",
+   "illus": {
+    "type": "tapar"
+   },
+   "chips": [
+    [
+     "💨",
+     "que no escape el vapor"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "crunch",
+     "t": 0.9,
+     "gain": 0.25
+    },
+    {
+     "type": "crunch",
+     "t": 2.2,
+     "gain": 0.2
+    }
+   ],
+   "vo": "El truco: tápalo bien con papel de aluminio, para que no escape el vapor.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "El horno",
+   "title": "<span class='n'>160 °C</span>,<br>*<span class='n'>2</span> horas*",
+   "illus": {
+    "type": "horno"
+   },
+   "chips": [
+    [
+     "⏳",
+     "tapado y sin prisa"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "clink",
+     "t": 0.3,
+     "gain": 0.25
+    },
+    {
+     "type": "ding",
+     "at": 0.85,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Al horno: dos horas a ciento sesenta grados.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "Ojo",
+   "title": "Destapa<br>*con cuidado*",
+   "illus": {
+    "type": "destapar"
+   },
+   "chips": [
+    [
+     "⚠️",
+     "el vapor quema"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "crunch",
+     "t": 0.25,
+     "gain": 0.25
+    },
+    {
+     "type": "sizzle",
+     "t": 0.5,
+     "dur": 2,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Destápalo con cuidado: sale vapor, y quema.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "El dorado",
+   "title": "<span class='n'>200 °C</span>,<br>*<span class='n'>20</span> minutos*",
+   "illus": {
+    "type": "dorar"
+   },
+   "chips": [
+    [
+     "🖌️",
+     "píntalo con su jugo"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "sizzle",
+     "t": 0.4,
+     "durFrac": 0.85,
+     "gain": 0.28
+    }
+   ],
+   "vo": "Píntalo con su jugo y, sin tapar, veinte minutos a doscientos grados.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "step",
+   "badge": "¿Ya está?",
+   "title": "La carne encoge<br>*y el hueso gira*",
+   "illus": {
+    "type": "senal"
+   },
+   "chips": [
+    [
+     "🦴",
+     "ya se ve la punta"
+    ]
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "pop",
+     "at": 0.62,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.8,
+     "gain": 0.3
+    }
+   ],
+   "vo": "¿Cómo sabes que está? La carne se encoge, asoma el hueso y, si lo giras, se suelta.",
+   "trick": true,
+   "titleSize": 100,
+   "chipsTop": 560
+  },
+  {
+   "type": "cierre",
+   "title": "<span class='n'>10</span> minutos de reposo<br>*y a la mesa*",
+   "sub": "con las manos, claro",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": false,
+   "minDur": 4.6,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.33
+    },
+    {
+     "type": "pop",
+     "t": 1.9,
+     "gain": 0.3
+    },
+    {
+     "type": "sizzle",
+     "t": 0,
+     "dur": 3,
+     "gain": 0.1
+    }
+   ],
+   "vo": "Diez minutos de reposo, y a comerlas con las manos."
+  }
+ ]
+}

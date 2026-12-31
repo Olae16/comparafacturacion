@@ -1,0 +1,77 @@
+{
+ "key": "18a0be1324084c4dd18f4a0c45b6a5af5f952d8e",
+ "tkey": "b07a64d0d6b3ea8466d8ec2bdbfc012dc0f4e1c1",
+ "words": [
+  {
+   "w": "Úntalo",
+   "start": 0.0,
+   "end": 0.406
+  },
+  {
+   "w": "con",
+   "start": 0.453,
+   "end": 0.569
+  },
+  {
+   "w": "ajo,",
+   "start": 0.639,
+   "end": 0.952
+  },
+  {
+   "w": "pimentón,",
+   "start": 0.987,
+   "end": 1.8
+  },
+  {
+   "w": "orégano,",
+   "start": 1.904,
+   "end": 2.519
+  },
+  {
+   "w": "aceite",
+   "start": 2.589,
+   "end": 3.17
+  },
+  {
+   "w": "y",
+   "start": 3.471,
+   "end": 3.576
+  },
+  {
+   "w": "sal,",
+   "start": 3.68,
+   "end": 4.11
+  },
+  {
+   "w": "y",
+   "start": 4.47,
+   "end": 4.54
+  },
+  {
+   "w": "dos",
+   "start": 4.609,
+   "end": 4.748
+  },
+  {
+   "w": "horas",
+   "start": 4.795,
+   "end": 4.992
+  },
+  {
+   "w": "en",
+   "start": 5.05,
+   "end": 5.097
+  },
+  {
+   "w": "la",
+   "start": 5.132,
+   "end": 5.19
+  },
+  {
+   "w": "nevera.",
+   "start": 5.236,
+   "end": 6.409
+  }
+ ],
+ "chars": 74
+}

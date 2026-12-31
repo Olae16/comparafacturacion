@@ -1,0 +1,42 @@
+{
+ "key": "4182c1cbf5a8d937c9c58b8c2b7a7e438e3c1b4a",
+ "tkey": "fc7ee1737bdc0759042d20ff3bc601efb328e3c0",
+ "words": [
+  {
+   "w": "Destápalo",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "w": "con",
+   "start": 0.627,
+   "end": 0.743
+  },
+  {
+   "w": "cuidado:",
+   "start": 0.789,
+   "end": 1.382
+  },
+  {
+   "w": "sale",
+   "start": 1.602,
+   "end": 1.834
+  },
+  {
+   "w": "vapor,",
+   "start": 1.869,
+   "end": 2.322
+  },
+  {
+   "w": "y",
+   "start": 2.461,
+   "end": 2.531
+  },
+  {
+   "w": "quema.",
+   "start": 2.635,
+   "end": 3.297
+  }
+ ],
+ "chars": 43
+}
