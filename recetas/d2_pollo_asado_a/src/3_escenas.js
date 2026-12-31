@@ -10,7 +10,7 @@ const osc = (lt, a = 1) => Math.sin(lt * 2.1) * a;
 // plato montado: fuente, patatas, pollo. o: { corte, estado, k: mezcla crudo→asado }
 function plato(x, o = {}) { const k = o.k ?? 1, py = o.py || 0;
   mezcla(x, E.fuente(0), E.fuente(1), k); PAT.forEach((q, i) => q[5] || E.pat(x, i, k));
-  if (o.py != null || k < 1) mezcla(x, E.pollo('cruda', 0), E.pollo('asada', 0), k, 0, py); else pon(x, E.pollo('asada', o.corte ? 1 : 0));
+  if (o.py != null || k < 1) con(x, () => { x.globalAlpha = o.ap ?? 1; mezcla(x, E.pollo('cruda', 0), E.pollo('asada', 0), k, 0, py); }); else pon(x, E.pollo('asada', o.corte ? 1 : 0));
   if (o.antes) o.antes();
   PAT.forEach((q, i) => q[5] && E.pat(x, i, k)); if (k > .5) { const g = x.globalAlpha; x.globalAlpha = g * clamp(k * 2 - 1); ROM.forEach(q => E.romero(x, ...q)); x.globalAlpha = g; }
 }
@@ -23,11 +23,11 @@ const filo = (x, k, t, sale = 0) => con(x, () => { x.translate(272 + sale * 1000
 const saca = (x, lt, t, k0, k1, s, sale, ju) => plato(x, { corte: 1, antes: () => { filo(x, lerp(k0, 1, k1), t, sale); loncha(x, cae(s)); E.jugo(x, lt - ju); } });
 ILL.gancho = (box, o) => { const x = lienzo(box), c1 = 1.62, c2 = 3.02;
   return (lt, D, t) => { limpia(x);
-    if (lt < c1) { saca(x, lt, t, .3, p(lt, 0, .5), clamp(.36 + .64 * p(lt, .1, .6)), ss(p(lt, 1.0, .5)), 0); E.vapor(x, [420, 560, 700], 850, 560, t, 1); }
+    if (lt < c1) { saca(x, lt, t, .3, p(lt, 0, .5), clamp(.36 + .64 * p(lt, .1, .6)), ss(p(lt, .74, .5)), 0); E.vapor(x, [420, 560, 700], 850, 560, t, 1); }
     else if (lt < c2) { marco(x, 1.5, 330, 1060, 500, 1010, () => plato(x, { corte: 1, antes: () => { loncha(x, 1); E.jugo(x, lt); } })); E.vapor(x, [520, 760], 760, 540, t, 1); }
     else dentro(x, t, clamp(.55 + .45 * p(lt, c2, 1.6)), 1); }; };
 ILL.cierre = (box, o) => { const x = lienzo(box);
-  return (lt, D, t) => { limpia(x); saca(x, lt, t, -.12, ss(p(lt, .45, .75)), p(lt, .85, .7), ss(p(lt, 1.9, .5)), .75); E.vapor(x, [420, 560, 700], 850, 560, t, 1); }; };
+  return (lt, D, t) => { limpia(x); saca(x, lt, t, .05, ss(p(lt, .45, .75)), p(lt, .85, .7), ss(p(lt, 1.9, .5)), .75); E.vapor(x, [420, 560, 700], 850, 560, t, 1); }; };
 
 // interior del horno: fuente con el pollo dorándose. k = tostado, f = fuerza de la resistencia
 function dentro(x, t, k, f) { pon(x, E.interior()); E.resistencia(x, f * (.86 + .14 * Math.sin(t * 7))); con(x, () => { rr(x, 74, 574, 932, 812, 40); x.clip(); marco(x, .82, 540, 1230, 540, 1214, () => plato(x, { k })); E.calor(x, t, f); E.vapor(x, [380, 540, 700], 880, 660, t, .7); }); pon(x, E.cristal()); }
@@ -44,11 +44,11 @@ ILL.alinar = (box, o) => { const x = lienzo(box), c = 1.74, R = RNG(5), GR = [..
     const e2 = ss(p(lt, c, .35)); if (e2 > 0) { const ox = lerp(420, 640, ss(p(lt, c + .3, 1.3))); if (lt > c + .3) E.chorro(x, ox - 4, 712, ox - 8, 892 + (ox > 600 ? 14 : 0), 11 + Math.sin(t * 20)); con(x, () => { x.translate(lerp(1500, ox, e2), 706); x.rotate(rad(-103) + Math.sin(lt * 3) * .03); E.aceitera(x); }); } }; };
 ILL.cama = (box, o) => { const x = lienzo(box), c = at(o.scene, /^recogen/i) - .08;
   return (lt, D, t) => { limpia(x);
-    if (lt < c) { pon(x, E.fuente(0)); PAT.forEach((q, i) => { const u = p(lt, .06 + i * .115, .3); if (u > 0) { const b = lt - .36 - i * .115, reb = b > 0 ? -Math.abs(Math.sin(b * 16)) * 16 * Math.exp(-b * 9) : 0; E.pat(x, i, 0, 0, -(1 - u * u) * 620 + reb); } }); }
+    if (lt < c) { pon(x, E.fuente(0)); PAT.forEach((q, i) => { const u = p(lt, .06 + i * .115, .3); if (u > 0) { const b = lt - .36 - i * .115, reb = b > 0 ? -Math.abs(Math.sin(b * 16)) * 16 * Math.exp(-b * 9) : 0; E.pat(x, i, 0, 0, -(1 - u * u) * 560 + reb); } }); }
     else marco(x, 1.3, 600, 1080, 540, 975, () => { plato(x, {}); const v = lt - c; [[648, 1240, 0], [566, 1246, .33], [764, 1226, .62]].forEach(([a, b, f]) => { const u = ((v * 1.15 + f) % 1); E.gota(x, a, b - 22 + u * u * 66, 9 * Math.min(1, u * 5)); if (u > .86) E.onda(x, a, b + 46, (u - .86) / .14); }); }); }; };
 ILL.horno = (box, o) => { const x = lienzo(box), c = at(o.scene, /^si$/i) - .1;
   return (lt, D, t) => { limpia(x);
-    if (lt < c) { const u = p(lt, .12, .5), b = lt - .62, reb = b > 0 ? -Math.abs(Math.sin(b * 13)) * 22 * Math.exp(-b * 7) : 0; plato(x, { k: 0, py: -(1 - u * u) * 700 + reb }); }
+    if (lt < c) { const u = p(lt, .12, .5), b = lt - .62, reb = b > 0 ? -Math.abs(Math.sin(b * 13)) * 22 * Math.exp(-b * 7) : 0; plato(x, { k: 0, py: -(1 - u * u) * 130 + reb, ap: p(lt, .1, .22) }); }
     else { const u = (lt - c) / (D - c); E.horno(x, t, () => marco(x, .6, 540, 1230, 540, 1186, () => plato(x, { k: .05 + .6 * u })), '200 °C', '80 min'); E.vapor(x, [330, 750], 700, 640, t, .25); } }; };
 ILL.fuerte = (box, o) => { const x = lienzo(box), a = at(o.scene, /^sube/i);
   return (lt, D, t) => { limpia(x); dentro(x, t, clamp(.55 + .45 * p(lt, a, 2.6)), lerp(.35, 1, ss(p(lt, a, .7)))); }; };
