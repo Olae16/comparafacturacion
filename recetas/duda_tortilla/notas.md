@@ -64,9 +64,14 @@ Comprobación del plato:
 - ¿Me la comería? Sí.
 
 ## Lo más flojo
-- En los cortes de la sartén, las láminas de patata quedan muy ordenadas: se entiende, pero es lo menos apetitoso.
-- «una sartén de 24 cm que no / se pegue» se parte en dos subtítulos.
+- El huevo líquido y el cuajado se distinguen solo por el tono.
 - **No he podido escuchar el audio**: solo hay medidas.
+
+## Retoque (1 ene, pedido por la sesión del publicador)
+- Cortes por dentro: láminas finas, curvas, desiguales y montadas, con huevo entre ellas; la tortilla, algo abombada y con los bordes dorados. También en la porción del cierre.
+- «No aguanta su peso»: dos espátulas la levantan, el centro cede, se parte y el huevo líquido cae a la sartén.
+- Subtítulo «que no se pegue.» entero.
+- Arranque, guion, voz, cifras, tiempos y pie, iguales. La pista de audio es la misma, copiada sin recodificar (`retoque.sh`).
 
 ## Rehacer
 `sh montar.sh && node render.cjs 4 && sh final.sh`. Hoja de prueba: `sh hoja.sh 0,1,2 build/hoja.png`.
