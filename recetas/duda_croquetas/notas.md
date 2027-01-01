@@ -53,10 +53,13 @@ Aceite demasiado fuerte: la 1 dice que el aire se expande y revienta el rebozado
 - El título-pregunta se queda en las escenas 2 y 3, mientras se contesta; después solo salen las cifras.
 - Comida: volumen, brillos, miga, interior con jamón a la vista y vapor. Fondo azul petróleo, el de `d2_pollo_asado_a`.
 
+## Retoques tras la primera entrega
+- Corte (segundo 7): la bechamel ya no sale como un globo, sino como una lengua espesa unida al relleno, que se vuelca sobre la corteza.
+- Del segundo 1 al 2,6: la bechamel sigue saliendo y el charco crece, la grieta se abre en dos tirones y saltan migas.
+- Solo cambia la imagen: misma voz, mismos tiempos y la misma pista de audio, copiada sin recodificar.
+
 ## Lo más flojo
-- Del segundo 1 al 2,6 la escena solo burbujea: todo lo fuerte pasa en el primer segundo.
 - Las escenas 7 y 8 tienen vacío el tercio de arriba, por no escribir nada más.
-- En el corte, la bechamel que escapa tiene forma de globo.
 
 ## Rehacer
 `python3 voz.py` (0 caracteres si no cambia el texto) y `sh montar.sh`. El guion está en `gen.py`; el dibujo, en `util.js`, `dibujo.js` y `escenas.js`, que se unen en `custom.js`.

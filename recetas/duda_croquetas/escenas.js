@@ -6,9 +6,10 @@ const lienzo = box => { box.parentNode.insertBefore(box, box.parentNode.firstChi
 const limpia = x => { x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.clearRect(0, 0, 1080, 1920); };
 
 ILL.gancho = (box, o) => { const x = lienzo(box);
-  return (lt, D, t) => { limpia(x); pon(x, sarten()); hervor(x, t, 1); const k = .72 + .28 * ss(p(lt, .1, .75)), z = lt > .1 && lt < .7 ? Math.sin(lt * 60) * 3 : 0;
+  return (lt, D, t) => { limpia(x); pon(x, sarten()); hervor(x, t, 1); const m = ss(p(lt, .7, 2.1)), k = .72 + .28 * ss(p(lt, .1, .75)) + .15 * ss(p(lt, 1.15, .35)) + .09 * ss(p(lt, 1.9, .35)), z = lt > .1 && lt < .7 ? Math.sin(lt * 60) * 3 : 0;
     flota(x, 346, 932, -.16, 202, 96, t, () => pon(x, croq(202, 96, 'oro', 7)), 1, 5);
-    flota(x, 712 + z, 1034, -.08, 214, 102, t, () => pon(x, croq(214, 102, 'oro', 3)), 1, 8, .42, () => rota(x, 214, 102, k, t));
+    flota(x, 712 + z, 1034, -.08, 214, 102, t, () => pon(x, croq(214, 102, 'oro', 3)), 1, 8, .42, () => rota(x, 214, 102, k, t, m));
+    [[1.15, -230, -560, 21, 4], [1.22, 190, -610, 17, 6], [1.55, 60, -640, 15, 8], [1.9, 230, -560, 20, 5], [1.96, -150, -620, 16, 9]].forEach(([t0, vx, vy, s, z]) => { const u = lt - t0; if (u > 0 && u < .78) cacho(x, 712 + vx * u, 985 + vy * u + 850 * u * u, u * 7 * Math.sign(vx), s * clamp((.78 - u) * 8), z); });
     salpica(x, 716, 1000, lt, [[.16, -190, -560, 13, 1], [.2, 170, -640, 10, 0], [.28, 260, -480, 14, 1], [.34, -60, -700, 9, 0], [.5, 90, -520, 11, 1], [1.3, -140, -500, 9, 0], [1.5, 190, -560, 12, 1], [2.0, -60, -520, 10, 1]]);
     vapor(x, [250, 420, 640], 800, 590, t, 1); }; };
 const reb = (b, f = 15, am = 16) => b > 0 ? -Math.abs(Math.sin(b * f)) * am * Math.exp(-b * 8) : 0;
