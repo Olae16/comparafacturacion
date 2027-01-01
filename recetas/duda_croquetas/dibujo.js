@@ -35,7 +35,7 @@ const rota = (x, a, r, k, t) => { const R0 = RNG; const q = rotaCrema(x, a, r, k
   [[-.1, -.16, .3], [.26, -.28, 1.1], [.06, .12, 2], [-.3, .02, .7], [.4, .02, 1.6], [.02, .62, .2]].forEach(([u, v, g], i) => v * r < y && jamon(x, u * a * k, r * (-.12 + (v + .12) * (v > .5 ? 1 : k)), r * .1 * Math.min(1, k * 1.3), g, i));
   if (ch > .5) [[-.46, .0], [.55, .1], [.2, .24], [-.18, .2]].forEach(([u, v], i) => jamon(x, u * a * ch, y + v * r, r * .09, i, i));
   // cachos de corteza levantados
-  cacho(x, -a * .3 * k, r * (-.15 - .68 * k), -.5 - .3 * k, r * .2 * k, 4); cacho(x, a * .36 * k, r * (-.15 - .72 * k), .45 + .3 * k, r * .23 * k, 6); if (ch > .6) cacho(x, a * .62, y - r * .02 + Math.sin(t * 3) * 3, .3, r * .14, 8); };
+  cacho(x, -a * .6 * k, r * (-.15 + .16 * k), -1.25, r * .2 * k, 4); cacho(x, a * .36 * k, r * (-.15 - .72 * k), .45 + .3 * k, r * .23 * k, 6); if (ch > .6) cacho(x, a * .62, y - r * .02 + Math.sin(t * 3) * 3, .3, r * .14, 8); };
 const burbuja = (x, X, Y, r) => { if (r < .8) return; x.fillStyle = 'rgba(255,246,205,.8)'; elip(x, X, Y, r, r * .86); x.fill(); x.strokeStyle = '#C98F22'; x.lineWidth = 2.5; x.stroke(); x.fillStyle = '#fff'; elip(x, X - r * .32, Y - r * .32, r * .26, r * .2); x.fill(); };
 // espuma alrededor de una croqueta (coordenadas suyas)
 const espuma = (x, a, r, t, f = 1, seed = 5) => { const R = RNG(seed), n = Math.round(a / 7); for (let i = 0; i < n; i++) { const q = lerp(-.12, PI + .12, (i + R() * .7) / n), u = (t * (1.1 + R() * .9) + R()) % 1, d = 1.05 + R() * .12; burbuja(x, a * sg(Math.cos(q), .62) * (1 + .06 * R()), r * sg(Math.sin(q), .8) * d + 3, (7 + R() * 11) * Math.sin(u * PI) ** .6 * f); } };

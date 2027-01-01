@@ -99,9 +99,9 @@
   {
    "type": "cifra",
    "title": "<span class='n'>4 horas</span>",
-   "w1": "cuatro",
    "illus": {
-    "type": "nevera"
+    "type": "nevera",
+    "w1": "cuatro"
    },
    "sfx": [
     {
@@ -125,9 +125,9 @@
   {
    "type": "cifra",
    "title": "<span class='n'>2 veces</span>",
-   "w1": "dos",
    "illus": {
-    "type": "rebozar"
+    "type": "rebozar",
+    "w1": "dos"
    },
    "sfx": [
     {
@@ -152,10 +152,10 @@
    "type": "cifra",
    "title": "<span class='n'>180 °C</span>",
    "title2": "<span class='n'>4 a la vez</span>",
-   "w1": "ciento",
-   "w2": "cuatro",
    "illus": {
-    "type": "freir"
+    "type": "freir",
+    "w1": "ciento",
+    "w2": "cuatro"
    },
    "sfx": [
     {
