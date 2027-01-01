@@ -1,0 +1,92 @@
+{
+ "key": "67efcef9fe0ad0c4893e8a9d7026d69cdaae6962",
+ "tkey": "3ef5ff4838897264f99b71cc78acba0cce84722a",
+ "words": [
+  {
+   "w": "O",
+   "start": 0.0,
+   "end": 0.104
+  },
+  {
+   "w": "le",
+   "start": 0.163,
+   "end": 0.232
+  },
+  {
+   "w": "das",
+   "start": 0.279,
+   "end": 0.383
+  },
+  {
+   "w": "la",
+   "start": 0.43,
+   "end": 0.499
+  },
+  {
+   "w": "vuelta",
+   "start": 0.546,
+   "end": 0.801
+  },
+  {
+   "w": "antes",
+   "start": 0.824,
+   "end": 1.045
+  },
+  {
+   "w": "de",
+   "start": 1.08,
+   "end": 1.126
+  },
+  {
+   "w": "tiempo:",
+   "start": 1.173,
+   "end": 1.637
+  },
+  {
+   "w": "si",
+   "start": 1.8,
+   "end": 1.904
+  },
+  {
+   "w": "abajo",
+   "start": 1.95,
+   "end": 2.218
+  },
+  {
+   "w": "no",
+   "start": 2.264,
+   "end": 2.322
+  },
+  {
+   "w": "ha",
+   "start": 2.345,
+   "end": 2.392
+  },
+  {
+   "w": "cuajado,",
+   "start": 2.426,
+   "end": 2.926
+  },
+  {
+   "w": "no",
+   "start": 2.995,
+   "end": 3.1
+  },
+  {
+   "w": "aguanta",
+   "start": 3.123,
+   "end": 3.402
+  },
+  {
+   "w": "su",
+   "start": 3.448,
+   "end": 3.541
+  },
+  {
+   "w": "peso.",
+   "start": 3.587,
+   "end": 4.876
+  }
+ ],
+ "chars": 79
+}

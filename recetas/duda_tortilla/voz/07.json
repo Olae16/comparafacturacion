@@ -1,0 +1,62 @@
+{
+ "key": "159a2cf5327103d2086bb83ec00743d96d80d4c2",
+ "tkey": "76c5074232ebe0e6dd45323d7ad4a07cec7d31f2",
+ "words": [
+  {
+   "w": "Cuatro",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "w": "minutos",
+   "start": 0.418,
+   "end": 0.755
+  },
+  {
+   "w": "a",
+   "start": 0.813,
+   "end": 0.836
+  },
+  {
+   "w": "fuego",
+   "start": 0.882,
+   "end": 1.091
+  },
+  {
+   "w": "medio,",
+   "start": 1.138,
+   "end": 1.498
+  },
+  {
+   "w": "hasta",
+   "start": 1.521,
+   "end": 1.765
+  },
+  {
+   "w": "que",
+   "start": 1.811,
+   "end": 1.881
+  },
+  {
+   "w": "la",
+   "start": 1.916,
+   "end": 1.985
+  },
+  {
+   "w": "base",
+   "start": 2.02,
+   "end": 2.194
+  },
+  {
+   "w": "esté",
+   "start": 2.218,
+   "end": 2.38
+  },
+  {
+   "w": "cuajada.",
+   "start": 2.426,
+   "end": 3.251
+  }
+ ],
+ "chars": 61
+}

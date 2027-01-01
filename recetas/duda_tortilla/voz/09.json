@@ -1,0 +1,37 @@
+{
+ "key": "648365ce6d6c6b0fd1e8e34bb692bf28b77117b0",
+ "tkey": "145d4e8205a27c2f8f40d0910d8641b1e4b3f9df",
+ "words": [
+  {
+   "w": "Otros",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "w": "cuatro",
+   "start": 0.337,
+   "end": 0.569
+  },
+  {
+   "w": "minutos,",
+   "start": 0.615,
+   "end": 1.045
+  },
+  {
+   "w": "y",
+   "start": 1.068,
+   "end": 1.126
+  },
+  {
+   "w": "sale",
+   "start": 1.184,
+   "end": 1.347
+  },
+  {
+   "w": "entera.",
+   "start": 1.37,
+   "end": 1.997
+  }
+ ],
+ "chars": 36
+}

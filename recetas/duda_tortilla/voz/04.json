@@ -1,0 +1,67 @@
+{
+ "key": "bb9aa56ad4ed71c1584ce313d9b6406071693cde",
+ "tkey": "b8f4f4da99bd391659569094cfed99d6e481c92a",
+ "words": [
+  {
+   "w": "Para",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "w": "seis",
+   "start": 0.279,
+   "end": 0.464
+  },
+  {
+   "w": "huevos,",
+   "start": 0.499,
+   "end": 1.01
+  },
+  {
+   "w": "una",
+   "start": 1.173,
+   "end": 1.335
+  },
+  {
+   "w": "sartén",
+   "start": 1.393,
+   "end": 1.695
+  },
+  {
+   "w": "de",
+   "start": 1.753,
+   "end": 1.8
+  },
+  {
+   "w": "veinticuatro",
+   "start": 1.846,
+   "end": 2.415
+  },
+  {
+   "w": "centímetros",
+   "start": 2.438,
+   "end": 2.984
+  },
+  {
+   "w": "que",
+   "start": 3.042,
+   "end": 3.123
+  },
+  {
+   "w": "no",
+   "start": 3.181,
+   "end": 3.274
+  },
+  {
+   "w": "se",
+   "start": 3.332,
+   "end": 3.437
+  },
+  {
+   "w": "pegue.",
+   "start": 3.495,
+   "end": 4.458
+  }
+ ],
+ "chars": 73
+}

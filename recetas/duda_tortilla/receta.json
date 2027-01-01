@@ -1,0 +1,298 @@
+{
+ "slug": "duda_tortilla",
+ "extra": true,
+ "name": "Tortilla de patatas",
+ "theme": "DT",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.16,
+  "hookLead": 0,
+  "endTail": 2.2
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 104,
+  "timbre": "marimba",
+  "bells": 0,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "¿Se te rompe<br>*la tortilla?*",
+   "sub": "tortilla de patatas",
+   "illus": {
+    "type": "gancho"
+   },
+   "subs": false,
+   "sfx": [
+    {
+     "type": "splash",
+     "t": 0.18,
+     "gain": 0.4
+    },
+    {
+     "type": "crunch",
+     "t": 0.1,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 0.62,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "t": 1.5,
+     "gain": 0.3
+    },
+    {
+     "type": "clink",
+     "t": 1.62,
+     "gain": 0.2
+    }
+   ],
+   "vo": "¿Se te rompe la tortilla al darle la vuelta?"
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "pega"
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0,
+     "gain": 0.25,
+     "dur": 1.8
+    },
+    {
+     "type": "whoosh",
+     "t": 2.4,
+     "gain": 0.3
+    },
+    {
+     "type": "splash",
+     "t": 3.4,
+     "gain": 0.35
+    }
+   ],
+   "vo": "Suele ser la sartén: la base se pega y, al girar, la mitad no baja."
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "pronto"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "splash",
+     "t": 3.0,
+     "gain": 0.4
+    }
+   ],
+   "vo": "O le das la vuelta antes de tiempo: si abajo no ha cuajado, no aguanta su peso."
+  },
+  {
+   "type": "escena",
+   "title": "<span class='n'>6</span> huevos,<br>*<span class='n'>24 cm</span>*",
+   "illus": {
+    "type": "sarten"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "t": 0.25,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 0.4,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 0.55,
+     "gain": 0.25
+    },
+    {
+     "type": "clink",
+     "t": 1.1,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Para seis huevos, una sartén de veinticuatro centímetros que no se pegue."
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "aceite"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "gain": 0.3,
+     "dur": 1.0
+    },
+    {
+     "type": "sizzle",
+     "t": 1.9,
+     "gain": 0.4,
+     "dur": 1.5
+    }
+   ],
+   "vo": "Un chorrito de aceite y, bien caliente, echa la mezcla."
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "vaiven"
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0,
+     "gain": 0.3,
+     "dur": 3.2
+    },
+    {
+     "type": "whoosh",
+     "t": 0.9,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 1.5,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 2.1,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Enseguida, un vaivén: la tortilla tiene que moverse entera."
+  },
+  {
+   "type": "escena",
+   "title": "<span class='n'>4</span> minutos,<br>*fuego medio*",
+   "illus": {
+    "type": "cuaja"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "sizzle",
+     "t": 0.2,
+     "gain": 0.22,
+     "dur": 3.2
+    },
+    {
+     "type": "ding",
+     "t": 2.9,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Cuatro minutos a fuego medio, hasta que la base esté cuajada."
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "vuelta"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "pour",
+     "t": 0.3,
+     "gain": 0.2,
+     "dur": 0.7
+    },
+    {
+     "type": "clink",
+     "t": 2.3,
+     "gain": 0.35
+    },
+    {
+     "type": "whoosh",
+     "t": 5.5,
+     "gain": 0.45
+    },
+    {
+     "type": "clink",
+     "t": 6.0,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Quita el aceite que sobre, ponle encima un plato llano más ancho que la sartén y, fuera del fuego, gira de una vez."
+  },
+  {
+   "type": "cierre",
+   "title": "",
+   "sub": "tortilla de patatas",
+   "illus": {
+    "type": "cierre"
+   },
+   "subs": true,
+   "minDur": 4.6,
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0,
+     "gain": 0.25,
+     "dur": 1.3
+    },
+    {
+     "type": "whoosh",
+     "t": 1.5,
+     "gain": 0.25
+    },
+    {
+     "type": "knife",
+     "t": 2.2,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Otros cuatro minutos, y sale entera."
+  }
+ ]
+}

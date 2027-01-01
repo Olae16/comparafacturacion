@@ -1,0 +1,52 @@
+{
+ "key": "b54005a0b52e99c889ef105fa4e681d695d568be",
+ "tkey": "bc3892e9efd3a656946530fd027770f7253bb48c",
+ "words": [
+  {
+   "w": "Enseguida,",
+   "start": 0.0,
+   "end": 0.639
+  },
+  {
+   "w": "un",
+   "start": 0.743,
+   "end": 0.813
+  },
+  {
+   "w": "vaivén:",
+   "start": 0.848,
+   "end": 1.3
+  },
+  {
+   "w": "la",
+   "start": 1.649,
+   "end": 1.741
+  },
+  {
+   "w": "tortilla",
+   "start": 1.8,
+   "end": 2.218
+  },
+  {
+   "w": "tiene",
+   "start": 2.276,
+   "end": 2.485
+  },
+  {
+   "w": "que",
+   "start": 2.531,
+   "end": 2.601
+  },
+  {
+   "w": "moverse",
+   "start": 2.635,
+   "end": 2.949
+  },
+  {
+   "w": "entera.",
+   "start": 2.972,
+   "end": 3.669
+  }
+ ],
+ "chars": 59
+}
