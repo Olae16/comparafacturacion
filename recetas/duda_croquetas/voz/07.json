@@ -1,0 +1,57 @@
+{
+ "key": "ef2d19321c8558668db38c87c74153ac1112a24b",
+ "tkey": "b219cedf3d2deb0d627d3cce3a09c91e456fb745",
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "una",
+   "start": 0.197,
+   "end": 0.313
+  },
+  {
+   "w": "se",
+   "start": 0.372,
+   "end": 0.476
+  },
+  {
+   "w": "abre,",
+   "start": 0.534,
+   "end": 0.859
+  },
+  {
+   "w": "apártate:",
+   "start": 0.929,
+   "end": 1.579
+  },
+  {
+   "w": "el",
+   "start": 1.8,
+   "end": 1.916
+  },
+  {
+   "w": "relleno",
+   "start": 1.974,
+   "end": 2.31
+  },
+  {
+   "w": "salta",
+   "start": 2.368,
+   "end": 2.74
+  },
+  {
+   "w": "y",
+   "start": 2.844,
+   "end": 2.926
+  },
+  {
+   "w": "quema.",
+   "start": 3.03,
+   "end": 3.715
+  }
+ ],
+ "chars": 51
+}

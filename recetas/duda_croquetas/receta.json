@@ -1,0 +1,230 @@
+{
+ "slug": "duda_croquetas",
+ "extra": true,
+ "name": "¿Se te abren las croquetas?",
+ "theme": "PA",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.16,
+  "hookLead": 0.0,
+  "endTail": 1.7
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 2,
+  "bpm": 104,
+  "timbre": "pluck",
+  "bells": 0.0,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "¿Se te abren<br>*las croquetas?*",
+   "sub": "croquetas de jamón",
+   "subs": false,
+   "illus": {
+    "type": "gancho"
+   },
+   "sfx": [
+    {
+     "type": "sizzle",
+     "t": 0,
+     "durFrac": 1,
+     "gain": 0.4
+    },
+    {
+     "type": "crunch",
+     "t": 0.25,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "t": 0.5,
+     "gain": 0.25
+    }
+   ],
+   "vo": "¿Se te abren las croquetas? No es mala suerte."
+  },
+  {
+   "type": "limpia",
+   "title": "¿Se te abren<br>*las croquetas?*",
+   "illus": {
+    "type": "porque"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "boil",
+     "t": 0,
+     "durFrac": 1,
+     "gain": 0.2
+    },
+    {
+     "type": "crunch",
+     "at": 0.62,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Si la masa está blanda, el rebozado no agarra bien, y la bechamel se escapa por el punto más débil."
+  },
+  {
+   "type": "limpia",
+   "title": "¿Se te abren<br>*las croquetas?*",
+   "illus": {
+    "type": "frio"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    }
+   ],
+   "vo": "Y con el aceite frío, peor: la corteza se ablanda."
+  },
+  {
+   "type": "cifra",
+   "title": "<span class='n'>4 horas</span>",
+   "w1": "cuatro",
+   "illus": {
+    "type": "nevera"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "ice",
+     "t": 0.2,
+     "gain": 0.2
+    },
+    {
+     "type": "ding",
+     "at": 0.55,
+     "gain": 0.18
+    }
+   ],
+   "vo": "La masa, cuatro horas en la nevera. Tiene que salir firme."
+  },
+  {
+   "type": "cifra",
+   "title": "<span class='n'>2 veces</span>",
+   "w1": "dos",
+   "illus": {
+    "type": "rebozar"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "crunch",
+     "at": 0.3,
+     "gain": 0.22
+    },
+    {
+     "type": "crunch",
+     "at": 0.5,
+     "gain": 0.22
+    }
+   ],
+   "vo": "Luego, dos veces por huevo y pan rallado, sin dejar huecos. Y ojo con las puntas."
+  },
+  {
+   "type": "cifra",
+   "title": "<span class='n'>180 °C</span>",
+   "title2": "<span class='n'>4 a la vez</span>",
+   "w1": "ciento",
+   "w2": "cuatro",
+   "illus": {
+    "type": "freir"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "sizzle",
+     "t": 0,
+     "durFrac": 1,
+     "gain": 0.35
+    },
+    {
+     "type": "splash",
+     "at": 0.55,
+     "gain": 0.2
+    }
+   ],
+   "vo": "El aceite, a ciento ochenta grados y que las cubra. De cuatro en cuatro, para que no se enfríe."
+  },
+  {
+   "type": "limpia",
+   "illus": {
+    "type": "salta"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "sizzle",
+     "t": 0,
+     "durFrac": 1,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 0.45,
+     "gain": 0.3
+    },
+    {
+     "type": "pop",
+     "at": 0.6,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Si una se abre, apártate: el relleno salta y quema."
+  },
+  {
+   "type": "limpia",
+   "illus": {
+    "type": "cierre"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.28
+    },
+    {
+     "type": "crunch",
+     "at": 0.62,
+     "gain": 0.5
+    }
+   ],
+   "vo": "Firme y bien cerrada, la croqueta solo se abre cuando la partes tú."
+  }
+ ]
+}

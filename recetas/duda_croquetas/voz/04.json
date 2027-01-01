@@ -1,0 +1,62 @@
+{
+ "key": "4ca745bec2689a9855fa48c3c74de35e3646defc",
+ "tkey": "0873a39ca896943da65add027459b8ba9801ab39",
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "w": "masa,",
+   "start": 0.209,
+   "end": 0.58
+  },
+  {
+   "w": "cuatro",
+   "start": 0.639,
+   "end": 1.115
+  },
+  {
+   "w": "horas",
+   "start": 1.138,
+   "end": 1.428
+  },
+  {
+   "w": "en",
+   "start": 1.498,
+   "end": 1.556
+  },
+  {
+   "w": "la",
+   "start": 1.602,
+   "end": 1.66
+  },
+  {
+   "w": "nevera.",
+   "start": 1.707,
+   "end": 2.148
+  },
+  {
+   "w": "Tiene",
+   "start": 2.496,
+   "end": 2.775
+  },
+  {
+   "w": "que",
+   "start": 2.821,
+   "end": 2.891
+  },
+  {
+   "w": "salir",
+   "start": 2.926,
+   "end": 3.158
+  },
+  {
+   "w": "firme.",
+   "start": 3.204,
+   "end": 4.04
+  }
+ ],
+ "chars": 58
+}

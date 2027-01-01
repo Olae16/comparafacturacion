@@ -1,0 +1,52 @@
+{
+ "key": "07473d92d6a611b49a17b6a66d541ea4c24018e5",
+ "tkey": "d9747931ec04ed40971ebcbdb9f961c97065aeb6",
+ "words": [
+  {
+   "w": "¿Se",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "te",
+   "start": 0.29,
+   "end": 0.348
+  },
+  {
+   "w": "abren",
+   "start": 0.372,
+   "end": 0.58
+  },
+  {
+   "w": "las",
+   "start": 0.615,
+   "end": 0.72
+  },
+  {
+   "w": "croquetas?",
+   "start": 0.766,
+   "end": 1.37
+  },
+  {
+   "w": "No",
+   "start": 1.428,
+   "end": 1.521
+  },
+  {
+   "w": "es",
+   "start": 1.544,
+   "end": 1.591
+  },
+  {
+   "w": "mala",
+   "start": 1.637,
+   "end": 1.811
+  },
+  {
+   "w": "suerte.",
+   "start": 1.846,
+   "end": 2.415
+  }
+ ],
+ "chars": 46
+}

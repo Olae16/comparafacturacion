@@ -1,0 +1,14 @@
+/* Pollo asado con patatas (d2, prueba A/B) — azul petróleo y miel, que hacen saltar el dorado. Idéntico en las dos versiones. */
+.PA{background:#0F3A4C;color:#FFF8E8;--acc:#FFC857}
+.PA #snow,.PA #progress{display:none}
+.PA .badge{display:inline-block;background:#FFC857;color:#0A2733;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.PA .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8E8;text-shadow:0 4px 24px rgba(2,16,22,.65)}
+.PA .title em{font-style:italic;font-weight:700;color:#FFC857}
+.PA .title.hk{font-size:122px;line-height:1.02}
+.PA .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#08242F;border:2px solid rgba(255,200,87,.75);font:700 38px Inter;color:#FFF8E8;white-space:nowrap}
+.PA #subs span.box{background:rgba(5,22,30,.93);color:#FFF8E8}.PA #subs b.on{color:#FFC857}
+.PA .sub.hk{font:800 44px Inter;color:#0A2733}
+.PA .sub.hk>span{display:inline-block;background:#FFC857;padding:14px 36px;border-radius:999px;box-shadow:0 8px 26px rgba(2,16,22,.45)}
+.PA .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.PA .title .n{font-size:.92em;letter-spacing:-3px}
+.PA .title.cf{font-size:170px;color:#FFC857}.PA .title.cf .n{font-size:1em;letter-spacing:-5px}
