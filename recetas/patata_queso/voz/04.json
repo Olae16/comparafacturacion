@@ -1,0 +1,67 @@
+{
+ "key": "67c1d3bab4a58c17d8d6c085662b5a4baf5ff612",
+ "tkey": "f0444fb20746cb85346534eddc37fb436b4231bb",
+ "words": [
+  {
+   "w": "En",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "caliente,",
+   "start": 0.186,
+   "end": 0.778
+  },
+  {
+   "w": "pásalas",
+   "start": 0.964,
+   "end": 1.335
+  },
+  {
+   "w": "por",
+   "start": 1.382,
+   "end": 1.486
+  },
+  {
+   "w": "el",
+   "start": 1.521,
+   "end": 1.567
+  },
+  {
+   "w": "pasapurés.",
+   "start": 1.614,
+   "end": 2.322
+  },
+  {
+   "w": "Con",
+   "start": 2.577,
+   "end": 2.717
+  },
+  {
+   "w": "la",
+   "start": 2.752,
+   "end": 2.821
+  },
+  {
+   "w": "batidora",
+   "start": 2.868,
+   "end": 3.297
+  },
+  {
+   "w": "se",
+   "start": 3.344,
+   "end": 3.425
+  },
+  {
+   "w": "quedan",
+   "start": 3.471,
+   "end": 3.692
+  },
+  {
+   "w": "pegajosas.",
+   "start": 3.738,
+   "end": 5.294
+  }
+ ],
+ "chars": 75
+}

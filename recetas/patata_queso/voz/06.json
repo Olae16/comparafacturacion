@@ -1,0 +1,47 @@
+{
+ "key": "f0fdeb2b9905afa8e2c71ca866b059f2f170eee7",
+ "tkey": "90c8c6b0ac7eae77fa0cc0fb409bf4f81f653c10",
+ "words": [
+  {
+   "w": "Ahora,",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "w": "cuatrocientos",
+   "start": 0.43,
+   "end": 1.115
+  },
+  {
+   "w": "gramos",
+   "start": 1.149,
+   "end": 1.451
+  },
+  {
+   "w": "de",
+   "start": 1.498,
+   "end": 1.556
+  },
+  {
+   "w": "queso",
+   "start": 1.614,
+   "end": 1.823
+  },
+  {
+   "w": "rallado,",
+   "start": 1.881,
+   "end": 2.345
+  },
+  {
+   "w": "a",
+   "start": 2.403,
+   "end": 2.461
+  },
+  {
+   "w": "puñados.",
+   "start": 2.508,
+   "end": 3.297
+  }
+ ],
+ "chars": 56
+}

@@ -1,0 +1,14 @@
+/* Aligot: mismo azul petróleo y miel que las pruebas anteriores */
+.PQ{background:#0F3A4C;color:#FFF8E8;--acc:#FFC857}
+.PQ #snow,.PQ #progress{display:none}
+.PQ .badge{display:inline-block;background:#FFC857;color:#0A2733;font:800 30px Inter;letter-spacing:3px;padding:12px 28px;border-radius:999px;text-transform:uppercase;box-shadow:0 6px 24px rgba(0,0,0,.3)}
+.PQ .title{font:800 100px/1.04 Fraunces;letter-spacing:-1px;color:#FFF8E8;text-shadow:0 4px 24px rgba(2,16,22,.65)}
+.PQ .title em{font-style:italic;font-weight:700;color:#FFC857}
+.PQ .title.hk{font-size:122px;line-height:1.02}
+.PQ .chip{display:inline-flex;gap:14px;align-items:center;padding:14px 28px;border-radius:999px;background:#08242F;border:2px solid rgba(255,200,87,.75);font:700 38px Inter;color:#FFF8E8;white-space:nowrap}
+.PQ #subs span.box{background:rgba(5,22,30,.93);color:#FFF8E8}.PQ #subs b.on{color:#FFC857}
+.PQ .sub.hk{font:800 44px Inter;color:#0A2733}
+.PQ .sub.hk>span{display:inline-block;background:#FFC857;padding:14px 36px;border-radius:999px;box-shadow:0 8px 26px rgba(2,16,22,.45)}
+.PQ .n{font-family:Inter;font-weight:800;font-style:normal;letter-spacing:-1px}
+.PQ .title .n{font-size:.92em;letter-spacing:-3px}
+.PQ .title.cf{font-size:190px;color:#FFC857}.PQ .title.cf .n{font-size:1em;letter-spacing:-6px}

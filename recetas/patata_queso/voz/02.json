@@ -1,0 +1,102 @@
+{
+ "key": "9cefc3209f91d19babc5976bdd88ae36406c37d8",
+ "tkey": "4d64dc1a454094e75cea86df0b561a2f0ee13cdb",
+ "words": [
+  {
+   "w": "Se",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "llama",
+   "start": 0.163,
+   "end": 0.406
+  },
+  {
+   "w": "aligó",
+   "start": 0.43,
+   "end": 0.801
+  },
+  {
+   "w": "y",
+   "start": 0.964,
+   "end": 1.033
+  },
+  {
+   "w": "es",
+   "start": 1.091,
+   "end": 1.149
+  },
+  {
+   "w": "francés.",
+   "start": 1.207,
+   "end": 1.8
+  },
+  {
+   "w": "Lo",
+   "start": 1.962,
+   "end": 2.078
+  },
+  {
+   "w": "clásico",
+   "start": 2.113,
+   "end": 2.612
+  },
+  {
+   "w": "es",
+   "start": 2.717,
+   "end": 2.856
+  },
+  {
+   "w": "el",
+   "start": 2.914,
+   "end": 2.984
+  },
+  {
+   "w": "queso",
+   "start": 3.042,
+   "end": 3.274
+  },
+  {
+   "w": "tom",
+   "start": 3.332,
+   "end": 3.471
+  },
+  {
+   "w": "fresco.",
+   "start": 3.529,
+   "end": 4.063
+  },
+  {
+   "w": "Aquí,",
+   "start": 4.412,
+   "end": 4.911
+  },
+  {
+   "w": "mitad",
+   "start": 5.074,
+   "end": 5.317
+  },
+  {
+   "w": "mozzarella",
+   "start": 5.352,
+   "end": 5.956
+  },
+  {
+   "w": "y",
+   "start": 6.037,
+   "end": 6.107
+  },
+  {
+   "w": "mitad",
+   "start": 6.165,
+   "end": 6.385
+  },
+  {
+   "w": "gruyer.",
+   "start": 6.409,
+   "end": 7.245
+  }
+ ],
+ "chars": 102
+}

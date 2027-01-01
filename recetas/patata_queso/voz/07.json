@@ -1,0 +1,67 @@
+{
+ "key": "21a5cfeb26339d4a4defddbe864078c60cff0b8d",
+ "tkey": "47a05073b296a675093405bf34f492cc53561fa8",
+ "words": [
+  {
+   "w": "Si",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "w": "te",
+   "start": 0.197,
+   "end": 0.255
+  },
+  {
+   "w": "pasas",
+   "start": 0.313,
+   "end": 0.569
+  },
+  {
+   "w": "de",
+   "start": 0.604,
+   "end": 0.662
+  },
+  {
+   "w": "fuego,",
+   "start": 0.708,
+   "end": 1.184
+  },
+  {
+   "w": "suelta",
+   "start": 1.324,
+   "end": 1.625
+  },
+  {
+   "w": "la",
+   "start": 1.66,
+   "end": 1.73
+  },
+  {
+   "w": "grasa",
+   "start": 1.765,
+   "end": 2.02
+  },
+  {
+   "w": "y",
+   "start": 2.055,
+   "end": 2.09
+  },
+  {
+   "w": "pierde",
+   "start": 2.136,
+   "end": 2.392
+  },
+  {
+   "w": "los",
+   "start": 2.438,
+   "end": 2.566
+  },
+  {
+   "w": "hilos.",
+   "start": 2.601,
+   "end": 3.297
+  }
+ ],
+ "chars": 57
+}

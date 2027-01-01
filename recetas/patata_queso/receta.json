@@ -1,0 +1,270 @@
+{
+ "slug": "patata_queso",
+ "extra": true,
+ "name": "Aligot, puré con queso",
+ "theme": "PQ",
+ "timing": {
+  "lead": 0.1,
+  "tail": 0.16,
+  "hookLead": 0,
+  "endTail": 1.65
+ },
+ "voice": {
+  "id": "yiWEefwu5z3DQCM79clN",
+  "name": "Laura López",
+  "settings": {
+   "stability": 0.45,
+   "style": 0.3,
+   "speed": 1.1
+  }
+ },
+ "music": {
+  "transpose": 0,
+  "bpm": 100,
+  "timbre": "marimba",
+  "bells": 0,
+  "pad": 0.5,
+  "volume": 0.2
+ },
+ "scenes": [
+  {
+   "type": "gancho",
+   "title": "El puré que<br>*hace hilos*",
+   "illus": {
+    "type": "gancho"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.3
+    },
+    {
+     "type": "pour",
+     "t": 0.2,
+     "gain": 0.16,
+     "dur": 1.2
+    },
+    {
+     "type": "whoosh",
+     "t": 1.62,
+     "gain": 0.3
+    }
+   ],
+   "vo": "Esto es puré de patata, con tanto queso que hace hilos.",
+   "sub": "aligot, puré con queso",
+   "subs": false
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "quesos"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "knife",
+     "t": 1.2,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 3.6,
+     "gain": 0.25
+    }
+   ],
+   "vo": "Se llama aligó y es francés. Lo clásico es el queso tom fresco. Aquí, mitad mozzarella y mitad gruyer."
+  },
+  {
+   "type": "cifra",
+   "title": "<span class='n'>1 kg</span>",
+   "illus": {
+    "type": "patatas"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "boil",
+     "t": 0,
+     "gain": 0.3,
+     "dur": 5
+    },
+    {
+     "type": "splash",
+     "t": 0.35,
+     "gain": 0.3
+    },
+    {
+     "type": "knife",
+     "t": 3.6,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Cuece un kilo de patatas harinosas con dos ajos, hasta que el cuchillo entre solo."
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "pasapures"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "clink",
+     "t": 0.2,
+     "gain": 0.2
+    },
+    {
+     "type": "splash",
+     "t": 1,
+     "gain": 0.2
+    }
+   ],
+   "vo": "En caliente, pásalas por el pasapurés. Con la batidora se quedan pegajosas."
+  },
+  {
+   "type": "cifra",
+   "title": "<span class='n'>200 g</span>",
+   "illus": {
+    "type": "nata"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "pour",
+     "t": 0.5,
+     "gain": 0.3,
+     "dur": 1.8
+    }
+   ],
+   "vo": "Al cazo, con doscientos gramos de nata espesa y a fuego suave."
+  },
+  {
+   "type": "cifra",
+   "title": "<span class='n'>400 g</span>",
+   "illus": {
+    "type": "queso"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "pop",
+     "t": 0.5,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "t": 1.1,
+     "gain": 0.2
+    },
+    {
+     "type": "pop",
+     "t": 1.7,
+     "gain": 0.2
+    }
+   ],
+   "vo": "Ahora, cuatrocientos gramos de queso rallado, a puñados."
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "fuerte"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "sizzle",
+     "t": 0,
+     "gain": 0.4,
+     "dur": 3.2
+    }
+   ],
+   "vo": "Si te pasas de fuego, suelta la grasa y pierde los hilos."
+  },
+  {
+   "type": "escena",
+   "title": "",
+   "illus": {
+    "type": "remueve"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "whoosh",
+     "t": 1.1,
+     "gain": 0.15
+    },
+    {
+     "type": "whoosh",
+     "t": 2,
+     "gain": 0.15
+    },
+    {
+     "type": "pour",
+     "t": 3.4,
+     "gain": 0.2,
+     "dur": 1.2
+    }
+   ],
+   "vo": "Remueve desde el fondo, siempre hacia el mismo lado, hasta que caiga de la cuchara en una cinta."
+  },
+  {
+   "type": "cierre",
+   "title": "",
+   "illus": {
+    "type": "cierre"
+   },
+   "sfx": [
+    {
+     "type": "whoosh",
+     "t": 0,
+     "gain": 0.25
+    },
+    {
+     "type": "clink",
+     "t": 0.2,
+     "gain": 0.2
+    },
+    {
+     "type": "pour",
+     "t": 1.3,
+     "gain": 0.18,
+     "dur": 1.6
+    }
+   ],
+   "vo": "Y a la mesa enseguida, que recién hecho es cuando más se estira.",
+   "sub": "aligot, puré con queso"
+  }
+ ]
+}

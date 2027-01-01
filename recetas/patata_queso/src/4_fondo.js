@@ -1,0 +1,8 @@
+// ---- fondo: el de la prueba del dibujo (azul petróleo, luz arriba a la izquierda, motas que suben) ----
+(() => { const x = cv(); x.fillStyle = LG(x, 0, 0, 0, 1920, [[0, '#0B2F3F'], [.42, '#134A60'], [.68, '#0D3344'], [1, '#061A23']]); x.fillRect(0, 0, 1080, 1920); x.fillStyle = RG(x, 420, 760, 900, [[0, 'rgba(80,170,196,.36)'], [1, 'rgba(80,170,196,0)']]); x.fillRect(0, 0, 1080, 1920); x.fillStyle = RG(x, 980, 1600, 620, [[0, 'rgba(255,180,80,.12)'], [1, 'rgba(255,180,80,0)']]); x.fillRect(0, 0, 1080, 1920); x.canvas.style.cssText = 'position:absolute;left:0;top:0'; document.getElementById('deco').appendChild(x.canvas);
+  const m = cv(); m.canvas.style.cssText = 'position:absolute;left:0;top:0'; document.getElementById('deco').appendChild(m.canvas); const R = RNG(77), P = [...Array(26)].map(() => [R() * 1080, R() * 1920, 2 + R() * 4, 18 + R() * 30, R() * TAU]);
+  window.ON_RENDER = t => { m.clearRect(0, 0, 1080, 1920); P.forEach(([a, b, r, v, f]) => { m.globalAlpha = .1 + .22 * Math.abs(Math.sin(t * .9 + f)); m.fillStyle = '#FFD98A'; elip(m, a + Math.sin(t * .5 + f) * 24, (b - t * v + 5760) % 1960 - 20, r, r); m.fill(); }); }; })();
+SCENES.gancho = ({ s, add }) => { add(md(s.title), 'c title hk', 'top:262px;padding:0 20px', { instant: true }); add(`<span>${s.sub}</span>`, 'c sub hk', 'top:1560px', { instant: true }); };
+SCENES.escena = ({ s, add }) => { if (s.title) add(md(s.title), 'c title hk', 'top:262px;padding:0 20px', { at: .02, dy: 50 }); };
+SCENES.cierre = ({ s, add }) => { add(`<span>${s.sub}</span>`, 'c sub hk', 'top:1620px', { at: .3, scale: .7, dy: 20 }); };
+SCENES.cifra = ({ s, add }) => { add(md(s.title), 'c title cf', 'top:262px', { at: .02, dy: 50 }); };
