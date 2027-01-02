@@ -28,12 +28,11 @@
 | 3 | 3,5 | Cuando la gorda está hecha, la fina ya se ha secado. | Corte por dentro en la plancha: la parte gorda acaba de hacerse; la fina se encoge | — |
 | 4 | 3,5 | Ábrela por la mitad, a lo largo, y saca dos filetes. | El cuchillo entra en horizontal; salen dos filetes | 2 filetes por pechuga |
 | 5 | 5 | Aplástalos un poco, hasta que queden iguales: centímetro y medio de grosor. | Un rodillo los iguala bajo un papel; se ven de perfil, parejos | 1,5 cm |
-| 6 | 3,5 | Sal por los dos lados y treinta minutos en la nevera. | Cae la sal; el plato entra en la nevera | 30 min |
-| 7 | 3,5 | Sécalos con papel y úntalos con un poco de aceite. | El papel se lleva el agua; un pincel da brillo | — |
-| 8 | 4 | Plancha bien caliente. Pon los filetes y baja a fuego medio. | Los filetes tocan la plancha y chisporrotean; el mando baja | — |
-| 9 | 4 | Con ese grosor, unos cuatro minutos por lado, sin moverlos. | Se ve el borde blanco subir; una sola vuelta, cara dorada | 1,5 cm · 4 min por lado |
-| 10 | 3 | Abre uno por lo más gordo: blanco, sin nada rosa. | La punta del cuchillo abre el centro | 74 °C en el centro |
-| 11 | 5,5 | Cinco minutos de reposo en un plato limpio, y corta. | Reposa con vapor; el cuchillo lo corta entero, brillante de punta a punta | 5 min |
+| 6 | 3,5 | Sécalos con papel. Sal por los dos lados y un poco de aceite. | El papel se lleva el agua; cae la sal; un pincel da brillo | — |
+| 7 | 4 | Plancha bien caliente. Pon los filetes y baja a fuego medio. | Los filetes tocan la plancha y chisporrotean; el mando baja | — |
+| 8 | 4 | Con ese grosor, unos cuatro minutos por lado, sin moverlos. | Se ve el borde blanco subir; una sola vuelta, cara dorada | 1,5 cm · 4 min por lado |
+| 9 | 3 | Abre uno por lo más gordo: blanco, sin nada rosa. | La punta del cuchillo abre el centro | 74 °C en el centro |
+| 10 | 5,5 | Cinco minutos de reposo en un plato limpio, y corta. | Reposa con vapor; el cuchillo lo corta entero, brillante de punta a punta | 5 min |
 
 La última escena incluye 2 s de plato en movimiento, sin voz.
 
@@ -41,8 +40,8 @@ La última escena incluye 2 s de plato en movimiento, sin voz.
 
 | | Duración estimada | Palabras | Caracteres de voz |
 |---|---|---|---|
-| Con (a) | 41,5 s | 114 | 588 |
-| Con (b) | 41,5 s | 115 | 593 |
+| Con (a) | 38,0 s | 106 | 555 |
+| Con (b) | 38,0 s | 107 | 560 |
 
 Palabras y caracteres, contados con un comando. Los segundos son un cálculo con el ritmo de `duda_tortilla` (0,0655 s por carácter): mandan los de la voz real.
 

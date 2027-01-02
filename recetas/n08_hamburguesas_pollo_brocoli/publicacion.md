@@ -12,7 +12,7 @@ Hamburguesas de pollo que llevan brócoli y quedan jugosas. El pollo picado tien
 • Media cucharadita de sal y pimienta
 • Aceite de oliva
 
-⏱️ Unos 45 minutos en total, con dos tandas de sartén.
+⏱️ Unos 45 minutos en total con una sartén, en dos tandas; unos 35 si usas dos sartenes a la vez.
 
 👩‍🍳 PASO A PASO
 1. Cuece el brócoli en ramilletes pequeños 2 minutos en agua hirviendo: tierno, pero sin deshacerse.

@@ -24,14 +24,14 @@ Solo texto: sin dibujo, sin render y sin voz (0 caracteres de ElevenLabs).
 | grosor desigual = punta seca | 1 y 2 |
 | partir en horizontal e igualar | 2, 3, 5 y 6 |
 | 1,5 cm con 4 min por lado | dentro de 4 y 5 |
-| sal, 30 min en la nevera | 6, y 1 por el efecto |
+| sal justo antes | 3 |
 | secar | 3 y 10 |
 | plancha muy caliente y bajar a medio | 6 y 7 |
 | 5 min de reposo | 4 y 10 |
 | 74 °C | 4, 5 y 6 |
 
 ## Lo que discuten
-- **La sal, y es lo más dudoso.** La 8 dice que salar antes reseca; la 1 y la 6, que con media hora ayuda. Se siguen la 1 y la 6, que explican el porqué. El pie da la otra salida: si no hay tiempo, justo antes (3 y 8). La cucharadita para 600 g es nuestra.
+- **La sal.** La 8 dice que salar antes reseca; la 1 y la 6, que con media hora en la nevera ayuda. Como discuten, no se entra: se sala justo antes (3) y no se dice nada de cuándo. Así la cena se queda en unos 25 minutos. La cucharadita para 600 g es nuestra.
 - **Minutos.** 1,5 cm es algo más que la media pulgada de la 4. Cuatro minutos caen en las dos, pero no garantizan 74 °C: por eso la voz manda abrir uno por lo más gordo.
 
 ## Descartado
