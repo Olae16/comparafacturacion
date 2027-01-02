@@ -16,7 +16,7 @@ Solo texto: sin dibujo, sin render y sin voz (0 caracteres de ElevenLabs).
 8. Consumer, pechugas: https://www.consumer.es/alimentacion/pechugas-a-la-plancha-mas-jugosas.html — untar el pollo con aceite, plancha bien caliente, sal al final.
 9. Moncloa: https://www.moncloa.com/2026/12/28/pechugas-pollo-jugosas-plancha-3495561/ — con la sartén tibia suelta agua; abrir por lo más grueso y ver el interior blanco, sin rosa; hasta 3 días en la nevera. Su receta es casi la de la 7: no cuentan como independientes.
 10. Qué!: https://www.que.es/2026/04/21/pechugas-de-pollo-jugosas/ — secar antes de la plancha; 5 min de reposo.
-11. Consumer, lavar el pollo: https://www.consumer.es/seguridad-alimentaria/lavar-pollo-crudo-riesgo-salud.html y Comunidad de Madrid: https://www.comunidad.madrid/salud/campylobacter-responsable-zoonosis-alimentaria-frecuente — no lavarlo; cuidado con lo que toca el pollo crudo.
+11. Consumer, lavar el pollo: https://www.consumer.es/seguridad-alimentaria/lavar-pollo-crudo-riesgo-salud.html y Consumer Reports: https://www.consumerreports.org/es/alimentos/debes-lavar-el-pollo-crudo — no lavarlo; cuidado con lo que toca el pollo crudo.
 12. Consumer, sobras: https://www.consumer.es/seguridad-alimentaria/ha-sobrado-comida-10-reglas-de-oro-para-guardarla-en-tu-nevera.html y ¡Hola!: https://www.hola.com/cocina/noticias/20260428898213/cuanto-dura-la-comida-en-la-nevera/ — antes de 2 horas; carne cocinada, 3 días.
 
 | Dato | Fuentes |
